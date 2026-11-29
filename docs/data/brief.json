@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "headline": "Agent data architecture, Google's MCP rule and an AI-forecasting debate",
- "text": "Kai Waehner compares a converged database with a lakehouse as the home for agent data, while Google will make agents use its own MCP servers for Workspace. Gemini 4 Neon is described as returning Google DeepMind to the frontier, and Dwarkesh Patel interviews Daniel Kokotajlo and Ege Erdil on what AI researchers should do next.",
- "picks": ["3d118c7ed5ae", "6f6a6b07f17a", "190619a69a1b", "6c8c2668f9c0"]
+ "date": "2026-11-29",
+ "headline": "Independent AI evaluators, coding-data market and Trainium3 chips",
+ "text": "OpenAI signed four independent assessors on November 16, following Anthropic's pledge of embedded evaluators. Latent Space looks at the growing market for coding training data, and SemiAnalysis examines AWS's Trainium3. Google Research reports a transformer change it says reaches comparable quality up to three times faster.",
+ "picks": ["d59985f190a7", "8850a83cf6f1", "e7792bf08cf9", "77ab3d65a278", "71c7aad5f1d4"]
 }

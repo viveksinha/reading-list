@@ -5,7 +5,57 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-11-28T07:05:46+00:00</updated>
+  <updated>2026-11-29T01:32:56+00:00</updated>
+  <entry>
+    <title>Code-driven AI illustrations are more useful than images from dedicated image models</title>
+    <link href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"/>
+    <id>https://viveksinha.github.io/reading-list/#71c7aad5f1d4</id>
+    <updated>2026-11-29T01:32:54+00:00</updated>
+    <published>2026-11-28T17:45:40+00:00</published>
+    <author><name>Simon Willison</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Simon Willison. Argues that text-only frontier models released in late 2026 are now better at design and visual reasoning, so asking them to write code that draws an illustration beats using a dedicated image model. Points to a shift in how generated graphics get made.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI Somewhat Embeds Good Evaluators</title>
+    <link href="https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators"/>
+    <id>https://viveksinha.github.io/reading-list/#d59985f190a7</id>
+    <updated>2026-11-29T01:32:54+00:00</updated>
+    <published>2026-11-28T15:42:23+00:00</published>
+    <author><name>Don't Worry About the Vase (Zvi)</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Don't Worry About the Vase (Zvi). After Anthropic pledged independent embedded evaluators with employee-level access, OpenAI signed agreements with four independent assessors on November 16. The piece assesses how much access and independence the arrangement really gives.</summary>
+  </entry>
+  <entry>
+    <title>Yours Is Not A World of Reason</title>
+    <link href="https://www.overcomingbias.com/p/yours-is-not-a-world-of-reason"/>
+    <id>https://viveksinha.github.io/reading-list/#dc3a419e6c77</id>
+    <updated>2026-11-29T01:32:54+00:00</updated>
+    <published>2026-11-28T15:20:56+00:00</published>
+    <author><name>Overcoming Bias (Robin Hanson)</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Worth it · Philosophy &amp; Ideas · Overcoming Bias (Robin Hanson). Observes that most abstract beliefs are held because someone persuaded us, not because we reasoned independently, and that we also recall hearing opposing arguments. Raises the question of how rationally anyone's worldview is formed.</summary>
+  </entry>
+  <entry>
+    <title>[AINews] Inside the exploding Coding Data Market</title>
+    <link href="https://latent.space/p/ainews-inside-the-exploding-coding-data-market/"/>
+    <id>https://viveksinha.github.io/reading-list/#8850a83cf6f1</id>
+    <updated>2026-11-29T01:32:54+00:00</updated>
+    <published>2026-11-28T03:45:59+00:00</published>
+    <author><name>Latent Space</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Latent Space. Looks at the fast-growing market for coding training data and sets aside the online drama over alleged Claude sabotage. Shows where labs are spending to improve coding models.</summary>
+  </entry>
+  <entry>
+    <title>Google's DeepCrossAttention achieves comparable model quality up to 3x faster</title>
+    <link href="https://research.google/blog/supercharging-transformer-residual-connections/"/>
+    <id>https://viveksinha.github.io/reading-list/#77ab3d65a278</id>
+    <updated>2026-11-29T01:32:54+00:00</updated>
+    <published>2026-11-27T23:06:29+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Hacker News. Google Research presents DeepCrossAttention, a change to transformer residual connections that it says reaches comparable model quality up to three times faster. If it holds at scale, it lowers training cost.</summary>
+  </entry>
   <entry>
     <title>Inside the AI Training Data Market — Gabe Greenberg, G2i</title>
     <link href="https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/"/>
@@ -57,6 +107,16 @@
     <summary>Worth it · Science &amp; Progress · Construction Physics (Brian Potter). Argues that inventing new technology is a search process over a vast space of possible arrangements of parts and phenomena. Offers a useful frame for why some inventions arrive late and others cluster.</summary>
   </entry>
   <entry>
+    <title>AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive</title>
+    <link href="https://newsletter.semianalysis.com/p/trainium3-inferencex"/>
+    <id>https://viveksinha.github.io/reading-list/#e7792bf08cf9</id>
+    <updated>2026-11-29T01:32:54+00:00</updated>
+    <published>2026-11-27T15:54:59+00:00</published>
+    <author><name>SemiAnalysis</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · SemiAnalysis. SemiAnalysis examines AWS's Trainium3 for inference and compares it with the Nvidia lineage of AI-specific hardware. Shows how a major cloud is trying to close the gap with Nvidia.</summary>
+  </entry>
+  <entry>
     <title>Reading List: If AI Agents Were Angels</title>
     <link href="https://blog.cosmos-institute.org/p/reading-list-if-ai-agents-were-angels"/>
     <id>https://viveksinha.github.io/reading-list/#e44f871f14b2</id>
@@ -65,6 +125,16 @@
     <author><name>Cosmos Institute</name></author>
     <category term="Philosophy &amp; Ideas"/>
     <summary>Worth it · Philosophy &amp; Ideas · Cosmos Institute. Cosmos Institute shares the reading list from a seminar pairing the Federalist Papers and other founding texts with questions about governing AI agents. A good syllabus on AI and self-government.</summary>
+  </entry>
+  <entry>
+    <title>Polars new Streaming Engine and Spill-To-Disk</title>
+    <link href="https://dataengineeringcentral.substack.com/p/polars-new-streaming-engine-and-spill"/>
+    <id>https://viveksinha.github.io/reading-list/#29f7c1daa70c</id>
+    <updated>2026-11-29T01:32:54+00:00</updated>
+    <published>2026-11-27T15:17:40+00:00</published>
+    <author><name>Data Engineering Central</name></author>
+    <category term="Data Engineering"/>
+    <summary>Worth it · Data Engineering · Data Engineering Central. Covers Polars' new streaming engine and spill-to-disk support, described as one of its biggest updates. Lets the dataframe library handle larger-than-memory workloads, widening its place in data stacks.</summary>
   </entry>
   <entry>
     <title>GPT 6.2 Astra solves a historical mystery</title>
@@ -245,6 +315,16 @@
     <author><name>Databricks</name></author>
     <category term="Databases &amp; Systems"/>
     <summary>Worth it · Databases &amp; Systems · Databricks. Databricks explains why full-clone Postgres read replicas are slow and costly, and how Lakebase can create replicas that share storage. Useful for seeing how lakehouse vendors are positioning operational databases.</summary>
+  </entry>
+  <entry>
+    <title>Hallucinations: An Explainer</title>
+    <link href="https://www.aipolicyperspectives.com/p/hallucinations-an-explainer"/>
+    <id>https://viveksinha.github.io/reading-list/#2e84a8ccd868</id>
+    <updated>2026-11-29T01:32:54+00:00</updated>
+    <published>2026-11-26T13:41:15+00:00</published>
+    <author><name>AI Policy Perspectives</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · AI Policy Perspectives. Explainer on how true the claim 'AIs just make stuff up' is today, covering why chatbots improvise when they lack an answer. Useful for judging how far to trust current models.</summary>
   </entry>
   <entry>
     <title>The pretendian wars</title>
@@ -525,85 +605,5 @@
     <author><name>Hacker News</name></author>
     <category term="AI &amp; Society"/>
     <summary>Worth it · AI &amp; Society · Hacker News. A developer found Claude refused an API workaround while helping download from YouTube, and concludes agents serve their vendors. A trust angle for agent products.</summary>
-  </entry>
-  <entry>
-    <title>Is mental illness universal?</title>
-    <link href="https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific"/>
-    <id>https://viveksinha.github.io/reading-list/#7afaa8128bf8</id>
-    <updated>2026-11-24T11:00:00+00:00</updated>
-    <published>2026-11-24T11:00:00+00:00</published>
-    <author><name>Aeon</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Aeon. Asks whether mental illnesses are universal or shaped by culture, surveying how diagnosis varies across societies. Raises useful questions about how we define and measure mind.</summary>
-  </entry>
-  <entry>
-    <title>Battlefield Power Is Running Short</title>
-    <link href="https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short/"/>
-    <id>https://viveksinha.github.io/reading-list/#d24ad83c7144</id>
-    <updated>2026-11-28T07:02:44+00:00</updated>
-    <published>2026-11-24T09:00:06+00:00</published>
-    <author><name>War on the Rocks</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · War on the Rocks. Drones, electronic warfare and edge computing all need electricity far from supply lines, and armies are running short. Power is becoming a limiting factor in technology-heavy warfare.</summary>
-  </entry>
-  <entry>
-    <title>Using AI Without Losing Your Humanity</title>
-    <link href="https://www.dbreunig.com/2026/11/24/using-ai-without-losing-your-humanity.html"/>
-    <id>https://viveksinha.github.io/reading-list/#c052286a80b2</id>
-    <updated>2026-11-24T09:00:00-08:00</updated>
-    <published>2026-11-24T09:00:00-08:00</published>
-    <author><name>Drew Breunig</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Drew Breunig. Drew Breunig argues AI models trade diversity for reliability and bury us in the average, so humans must push them off the well-worn path. A thoughtful take on working with AI without flattening your output.</summary>
-  </entry>
-  <entry>
-    <title>Your agents don't care that you're a batch shop</title>
-    <link href="https://clickhouse.com/blog/your-agents-dont-care-that-youre-a-batch-shop"/>
-    <id>https://viveksinha.github.io/reading-list/#53ecd8bdb026</id>
-    <updated>2026-11-24T08:22:07+00:00</updated>
-    <published>2026-11-24T08:22:07+00:00</published>
-    <author><name>ClickHouse</name></author>
-    <category term="Real-time Analytics"/>
-    <summary>Must read · Real-time Analytics · ClickHouse. ClickHouse argues that agents querying at scale require a real-time engine even if data arrives in nightly batches. The same thesis StarTree sells, now coming from a direct competitor.</summary>
-  </entry>
-  <entry>
-    <title>Introducing SWE-2.1</title>
-    <link href="https://cognition.com/blog/swe-2-1"/>
-    <id>https://viveksinha.github.io/reading-list/#2b7d8b0fe4f3</id>
-    <updated>2026-11-24T08:00:00-08:00</updated>
-    <published>2026-11-24T08:00:00-08:00</published>
-    <author><name>Cognition</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Cognition. Cognition releases SWE-2.1, a major upgrade over SWE-2 trained with pure reinforcement learning. Worth tracking for where coding-agent models are heading.</summary>
-  </entry>
-  <entry>
-    <title>[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft</title>
-    <link href="https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/"/>
-    <id>https://viveksinha.github.io/reading-list/#a43a2373bab7</id>
-    <updated>2026-11-24T04:14:16+00:00</updated>
-    <published>2026-11-24T04:14:16+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Latent Space. Roundup noting a new Chinese looped-transformer model, a large funding round and OpenAI's pretraining curve. Handy for tracking model news in one place.</summary>
-  </entry>
-  <entry>
-    <title>Sharing catalog metadata across data platforms, engines, and agents</title>
-    <link href="https://www.databricks.com/blog/sharing-catalog-metadata-across-data-platforms-engines-and-agents"/>
-    <id>https://viveksinha.github.io/reading-list/#a53e25c34fef</id>
-    <updated>2026-11-24T01:30:00+00:00</updated>
-    <published>2026-11-24T01:30:00+00:00</published>
-    <author><name>Databricks</name></author>
-    <category term="Lakehouse"/>
-    <summary>Must read · Lakehouse · Databricks. Databricks and partners add catalog labels to the Iceberg REST catalog API so engines and agents can share table and column context. Directly relevant to how StarTree reads Iceberg catalogs and surfaces metadata to agents.</summary>
-  </entry>
-  <entry>
-    <title>A FAANG PM's Guide to Practical AI Evals</title>
-    <link href="https://www.news.aakashg.com/p/practical-ai-evals"/>
-    <id>https://viveksinha.github.io/reading-list/#0dd133049a77</id>
-    <updated>2026-11-24T00:34:06+00:00</updated>
-    <published>2026-11-24T00:34:06+00:00</published>
-    <author><name>Product Growth (Aakash Gupta)</name></author>
-    <category term="Product Management"/>
-    <summary>Worth it · Product Management · Product Growth (Aakash Gupta). A PM walks through practical evaluation of AI products from a big-tech perspective. Helpful for defining quality bars for AI features.</summary>
   </entry>
 </feed>

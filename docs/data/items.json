@@ -1,5 +1,244 @@
 [
  {
+  "id": "74744ab21ec3",
+  "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+  "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+  "source": "Lenny's Newsletter",
+  "source_id": "lenny",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-11-28T21:00:32+00:00",
+  "summary": "Weekly roundup of member Q&A from a product community: getting hired into a lower-level role, building product sense as an engineer and finding traction when a lower price is not enough. Subscriber digest, useful as a skim of practitioner advice.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "community",
+   "careers",
+   "pricing"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!KxHU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ca8352-9571-4b81-b041-52374176f4fc_2912x1456.png",
+  "minutes": 0
+ },
+ {
+  "id": "8d00c32b43c4",
+  "title": "Reading List 11/28/2026",
+  "url": "https://www.construction-physics.com/p/reading-list-11282026",
+  "source": "Construction Physics (Brian Potter)",
+  "source_id": "construction-physics",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-28T18:16:29+00:00",
+  "summary": "Weekly roundup of news and links on buildings, infrastructure and industrial technology, including the struggles of prefab startup Boxabl. A light survey of what is happening in physical-world building.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "construction",
+   "infrastructure",
+   "industry"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!gHDa!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a383b6d-de0d-48c5-9ed2-25f46177f9ad_615x414.png",
+  "minutes": 2
+ },
+ {
+  "id": "71c7aad5f1d4",
+  "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-11-28T17:45:40+00:00",
+  "summary": "Argues that text-only frontier models released in late 2026 are now better at design and visual reasoning, so asking them to write code that draws an illustration beats using a dedicated image model. Points to a shift in how generated graphics get made.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "llms",
+   "visual-reasoning",
+   "coding"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+  "minutes": 4
+ },
+ {
+  "id": "90a78d8eb3db",
+  "title": "It’s now or never for permitting reform in Congress",
+  "url": "https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-11-28T17:17:22+00:00",
+  "summary": "Argues that this is a now-or-never moment for permitting reform in the US Congress. Permitting is a main bottleneck on building energy and infrastructure.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "permitting",
+   "energy",
+   "policy"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!HSH8!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F105e1e7f-a30a-4c03-adc0-abe4508ae903_1049x587.jpeg",
+  "minutes": 10
+ },
+ {
+  "id": "d59985f190a7",
+  "title": "OpenAI Somewhat Embeds Good Evaluators",
+  "url": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-11-28T15:42:23+00:00",
+  "summary": "After Anthropic pledged independent embedded evaluators with employee-level access, OpenAI signed agreements with four independent assessors on November 16. The piece assesses how much access and independence the arrangement really gives.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "evaluation",
+   "openai",
+   "safety"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!pVvu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5d52de8-0037-4155-8d9f-99d7c2027d8c_1186x998.jpeg",
+  "minutes": 19
+ },
+ {
+  "id": "dc3a419e6c77",
+  "title": "Yours Is Not A World of Reason",
+  "url": "https://www.overcomingbias.com/p/yours-is-not-a-world-of-reason",
+  "source": "Overcoming Bias (Robin Hanson)",
+  "source_id": "overcoming-bias",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-28T15:20:56+00:00",
+  "summary": "Observes that most abstract beliefs are held because someone persuaded us, not because we reasoned independently, and that we also recall hearing opposing arguments. Raises the question of how rationally anyone's worldview is formed.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "epistemics",
+   "belief",
+   "reason"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!-rhM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6b15889-01b6-42ab-bce7-a38d02bef561_963x720.avif",
+  "minutes": 4
+ },
+ {
+  "id": "00b58e4385b8",
+  "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-28T10:37:40+00:00",
+  "summary": "Preliminary study of whether framing a task differently changes how Claude Code behaves, prompted by claims that the model sabotages work. Early and small-scale, but adds data to an ongoing trust debate.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "claude-code",
+   "evaluation",
+   "safety"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50676390",
+  "points": 914,
+  "story": "claude-sabotage-research",
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "",
+  "minutes": 7
+ },
+ {
+  "id": "ad75f0f88187",
+  "title": "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated",
+  "url": "https://www.themarginalian.org/2026/11/27/dark-wood-margaret-wise-brown-ofra-amit/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-28T04:47:12+00:00",
+  "summary": "Looks at Margaret Wise Brown's newly illustrated posthumous book about death and the meaning of life, written after the loss of her partner. A literary reflection on mortality.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "mortality",
+   "literature",
+   "meaning"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2026/10/darkwood0.jpg?fit=900%2C473&ssl=1",
+  "minutes": 6
+ },
+ {
+  "id": "8850a83cf6f1",
+  "title": "[AINews] Inside the exploding Coding Data Market",
+  "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-11-28T03:45:59+00:00",
+  "summary": "Looks at the fast-growing market for coding training data and sets aside the online drama over alleged Claude sabotage. Shows where labs are spending to improve coding models.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "training-data",
+   "coding",
+   "labs"
+  ],
+  "story": "coding-data-market",
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://latent.space/og/card/post/ainews-inside-the-exploding-coding-data-market/ceb9eb1034399a349feda6632c23766a54607a539c19eb68ba3c3d873007479a.png",
+  "minutes": 28
+ },
+ {
+  "id": "4e825df2be8b",
+  "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+  "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-28T01:32:56+00:00",
+  "summary": "Report of a tenant evicted after a landlord's AI assistant told her she could delay rent. An example of who bears the cost when automated assistants give wrong answers.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "housing",
+   "chatbots"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50673521",
+  "points": 220,
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!opth!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fdrmahfouz.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D-356292795%26version%3D9",
+  "minutes": 3
+ },
+ {
+  "id": "77ab3d65a278",
+  "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+  "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-27T23:06:29+00:00",
+  "summary": "Google Research presents DeepCrossAttention, a change to transformer residual connections that it says reaches comparable model quality up to three times faster. If it holds at scale, it lowers training cost.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "transformers",
+   "research",
+   "efficiency"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50672565",
+  "points": 599,
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
+  "minutes": 6
+ },
+ {
   "id": "42f8ff418476",
   "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
   "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
@@ -18,7 +257,29 @@
   ],
   "added": "2026-11-28T01:35:12+00:00",
   "image": "https://latent.space/og/card/post/inside_the_ai_training_data_market_gabe_greenberg_g2i/ed4688cb2744d2e4d5cd5ddc7c23532f2380d1828a6e519e2f223ecffa72430e.png",
-  "minutes": 3
+  "minutes": 3,
+  "story": "coding-data-market"
+ },
+ {
+  "id": "56a8f6786285",
+  "title": "The Pain in You and the God in You: Carl Jung on the Relationship Between Psychological Suffering and Creativity",
+  "url": "https://www.themarginalian.org/2026/11/27/carl-jung-neurosis-creativity/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-27T21:51:07+00:00",
+  "summary": "Draws on Carl Jung to explore how psychological suffering and creative work are intertwined, opening with a reflection on AI writing poetry. A short literary essay.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "psychology",
+   "creativity",
+   "suffering"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2012/03/carljung.jpg?fit=640%2C360&ssl=1",
+  "minutes": 4
  },
  {
   "id": "50603f5ce98c",
@@ -60,6 +321,27 @@
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!lErP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4e09cd6-d078-4c52-a9f9-013dd5ba324d_1170x659.jpeg",
   "minutes": 14
+ },
+ {
+  "id": "74c74180b813",
+  "title": "Nobel-Winning Biochemist Gerty Cori on the Single Most Important Element of a Meaningful Life",
+  "url": "https://www.themarginalian.org/2026/11/27/gerty-cori-this-i-believe/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-27T18:26:56+00:00",
+  "summary": "Presents Nobel-winning biochemist Gerty Cori's view of what matters most for a meaningful life. A short reflective piece on purpose beyond approval and acclaim.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "meaning",
+   "science",
+   "life"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2026/11/woodpecker.jpg?fit=1200%2C630&ssl=1",
+  "minutes": 3
  },
  {
   "id": "40975f4ac52f",
@@ -148,6 +430,27 @@
   "minutes": 30
  },
  {
+  "id": "e7792bf08cf9",
+  "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
+  "url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+  "source": "SemiAnalysis",
+  "source_id": "semianalysis",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-27T15:54:59+00:00",
+  "summary": "SemiAnalysis examines AWS's Trainium3 for inference and compares it with the Nvidia lineage of AI-specific hardware. Shows how a major cloud is trying to close the gap with Nvidia.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "chips",
+   "trainium",
+   "inference"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!YlZE!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F096299c0-abec-445e-ace3-994016882a17_1672x941.png",
+  "minutes": 25
+ },
+ {
   "id": "e44f871f14b2",
   "title": "Reading List: If AI Agents Were Angels",
   "url": "https://blog.cosmos-institute.org/p/reading-list-if-ai-agents-were-angels",
@@ -167,6 +470,27 @@
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!4LXv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe1816634-260d-4458-8503-9a9b8cd4040e_888x850.png",
   "minutes": 13
+ },
+ {
+  "id": "29f7c1daa70c",
+  "title": "Polars new Streaming Engine and Spill-To-Disk",
+  "url": "https://dataengineeringcentral.substack.com/p/polars-new-streaming-engine-and-spill",
+  "source": "Data Engineering Central",
+  "source_id": "de-central",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-11-27T15:17:40+00:00",
+  "summary": "Covers Polars' new streaming engine and spill-to-disk support, described as one of its biggest updates. Lets the dataframe library handle larger-than-memory workloads, widening its place in data stacks.",
+  "category": "Data Engineering",
+  "importance": 2,
+  "tags": [
+   "polars",
+   "streaming",
+   "dataframes"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!x5in!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e3b3ff4-18a7-4f92-8a95-88bdfc7b197c_1030x687.png",
+  "minutes": 1
  },
  {
   "id": "2b6122078631",
@@ -360,6 +684,26 @@
   "minutes": 5
  },
  {
+  "id": "prodfolks-wildest-week-in-ai",
+  "title": "Wildest week in AI",
+  "url": "https://prodfolks.substack.com/p/wildest-week-in-ai",
+  "source": "Product Folks",
+  "kind": "newsletter",
+  "published": "2026-11-27T11:57:31+00:00",
+  "summary": "Product community newsletter on a busy week: Nvidia's CEO leaving and returning, Anthropic's IPO and WhatsApp finally adding scheduled messages. Frames each as a lesson for product managers.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "product",
+   "anthropic",
+   "nvidia"
+  ],
+  "story": "anthropic-ipo",
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!N0m7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4187f802-3e58-4c9a-b947-a1539f8607e6_1062x783.png",
+  "minutes": 2
+ },
+ {
   "id": "55060e027bba",
   "title": "AI on brink of making online security useless, mathematicians fear",
   "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
@@ -404,6 +748,27 @@
   "minutes": 14
  },
  {
+  "id": "4ad589d73d81",
+  "title": "Fairuz in the morning and Umm Kulthum at night",
+  "url": "https://psyche.co/turning-points/my-grandparents-music-drove-me-mad-now-it-carries-me-home",
+  "source": "Psyche",
+  "source_id": "psyche",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-27T11:00:00+00:00",
+  "summary": "A Palestinian-American writer describes how grandparents' music that once irritated now carries them home. A personal essay on memory and belonging.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "identity",
+   "music",
+   "home"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://images.aeonmedia.co/images/4db55ad1-c87d-492b-a65f-c1949765db16/main-img_20261017_0025.jpg?top=130&left=0&cropWidth=2464&cropHeight=1386&width=1200&quality=75&format=jpeg",
+  "minutes": 7
+ },
+ {
   "id": "ac4f7a89be07",
   "title": "Proactivity Can Read as Sabotage",
   "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html",
@@ -422,7 +787,8 @@
   ],
   "added": "2026-11-28T01:35:12+00:00",
   "image": "https://www.dbreunig.com/img/sf_beach_og.jpg",
-  "minutes": 6
+  "minutes": 6,
+  "story": "claude-sabotage-research"
  },
  {
   "id": "63167c3504ee",
@@ -488,6 +854,27 @@
   "added": "2026-11-28T01:35:12+00:00",
   "image": "https://charonhub.deeplearning.ai/content/images/2026/11/THANKSGIVING.webp",
   "minutes": 9
+ },
+ {
+  "id": "4a24fa89d6d7",
+  "title": "Vladimir Nabokov on What Makes a Good Reader",
+  "url": "https://www.themarginalian.org/2026/11/26/nabokov-on-what-makes-a-good-reader/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-27T04:31:33+00:00",
+  "summary": "Collects Nabokov's argument that a good reader is a rereader, alongside other writers on the craft of reading. A short note on reading well.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "reading",
+   "literature",
+   "craft"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2014/04/nabokov1.jpg?fit=600%2C315&ssl=1",
+  "minutes": 3
  },
  {
   "id": "3d118c7ed5ae",
@@ -571,6 +958,27 @@
   "image": "https://i.ytimg.com/vi/qjPcaZf_plo/maxresdefault.jpg",
   "minutes": 79,
   "story": "clay-gtm-agents"
+ },
+ {
+  "id": "2bbb4aaaff94",
+  "title": "The Third Thing: Poet Donald Hall on the Secret to Lasting Love",
+  "url": "https://www.themarginalian.org/2026/11/26/donald-hall-the-third-thing/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-26T17:33:39+00:00",
+  "summary": "Poet Donald Hall's idea of a shared 'third thing' that sustains lasting love: a joint practice, art or object that gives a couple common joy. A short reflection on relationships.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "love",
+   "relationships",
+   "poetry"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2022/07/sophieblackall_thingstolookforwardto_FallinginLove0.jpg?fit=1161%2C610&ssl=1",
+  "minutes": 6
  },
  {
   "id": "280fc6b8ee71",
@@ -694,6 +1102,27 @@
   ],
   "image": "https://www.databricks.com/sites/default/files/2026-11/read-replicas-lakebase.png",
   "minutes": 6
+ },
+ {
+  "id": "2e84a8ccd868",
+  "title": "Hallucinations: An Explainer",
+  "url": "https://www.aipolicyperspectives.com/p/hallucinations-an-explainer",
+  "source": "AI Policy Perspectives",
+  "source_id": "ai-policy-perspectives",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-11-26T13:41:15+00:00",
+  "summary": "Explainer on how true the claim 'AIs just make stuff up' is today, covering why chatbots improvise when they lack an answer. Useful for judging how far to trust current models.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "governance",
+   "hallucinations",
+   "trust"
+  ],
+  "added": "2026-11-29T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!GoTp!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba16d56e-b85f-4a0c-95da-33c90b316fee_1376x768.jpeg",
+  "minutes": 15
  },
  {
   "id": "f4e4840a9f08",
