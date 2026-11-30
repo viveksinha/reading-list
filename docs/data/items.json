@@ -124,7 +124,8 @@
   ],
   "added": "2026-11-30T01:32:35+00:00",
   "image": "https://substackcdn.com/image/youtube/w_728,c_limit/wYWO7QWT9C4",
-  "minutes": 2
+  "minutes": 2,
+  "story": "salp-letter-5"
  },
  {
   "id": "74744ab21ec3",
@@ -2713,6 +2714,28 @@
   "minutes": 2
  },
  {
+  "id": "593f835c2ed9",
+  "title": "Situational Awareness LP: Letter 5 (Q3 2026)",
+  "url": "https://salp5.vercel.app/",
+  "source": "Situational Awareness LP",
+  "group": "ai",
+  "kind": "saved",
+  "published": "2026-11-24T00:00:00+00:00",
+  "summary": "Leopold Aschenbrenner's fund explains its 65% July drawdown and argues the gap between AI labs and markets is the widest since ChatGPT. It forecasts AI accelerating its own research, agent 'virtual departments' and a $1T lab revenue run rate by end of 2027.",
+  "category": "AI Industry",
+  "importance": 3,
+  "tags": [
+   "investing",
+   "self-improvement",
+   "agents",
+   "ai-revenue"
+  ],
+  "story": "salp-letter-5",
+  "added": "2026-11-30T09:25:57+00:00",
+  "image": "https://salp5.vercel.app/og.png?v=2",
+  "minutes": 208
+ },
+ {
   "id": "ef3910f6a7af",
   "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
   "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
@@ -2917,6 +2940,27 @@
   ],
   "image": "https://substackcdn.com/image/fetch/$s_!3yYS!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
   "minutes": 11
+ },
+ {
+  "id": "2aa3acf58026",
+  "title": "📈 Monday data: Turbulence is getting weirder, and nobody knows why",
+  "url": "https://www.exponentialview.co/p/monday-data-turbulence-is-getting-weirder",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-23T13:25:46+00:00",
+  "summary": "Clear-air turbulence, which onboard radar cannot see, caused 29% of US airline turbulence accidents from 2009 to 2018. Conditions from August to October 2026 strayed further from the trend than in any year checked, and El Niño does not fully explain it.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "aviation",
+   "climate",
+   "data"
+  ],
+  "added": "2026-11-30T09:25:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!X5Ir!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6033:0.1973!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49799775-7c4a-44fe-bc6e-9b66a970aa11_1331x2048.png",
+  "minutes": 0
  },
  {
   "id": "c2e00314602d",
@@ -3169,6 +3213,27 @@
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!2W5G!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16b71af9-bdf6-4eb4-bcb2-1bc293ffb154_855x570.jpeg",
   "minutes": 4
+ },
+ {
+  "id": "8bf9d81fd8d4",
+  "title": "🔮 Certified human, twin primes, Anthropic++ #611",
+  "url": "https://www.exponentialview.co/p/ev-611",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-22T04:59:51+00:00",
+  "summary": "Weekly briefing led by Grand Theft Auto VI, made by hand without generative AI and earning $3.79 billion on day one. It argues that as AI makes polish cheap, people pay more for visible human craft.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "humanity",
+   "craft",
+   "generative-ai"
+  ],
+  "added": "2026-11-30T09:25:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!R45g!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9977e26a-a8b5-4668-8002-475d3213da27_1456x1116.webp",
+  "minutes": 3
  },
  {
   "id": "528d6924cf9a",
@@ -4134,6 +4199,27 @@
   "minutes": 17
  },
  {
+  "id": "856ae7fe99a5",
+  "title": "🔮 What Anthropic is really listing",
+  "url": "https://www.exponentialview.co/p/what-anthropic-is-really-listing",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-16T16:36:16+00:00",
+  "summary": "Argues the bear case on Anthropic's IPO, that it sells ever-cheaper tokens, misses that it sells improving machine intelligence into economies where most value is intangible. A short sketch on how to value the first big Western AI lab to list.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "anthropic",
+   "ipo",
+   "business-model"
+  ],
+  "added": "2026-11-30T09:25:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!xe6y!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F165a420c-999c-4ac5-ad51-80eb3df2680f_1536x1024.png",
+  "minutes": 2
+ },
+ {
   "id": "83ebf2806101",
   "title": "J.R.R. Tolkien on Fairy Tales, Language, the Psychology of Fantasy, and Why There’s No Such Thing as Writing “For Children”",
   "url": "https://www.themarginalian.org/2026/11/16/j-r-r-tolkien-on-fairy-stories/",
@@ -4216,6 +4302,48 @@
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/63c79259-8e7c-4b68-a7a1-e3cf6c703200/public",
   "minutes": 6
+ },
+ {
+  "id": "b7ad22550eec",
+  "title": "🔮 The $22 billion question about AI self-improvement #610",
+  "url": "https://www.exponentialview.co/p/ev-610",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-15T04:47:29+00:00",
+  "summary": "One in twenty UK adults now pays for AI, up from 1% two years ago, leading a briefing on which tasks are worth handing to agents. It also asks whether AI self-improvement comes from intelligence or from huge research budgets.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "ai-adoption",
+   "self-improvement",
+   "uk"
+  ],
+  "added": "2026-11-30T09:25:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!RA5_!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d669e4-8c0d-4bc9-b7f8-65f75af57427_2048x1187.png",
+  "minutes": 2
+ },
+ {
+  "id": "76411051cc09",
+  "title": "🔮 What does it cost to make a worker?",
+  "url": "https://www.exponentialview.co/p/what-does-it-cost-to-make-a-worker",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-14T07:27:27+00:00",
+  "summary": "Compares the minimum cost of raising, feeding and educating a human worker with the cost of a machine that can do the same work. An early framework for the economics of manufactured intelligence.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "economics",
+   "jobs",
+   "automation"
+  ],
+  "added": "2026-11-30T09:25:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!KtkR!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff2211617-7bec-44f6-8b01-4b1acaecf554_1544x1074.png",
+  "minutes": 1
  },
  {
   "id": "538ace253712",
@@ -4319,6 +4447,27 @@
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://cset.georgetown.edu/wp-content/uploads/Blog-Dark-Blue.png",
   "minutes": 2
+ },
+ {
+  "id": "90fec5639c58",
+  "title": "🔥 Jensen Huang and the future of the AI boom",
+  "url": "https://www.exponentialview.co/p/jensen-huang-and-the-future-of-the",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-12T16:19:28+00:00",
+  "summary": "Jensen Huang has resigned with no succession plan, leaving the CFO in charge. Because Nvidia holds 85% of the AI chip market and backs neoclouds and startups, his exit matters for the whole AI build-out.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "nvidia",
+   "ai-infrastructure",
+   "leadership"
+  ],
+  "added": "2026-11-30T09:25:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!z238!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F96cf7f87-bb74-470c-896b-1437a6ee7186_1536x1024.png",
+  "minutes": 3
  },
  {
   "id": "da92d82c742a",
@@ -4615,6 +4764,27 @@
   "minutes": 18
  },
  {
+  "id": "5d77301d01f3",
+  "title": "Madness and mayhem",
+  "url": "https://www.exponentialview.co/p/madness-and-mayhem",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-10T02:02:29+00:00",
+  "summary": "A note on two chaotic weeks: an AI stock correction, the Democrats' midterm win and the Jensen Huang scandal. Argues this is a flight to quality, with spending still rising and dearer data centres favouring hyperscalers.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "markets",
+   "nvidia",
+   "data-centers"
+  ],
+  "added": "2026-11-30T09:25:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!OWqk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a670daf-038c-4af2-a93c-77c9c28d8937_1606x810.png",
+  "minutes": 1
+ },
+ {
   "id": "906503fc546e",
   "title": "Fable 5.2 and Jagged AGI",
   "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
@@ -4655,6 +4825,27 @@
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!ydFJ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0924b479-8c8c-4940-8db9-329d6026d153_1536x1024.png",
   "minutes": 14
+ },
+ {
+  "id": "104c121b8f5d",
+  "title": "📈 AI-exposed workers wait a month longer for a job",
+  "url": "https://www.exponentialview.co/p/monday-data-09-11-2026",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-09T13:45:58+00:00",
+  "summary": "Data roundup: workers laid off from AI-exposed roles in 2025 took about a month longer to find new jobs. Also Anthropic's $3.4 billion purchase of 1.7GW of gas generators and Apple stockpiling memory.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "jobs",
+   "data",
+   "energy"
+  ],
+  "added": "2026-11-30T09:25:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!o0j1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa9667ae3-c62b-4c5a-858c-fed7a1c0edf7_2048x1684.png",
+  "minutes": 1
  },
  {
   "id": "db72880b3042",
@@ -4741,6 +4932,48 @@
   "minutes": 11
  },
  {
+  "id": "237503ac2854",
+  "title": "🔮 The people vs tech; the Europoor; forgotten Creole++ #609",
+  "url": "https://www.exponentialview.co/p/ev-609",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-08T03:47:27+00:00",
+  "summary": "Sunday briefing on tech as the real midterm issue, with voters turning against billionaire tech power. It also asks whether one strong US quarter shows AI's productivity payoff and why Europe funds a tech race it is losing.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "governance",
+   "politics",
+   "productivity"
+  ],
+  "added": "2026-11-30T09:25:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!kqrZ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F29585604-1a7d-4bd4-a12e-0ab1bf115a32_3778x1913.jpeg",
+  "minutes": 2
+ },
+ {
+  "id": "4f9c0d5bd83a",
+  "title": "🔮 Don’t waste a good backlash",
+  "url": "https://www.exponentialview.co/p/dont-waste-a-good-backlash",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-06T12:11:39+00:00",
+  "summary": "After the midterms wiped $2.5 trillion off the Nasdaq and voters passed 43 of 44 local measures to slow data centres, argues the backlash is healthy. Places that host data centres should turn hyperscalers' need for speed into lasting local benefits.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "governance",
+   "data-centers",
+   "politics"
+  ],
+  "added": "2026-11-30T09:25:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Ltu8!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b079513-284d-4480-86a9-16e43a68934b_739x415.png",
+  "minutes": 4
+ },
+ {
   "id": "0ec2e6081857",
   "title": "Gemini 4 Carbon Heads Toward Wider Availability, What Anthropic's IPO Means for Developers, Genie 4 Combines with Gemini to Train Robots",
   "url": "https://www.deeplearning.ai/the-batch/issue-378",
@@ -4799,6 +5032,48 @@
   ],
   "image": "https://cognition.com/images/swe-2-flash/cover.jpg",
   "minutes": 3
+ },
+ {
+  "id": "7627bf5b6f5e",
+  "title": "📈 Political ads turn against data centers",
+  "url": "https://www.exponentialview.co/p/political-ads-turn-against-data-centers",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-02T15:41:38+00:00",
+  "summary": "Only 3% of October political ads that mentioned data centres supported them, while 57% opposed. Also: chips are nearly half of South Korea's exports, and a US Census survey now asks firms about 'super intelligence'.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "data-centers",
+   "chips"
+  ],
+  "added": "2026-11-30T09:25:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Dimu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f7f1c2a-354b-4295-8061-fca2dad4a8ba_2048x1138.png",
+  "minutes": 0
+ },
+ {
+  "id": "66bf690bf746",
+  "title": "🔮 39 charts on Anthropic, one-person biotech firm & cheap solar #608",
+  "url": "https://www.exponentialview.co/p/ev-608",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-01T03:54:37+00:00",
+  "summary": "Sunday briefing built on 39 charts testing whether Anthropic's IPO pitch describes a real business. It also looks at how AI moves the boundary of the firm, from one-person companies to cheap solar.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "anthropic",
+   "ipo",
+   "firms"
+  ],
+  "added": "2026-11-30T09:25:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!P4L-!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3905153-810c-4dce-8dc2-d6ecd45a849e_2048x1475.png",
+  "minutes": 1
  },
  {
   "id": "6a7843cb55ac",
