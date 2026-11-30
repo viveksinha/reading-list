@@ -80,6 +80,7 @@ notes and reposts from prolific writers (e.g. Simon Willison) keep normal scorin
 **AI**
 - Cat Wu (Claude Code / Cowork product lead at Anthropic; Core Products PM lead at OpenAI from Nov 2026)
 - Andrej Karpathy, Sam Altman, Dario Amodei, Demis Hassabis, Ilya Sutskever
+- Leopold Aschenbrenner (Situational Awareness LP; his blog and quarterly fund letters)
 - Mike Krieger, Kevin Weil, Fidji Simo, Boris Cherny (AI product leaders)
 - Simon Willison, Ethan Mollick, Nathan Lambert, Jack Clark, Dwarkesh Patel, swyx
 - Chip Huyen, Eugene Yan, Hamel Husain, Jason Liu, Lilian Weng, Andrew Ng, Sebastian Raschka

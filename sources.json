@@ -575,6 +575,13 @@
       "url": "https://www.exponentialview.co/feed"
     },
     {
+      "id": "for-our-posterity",
+      "name": "For Our Posterity (Leopold Aschenbrenner)",
+      "group": "ai",
+      "kind": "blog",
+      "url": "https://www.forourposterity.com/blog/rss/"
+    },
+    {
       "id": "works-in-progress",
       "name": "Works in Progress",
       "group": "future",
@@ -906,6 +913,10 @@
       "pricing",
       "saas",
       "startup"
+    ],
+    "watch": [
+      "aschenbrenner",
+      "situational awareness"
     ]
   },
   "email_only": [

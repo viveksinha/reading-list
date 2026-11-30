@@ -200,11 +200,20 @@ def fetch_hn(cfg, since: datetime):
     })
     hits = json.loads(get(f"https://hn.algolia.com/api/v1/search_by_date?{q}"))["hits"]
     kws = [k.lower() for k in cfg["keywords"]]
-    out = []
+    # Watch terms (people, publications) are taken at any score: their posts often get few points.
+    watch = [w.lower() for w in cfg.get("watch", [])]
+    for w in watch:
+        wq = urllib.parse.urlencode({
+            "query": w, "tags": "story", "restrictSearchableAttributes": "title",
+            "numericFilters": f"created_at_i>{int(since.timestamp())}", "hitsPerPage": 50,
+        })
+        hits += json.loads(get(f"https://hn.algolia.com/api/v1/search_by_date?{wq}"))["hits"]
+    out, seen = [], set()
     for h in hits:
         title = h.get("title") or ""
-        if not any(k in f" {title.lower()} " for k in kws):
+        if h["objectID"] in seen or not any(k in f" {title.lower()} " for k in kws + watch):
             continue
+        seen.add(h["objectID"])
         hn_url = f"https://news.ycombinator.com/item?id={h['objectID']}"
         out.append({
             "title": title, "url": h.get("url") or hn_url,
