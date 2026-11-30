@@ -1,5 +1,132 @@
 [
  {
+  "id": "6c298c276ce9",
+  "title": "2027 Predictions",
+  "url": "https://tomtunguz.com/2027-predictions/",
+  "source": "Tomasz Tunguz",
+  "source_id": "tunguz",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-11-30T00:00:00+00:00",
+  "summary": "Fourteen predictions for 2027, led by security token spend overtaking coding-agent spend as automated defence and red-teaming scale. Useful as a snapshot of where an AI-focused investor sees enterprise budgets heading.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "predictions",
+   "ai-spend",
+   "security"
+  ],
+  "added": "2026-11-30T01:32:35+00:00",
+  "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/2027-predictions/chart-intelligence-per-watt-extrapolation-e3cca5a43402.png",
+  "minutes": 7
+ },
+ {
+  "id": "9b0bad30f1f1",
+  "title": "Egg production kills more animals than beef, pork, and lamb combined",
+  "url": "https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined",
+  "source": "Our World in Data",
+  "source_id": "owid",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-11-30T00:00:00+00:00",
+  "summary": "Per egg-laying hen, egg production accounts for more animal deaths than beef, pork and lamb combined, largely through chick culling. The piece argues technology such as in-ovo sexing could prevent billions of these deaths.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "animal-welfare",
+   "food",
+   "technology"
+  ],
+  "added": "2026-11-30T01:32:35+00:00",
+  "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/10e9790c-1157-4b17-b3ae-bae526cad700/public",
+  "minutes": 25
+ },
+ {
+  "id": "bac68c4c09ff",
+  "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+  "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-11-29T23:58:09+00:00",
+  "summary": "Short link post pointing to Willison's second appearance on Lenny's Podcast, where he discusses AI-assisted coding and the changing engineer role. Adds little beyond the podcast itself.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "coding-agents",
+   "podcast"
+  ],
+  "story": "simon-willison-lenny-podcast",
+  "added": "2026-11-30T01:32:35+00:00",
+  "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg",
+  "minutes": 1
+ },
+ {
+  "id": "f48ae9403ff8",
+  "title": "How Far Will We Fall?",
+  "url": "https://www.overcomingbias.com/p/how-far-will-we-fall",
+  "source": "Overcoming Bias (Robin Hanson)",
+  "source_id": "overcoming-bias",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-29T21:28:46+00:00",
+  "summary": "Robin Hanson traces history as a series of exponential growth modes, from genomes to brains, foragers, farmers and industry, and asks what the pattern implies about how the current industrial era ends or transitions.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "economic-growth",
+   "long-term-history",
+   "futures"
+  ],
+  "added": "2026-11-30T01:32:35+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!uMC9!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.514:0.5026!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f7db818-d3d4-4d79-9974-950dedc591bc_539x476.jpeg",
+  "minutes": 3
+ },
+ {
+  "id": "64fff85c524a",
+  "title": "Coding is solved—now what do we do? | Simon Willison",
+  "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+  "source": "Lenny's Newsletter",
+  "source_id": "lenny",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-11-29T13:31:32+00:00",
+  "summary": "Simon Willison says software engineering changed more in the past year than in the previous 27, and discusses AI mania, existential angst among engineers and his 2027 predictions. A long conversation on what working as an engineer feels like now.",
+  "category": "AI Engineering",
+  "importance": 3,
+  "tags": [
+   "coding-agents",
+   "careers",
+   "predictions"
+  ],
+  "story": "simon-willison-lenny-podcast",
+  "added": "2026-11-30T01:32:35+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!2-Vg!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F177c4a64-e725-4245-a623-4e441dbeb91b_2048x2048.png",
+  "minutes": 2
+ },
+ {
+  "id": "795b29823f16",
+  "title": "🔮 The 1.3-second hijack, tokens over talent & robots vs. mirrors++",
+  "url": "https://www.exponentialview.co/p/ev-612",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-29T04:42:33+00:00",
+  "summary": "Weekly briefing on AI and technology, covering Leopold Aschenbrenner's 165-page Q3 investor letter after his AI-focused fund fell 65% in the quarter, plus links on tokens versus talent and robotics.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "ai-investing",
+   "newsletter",
+   "markets"
+  ],
+  "added": "2026-11-30T01:32:35+00:00",
+  "image": "https://substackcdn.com/image/youtube/w_728,c_limit/wYWO7QWT9C4",
+  "minutes": 2
+ },
+ {
   "id": "74744ab21ec3",
   "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
   "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
@@ -126,6 +253,48 @@
   "minutes": 4
  },
  {
+  "id": "7c0a91ae8467",
+  "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+  "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-11-28T14:00:01+00:00",
+  "summary": "A short poem recasting Odysseus as a user querying an oracle that over-hedges and hallucinates, ending on why one still needs to make the journey. A light take on prompting and the limits of knowing everything.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ai-philosophy",
+   "poetry",
+   "humour"
+  ],
+  "added": "2026-11-30T01:32:35+00:00",
+  "image": "https://spectrum.ieee.org/media-library/image.png?id=68731315&width=1200&height=600&coordinates=0%2C115%2C0%2C116",
+  "minutes": 1
+ },
+ {
+  "id": "02c200a5b604",
+  "title": "Claude Agents in Your Product: The Ultimate Guide for PMs",
+  "url": "https://www.productcompass.pm/p/build-ai-agents-with-claude",
+  "source": "The Product Compass (Paweł Huryn)",
+  "source_id": "product-compass",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-11-28T10:54:50+00:00",
+  "summary": "Practical guide to building AI agents inside a product, separating embedded from workspace agents, covering guardrails and introducing an agent card to specify an agent before building. Demonstrated with four newsletter-support agents.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "agents",
+   "product-management",
+   "guardrails"
+  ],
+  "added": "2026-11-30T01:32:35+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!RIwO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F475fbfce-94af-4954-b64b-4cacc815ba03_1536x1024.png",
+  "minutes": 5
+ },
+ {
   "id": "00b58e4385b8",
   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
@@ -214,6 +383,27 @@
   "added": "2026-11-29T01:32:54+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!opth!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fdrmahfouz.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D-356292795%26version%3D9",
   "minutes": 3
+ },
+ {
+  "id": "129ae28679d6",
+  "title": "Contra Scott on SURA",
+  "url": "https://vitalik.ca/general/2026/11/28/contra_scott_on_sura.html",
+  "source": "Vitalik Buterin",
+  "source_id": "vitalik",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-28T00:00:00+00:00",
+  "summary": "Vitalik Buterin responds to Scott Alexander's argument on SURA, a proposal that sits at the intersection of AI governance and public goods. A rebuttal essay from a prominent technologist.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "policy",
+   "crypto"
+  ],
+  "added": "2026-11-30T01:32:35+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "77ab3d65a278",
@@ -725,6 +915,27 @@
   "added": "2026-11-28T01:35:12+00:00",
   "image": "https://www.thetimes.com/imageserver/image/1769afb8-0e9f-496d-96a1-6d5de4ca6640.png?strip=all&format=webp&crop=1600px%2C900px%2C0px%2C0px&resize=1200",
   "minutes": 0
+ },
+ {
+  "id": "61caf37732e3",
+  "title": "Liminal",
+  "url": "https://psyche.co/videos/far-from-home-ukrainian-soldiers-relearn-to-inhabit-their-bodies",
+  "source": "Psyche",
+  "source_id": "psyche",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-27T11:01:00+00:00",
+  "summary": "Short film following injured Ukrainian soldiers as they relearn how to live in their bodies and the world after returning from the front.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "war",
+   "body",
+   "film"
+  ],
+  "added": "2026-11-30T01:32:35+00:00",
+  "image": "https://images.aeonmedia.co/images/beeadc0e-c11c-4e22-b94b-ba83dcc4ef86/liminal-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=jpeg",
+  "minutes": 1
  },
  {
   "id": "50965b191457",

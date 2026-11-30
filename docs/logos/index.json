@@ -26,6 +26,7 @@
  "epoch": "logos/epoch.png",
  "eugene-yan": "logos/eugene-yan.png",
  "experimental-history": "logos/experimental-history.jpg",
+ "exponential-view": "logos/exponential-view.png",
  "gcp-data": "logos/gcp-data.png",
  "good-thoughts": "logos/good-thoughts.png",
  "hackernews": "logos/hackernews.svg",
@@ -57,6 +58,7 @@
  "palladium": "logos/palladium.jpg",
  "philosophy-bear": "logos/philosophy-bear.jpg",
  "pragmatic-engineer": "logos/pragmatic-engineer.png",
+ "product-compass": "logos/product-compass.png",
  "product-folks": "logos/product-folks.png",
  "product-growth": "logos/product-growth.jpg",
  "product-talk": "logos/product-talk.png",
@@ -79,6 +81,7 @@
  "topol": "logos/topol.png",
  "tunguz": "logos/tunguz.ico",
  "venturecurator.com": "logos/venturecurator.com.jpg",
+ "vitalik": null,
  "war-on-the-rocks": "logos/war-on-the-rocks.ico",
  "zvi": "logos/zvi.png"
 }

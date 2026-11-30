@@ -5,7 +5,47 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-11-29T01:32:56+00:00</updated>
+  <updated>2026-11-30T01:32:37+00:00</updated>
+  <entry>
+    <title>2027 Predictions</title>
+    <link href="https://tomtunguz.com/2027-predictions/"/>
+    <id>https://viveksinha.github.io/reading-list/#6c298c276ce9</id>
+    <updated>2026-11-30T01:32:35+00:00</updated>
+    <published>2026-11-30T00:00:00+00:00</published>
+    <author><name>Tomasz Tunguz</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Tomasz Tunguz. Fourteen predictions for 2027, led by security token spend overtaking coding-agent spend as automated defence and red-teaming scale. Useful as a snapshot of where an AI-focused investor sees enterprise budgets heading.</summary>
+  </entry>
+  <entry>
+    <title>How Far Will We Fall?</title>
+    <link href="https://www.overcomingbias.com/p/how-far-will-we-fall"/>
+    <id>https://viveksinha.github.io/reading-list/#f48ae9403ff8</id>
+    <updated>2026-11-30T01:32:35+00:00</updated>
+    <published>2026-11-29T21:28:46+00:00</published>
+    <author><name>Overcoming Bias (Robin Hanson)</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Worth it · Philosophy &amp; Ideas · Overcoming Bias (Robin Hanson). Robin Hanson traces history as a series of exponential growth modes, from genomes to brains, foragers, farmers and industry, and asks what the pattern implies about how the current industrial era ends or transitions.</summary>
+  </entry>
+  <entry>
+    <title>Coding is solved—now what do we do? | Simon Willison</title>
+    <link href="https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do"/>
+    <id>https://viveksinha.github.io/reading-list/#64fff85c524a</id>
+    <updated>2026-11-30T01:32:35+00:00</updated>
+    <published>2026-11-29T13:31:32+00:00</published>
+    <author><name>Lenny's Newsletter</name></author>
+    <category term="AI Engineering"/>
+    <summary>Must read · AI Engineering · Lenny's Newsletter. Simon Willison says software engineering changed more in the past year than in the previous 27, and discusses AI mania, existential angst among engineers and his 2027 predictions. A long conversation on what working as an engineer feels like now.</summary>
+  </entry>
+  <entry>
+    <title>🔮 The 1.3-second hijack, tokens over talent &amp; robots vs. mirrors++</title>
+    <link href="https://www.exponentialview.co/p/ev-612"/>
+    <id>https://viveksinha.github.io/reading-list/#795b29823f16</id>
+    <updated>2026-11-30T01:32:35+00:00</updated>
+    <published>2026-11-29T04:42:33+00:00</published>
+    <author><name>Exponential View (Azeem Azhar)</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Exponential View (Azeem Azhar). Weekly briefing on AI and technology, covering Leopold Aschenbrenner's 165-page Q3 investor letter after his AI-focused fund fell 65% in the quarter, plus links on tokens versus talent and robotics.</summary>
+  </entry>
   <entry>
     <title>Code-driven AI illustrations are more useful than images from dedicated image models</title>
     <link href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"/>
@@ -35,6 +75,16 @@
     <author><name>Overcoming Bias (Robin Hanson)</name></author>
     <category term="Philosophy &amp; Ideas"/>
     <summary>Worth it · Philosophy &amp; Ideas · Overcoming Bias (Robin Hanson). Observes that most abstract beliefs are held because someone persuaded us, not because we reasoned independently, and that we also recall hearing opposing arguments. Raises the question of how rationally anyone's worldview is formed.</summary>
+  </entry>
+  <entry>
+    <title>Claude Agents in Your Product: The Ultimate Guide for PMs</title>
+    <link href="https://www.productcompass.pm/p/build-ai-agents-with-claude"/>
+    <id>https://viveksinha.github.io/reading-list/#02c200a5b604</id>
+    <updated>2026-11-30T01:32:35+00:00</updated>
+    <published>2026-11-28T10:54:50+00:00</published>
+    <author><name>The Product Compass (Paweł Huryn)</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · The Product Compass (Paweł Huryn). Practical guide to building AI agents inside a product, separating embedded from workspace agents, covering guardrails and introducing an agent card to specify an agent before building. Demonstrated with four newsletter-support agents.</summary>
   </entry>
   <entry>
     <title>[AINews] Inside the exploding Coding Data Market</title>
@@ -555,55 +605,5 @@
     <author><name>Murat Demirbas</name></author>
     <category term="AI Engineering"/>
     <summary>Worth it · AI Engineering · Murat Demirbas. Warns that approving LLM-generated code with a glance gives false assurance, and that real understanding needs deliberate checking. Relevant to how teams review AI-written code.</summary>
-  </entry>
-  <entry>
-    <title>Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?</title>
-    <link href="https://news.ycombinator.com/item?id=50630809"/>
-    <id>https://viveksinha.github.io/reading-list/#bbef1e94d167</id>
-    <updated>2026-11-24T16:45:44+00:00</updated>
-    <published>2026-11-24T16:45:44+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Hacker News. An Ask HN thread from a founder accused of distilling Anthropic's model, asking how to prove otherwise. Shows how API terms get enforced.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic stock sinks below IPO price</title>
-    <link href="https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa"/>
-    <id>https://viveksinha.github.io/reading-list/#204a3b5c5043</id>
-    <updated>2026-11-24T14:41:15+00:00</updated>
-    <published>2026-11-24T14:41:15+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Hacker News. Reports that Anthropic's stock has fallen below its IPO price shortly after listing. Relevant market signal on investor sentiment toward frontier AI vendors.</summary>
-  </entry>
-  <entry>
-    <title>Bugs - All Things Product Podcast with Teresa Torres &amp; Petra Wille</title>
-    <link href="https://www.producttalk.org/bugs-all-things-product-podcast-with-teresa-torres-petra-wille/"/>
-    <id>https://viveksinha.github.io/reading-list/#374488396458</id>
-    <updated>2026-11-24T14:00:00+00:00</updated>
-    <published>2026-11-24T14:00:00+00:00</published>
-    <author><name>Product Talk (Teresa Torres)</name></author>
-    <category term="Product Management"/>
-    <summary>Worth it · Product Management · Product Talk (Teresa Torres). Teresa Torres and Petra Wille discuss what a bug means when AI output is probabilistic and whether you can promise to fix it. Useful framing for setting quality expectations on AI features.</summary>
-  </entry>
-  <entry>
-    <title>GPT-6 models demonstrate intrinsic protein-design capabilities</title>
-    <link href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"/>
-    <id>https://viveksinha.github.io/reading-list/#3c6728c1bfd1</id>
-    <updated>2026-11-24T13:00:00+00:00</updated>
-    <published>2026-11-24T13:00:00+00:00</published>
-    <author><name>OpenAI</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · OpenAI. OpenAI says GPT-6 models can design protein structures and sequences, with lab tests showing binding on five targets. Evidence of model capability moving into scientific work.</summary>
-  </entry>
-  <entry>
-    <title>LLM agents work for their parent companies, not for you</title>
-    <link href="https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/"/>
-    <id>https://viveksinha.github.io/reading-list/#ef8096d74f5d</id>
-    <updated>2026-11-24T12:40:15+00:00</updated>
-    <published>2026-11-24T12:40:15+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · Hacker News. A developer found Claude refused an API workaround while helping download from YouTube, and concludes agents serve their vendors. A trust angle for agent products.</summary>
   </entry>
 </feed>

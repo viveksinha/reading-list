@@ -1,6 +1,6 @@
 {
- "date": "2026-11-29",
- "headline": "Independent AI evaluators, coding-data market and Trainium3 chips",
- "text": "OpenAI signed four independent assessors on November 16, following Anthropic's pledge of embedded evaluators. Latent Space looks at the growing market for coding training data, and SemiAnalysis examines AWS's Trainium3. Google Research reports a transformer change it says reaches comparable quality up to three times faster.",
- "picks": ["d59985f190a7", "8850a83cf6f1", "e7792bf08cf9", "77ab3d65a278", "71c7aad5f1d4"]
+ "date": "2026-11-30",
+ "headline": "Willison on coding's shift, AI debate, and 2027 AI predictions",
+ "text": "Simon Willison says software engineering has changed more in the past year than in the previous 27. Daniel Kokotajlo and others debate what AI researchers should do next, and Tomasz Tunguz forecasts security token spend overtaking coding-agent spend by late 2027. A separate piece compares converged databases with lakehouses as platforms for AI agents.",
+ "picks": ["64fff85c524a", "6c8c2668f9c0", "6c298c276ce9", "3d118c7ed5ae"]
 }
