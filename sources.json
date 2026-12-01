@@ -873,7 +873,7 @@
     }
   ],
   "hackernews": {
-    "min_points": 100,
+    "min_points": 20,
     "keywords": [
       "database",
       "olap",
