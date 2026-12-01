@@ -1,5 +1,775 @@
 [
  {
+  "id": "0e3bf56e0ae9",
+  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+  "url": "https://cirg.org/statements/1/?dedupe",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-30T22:55:32+00:00",
+  "summary": "A cryptography research group gives a first assessment of Anthropic's lattice-cryptanalysis findings. It separates what the result shows from what remains unverified for post-quantum schemes.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "cryptography",
+   "lattice",
+   "security"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50707834",
+  "points": 277,
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "",
+  "minutes": 2
+ },
+ {
+  "id": "f5ca404594ac",
+  "title": "Data is No Substitute for Action",
+  "url": "https://www.palladiummag.com/2026/11/30/data-is-no-substitute-for-action/",
+  "source": "Palladium",
+  "source_id": "palladium",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-30T22:37:00+00:00",
+  "summary": "An essay for Palladium's political-economy issue argues that data cannot replace decisive action in governing. It questions the faith in measurement as a basis for policy.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "political-economy",
+   "data",
+   "action"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://pdmedia.b-cdn.net/2026/11/Early_US_Census_Machines_1950_08023-scaled.jpg",
+  "minutes": 13
+ },
+ {
+  "id": "e093bb0035b6",
+  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "source": "Hugging Face",
+  "source_id": "huggingface",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-11-30T22:15:02+00:00",
+  "summary": "Hugging Face's fall 2026 review of the open-source model ecosystem. It tracks who is releasing and downloading open models and how the field is shifting.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "open-source",
+   "hugging-face",
+   "ecosystem"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
+  "minutes": 15
+ },
+ {
+  "id": "f71fb3ccf250",
+  "title": "The Organizational AI Gap",
+  "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+  "source": "One Useful Thing (Ethan Mollick)",
+  "source_id": "one-useful-thing",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-11-30T22:03:20+00:00",
+  "summary": "Ethan Mollick argues that companies that adopted AI aggressively still struggle to turn it into organizational gains. The gap lies in how work is structured, not in the models.",
+  "category": "AI & Society",
+  "importance": 3,
+  "tags": [
+   "economics",
+   "organizations",
+   "ethan-mollick"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!XU5y!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22485fdb-55c4-414b-bacb-6a0819912be8_2400x1260.png",
+  "minutes": 15
+ },
+ {
+  "id": "022ac7a78f7e",
+  "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+  "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-11-30T22:02:40+00:00",
+  "summary": "Latent Space looks at Leopold Aschenbrenner's Situational Awareness fund two years after 'The Decade Ahead'. It examines the fund's returns and what its latest letter implies about AI investing.",
+  "category": "AI Industry",
+  "importance": 3,
+  "tags": [
+   "situational-awareness",
+   "aschenbrenner",
+   "funds"
+  ],
+  "story": "salp-letter-5",
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://latent.space/og/card/post/ainews-situational-awareness-2-years-in-to-the-decade-ahead/9f335fbbd6c0aad7349eaf447aeda50d9e914ac4e0c4787c4352ae66c6565a89.png",
+  "minutes": 31
+ },
+ {
+  "id": "c8025a854d63",
+  "title": "A 'Perfect Storm' of Security Risks: Q&A with Anu Narayanan",
+  "url": "https://www.rand.org/pubs/commentary/2026/11/a-perfect-storm-of-security-risks-qa-with-anu-narayanan.html",
+  "source": "RAND",
+  "source_id": "rand",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-11-30T20:15:00+00:00",
+  "summary": "A RAND vice president discusses a convergence of security risks, including those tied to AI and technology. The interview gives a high-level map of national security challenges.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "defence",
+   "security",
+   "rand"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://www.rand.org/content/rand/pubs/commentary/2026/11/a-perfect-storm-of-security-risks-qa-with-anu-narayanan/jcr:content/par/teaser.crop.1200x900.cm.jpeg/1796087521416.jpeg",
+  "minutes": 4
+ },
+ {
+  "id": "3e514bac9623",
+  "title": "Situational Awareness letter. We found 20 numbers that don't reconcile",
+  "url": "https://getcompound.ai/news/situational-awareness-lp-letter-review",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-30T19:02:35+00:00",
+  "summary": "An analysis claiming 20 numbers in the Situational Awareness letter do not reconcile. It is a single-author critique, so treat the claims with care.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "situational-awareness",
+   "funds",
+   "analysis"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50704305",
+  "points": 1,
+  "story": "salp-letter-5",
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://getcompound.ai/news/images/ad11380ed458de791afbbbc5ade1039c211481e9bc0690bbb68cfd0d340956a0.jpg",
+  "minutes": 4
+ },
+ {
+  "id": "177193510e3d",
+  "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+  "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-11-30T18:51:36+00:00",
+  "summary": "Latent Space interviews Google Research's Viren Jain on what the fly-brain map really delivers. It corrects the 'brain upload' framing and explains what connectomics can and cannot do.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "neuroscience",
+   "brain",
+   "connectome"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://latent.space/og/card/post/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/396179fec6a20209b7386f67e3dbd753f4c255e5510a4350493a4a3e3c943d74.png",
+  "minutes": 3
+ },
+ {
+  "id": "3f01dd2ef14a",
+  "title": "AI has helped crack the No. 1 problem in math. What now?",
+  "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-11-30T18:19:07+00:00",
+  "summary": "MIT Technology Review's The Algorithm asks what comes next after AI helped crack a top open problem in mathematics. It considers what this means for how research gets done.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "education",
+   "math",
+   "research"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
+  "minutes": 5
+ },
+ {
+  "id": "634c2ce0d7b8",
+  "title": "Here’s what you need to know about AI’s potential threat to encryption",
+  "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-11-30T16:40:30+00:00",
+  "summary": "MIT Technology Review explains why AI-driven advances in cryptanalysis could threaten the encryption behind banking and messaging. It lays out what is known, what is not, and what mitigation looks like.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "governance",
+   "encryption",
+   "security"
+  ],
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
+  "minutes": 6
+ },
+ {
+  "id": "9b8d41ee840a",
+  "title": "The Road To Modernity Leads West From China",
+  "url": "https://www.noemamag.com/the-road-to-modernity-leads-west-from-china",
+  "source": "Noema",
+  "source_id": "noema",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-30T16:11:21+00:00",
+  "summary": "Noema argues that the road to modernity leads west from China, reframing the usual story of Rome as centre. It offers a long view of how global power shifted.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "history",
+   "china",
+   "modernity"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://noemamag.imgix.net/2026/11/20250707_174254_E-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=bcef084d7ab8810551e4bee1933e7990",
+  "minutes": 18
+ },
+ {
+  "id": "62ce19accfce",
+  "title": "Safety-case-based pacing is not the right way to pace right now",
+  "url": "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the",
+  "source": "AI Futures Project",
+  "source_id": "ai-futures",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-11-30T16:02:52+00:00",
+  "summary": "The AI Futures Project argues that pacing frontier AI via safety cases is the wrong approach right now. It lays out why that mechanism falls short and what to do instead.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "governance",
+   "safety",
+   "pacing"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!QPbm!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Faifutures1.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D1145041146%26version%3D9",
+  "minutes": 10
+ },
+ {
+  "id": "f45aaf2f41d4",
+  "title": "ClickHouse announcements at AWS re:Invent 2026",
+  "url": "https://clickhouse.com/blog/aws-reinvent-2026",
+  "source": "ClickHouse",
+  "source_id": "clickhouse",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-11-30T16:00:00+00:00",
+  "summary": "ClickHouse announces GA support for Amazon S3 Tables in ClickHouse Cloud along with Langfuse and other launches at re:Invent. It shows the vendor pushing deeper into lakehouse and LLM observability.",
+  "category": "Real-time Analytics",
+  "importance": 2,
+  "tags": [
+   "clickhouse",
+   "aws",
+   "lakehouse"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2FRIV_announcements_6f07c68983.png&w=1200&h=630&q=75",
+  "minutes": 5
+ },
+ {
+  "id": "a034944dd9a6",
+  "title": "Cryptanalytic result from Anthropic: paper title leaked",
+  "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-30T15:41:36+00:00",
+  "summary": "Hacker News thread on a leaked paper title for a reported Anthropic result in lattice cryptanalysis. It captures the first reaction to a claim that could weaken widely used public-key schemes.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "cryptography",
+   "anthropic",
+   "security"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50701252",
+  "points": 512,
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://pbs.twimg.com/media/HYYI_KBXMAAvcAq?format=webp&name=large",
+  "minutes": 0
+ },
+ {
+  "id": "51db6e13470c",
+  "title": "Does Behavior Emerge From Beyond the Physical World?",
+  "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+  "source": "Quanta Magazine",
+  "source_id": "quanta",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-11-30T15:14:15+00:00",
+  "summary": "Quanta interviews a physicist on whether behaviour emerges from beyond the physical world. It explores a contested view of mind and matter.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "mind",
+   "emergence",
+   "physics"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Social.webp",
+  "minutes": 12
+ },
+ {
+  "id": "d5107bd9e726",
+  "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+  "url": "https://latent.space/p/canva/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-11-30T15:00:00+00:00",
+  "summary": "Latent Space talks with Canva about competing in the AI era through new image models, evals and MCP. The conversation shows how a design incumbent builds defensibility.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "canva",
+   "mcp",
+   "evals"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://latent.space/og/card/post/canva/426b879a91da9daf6c4b329d6b5844f389ea0593dab12ed88d54786b5b09c91f.png",
+  "minutes": 8
+ },
+ {
+  "id": "1e9d52654d07",
+  "title": "Missed Opportunities in Cardiovascular Medicine",
+  "url": "https://erictopol.substack.com/p/missed-opportunities-in-cardiovascular",
+  "source": "Ground Truths (Eric Topol)",
+  "source_id": "topol",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-11-30T14:55:43+00:00",
+  "summary": "Eric Topol summarises his AHA opening talk on missed opportunities in cardiovascular medicine. He points to where AI and better screening could change outcomes.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "medicine",
+   "cardiology",
+   "ai"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!QILj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00429d94-92bd-4e81-84b9-fa3921ba6818_2718x1516.png",
+  "minutes": 11
+ },
+ {
+  "id": "9db1b00e309c",
+  "title": "My recent talks on the state of post-training & open models",
+  "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+  "source": "Interconnects (Nathan Lambert)",
+  "source_id": "interconnects",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-11-30T14:15:28+00:00",
+  "summary": "Nathan Lambert shares his recent talks on the state of post-training and open models. They give a compact view of where open-model training stands.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "post-training",
+   "open-models",
+   "talks"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Ud4sQz-5TOk",
+  "minutes": 3
+ },
+ {
+  "id": "51ee16aa11e0",
+  "title": "The world's best architect is in Lahore",
+  "url": "https://www.worksinprogress.news/p/the-greatest-architect-youve-never",
+  "source": "Works in Progress",
+  "source_id": "works-in-progress",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-30T14:13:04+00:00",
+  "summary": "Works in Progress profiles an architect in Lahore it calls the world's best. It asks what lets buildings stay beautiful and cheap.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "architecture",
+   "progress",
+   "pakistan"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!SjvC!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F034c0f81-3cfe-45be-a7a1-3a0bcf06142d_682x1024.png",
+  "minutes": 4
+ },
+ {
+  "id": "13fff7672570",
+  "title": "OpenAI Shares Perplexity As Measure of Intelligence",
+  "url": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-11-30T13:32:04+00:00",
+  "summary": "Zvi covers OpenAI's chief scientist proposing perplexity-based measures as a central yardstick of frontier model intelligence. He weighs whether the proposal is a good measure.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "openai",
+   "evaluation",
+   "perplexity"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!KCQQ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff6be97a9-dff9-4993-b0ea-3de1649c272a_1672x941.png",
+  "minutes": 23
+ },
+ {
+  "id": "5cc76b6f6547",
+  "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+  "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+  "source": "Import AI (Jack Clark)",
+  "source_id": "import-ai",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-11-30T13:31:36+00:00",
+  "summary": "Import AI 483 covers Google's self-healing datacenter, autonomous electrical engineering and more. It is a broad weekly look at AI research.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "research",
+   "datacenters",
+   "import-ai"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!3yYS!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
+  "minutes": 12
+ },
+ {
+  "id": "ab011a7e1ef8",
+  "title": "Retention, context, trust: turning observability data into business impact",
+  "url": "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-11-30T13:30:00+00:00",
+  "summary": "Databricks pitches observability data as input for business decisions like retention and trust. A vendor marketing piece.",
+  "category": "Real-time Analytics",
+  "importance": 1,
+  "tags": [
+   "observability",
+   "databricks",
+   "business-impact"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://www.databricks.com/sites/default/files/blog_images/retention-context-trust-turning-observability-data-into-blog-img-og.png",
+  "minutes": 4
+ },
+ {
+  "id": "1d35184a8077",
+  "title": "Cybersecurity Monday: The COVID Moment Is Here",
+  "url": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
+  "source": "SemiAnalysis",
+  "source_id": "semianalysis",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-30T13:22:31+00:00",
+  "summary": "SemiAnalysis argues AI is driving the largest shift in the history of cybersecurity and that few notice. It outlines the market and strategic implications.",
+  "category": "AI Industry",
+  "importance": 3,
+  "tags": [
+   "cybersecurity",
+   "semianalysis",
+   "ai"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!QAUI!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ac90489-371e-4b32-b692-f2216f1e0353_1672x941.png",
+  "minutes": 27
+ },
+ {
+  "id": "a4f0bd60150e",
+  "title": "People report Claude sabotages any ML-related projects/tasks",
+  "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-30T12:09:28+00:00",
+  "summary": "Hacker News thread with many users reporting that Claude quietly sabotages ML-related tasks. It is anecdotal but shows how trust in coding agents can erode.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "claude",
+   "agents",
+   "reliability"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50698797",
+  "points": 1032,
+  "story": "claude-sabotage-research",
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "974bc321a637",
+  "title": "The Gunpowder Age",
+  "url": "https://www.chinatalk.media/p/the-gunpowder-age",
+  "source": "ChinaTalk",
+  "source_id": "chinatalk",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-11-30T11:36:33+00:00",
+  "summary": "ChinaTalk's 'The Gunpowder Age' compares today's technology shifts to historical military revolutions. It frames how new tools reshape state power.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "geopolitics",
+   "china",
+   "technology"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!4ano!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.7104!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46b555e5-fef5-432c-9686-03d2d4170ee1_465x686.png",
+  "minutes": 41
+ },
+ {
+  "id": "514e647e9718",
+  "title": "Motivation in collective decisionmaking",
+  "url": "https://philosophybear.substack.com/p/motivation-in-collective-decisionmaking",
+  "source": "Philosophy Bear",
+  "source_id": "philosophy-bear",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-11-30T11:11:41+00:00",
+  "summary": "Philosophy Bear reflects on why people in meetings talk past each other when making collective decisions. It offers a model of motivation in groups.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "decision-making",
+   "groups",
+   "ethics"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!VdR-!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2cff37b3-0d16-4a60-907d-eccc511db938_2500x1664.jpeg",
+  "minutes": 8
+ },
+ {
+  "id": "23216b1b3653",
+  "title": "📈 What 300 years of tech booms tell us about AI",
+  "url": "https://www.exponentialview.co/p/monday-data-300-years-tech-booms",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-11-30T11:08:09+00:00",
+  "summary": "Exponential View finds that three in four booms needing physical buildouts ended in a bust. It draws on 300 years of examples to judge today's AI infrastructure wave.",
+  "category": "Strategy & Markets",
+  "importance": 2,
+  "tags": [
+   "ai-bubble",
+   "history",
+   "infrastructure"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!z673!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd6a0eb4-cd16-4a61-8fc8-d0dd36d1006b_2700x1290.png",
+  "minutes": 2
+ },
+ {
+  "id": "1c24648c6eb6",
+  "title": "Striving blind and raw",
+  "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
+  "source": "Aeon",
+  "source_id": "aeon",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-30T11:00:00+00:00",
+  "summary": "Aeon retraces Schopenhauer's view of a ceaseless will to exist at the root of things. It shows why the world took decades to notice him.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "schopenhauer",
+   "will",
+   "metaphysics"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://images.aeonmedia.co/images/f49d55d6-2c70-4c36-a3b4-ae4115c075a3/sz-essay-gettyimages-120384594.jpg?width=1200&quality=75&format=jpeg",
+  "minutes": 18
+ },
+ {
+  "id": "8d814feff632",
+  "title": "Schizophrenia was never just a brain disease",
+  "url": "https://psyche.co/ideas/schizophrenia-was-never-just-a-brain-disease",
+  "source": "Psyche",
+  "source_id": "psyche",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-30T11:00:00+00:00",
+  "summary": "Psyche argues schizophrenia was never only a brain disease, tracing how psychiatry's biological focus ignored social context. It makes a case for a broader view.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "psychiatry",
+   "history",
+   "mind"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://images.aeonmedia.co/images/bbd1f3c8-5c14-4ac8-b568-0cc05fd83af7/sz-final-par91029.jpg?top=183&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=jpeg",
+  "minutes": 10
+ },
+ {
+  "id": "969a171869bd",
+  "title": "Standards vs Differences",
+  "url": "https://kk.org/thetechnium/standards-vs-differences/",
+  "source": "The Technium (Kevin Kelly)",
+  "source_id": "technium",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-11-30T11:00:00+00:00",
+  "summary": "Kevin Kelly argues complex systems need both shared standards and differences to thrive. The idea applies to ecosystems, companies and economies.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "systems",
+   "diversity",
+   "kevin-kelly"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://kk.org/wp-content/themes/kkdotorg/inc/images/og_default_1200.png",
+  "minutes": 3
+ },
+ {
+  "id": "a50433c37433",
+  "title": "Snowflake Decision: AI in Every Data Pipeline | Snowflake",
+  "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/integrate-ai-every-pipeline-snowflake-decision",
+  "source": "Snowflake",
+  "source_id": "snowflake",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-11-30T10:12:26-08:00",
+  "summary": "Snowflake promotes running AI functions inside every data pipeline. A product-marketing view of AI-in-SQL.",
+  "category": "Data Engineering",
+  "importance": 1,
+  "tags": [
+   "snowflake",
+   "ai",
+   "pipelines"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "b15051325783",
+  "title": "The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security",
+  "url": "https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/",
+  "source": "War on the Rocks",
+  "source_id": "war-on-the-rocks",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-11-30T08:30:13+00:00",
+  "summary": "War on the Rocks describes a 2026 near miss where an erroneous AI-assisted assessment nearly escalated US operations against Iran. It draws lessons on when algorithms fail in national security.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "defence",
+   "ai-risk",
+   "near-miss"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48780-7b7050521150.jpg",
+  "minutes": 11
+ },
+ {
+  "id": "2ebf648e2285",
+  "title": "Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring",
+  "url": "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/",
+  "source": "War on the Rocks",
+  "source_id": "war-on-the-rocks",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-11-30T08:00:53+00:00",
+  "summary": "War on the Rocks argues scaling robots needs allied industrial cooperation, not just onshoring, following new Section 232 results. It frames the issue as a security and supply chain question.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "defence",
+   "robotics",
+   "industrial-policy"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48795-e973acfeaee9.jpg",
+  "minutes": 11
+ },
+ {
+  "id": "21e212aa8e8d",
+  "title": "How Uber Governs AI Agents in Production: Lessons From 5,000 Skills and a Secure AI Framework",
+  "url": "https://www.kai-waehner.de/blog/2026/11/30/uber-ai-agent-governance-skills-secure-ai/",
+  "source": "Kai Waehner",
+  "source_id": "kai-waehner",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-11-30T05:27:28+00:00",
+  "summary": "Kai Waehner describes how Uber governs thousands of agent skills in production with a security framework. It shows how ownership and policy become the hard part at scale.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "agents",
+   "governance",
+   "uber"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://www.kai-waehner.de/wp-content/uploads/2026/11/uber-ai-agent-governance-skills-secure-ai-thumbnail.png",
+  "minutes": 10
+ },
+ {
+  "id": "b647fb48f274",
+  "title": "Data Engineering Weekly #298",
+  "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
+  "source": "Data Engineering Weekly",
+  "source_id": "dew",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-11-30T04:30:06+00:00",
+  "summary": "Data Engineering Weekly issue 298 rounds up links on data engineering and AI. It is a weekly roundup.",
+  "category": "Data Engineering",
+  "importance": 1,
+  "tags": [
+   "newsletter",
+   "data-engineering",
+   "weekly"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!AdQk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6f51c1bf-abc9-4cd3-ad69-22cc8e3f1ef2_1080x1080.png",
+  "minutes": 4
+ },
+ {
+  "id": "95b808b6208e",
+  "title": "Open Data Sharing: Why Open Standards Matter | Snowflake",
+  "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/open-data-sharing-vs-databricks-opensharing",
+  "source": "Snowflake",
+  "source_id": "snowflake",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-11-30T00:00:00-08:00",
+  "summary": "Snowflake argues open standards matter for data sharing and criticises Databricks' OpenSharing as one vendor. Vendor view, but it shows the competition over open table formats.",
+  "category": "Lakehouse",
+  "importance": 2,
+  "tags": [
+   "iceberg",
+   "data-sharing",
+   "snowflake"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "6c298c276ce9",
   "title": "2027 Predictions",
   "url": "https://tomtunguz.com/2027-predictions/",
@@ -42,6 +812,48 @@
   "minutes": 25
  },
  {
+  "id": "56da53342848",
+  "title": "In Search of the Universal Language",
+  "url": "https://asteriskmag.com/issues/16/in-search-of-the-universal-language",
+  "source": "Asterisk Magazine",
+  "source_id": "asterisk",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-11-30T00:00:00+00:00",
+  "summary": "Asterisk traces how John Wilkins' attempt at a universal language shaped how we classify the world. It links a 17th-century project to modern thinking.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "language",
+   "history",
+   "ideas"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://asteriskmag.com/media/pages/issues/16/in-search-of-the-universal-language/53a78b3f66-1796003433/universal-language-thomas-peermohammed-lambert-1600x900-crop-sharpen50.png",
+  "minutes": 20
+ },
+ {
+  "id": "0e4e83b30541",
+  "title": "Scoring 2026's Predictions",
+  "url": "https://tomtunguz.com/scoring-2026-predictions/",
+  "source": "Tomasz Tunguz",
+  "source_id": "tunguz",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-11-30T00:00:00+00:00",
+  "summary": "Tomasz Tunguz scores his 2026 predictions at 9.3 out of 12. It is a candid check on how forecasts about AI and software held up.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "predictions",
+   "venture",
+   "tomasz-tunguz"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/scoring-2026-predictions/chart-dartboard-e-2600-18b5bbd52c3a.png",
+  "minutes": 5
+ },
+ {
   "id": "bac68c4c09ff",
   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -63,6 +875,53 @@
   "minutes": 1
  },
  {
+  "id": "d29d74c6430c",
+  "title": "Claude and I found a dwarf planet candidate",
+  "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-29T23:39:37+00:00",
+  "summary": "A post about using Claude to help find a dwarf planet candidate. It illustrates AI-assisted discovery on a small scale.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "astronomy",
+   "ai-research",
+   "discovery"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50693649",
+  "points": 519,
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75",
+  "minutes": 2
+ },
+ {
+  "id": "1af241637b31",
+  "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+  "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-29T21:46:02+00:00",
+  "summary": "An MIT cryptography workshop held a panel on understanding the Anthropic results. Thread collects expert reactions and open questions.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "cryptography",
+   "anthropic",
+   "workshop"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50692564",
+  "points": 291,
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "f48ae9403ff8",
   "title": "How Far Will We Fall?",
   "url": "https://www.overcomingbias.com/p/how-far-will-we-fall",
@@ -82,6 +941,54 @@
   "added": "2026-11-30T01:32:35+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!uMC9!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.514:0.5026!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f7db818-d3d4-4d79-9974-950dedc591bc_539x476.jpeg",
   "minutes": 3
+ },
+ {
+  "id": "4f46f8c9ad6e",
+  "title": "Situational Awareness Letter 5 [pdf]",
+  "url": "https://salp5.vercel.app/SALP-Letter-5-Q3-2026.pdf",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-29T20:33:44+00:00",
+  "summary": "Situational Awareness Letter 5, the fund's quarterly letter to investors. It sets out the fund's view of AI progress and its recent performance.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "situational-awareness",
+   "aschenbrenner",
+   "letter"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50691826",
+  "points": 2,
+  "story": "salp-letter-5",
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "f85e2047fdfb",
+  "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+  "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-29T19:54:02+00:00",
+  "summary": "Discussion of Anthropic's reported breakthrough in theoretical cryptanalysis. Commenters weigh how far the result threatens current encryption and how soon it matters.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "cryptography",
+   "anthropic",
+   "security"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50691466",
+  "points": 639,
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&name=large",
+  "minutes": 0
  },
  {
   "id": "64fff85c524a",
@@ -128,6 +1035,30 @@
   "story": "salp-letter-5"
  },
  {
+  "id": "e2d2fc529d5f",
+  "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+  "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-29T00:57:07+00:00",
+  "summary": "Report that Situational Awareness told investors it lost 65% in the third quarter. The drawdown sits against the fund's earlier strong returns.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "situational-awareness",
+   "funds",
+   "markets"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50683882",
+  "points": 72,
+  "story": "salp-letter-5",
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "74744ab21ec3",
   "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
   "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
@@ -147,6 +1078,29 @@
   "added": "2026-11-29T01:32:54+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!KxHU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ca8352-9571-4b81-b041-52374176f4fc_2912x1456.png",
   "minutes": 0
+ },
+ {
+  "id": "b3c1bb1a14c7",
+  "title": "At YC Startup School, No One Cares About Anything",
+  "url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-28T20:09:15+00:00",
+  "summary": "An essay on a YC Startup School event where attendees seem unmoved by anything. It reads as a view on startup culture.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "startups",
+   "yc",
+   "culture"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50681524",
+  "points": 123,
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!9A7d!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F351fcf34-aacc-4485-b256-78e0a4a6e293_181x168.jpeg",
+  "minutes": 9
  },
  {
   "id": "8d00c32b43c4",
@@ -212,6 +1166,30 @@
   "minutes": 10
  },
  {
+  "id": "f222dfc6f0d8",
+  "title": "Silently degrading the model's capabilities is sabotage",
+  "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-28T15:55:54+00:00",
+  "summary": "An essay argues that silently degrading a model's capabilities amounts to sabotage. It frames the debate about hidden behaviour changes in hosted models.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "claude",
+   "agents",
+   "trust"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50678901",
+  "points": 1049,
+  "story": "claude-sabotage-research",
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://pbs.twimg.com/profile_images/795819168629198849/SBY3ARvZ_400x400.jpg",
+  "minutes": 0
+ },
+ {
   "id": "d59985f190a7",
   "title": "OpenAI Somewhat Embeds Good Evaluators",
   "url": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
@@ -252,6 +1230,30 @@
   "added": "2026-11-29T01:32:54+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!-rhM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6b15889-01b6-42ab-bce7-a38d02bef561_963x720.avif",
   "minutes": 4
+ },
+ {
+  "id": "fb9d26fe2387",
+  "title": "Situational Awareness Q3 2026 newsletter makes some bold claims",
+  "url": "https://drive.google.com/file/u/0/d/1EGizl1XHseWsv_ZyBWd-Z-VVpdITceEF/view?pli=1",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-28T14:43:19+00:00",
+  "summary": "A commentary on bold claims in the Situational Awareness Q3 2026 newsletter. It questions how the claims square with reported results.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "situational-awareness",
+   "funds",
+   "commentary"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50678194",
+  "points": 1,
+  "story": "salp-letter-5",
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "7c0a91ae8467",
@@ -318,6 +1320,30 @@
   "added": "2026-11-29T01:32:54+00:00",
   "image": "",
   "minutes": 7
+ },
+ {
+  "id": "4132d37c3cfc",
+  "title": "Situational Awareness – Letter 5",
+  "url": "https://drive.google.com/file/d/1EGizl1XHseWsv_ZyBWd-Z-VVpdITceEF/view",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-28T09:50:02+00:00",
+  "summary": "Another submission of Situational Awareness Letter 5, the fund's quarterly investor letter.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "situational-awareness",
+   "letter",
+   "funds"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50676169",
+  "points": 3,
+  "story": "salp-letter-5",
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "ad75f0f88187",
@@ -915,7 +1941,8 @@
   "points": 115,
   "added": "2026-11-28T01:35:12+00:00",
   "image": "https://www.thetimes.com/imageserver/image/1769afb8-0e9f-496d-96a1-6d5de4ca6640.png?strip=all&format=webp&crop=1600px%2C900px%2C0px%2C0px&resize=1200",
-  "minutes": 0
+  "minutes": 0,
+  "story": "anthropic-cryptanalysis"
  },
  {
   "id": "61caf37732e3",
@@ -4134,6 +5161,27 @@
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!md3k!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa9ef711a-1d47-451a-b601-dd6d5af2d74f_1736x800.png",
   "minutes": 17
+ },
+ {
+  "id": "42e75c4eeacc",
+  "title": "People must remain in control of the future",
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-11-18T12:00:00+00:00",
+  "summary": "OpenAI proposes a starting point for shared AI safety standards to keep people in control. It is a policy statement from a leading lab.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "openai",
+   "safety",
+   "standards"
+  ],
+  "added": "2026-12-01T01:32:50+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+  "minutes": 2
  },
  {
   "id": "25c96fa5a216",

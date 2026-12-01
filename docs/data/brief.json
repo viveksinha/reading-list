@@ -1,6 +1,6 @@
 {
- "date": "2026-11-30",
- "headline": "Willison on coding's shift, AI debate, and 2027 AI predictions",
- "text": "Simon Willison says software engineering has changed more in the past year than in the previous 27. Daniel Kokotajlo and others debate what AI researchers should do next, and Tomasz Tunguz forecasts security token spend overtaking coding-agent spend by late 2027. A separate piece compares converged databases with lakehouses as platforms for AI agents.",
- "picks": ["64fff85c524a", "6c8c2668f9c0", "6c298c276ce9", "3d118c7ed5ae"]
+ "date": "2026-12-01",
+ "headline": "Anthropic cryptanalysis claim, AI's cybersecurity shift, and the AI adoption gap",
+ "text": "Reports of an Anthropic result in lattice cryptanalysis drew a first expert assessment and an MIT Technology Review explainer on the threat to encryption. SemiAnalysis calls AI the biggest change in cybersecurity's history, and Ethan Mollick argues that organizations adopting AI still struggle to turn it into gains. Latent Space also reviews Situational Awareness two years on.",
+ "picks": ["0e3bf56e0ae9", "634c2ce0d7b8", "1d35184a8077", "f71fb3ccf250", "022ac7a78f7e"]
 }
