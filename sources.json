@@ -253,6 +253,13 @@
       "url": "https://tomtunguz.com/index.xml"
     },
     {
+      "id": "fsdatalab",
+      "name": "Full Stack Data Lab",
+      "group": "data",
+      "kind": "blog",
+      "url": "https://fsdatalab.github.io/feed.xml"
+    },
+    {
       "id": "brooker",
       "name": "Marc Brooker",
       "group": "eng",

@@ -854,6 +854,27 @@
   "minutes": 5
  },
  {
+  "id": "32262476e16f",
+  "title": "What Happens to Data Analytics After AGI?",
+  "url": "https://fsdatalab.github.io/blog/analytics-after-agi/",
+  "source": "Full Stack Data Lab",
+  "source_id": "fsdatalab",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-11-30T00:00:00+00:00",
+  "summary": "Shreya Shankar maps how agents push data teams through three shifts, from agents running analysis to deciding and then directing it. She lists the open problems each shift creates: trust, high-throughput infrastructure, governance and a new intent layer.",
+  "category": "Data Engineering",
+  "importance": 3,
+  "tags": [
+   "agents",
+   "analytics",
+   "future-of-data"
+  ],
+  "added": "2026-12-01T06:23:33+00:00",
+  "image": "https://fsdatalab.github.io/assets/blog/analytics-after-agi/social-preview.png",
+  "minutes": 4
+ },
+ {
   "id": "bac68c4c09ff",
   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",

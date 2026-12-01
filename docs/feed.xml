@@ -5,7 +5,7 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-01T01:32:55+00:00</updated>
+  <updated>2026-12-01T06:23:34+00:00</updated>
   <entry>
     <title>Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)</title>
     <link href="https://cirg.org/statements/1/?dedupe"/>
@@ -347,6 +347,16 @@
     <summary>Worth it · AI Industry · Tomasz Tunguz. Tomasz Tunguz scores his 2026 predictions at 9.3 out of 12. It is a candid check on how forecasts about AI and software held up.</summary>
   </entry>
   <entry>
+    <title>What Happens to Data Analytics After AGI?</title>
+    <link href="https://fsdatalab.github.io/blog/analytics-after-agi/"/>
+    <id>https://viveksinha.github.io/reading-list/#32262476e16f</id>
+    <updated>2026-12-01T06:23:33+00:00</updated>
+    <published>2026-11-30T00:00:00+00:00</published>
+    <author><name>Full Stack Data Lab</name></author>
+    <category term="Data Engineering"/>
+    <summary>Must read · Data Engineering · Full Stack Data Lab. Shreya Shankar maps how agents push data teams through three shifts, from agents running analysis to deciding and then directing it. She lists the open problems each shift creates: trust, high-throughput infrastructure, governance and a new intent layer.</summary>
+  </entry>
+  <entry>
     <title>How Far Will We Fall?</title>
     <link href="https://www.overcomingbias.com/p/how-far-will-we-fall"/>
     <id>https://viveksinha.github.io/reading-list/#f48ae9403ff8</id>
@@ -595,15 +605,5 @@
     <author><name>AI Collective</name></author>
     <category term="AI &amp; Society"/>
     <summary>Worth it · AI &amp; Society · AI Collective. Examines whether courts will treat chatbots as products subject to liability, noting no US court has yet ruled so and the focus is shifting to design choices. Watch a Florida ruling and EU rules taking effect December 9.</summary>
-  </entry>
-  <entry>
-    <title>I just interviewed the founder of Bending Spoons in Milan</title>
-    <link href="https://www.theaiopportunities.com/p/i-just-interviewed-the-founder-of"/>
-    <id>https://viveksinha.github.io/reading-list/#d4423bf67ee8</id>
-    <updated>2026-11-28T01:35:12+00:00</updated>
-    <published>2026-11-27T12:00:00+00:00</published>
-    <author><name>AI Market Fit</name></author>
-    <category term="Strategy &amp; Markets"/>
-    <summary>Worth it · Strategy &amp; Markets · AI Market Fit. Interview with a Bending Spoons cofounder on how the company grew from a failed startup to about $1.3B revenue by buying and improving products, including the Mailchimp deal. Useful on the acquire-and-operate model.</summary>
   </entry>
 </feed>
