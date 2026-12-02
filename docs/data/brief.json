@@ -1,6 +1,12 @@
 {
- "date": "2026-12-01",
- "headline": "Anthropic cryptanalysis claim, AI's cybersecurity shift, and the AI adoption gap",
- "text": "Reports of an Anthropic result in lattice cryptanalysis drew a first expert assessment and an MIT Technology Review explainer on the threat to encryption. SemiAnalysis calls AI the biggest change in cybersecurity's history, and Ethan Mollick argues that organizations adopting AI still struggle to turn it into gains. Latent Space also reviews Situational Awareness two years on.",
- "picks": ["0e3bf56e0ae9", "634c2ce0d7b8", "1d35184a8077", "f71fb3ccf250", "022ac7a78f7e"]
+ "date": "2026-12-02",
+ "headline": "Amazon opens Ergo weights; Anthropic pauses frontier releases",
+ "text": "Amazon released Ergo, a 1.1T-parameter open-weights model, and AWS made it available on Bedrock. CNN reports Anthropic is pausing release of advanced models for safety, with AI Futures Project reacting to Dario Amodei's pacing post. Commentary on Anthropic's lattice cryptography result suggests it matters but is less alarming than rumoured.",
+ "picks": [
+  "43877257e4a7",
+  "f8260f9d76ef",
+  "32ef17bd59f8",
+  "e238c675d14d",
+  "8b8a419f005f"
+ ]
 }

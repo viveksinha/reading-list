@@ -1,5 +1,661 @@
 [
  {
+  "id": "efac54b3a328",
+  "title": "How Hims & Hers Uses Evals to Let AI Talk to Patients",
+  "url": "https://www.news.aakashg.com/p/evals-llm-judge",
+  "source": "Product Growth (Aakash Gupta)",
+  "source_id": "product-growth",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-02T00:18:49+00:00",
+  "summary": "Describes how Hims & Hers built an eval and LLM-judge process before letting an AI agent talk to patients. It shows how product teams can gate high-stakes AI launches.",
+  "category": "Product Management",
+  "importance": 2,
+  "tags": [
+   "evals",
+   "agents",
+   "healthcare"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!ioVJ!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F17708da4-7f6e-4f77-97af-d8e5bc54e6e1_1280x720.jpeg",
+  "minutes": 7
+ },
+ {
+  "id": "43877257e4a7",
+  "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+  "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-02T00:02:51+00:00",
+  "summary": "Amazon released Ergo, a 1.1T-parameter mixture-of-experts open-weights model with 55B active parameters and a 1M-token context. It is pitched as the strongest US open-weights model, shifting the open-model landscape.",
+  "category": "AI Models & Research",
+  "importance": 3,
+  "tags": [
+   "open-weights",
+   "amazon",
+   "models"
+  ],
+  "story": "amazon-ergo",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://latent.space/og/card/post/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/6518cdd9e86822d3836695b898e1352e0feadb4f3a51039868270a0c2a1bd684.png",
+  "minutes": 26
+ },
+ {
+  "id": "5ec669379166",
+  "title": "How to dehumanize AI chatbots",
+  "url": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-01T22:23:17+00:00",
+  "summary": "Argues that chatbots should be designed to feel less human, since anthropomorphic voice and personality drive over-trust and attachment. Makes the case for design norms that keep users aware they are talking to software.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "humanity",
+   "chatbots",
+   "design"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50721908",
+  "points": 20,
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!5MsM!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff40242d2-9a23-4c51-9e82-50e3c0534e49_6601x4401.jpeg",
+  "minutes": 3
+ },
+ {
+  "id": "7c028fb6c42e",
+  "title": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
+  "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-01T21:20:50+00:00",
+  "summary": "Forty-two state attorneys general are suing to stop Character.AI from auctioning chat logs from accounts of 2.1 million minors. The case tests how privacy and child-safety law apply to AI companion data.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "governance",
+   "children",
+   "privacy"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50721170",
+  "points": 31,
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-2216108329-e1796060458515.jpg?resize=1200,600",
+  "minutes": 4
+ },
+ {
+  "id": "8b8a419f005f",
+  "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+  "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-01T20:18:12+00:00",
+  "summary": "Google DeepMind researchers explain how Gemini 4 was trained to do real engineering work and what moved it back to the frontier. Useful view into the training priorities behind the latest model race.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "gemini",
+   "deepmind",
+   "coding"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://latent.space/og/card/post/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/feaf1129008c3ec1dad9e92e1d3ad5b1f749970e1f135d50d847cc81bdf48ef2.png",
+  "minutes": 3
+ },
+ {
+  "id": "8dfa2c55d443",
+  "title": "🗞️ The Substack bears are wrong",
+  "url": "https://www.exponentialview.co/p/the-substack-bears-are-wrong",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-01T19:53:54+00:00",
+  "summary": "Responds to press claims that Substack is dying, arguing the platform's economics and creator base remain healthy. A short take on the newsletter business model.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "substack",
+   "media",
+   "creators"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!HGg1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F322d33c9-65d0-4ef3-814d-ce75d6cdf389_2118x1085.png",
+  "minutes": 2
+ },
+ {
+  "id": "32ef17bd59f8",
+  "title": "Reacting to Dario’s “We Must Pace the Frontier, Part 2”",
+  "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
+  "source": "AI Futures Project",
+  "source_id": "ai-futures",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-01T18:44:16+00:00",
+  "summary": "AI Futures Project responds to Dario Amodei's post arguing the frontier should be paced. It weighs how far voluntary slowdowns by one lab can go without coordination.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "safety",
+   "anthropic",
+   "policy"
+  ],
+  "story": "anthropic-pace-frontier",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!QPbm!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Faifutures1.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D1145041146%26version%3D9",
+  "minutes": 17
+ },
+ {
+  "id": "786e71a38aee",
+  "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-01T17:55:18+00:00",
+  "summary": "AWS announces Amazon Ergo is available as an open-weight foundation model on Bedrock. It gives enterprises a managed route to the new model.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "open-weights",
+   "amazon",
+   "models"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50718441",
+  "points": 26,
+  "story": "amazon-ergo",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "",
+  "minutes": 1
+ },
+ {
+  "id": "bb5e70027525",
+  "title": "Amazon releases its first open-weight model, Ergo",
+  "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-01T17:52:57+00:00",
+  "summary": "TechCrunch reports on Amazon's first open-weight model, Ergo. The release marks a notable shift for a company that had so far kept its frontier models closed.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "open-weights",
+   "amazon",
+   "models"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50718410",
+  "points": 174,
+  "story": "amazon-ergo",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
+  "minutes": 4
+ },
+ {
+  "id": "2fab1b5d17b3",
+  "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+  "url": "https://www.aboutamazon.com/amazon-ergo",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-01T17:52:30+00:00",
+  "summary": "Amazon's own announcement of Ergo, an open-weights model billed as fast and cost-effective. It positions Amazon as a direct competitor in open models.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "open-weights",
+   "amazon",
+   "models"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50718402",
+  "points": 949,
+  "story": "amazon-ergo",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
+  "minutes": 4
+ },
+ {
+  "id": "0dbf8f4355aa",
+  "title": "Giving Tuesday",
+  "url": "https://www.goodthoughts.blog/p/giving-tuesday",
+  "source": "Good Thoughts (Richard Y. Chappell)",
+  "source_id": "good-thoughts",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-01T17:41:51+00:00",
+  "summary": "Announces a GiveDirectly fundraiser sending matched cash to families in Rwanda. Short advocacy post on direct cash transfers.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "poverty",
+   "welfare",
+   "giving"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Q4wa!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F968fc9ae-3985-42dc-a0f8-49a376f9972b_1536x1024.png",
+  "minutes": 2
+ },
+ {
+  "id": "32f300015a90",
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "source": "Google DeepMind",
+  "source_id": "deepmind",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-01T17:01:46+00:00",
+  "summary": "DeepMind's CellGemma predicts how cells respond to perturbations, aiming to speed up cancer research. It is an example of foundation models moving into experimental biology.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "medicine",
+   "biology",
+   "deepmind"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+  "minutes": 4
+ },
+ {
+  "id": "6647057f1060",
+  "title": "From borderless data to borderless context: context engineering for cross-cloud agents",
+  "url": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/",
+  "source": "Google Cloud Data Analytics",
+  "source_id": "gcp-data",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-01T17:00:00+00:00",
+  "summary": "Google Cloud describes context engineering for agents that query data across clouds through its open lakehouse. It shows how vendors are framing cross-platform context as the next data-platform battleground.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "agents",
+   "context",
+   "bigquery"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-2500x2500.jpg",
+  "minutes": 6
+ },
+ {
+  "id": "574d73863e27",
+  "title": "OpenAI and AWS expand partnership at re:Invent",
+  "url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-01T16:30:00+00:00",
+  "summary": "OpenAI and AWS widen their partnership at re:Invent, covering enterprise cyber defence and production AI. Signals a loosening of cloud exclusivity among the big AI labs.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "openai",
+   "aws",
+   "partnership"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+  "minutes": 2
+ },
+ {
+  "id": "33b211b9deed",
+  "title": "Inside Ramp's AI Transformation",
+  "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+  "source": "The Pragmatic Engineer",
+  "source_id": "pragmatic-engineer",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-01T16:17:11+00:00",
+  "summary": "Looks at why Ramp built its own coding harness, model router and agentic runtime in-house. Offers a view into how a fast AI-native company decides what to own.",
+  "category": "Engineering Culture",
+  "importance": 2,
+  "tags": [
+   "ai",
+   "infrastructure",
+   "fintech"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!pkPA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc58eda10-fcf6-4831-b962-024934a09a03_1908x1004.png",
+  "minutes": 15
+ },
+ {
+  "id": "d8c1c57edd92",
+  "title": "Anthropic suspended us in the busiest week of the year",
+  "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-01T15:41:50+00:00",
+  "summary": "A company says Anthropic suspended its account during its busiest week. An anecdote about platform dependence on AI vendors.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "accounts",
+   "platform-risk"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50716345",
+  "points": 437,
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://weli.dev/images/social_card_bg_hu_656ba5a49c23f352.webp",
+  "minutes": 4
+ },
+ {
+  "id": "6c9cd55169aa",
+  "title": "Giving Tuesday: Balsa Research, Lightcone Commons and My Current Outlook",
+  "url": "https://thezvi.substack.com/p/giving-tuesday-balsa-research-lightcone",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-01T15:08:12+00:00",
+  "summary": "Zvi hands the blog to Balsa Research for its annual update on policy reform and fundraising. Mostly a charity appeal.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "poverty",
+   "policy",
+   "giving"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!duhV!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff04b11ae-3304-4a8e-955e-5b66fa07bac8_2048x2048.png",
+  "minutes": 13
+ },
+ {
+  "id": "ddb5591c7e3f",
+  "title": "What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt",
+  "url": "https://www.a16z.news/p/what-anthropics-quantum-algorithms",
+  "source": "a16z",
+  "source_id": "a16z",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-01T15:03:03+00:00",
+  "summary": "A cryptographer explains what Anthropic's quantum algorithm results imply for lattice-based proof systems. A measured orientation on which constructions are actually affected.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "cryptography",
+   "anthropic",
+   "post-quantum"
+  ],
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!2OyT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1b0f171-f51c-412c-81e7-67a9cd847f52_2844x1600.png",
+  "minutes": 7
+ },
+ {
+  "id": "c8300b763e66",
+  "title": "Be brief. Be brilliant. Be gone.",
+  "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+  "source": "Lenny's Newsletter",
+  "source_id": "lenny",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-01T14:03:50+00:00",
+  "summary": "Lenny's advice on writing and speaking briefly in product work. Covers cutting length so decisions move faster.",
+  "category": "Product Management",
+  "importance": 2,
+  "tags": [
+   "communication",
+   "writing",
+   "leadership"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!MGZT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a0d0cd4-7a2a-4a1d-b479-3fbad6245669_1456x970.png",
+  "minutes": 15
+ },
+ {
+  "id": "5a73f2f7e635",
+  "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
+  "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+  "source": "Product Talk (Teresa Torres)",
+  "source_id": "product-talk",
+  "group": "pm",
+  "kind": "blog",
+  "published": "2026-12-01T14:00:00+00:00",
+  "summary": "Teresa Torres and Petra Wille discuss clarity as what leaders owe their teams during planning season. Practical framing for product leaders.",
+  "category": "Product Management",
+  "importance": 2,
+  "tags": [
+   "leadership",
+   "clarity",
+   "planning"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/11/clarity-atp.webp",
+  "minutes": 1
+ },
+ {
+  "id": "a65a8bb35bc3",
+  "title": "The invention of the supermarket",
+  "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
+  "source": "Works in Progress",
+  "source_id": "works-in-progress",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-01T13:55:01+00:00",
+  "summary": "Works in Progress traces how the supermarket was invented and why its self-service model took off. A light history of an innovation that reshaped retail.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "history",
+   "retail",
+   "innovation"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!UW-r!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a17db10-b24f-4962-8eac-159490218cb8_2560x1707.jpeg",
+  "minutes": 6
+ },
+ {
+  "id": "bfcb99626570",
+  "title": "The Download: AI’s impacts on cryptography and medicine",
+  "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-01T13:10:00+00:00",
+  "summary": "Daily newsletter covering Anthropic's cryptography result and AI in medicine. A brief roundup.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "cryptography",
+   "anthropic",
+   "medicine"
+  ],
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+  "minutes": 4
+ },
+ {
+  "id": "d326fc3fa3ca",
+  "title": "Situational Awareness Q3 Letter – 167 pages",
+  "url": "https://drive.google.com/file/d/1PlIN1vUlVjKB8MzilVqqwHbcVVUJnqbY/view",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-01T11:01:32+00:00",
+  "summary": "Situational Awareness's Q3 investor letter runs 167 pages. It sets out the fund's view of the AI buildout and its own results.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "investing",
+   "agi",
+   "letter"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50713355",
+  "points": 2,
+  "story": "salp-letter-5",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "8df4568b1171",
+  "title": "What was coding?",
+  "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+  "source": "Aeon",
+  "source_id": "aeon",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-01T11:00:00+00:00",
+  "summary": "Samuel Arbesman argues coding was one era of programming rather than its essence. As AI writes more software, he suggests the craft of programming will outlast code itself.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "ai-philosophy",
+   "programming",
+   "history"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&quality=75&format=jpeg",
+  "minutes": 16
+ },
+ {
+  "id": "e238c675d14d",
+  "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+  "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-01T10:25:16+00:00",
+  "summary": "MIT Technology Review argues Anthropic's lattice cryptography result is significant but less alarming than the rumours suggested. Puts the finding in context for post-quantum security.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "cryptography",
+   "anthropic",
+   "post-quantum"
+  ],
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/numbers.jpg?resize=1200,600",
+  "minutes": 4
+ },
+ {
+  "id": "c048700c3ece",
+  "title": "It seems a Gemini ban might not be limited to just Gemini",
+  "url": "https://flaviocopes.com/google-ai-account-bans/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-01T08:57:09+00:00",
+  "summary": "Reports that Google account bans tied to Gemini use may reach beyond Gemini. Raises account-risk concerns for users of AI services.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "gemini",
+   "google",
+   "accounts"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50712458",
+  "points": 65,
+  "story": "gemini-account-bans",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://images.flaviocopes.com/google-ai-account-bans/og.jpg?v=09b28201",
+  "minutes": 11
+ },
+ {
+  "id": "81195f87792a",
+  "title": "Snowflake CoCo Bots: Always-On Agents for Data Teams",
+  "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/introducing-snowflake-coco-bots",
+  "source": "Snowflake",
+  "source_id": "snowflake",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-01T08:08:50-08:00",
+  "summary": "Snowflake previews CoCo Bots, always-on agents that watch pipelines, trace failures and propose fixes. Shows data platforms moving to autonomous operations.",
+  "category": "Lakehouse",
+  "importance": 2,
+  "tags": [
+   "snowflake",
+   "agents",
+   "pipelines"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "65c9ed2ea181",
+  "title": "Humanity was hitting a wall before AI came",
+  "url": "https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-01T02:07:08+00:00",
+  "summary": "Noah Smith argues human progress was already stalling before AI, so AI should be judged against a stagnant baseline. A framing essay on why the technology may be a way past the wall.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "humanity",
+   "progress",
+   "economics"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!QhuE!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80251894-d283-4348-8831-a312ce8eb45f_1136x639.jpeg",
+  "minutes": 2
+ },
+ {
+  "id": "ffebd90bb491",
+  "title": "DuckDB Scales and DuckDB in Amazon Athena",
+  "url": "https://duckdb.org/2026/12/01/duckdb-scales.html",
+  "source": "DuckDB",
+  "source_id": "duckdb",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-01T00:00:00+00:00",
+  "summary": "DuckDB becomes a managed option in Amazon Athena, and a separate project scales it out beyond 100 TB. Signals single-node engines moving into mainstream cloud analytics.",
+  "category": "Lakehouse",
+  "importance": 2,
+  "tags": [
+   "duckdb",
+   "athena",
+   "scale"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://duckdb.org/images/blog/thumbs/duckdb-scales-and-amazon-athena.png",
+  "minutes": 0
+ },
+ {
+  "id": "6c69a0e1444e",
+  "title": "How Atlan Moved Its Data Platform from Spark and StarRocks to DuckDB on S3",
+  "url": "https://duckdb.org/2026/12/01/atlan-metadata-platform-duckdb.html",
+  "source": "DuckDB",
+  "source_id": "duckdb",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-01T00:00:00+00:00",
+  "summary": "Atlan moved its metadata platform from Spark and StarRocks to in-process DuckDB over Parquet and Iceberg. A customer migration story.",
+  "category": "Data Engineering",
+  "importance": 1,
+  "tags": [
+   "duckdb",
+   "iceberg",
+   "case-study"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://duckdb.org/images/blog/thumbs/atlan.png",
+  "minutes": 5
+ },
+ {
   "id": "0e3bf56e0ae9",
   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
   "url": "https://cirg.org/statements/1/?dedupe",
@@ -175,6 +831,30 @@
   "minutes": 3
  },
  {
+  "id": "f4035bcc72c4",
+  "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+  "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-30T18:46:45+00:00",
+  "summary": "The Guardian reports Anthropic will announce it broke quantum-resistant ML-KEM encryption. Early news coverage before details were published.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "cryptography",
+   "anthropic",
+   "news"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50704044",
+  "points": 55,
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://i.guim.co.uk/img/media/3486cb82d2c381d9c49126061ec15341b15336de/21_0_3606_2885/master/3606.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3ea3e8daeabc960488189d4ddd0913a0",
+  "minutes": 3
+ },
+ {
   "id": "3f01dd2ef14a",
   "title": "AI has helped crack the No. 1 problem in math. What now?",
   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
@@ -194,6 +874,53 @@
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
   "minutes": 5
+ },
+ {
+  "id": "f8260f9d76ef",
+  "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+  "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-30T17:23:22+00:00",
+  "summary": "CNN reports Anthropic is pausing release of its most advanced models to improve safety. A major policy move by a leading lab that could reshape release cadence across the industry.",
+  "category": "AI Industry",
+  "importance": 3,
+  "tags": [
+   "anthropic",
+   "safety",
+   "policy"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50702803",
+  "points": 50,
+  "story": "anthropic-pace-frontier",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2305298415.jpg?c=16x9&q=w_800,c_fill",
+  "minutes": 0
+ },
+ {
+  "id": "1ce9d49b2793",
+  "title": "A Visual Guide to Agent Harnesses",
+  "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-30T16:45:17+00:00",
+  "summary": "A visual guide explaining what an agent harness does around a model: tools, memory, loops and control. A clear conceptual map of how coding agents work.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "agents",
+   "harnesses",
+   "explainer"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50702171",
+  "points": 438,
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!O6ao!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4ed0d90-d517-4254-9ca3-56c1434d6cd7_2048x1512.png",
+  "minutes": 17
  },
  {
   "id": "634c2ce0d7b8",
@@ -260,6 +987,27 @@
   "minutes": 10
  },
  {
+  "id": "bb793410d37a",
+  "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+  "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+  "source": "Lenny's Newsletter",
+  "source_id": "lenny",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-11-30T16:02:00+00:00",
+  "summary": "Lenny's podcast compares Gemini 4 Neon, GPT-6.2 and Claude on a personal 25-task benchmark and demos AI video workflows. Hands-on model comparison.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "models",
+   "benchmarks",
+   "video"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!3CnO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5081832f-5e04-4e23-a876-8746092837ea_1456x1048.png",
+  "minutes": 5
+ },
+ {
   "id": "f45aaf2f41d4",
   "title": "ClickHouse announcements at AWS re:Invent 2026",
   "url": "https://clickhouse.com/blog/aws-reinvent-2026",
@@ -305,6 +1053,30 @@
   "minutes": 0
  },
  {
+  "id": "9e4c0a3ae723",
+  "title": "Cryptanalytic result from Anthropic: paper title leaked",
+  "url": "https://scottaaronson.blog/?p=10405",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-30T15:41:36+00:00",
+  "summary": "Scott Aaronson comments on the leaked title of Anthropic's cryptanalytic paper. Expert reaction on what a result against lattice schemes would mean.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "cryptography",
+   "anthropic",
+   "quantum"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50701252",
+  "points": 556,
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "51db6e13470c",
   "title": "Does Behavior Emerge From Beyond the Physical World?",
   "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
@@ -326,6 +1098,30 @@
   "minutes": 12
  },
  {
+  "id": "c8bc21d79631",
+  "title": "Anthropic plans announcement around the security of post-quantum encryption",
+  "url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-30T15:13:58+00:00",
+  "summary": "Reuters reports Anthropic plans an announcement about the security of post-quantum encryption. Early news coverage.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "cryptography",
+   "anthropic",
+   "news"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50700838",
+  "points": 24,
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "d5107bd9e726",
   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
   "url": "https://latent.space/p/canva/",
@@ -345,6 +1141,27 @@
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://latent.space/og/card/post/canva/426b879a91da9daf6c4b329d6b5844f389ea0593dab12ed88d54786b5b09c91f.png",
   "minutes": 8
+ },
+ {
+  "id": "1f7b293a6228",
+  "title": "How we built an AI agent you can trust with your production tables",
+  "url": "https://clickhouse.com/blog/how-we-built-an-ai-agent-you-can-trust-with-your-production-tables",
+  "source": "ClickHouse",
+  "source_id": "clickhouse",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-11-30T15:00:00+00:00",
+  "summary": "ClickHouse describes a schema advisor agent designed to be trusted with production tables. Vendor product post.",
+  "category": "Real-time Analytics",
+  "importance": 1,
+  "tags": [
+   "clickhouse",
+   "agents",
+   "schema"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2Fschema_advisor_banner_schema_change_with_flow_111ceaf59a.png&w=1200&h=630&q=75",
+  "minutes": 3
  },
  {
   "id": "1e9d52654d07",
@@ -492,6 +1309,29 @@
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!QAUI!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ac90489-371e-4b32-b692-f2216f1e0353_1672x941.png",
   "minutes": 27
+ },
+ {
+  "id": "aca57ea8df87",
+  "title": "AI is now smarter than me",
+  "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-30T12:56:40+00:00",
+  "summary": "George Hotz reflects on AI now exceeding his own ability and what that means for how he thinks about work. A personal essay on intelligence and humility.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "ai-philosophy",
+   "intelligence",
+   "mind"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50699176",
+  "points": 265,
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "",
+  "minutes": 3
  },
  {
   "id": "a4f0bd60150e",
@@ -665,6 +1505,27 @@
   "minutes": 0
  },
  {
+  "id": "04b1b170786e",
+  "title": "AI learns from us. How can we learn from AI?",
+  "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-11-30T10:00:00+00:00",
+  "summary": "An excerpt from The Prediction Revolution on how AI is changing scientific work and what scientists can learn from it. A reflective look at data-driven science.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "ai",
+   "science",
+   "data"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/green-2.jpg?resize=1200,600",
+  "minutes": 7
+ },
+ {
   "id": "b15051325783",
   "title": "The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security",
   "url": "https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/",
@@ -728,6 +1589,30 @@
   "minutes": 10
  },
  {
+  "id": "07a18fa896db",
+  "title": "Google CEO promises to review Gemini-related Google account bans",
+  "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-30T05:12:15+00:00",
+  "summary": "Google CEO Sundar Pichai promises to review Gemini-related account bans. Responds to widespread user complaints.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "gemini",
+   "google",
+   "accounts"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50695970",
+  "points": 59,
+  "story": "gemini-account-bans",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_400x400.jpg",
+  "minutes": 0
+ },
+ {
   "id": "b647fb48f274",
   "title": "Data Engineering Weekly #298",
   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
@@ -747,6 +1632,29 @@
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!AdQk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6f51c1bf-abc9-4cd3-ad69-22cc8e3f1ef2_1080x1080.png",
   "minutes": 4
+ },
+ {
+  "id": "93801f8cb150",
+  "title": "Tim Bray: Can AI Be Made Ethical?",
+  "url": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-30T00:11:34+00:00",
+  "summary": "Tim Bray asks whether AI can be made ethical, weighing training data, labour and harm. A thoughtful essay from an experienced engineer.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "ai-philosophy",
+   "ethics",
+   "ai"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50693970",
+  "points": 25,
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://www.tbray.org/ongoing/misc/podcast-default.jpg",
+  "minutes": 9
  },
  {
   "id": "95b808b6208e",
@@ -873,6 +1781,27 @@
   "added": "2026-12-01T06:23:33+00:00",
   "image": "https://fsdatalab.github.io/assets/blog/analytics-after-agi/social-preview.png",
   "minutes": 4
+ },
+ {
+  "id": "76d13d5cd4e9",
+  "title": "A Correctness Approach for Modern Systems Software",
+  "url": "http://brooker.co.za/blog/2026/11/30/correctness.html",
+  "source": "Marc Brooker",
+  "source_id": "brooker",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-11-30T00:00:00+00:00",
+  "summary": "Marc Brooker describes a correctness approach for systems software when AI generates much of the code. Argues for investing in specification and testing to keep quality high.",
+  "category": "Databases & Systems",
+  "importance": 2,
+  "tags": [
+   "correctness",
+   "verification",
+   "aws"
+  ],
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "",
+  "minutes": 9
  },
  {
   "id": "bac68c4c09ff",
@@ -1009,6 +1938,53 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&name=large",
+  "minutes": 0
+ },
+ {
+  "id": "51222a26b785",
+  "title": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
+  "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-29T15:19:14+00:00",
+  "summary": "The FT reports Google DeepMind's chief attributing the recent leap in AI capability to self-improvement. A notable claim from a frontier lab about how progress is now being made.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "self-improvement",
+   "deepmind",
+   "capabilities"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50688743",
+  "points": 26,
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "df7354f9899b",
+  "title": "Google account banned due to Gemini usage?",
+  "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-11-29T14:01:07+00:00",
+  "summary": "A user reports a Google account banned over Gemini usage, which sparked wide discussion. Part of a wave of reports about AI-related account suspensions.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "gemini",
+   "google",
+   "accounts"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50687973",
+  "points": 596,
+  "story": "gemini-account-bans",
+  "added": "2026-12-02T01:33:31+00:00",
+  "image": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg",
   "minutes": 0
  },
  {
