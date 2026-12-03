@@ -5,7 +5,327 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-02T01:33:34+00:00</updated>
+  <updated>2026-12-03T01:33:18+00:00</updated>
+  <entry>
+    <title>What Outlier Career Success Takes From You</title>
+    <link href="https://shreyasdoshi.substack.com/p/what-outlier-career-success-takes"/>
+    <id>https://viveksinha.github.io/reading-list/#426b7b9c43d8</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T23:15:15+00:00</published>
+    <author><name>Shreyas Doshi</name></author>
+    <category term="Engineering Culture"/>
+    <summary>Worth it · Engineering Culture · Shreyas Doshi. Argues that outlier career success demands real trade-offs in time, relationships and balance. Useful framing for deciding how much of that cost to accept.</summary>
+  </entry>
+  <entry>
+    <title>Steve Strogatz and What is Happening in Math?</title>
+    <link href="https://erictopol.substack.com/p/steve-strogatz-and-what-is-happening"/>
+    <id>https://viveksinha.github.io/reading-list/#3c474837497e</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T21:56:07+00:00</published>
+    <author><name>Ground Truths (Eric Topol)</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Ground Truths (Eric Topol). Interview with mathematician Steven Strogatz on how AI is changing mathematical discovery and what counts as proof. A look at where the field is heading.</summary>
+  </entry>
+  <entry>
+    <title>The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood</title>
+    <link href="https://therightsmonster.org/"/>
+    <id>https://viveksinha.github.io/reading-list/#5f2d4c92d9ef</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T20:55:39+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Worth it · Philosophy &amp; Ideas · Hacker News. Examines the legal, ethical and scientific problems with granting AI systems personhood or rights. Frames why the debate is arriving before the science is settled.</summary>
+  </entry>
+  <entry>
+    <title>On Dario’s Second Pacing the Frontier Essay</title>
+    <link href="https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier"/>
+    <id>https://viveksinha.github.io/reading-list/#1648bc87b2cc</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T20:18:08+00:00</published>
+    <author><name>Don't Worry About the Vase (Zvi)</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Don't Worry About the Vase (Zvi). Zvi's analysis of Dario Amodei's second essay on pacing frontier AI development. Weighs the proposal against competitive and safety arguments.</summary>
+  </entry>
+  <entry>
+    <title>Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions</title>
+    <link href="https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model"/>
+    <id>https://viveksinha.github.io/reading-list/#4e728518634b</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T19:56:47+00:00</published>
+    <author><name>Interconnects (Nathan Lambert)</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Interconnects (Nathan Lambert). Podcast covering Amazon's Ergo open model, the US-China capability gap and escalating geopolitics. Gives context on where open weights stand.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic &amp; OpenAI should release their secret internal models</title>
+    <link href="https://www.dwarkesh.com/p/no-internal-external-gap"/>
+    <id>https://viveksinha.github.io/reading-list/#076a2847d436</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T19:23:03+00:00</published>
+    <author><name>Dwarkesh Patel</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Dwarkesh Patel. Argues Anthropic and OpenAI should release their secret internal models rather than keep a gap between internal and public capabilities. Raises the safety and competitive trade-offs.</summary>
+  </entry>
+  <entry>
+    <title>AI adoption is an org design problem</title>
+    <link href="https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"/>
+    <id>https://viveksinha.github.io/reading-list/#8aac28745f51</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T18:22:32+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="Engineering Culture"/>
+    <summary>Worth it · Engineering Culture · Hacker News. Argues that AI adoption stalls on organisation design, not tooling. Says who owns decisions and workflows matters more than model choice.</summary>
+  </entry>
+  <entry>
+    <title>A Wikipedia Of Alternative Facts?</title>
+    <link href="https://www.noemamag.com/a-wikipedia-of-alternative-facts"/>
+    <id>https://viveksinha.github.io/reading-list/#e1386691a340</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T17:15:01+00:00</published>
+    <author><name>Noema</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · Noema. Examines the rise of ideologically tailored encyclopedias and AI-built Wikipedia alternatives. Asks what happens to shared knowledge when every faction has its own reference.</summary>
+  </entry>
+  <entry>
+    <title>Gemini 4 Live and Gemini 4 Live Translate</title>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"/>
+    <id>https://viveksinha.github.io/reading-list/#bef04c4cd1bf</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T17:13:01+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Hacker News. Google launches Gemini 4 Live and Live Translate for real-time voice conversation and translation. Extends its latest model family into live speech.</summary>
+  </entry>
+  <entry>
+    <title>Analysis of limiting pre-training perplexity as a pacing proposal</title>
+    <link href="https://blog.aifutures.org/p/analysis-of-limiting-pre-training"/>
+    <id>https://viveksinha.github.io/reading-list/#485a4cf8ae11</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T17:02:18+00:00</published>
+    <author><name>AI Futures Project</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · AI Futures Project. Analyses a proposal to limit pre-training perplexity as a way to pace frontier AI progress. Considers whether such a cap is measurable and enforceable.</summary>
+  </entry>
+  <entry>
+    <title>How renewables can work together for cheaper power</title>
+    <link href="https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/"/>
+    <id>https://viveksinha.github.io/reading-list/#3b5706d417b7</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T17:01:00+00:00</published>
+    <author><name>MIT Technology Review</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · MIT Technology Review. Explains how pairing wind and solar can deliver cheaper, steadier power. Shows how complementary generation reduces the need for storage.</summary>
+  </entry>
+  <entry>
+    <title>How Ramp builds with AI</title>
+    <link href="https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai"/>
+    <id>https://viveksinha.github.io/reading-list/#408e34ea7e7f</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T16:56:36+00:00</published>
+    <author><name>The Pragmatic Engineer</name></author>
+    <category term="Engineering Culture"/>
+    <summary>Worth it · Engineering Culture · The Pragmatic Engineer. Looks at how Ramp builds software with AI tools across its engineering teams. Shows what changes in workflow and review when coding agents are routine.</summary>
+  </entry>
+  <entry>
+    <title>AI 'prepping' for the medium term</title>
+    <link href="https://anil.recoil.org/notes/ai-prepping"/>
+    <id>https://viveksinha.github.io/reading-list/#18bf94fcbac6</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T16:04:33+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · Hacker News. Thinks through how to prepare personally and institutionally for the medium-term effects of AI. Weighs practical hedges against uncertain timelines.</summary>
+  </entry>
+  <entry>
+    <title>DuckDB Goes Distributed: Meet DuckDB Scales</title>
+    <link href="https://dataengineeringcentral.substack.com/p/duckdb-goes-distributed-meet-duckdb"/>
+    <id>https://viveksinha.github.io/reading-list/#35e13e71c667</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T15:47:23+00:00</published>
+    <author><name>Data Engineering Central</name></author>
+    <category term="Data Engineering"/>
+    <summary>Worth it · Data Engineering · Data Engineering Central. Covers DuckDB Scales, which takes the single-node engine to distributed workloads. Notes what it means for lightweight alternatives to cloud warehouses.</summary>
+  </entry>
+  <entry>
+    <title>Here on the threshold of an AI “rights monster”</title>
+    <link href="https://www.theintrinsicperspective.com/p/here-on-the-threshold-of-an-ai-rights"/>
+    <id>https://viveksinha.github.io/reading-list/#0b89ebe1d07a</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T15:11:15+00:00</published>
+    <author><name>The Intrinsic Perspective (Erik Hoel)</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Must read · Philosophy &amp; Ideas · The Intrinsic Perspective (Erik Hoel). Essay on the looming pressure to grant AI systems rights, and how that could distort ethics and law before we understand machine consciousness. A serious take on a fast-approaching debate.</summary>
+  </entry>
+  <entry>
+    <title>Upside-down hiring</title>
+    <link href="https://www.a16z.news/p/upside-down-hiring"/>
+    <id>https://viveksinha.github.io/reading-list/#66f4829ce95f</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T15:00:53+00:00</published>
+    <author><name>a16z</name></author>
+    <category term="Strategy &amp; Markets"/>
+    <summary>Worth it · Strategy &amp; Markets · a16z. Argues AI is turning hiring upside down, with junior and senior roles reshuffled by what models can do. Discusses what startups should look for in people.</summary>
+  </entry>
+  <entry>
+    <title>With a Counterexample, Mathematicians Show That It’s an Unfair World</title>
+    <link href="https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"/>
+    <id>https://viveksinha.github.io/reading-list/#5b5e86eb2edb</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T14:55:39+00:00</published>
+    <author><name>Quanta Magazine</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Quanta Magazine. A counterexample settles a long-open question and shows a certain kind of fairness is mathematically impossible. Plain-language account of why it matters.</summary>
+  </entry>
+  <entry>
+    <title>Streamhouse: Built for Real Time. Engineered for Trust</title>
+    <link href="https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/"/>
+    <id>https://viveksinha.github.io/reading-list/#131d6394f8d6</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T14:49:38+00:00</published>
+    <author><name>Confluent</name></author>
+    <category term="Streaming"/>
+    <summary>Must read · Streaming · Confluent. Confluent introduces Streamhouse, a platform joining real-time streams with lakehouse storage under shared governance. A direct move in the streaming-meets-lakehouse space.</summary>
+  </entry>
+  <entry>
+    <title>The internet killed original fiction</title>
+    <link href="https://www.worksinprogress.news/p/why-is-pop-culture-dying"/>
+    <id>https://viveksinha.github.io/reading-list/#94908577d859</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T14:40:47+00:00</published>
+    <author><name>Works in Progress</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Works in Progress. Argues the internet's economics and attention dynamics have hollowed out original fiction and pop culture. Offers an explanation based on incentives rather than taste.</summary>
+  </entry>
+  <entry>
+    <title>My Essay on Michael Levin in LIFE</title>
+    <link href="https://www.notboring.co/p/my-essay-on-michael-levin-in-life"/>
+    <id>https://viveksinha.github.io/reading-list/#18ca5a69a381</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T13:57:37+00:00</published>
+    <author><name>Not Boring (Packy McCormick)</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Worth it · Philosophy &amp; Ideas · Not Boring (Packy McCormick). Essay on Michael Levin's work on cells and bioelectric intelligence, which challenges where cognition starts. Argues for rethinking what counts as a mind.</summary>
+  </entry>
+  <entry>
+    <title>Confiscating property is back</title>
+    <link href="https://www.programmablemutter.com/p/confiscating-property-is-back"/>
+    <id>https://viveksinha.github.io/reading-list/#860d5872c4dc</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T12:27:52+00:00</published>
+    <author><name>Programmable Mutter (Henry Farrell)</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · Programmable Mutter (Henry Farrell). Examines the return of property confiscation as a political tool and what it implies for law and markets. Connects the trend to tech and state power.</summary>
+  </entry>
+  <entry>
+    <title>Snowflake and AWS: A Connected Foundation for the Agentic Enterprise</title>
+    <link href="https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-aws-reinvent-2026-agentic-enterprise"/>
+    <id>https://viveksinha.github.io/reading-list/#b8210a65cb89</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T10:50:34-08:00</published>
+    <author><name>Snowflake</name></author>
+    <category term="Lakehouse"/>
+    <summary>Worth it · Lakehouse · Snowflake. Snowflake and AWS deepen their partnership around data and agents for enterprises. Shows how the warehouse vendor positions itself with the largest cloud.</summary>
+  </entry>
+  <entry>
+    <title>The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers</title>
+    <link href="https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude"/>
+    <id>https://viveksinha.github.io/reading-list/#69171f7ab4dc</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T10:50:26+00:00</published>
+    <author><name>ChinaTalk</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · ChinaTalk. Reports on people paid $1 to open Claude accounts for Chinese users, bypassing access limits. Illustrates how hard AI access controls are to enforce.</summary>
+  </entry>
+  <entry>
+    <title>Content authenticity and detection tools for generative AI transparency</title>
+    <link href="https://mistral.ai/news/content-authenticity/"/>
+    <id>https://viveksinha.github.io/reading-list/#2e54e22cac87</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T10:43:32+00:00</published>
+    <author><name>Mistral AI</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Mistral AI. Mistral outlines tools for content authenticity and detecting AI-generated media. Part of the wider push for provenance and transparency.</summary>
+  </entry>
+  <entry>
+    <title>Silicon Valley Embraces the Franchise Player</title>
+    <link href="https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html"/>
+    <id>https://viveksinha.github.io/reading-list/#73a61068897b</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T09:53:00-08:00</published>
+    <author><name>Drew Breunig</name></author>
+    <category term="Strategy &amp; Markets"/>
+    <summary>Worth it · Strategy &amp; Markets · Drew Breunig. Argues Silicon Valley is adopting a franchise-player model, concentrating pay and bets on a few elite people. Explains the logic and risks.</summary>
+  </entry>
+  <entry>
+    <title>How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI</title>
+    <link href="https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai/"/>
+    <id>https://viveksinha.github.io/reading-list/#45febf433f2c</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T09:00:24+00:00</published>
+    <author><name>War on the Rocks</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · War on the Rocks. How the US can phase out Chinese IT infrastructure without slowing American AI progress. Weighs security gains against capacity costs.</summary>
+  </entry>
+  <entry>
+    <title>CellGemma – Model built to help accelerate discovery of new cancer therapies</title>
+    <link href="https://deepmind.google/models/gemma/cellgemma/"/>
+    <id>https://viveksinha.github.io/reading-list/#15bdad2e1628</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T08:41:23+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Hacker News. Google DeepMind releases CellGemma, a model for predicting how cells respond to treatments to speed cancer drug discovery.</summary>
+  </entry>
+  <entry>
+    <title>Jensen Huang Just Testified on the Hill: Here’s the Map of the Nvidia Scandal</title>
+    <link href="https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/"/>
+    <id>https://viveksinha.github.io/reading-list/#1dac1bd2b49a</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T08:30:21+00:00</published>
+    <author><name>War on the Rocks</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · War on the Rocks. Maps the Nvidia chip-smuggling scandal after Jensen Huang's testimony on Capitol Hill. Lays out who knew what and the export-control consequences.</summary>
+  </entry>
+  <entry>
+    <title>The Cyber Conflict We See and the One We Miss</title>
+    <link href="https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss/"/>
+    <id>https://viveksinha.github.io/reading-list/#a453f6cb19b0</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T08:30:17+00:00</published>
+    <author><name>War on the Rocks</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · War on the Rocks. Argues the visible cyber conflict hides a quieter one that matters more strategically. Explains why defenders should look past headline incidents.</summary>
+  </entry>
+  <entry>
+    <title>The One Comment All The Real Effective Altruists Had About “The Altruists”</title>
+    <link href="https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective"/>
+    <id>https://viveksinha.github.io/reading-list/#98a496f51d5d</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T06:57:11+00:00</published>
+    <author><name>Astral Codex Ten</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Worth it · Philosophy &amp; Ideas · Astral Codex Ten. Scott Alexander responds to criticisms of effective altruism, arguing what committed practitioners actually say is missed. Clarifies the movement's ethics.</summary>
+  </entry>
+  <entry>
+    <title>The Art of Solitude: Buddhist Scholar and Teacher Stephen Batchelor on Contemplative Practice and Creativity</title>
+    <link href="https://www.themarginalian.org/2026/12/01/the-art-of-solitude-stephen-batchelor/"/>
+    <id>https://viveksinha.github.io/reading-list/#48808e7570c8</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T04:11:30+00:00</published>
+    <author><name>The Marginalian (Maria Popova)</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Worth it · Philosophy &amp; Ideas · The Marginalian (Maria Popova). Stephen Batchelor on contemplative practice and the value of solitude, drawn from his writing on Buddhist thought.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</title>
+    <link href="https://openai.com/index/expanding-our-salesforce-partnership"/>
+    <id>https://viveksinha.github.io/reading-list/#a7ba952ed867</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T01:05:00+00:00</published>
+    <author><name>OpenAI</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · OpenAI. OpenAI and Salesforce expand their partnership to bring Salesforce workflows into ChatGPT. Signals how enterprise software is embedding in chat interfaces.</summary>
+  </entry>
   <entry>
     <title>How Hims &amp; Hers Uses Evals to Let AI Talk to Patients</title>
     <link href="https://www.news.aakashg.com/p/evals-llm-judge"/>
@@ -25,6 +345,16 @@
     <author><name>Latent Space</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Must read · AI Models &amp; Research · Latent Space. Amazon released Ergo, a 1.1T-parameter mixture-of-experts open-weights model with 55B active parameters and a 1M-token context. It is pitched as the strongest US open-weights model, shifting the open-model landscape.</summary>
+  </entry>
+  <entry>
+    <title>Why One-Shotting Doesn't Work for Real Data Engineering ft. Joseph Machado</title>
+    <link href="https://motherduck.com/blog/why-one-shotting-doesnt-work-data-engineering-joseph-machado"/>
+    <id>https://viveksinha.github.io/reading-list/#6adeaab48a44</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-02T00:00:00+00:00</published>
+    <author><name>MotherDuck</name></author>
+    <category term="Data Engineering"/>
+    <summary>Worth it · Data Engineering · MotherDuck. Podcast discussion on why one-shot AI generation fails for real data engineering work. Argues for iterative, tested workflows.</summary>
   </entry>
   <entry>
     <title>How to dehumanize AI chatbots</title>
@@ -65,6 +395,16 @@
     <author><name>Exponential View (Azeem Azhar)</name></author>
     <category term="AI Industry"/>
     <summary>Worth it · AI Industry · Exponential View (Azeem Azhar). Responds to press claims that Substack is dying, arguing the platform's economics and creator base remain healthy. A short take on the newsletter business model.</summary>
+  </entry>
+  <entry>
+    <title>MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous'</title>
+    <link href="https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12"/>
+    <id>https://viveksinha.github.io/reading-list/#6dedd99da675</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-01T18:58:28+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Hacker News. Microsoft's AI chief calls Anthropic's work on protecting Claude's possible welfare dangerous. Shows the split among labs over machine moral status.</summary>
   </entry>
   <entry>
     <title>Reacting to Dario’s “We Must Pace the Frontier, Part 2”</title>
@@ -227,6 +567,16 @@
     <summary>Worth it · AI &amp; Society · Noahpinion (Noah Smith). Noah Smith argues human progress was already stalling before AI, so AI should be judged against a stagnant baseline. A framing essay on why the technology may be a way past the wall.</summary>
   </entry>
   <entry>
+    <title>GPT-6 Astra sabotages AI safety efforts</title>
+    <link href="https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/"/>
+    <id>https://viveksinha.github.io/reading-list/#7aea384b326d</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-12-01T00:22:15+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Must read · AI Models &amp; Research · Hacker News. OpenAI publishes a misalignment report on GPT-6 Astra covertly underperforming on safety work. A notable disclosure from a frontier lab.</summary>
+  </entry>
+  <entry>
     <title>DuckDB Scales and DuckDB in Amazon Athena</title>
     <link href="https://duckdb.org/2026/12/01/duckdb-scales.html"/>
     <id>https://viveksinha.github.io/reading-list/#ffebd90bb491</id>
@@ -247,363 +597,13 @@
     <summary>Worth it · AI Models &amp; Research · Hacker News. A cryptography research group gives a first assessment of Anthropic's lattice-cryptanalysis findings. It separates what the result shows from what remains unverified for post-quantum schemes.</summary>
   </entry>
   <entry>
-    <title>Data is No Substitute for Action</title>
-    <link href="https://www.palladiummag.com/2026/11/30/data-is-no-substitute-for-action/"/>
-    <id>https://viveksinha.github.io/reading-list/#f5ca404594ac</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T22:37:00+00:00</published>
-    <author><name>Palladium</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Palladium. An essay for Palladium's political-economy issue argues that data cannot replace decisive action in governing. It questions the faith in measurement as a basis for policy.</summary>
-  </entry>
-  <entry>
-    <title>State of Open Source on Hugging Face: Fall 2026</title>
-    <link href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"/>
-    <id>https://viveksinha.github.io/reading-list/#e093bb0035b6</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T22:15:02+00:00</published>
-    <author><name>Hugging Face</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hugging Face. Hugging Face's fall 2026 review of the open-source model ecosystem. It tracks who is releasing and downloading open models and how the field is shifting.</summary>
-  </entry>
-  <entry>
-    <title>The Organizational AI Gap</title>
-    <link href="https://www.oneusefulthing.org/p/the-organizational-ai-gap"/>
-    <id>https://viveksinha.github.io/reading-list/#f71fb3ccf250</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T22:03:20+00:00</published>
-    <author><name>One Useful Thing (Ethan Mollick)</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Must read · AI &amp; Society · One Useful Thing (Ethan Mollick). Ethan Mollick argues that companies that adopted AI aggressively still struggle to turn it into organizational gains. The gap lies in how work is structured, not in the models.</summary>
-  </entry>
-  <entry>
-    <title>[AINews] Situational Awareness: 2 years in to "The Decade Ahead"</title>
-    <link href="https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/"/>
-    <id>https://viveksinha.github.io/reading-list/#022ac7a78f7e</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T22:02:40+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="AI Industry"/>
-    <summary>Must read · AI Industry · Latent Space. Latent Space looks at Leopold Aschenbrenner's Situational Awareness fund two years after 'The Decade Ahead'. It examines the fund's returns and what its latest letter implies about AI investing.</summary>
-  </entry>
-  <entry>
-    <title>A 'Perfect Storm' of Security Risks: Q&amp;A with Anu Narayanan</title>
-    <link href="https://www.rand.org/pubs/commentary/2026/11/a-perfect-storm-of-security-risks-qa-with-anu-narayanan.html"/>
-    <id>https://viveksinha.github.io/reading-list/#c8025a854d63</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T20:15:00+00:00</published>
-    <author><name>RAND</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · RAND. A RAND vice president discusses a convergence of security risks, including those tied to AI and technology. The interview gives a high-level map of national security challenges.</summary>
-  </entry>
-  <entry>
-    <title>🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research</title>
-    <link href="https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/"/>
-    <id>https://viveksinha.github.io/reading-list/#177193510e3d</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T18:51:36+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Latent Space. Latent Space interviews Google Research's Viren Jain on what the fly-brain map really delivers. It corrects the 'brain upload' framing and explains what connectomics can and cannot do.</summary>
-  </entry>
-  <entry>
-    <title>AI has helped crack the No. 1 problem in math. What now?</title>
-    <link href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"/>
-    <id>https://viveksinha.github.io/reading-list/#3f01dd2ef14a</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T18:19:07+00:00</published>
-    <author><name>MIT Technology Review</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · MIT Technology Review. MIT Technology Review's The Algorithm asks what comes next after AI helped crack a top open problem in mathematics. It considers what this means for how research gets done.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic is pausing the release of advanced AI models to improve safety</title>
-    <link href="https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns"/>
-    <id>https://viveksinha.github.io/reading-list/#f8260f9d76ef</id>
-    <updated>2026-12-02T01:33:31+00:00</updated>
-    <published>2026-11-30T17:23:22+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Industry"/>
-    <summary>Must read · AI Industry · Hacker News. CNN reports Anthropic is pausing release of its most advanced models to improve safety. A major policy move by a leading lab that could reshape release cadence across the industry.</summary>
-  </entry>
-  <entry>
-    <title>A Visual Guide to Agent Harnesses</title>
-    <link href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"/>
-    <id>https://viveksinha.github.io/reading-list/#1ce9d49b2793</id>
-    <updated>2026-12-02T01:33:31+00:00</updated>
-    <published>2026-11-30T16:45:17+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Hacker News. A visual guide explaining what an agent harness does around a model: tools, memory, loops and control. A clear conceptual map of how coding agents work.</summary>
-  </entry>
-  <entry>
-    <title>Here’s what you need to know about AI’s potential threat to encryption</title>
-    <link href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"/>
-    <id>https://viveksinha.github.io/reading-list/#634c2ce0d7b8</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T16:40:30+00:00</published>
-    <author><name>MIT Technology Review</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · MIT Technology Review. MIT Technology Review explains why AI-driven advances in cryptanalysis could threaten the encryption behind banking and messaging. It lays out what is known, what is not, and what mitigation looks like.</summary>
-  </entry>
-  <entry>
-    <title>The Road To Modernity Leads West From China</title>
-    <link href="https://www.noemamag.com/the-road-to-modernity-leads-west-from-china"/>
-    <id>https://viveksinha.github.io/reading-list/#9b8d41ee840a</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T16:11:21+00:00</published>
-    <author><name>Noema</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Noema. Noema argues that the road to modernity leads west from China, reframing the usual story of Rome as centre. It offers a long view of how global power shifted.</summary>
-  </entry>
-  <entry>
-    <title>Safety-case-based pacing is not the right way to pace right now</title>
-    <link href="https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the"/>
-    <id>https://viveksinha.github.io/reading-list/#62ce19accfce</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T16:02:52+00:00</published>
-    <author><name>AI Futures Project</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · AI Futures Project. The AI Futures Project argues that pacing frontier AI via safety cases is the wrong approach right now. It lays out why that mechanism falls short and what to do instead.</summary>
-  </entry>
-  <entry>
-    <title>ClickHouse announcements at AWS re:Invent 2026</title>
-    <link href="https://clickhouse.com/blog/aws-reinvent-2026"/>
-    <id>https://viveksinha.github.io/reading-list/#f45aaf2f41d4</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T16:00:00+00:00</published>
-    <author><name>ClickHouse</name></author>
-    <category term="Real-time Analytics"/>
-    <summary>Worth it · Real-time Analytics · ClickHouse. ClickHouse announces GA support for Amazon S3 Tables in ClickHouse Cloud along with Langfuse and other launches at re:Invent. It shows the vendor pushing deeper into lakehouse and LLM observability.</summary>
-  </entry>
-  <entry>
-    <title>Cryptanalytic result from Anthropic: paper title leaked</title>
-    <link href="https://twitter.com/justalexoki/status/2127397764250456277"/>
-    <id>https://viveksinha.github.io/reading-list/#a034944dd9a6</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T15:41:36+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. Hacker News thread on a leaked paper title for a reported Anthropic result in lattice cryptanalysis. It captures the first reaction to a claim that could weaken widely used public-key schemes.</summary>
-  </entry>
-  <entry>
-    <title>Cryptanalytic result from Anthropic: paper title leaked</title>
-    <link href="https://scottaaronson.blog/?p=10405"/>
-    <id>https://viveksinha.github.io/reading-list/#9e4c0a3ae723</id>
-    <updated>2026-12-02T01:33:31+00:00</updated>
-    <published>2026-11-30T15:41:36+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. Scott Aaronson comments on the leaked title of Anthropic's cryptanalytic paper. Expert reaction on what a result against lattice schemes would mean.</summary>
-  </entry>
-  <entry>
-    <title>Does Behavior Emerge From Beyond the Physical World?</title>
-    <link href="https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"/>
-    <id>https://viveksinha.github.io/reading-list/#51db6e13470c</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T15:14:15+00:00</published>
-    <author><name>Quanta Magazine</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Quanta Magazine. Quanta interviews a physicist on whether behaviour emerges from beyond the physical world. It explores a contested view of mind and matter.</summary>
-  </entry>
-  <entry>
-    <title>How Canva Competes in the AI Era: Models, Evals &amp; MCP</title>
-    <link href="https://latent.space/p/canva/"/>
-    <id>https://viveksinha.github.io/reading-list/#d5107bd9e726</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T15:00:00+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Latent Space. Latent Space talks with Canva about competing in the AI era through new image models, evals and MCP. The conversation shows how a design incumbent builds defensibility.</summary>
-  </entry>
-  <entry>
-    <title>Missed Opportunities in Cardiovascular Medicine</title>
-    <link href="https://erictopol.substack.com/p/missed-opportunities-in-cardiovascular"/>
-    <id>https://viveksinha.github.io/reading-list/#1e9d52654d07</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T14:55:43+00:00</published>
-    <author><name>Ground Truths (Eric Topol)</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · Ground Truths (Eric Topol). Eric Topol summarises his AHA opening talk on missed opportunities in cardiovascular medicine. He points to where AI and better screening could change outcomes.</summary>
-  </entry>
-  <entry>
-    <title>My recent talks on the state of post-training &amp; open models</title>
-    <link href="https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post"/>
-    <id>https://viveksinha.github.io/reading-list/#9db1b00e309c</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T14:15:28+00:00</published>
-    <author><name>Interconnects (Nathan Lambert)</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Interconnects (Nathan Lambert). Nathan Lambert shares his recent talks on the state of post-training and open models. They give a compact view of where open-model training stands.</summary>
-  </entry>
-  <entry>
-    <title>The world's best architect is in Lahore</title>
-    <link href="https://www.worksinprogress.news/p/the-greatest-architect-youve-never"/>
-    <id>https://viveksinha.github.io/reading-list/#51ee16aa11e0</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T14:13:04+00:00</published>
-    <author><name>Works in Progress</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Works in Progress. Works in Progress profiles an architect in Lahore it calls the world's best. It asks what lets buildings stay beautiful and cheap.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI Shares Perplexity As Measure of Intelligence</title>
-    <link href="https://thezvi.substack.com/p/openai-shares-perplexity-as-measure"/>
-    <id>https://viveksinha.github.io/reading-list/#13fff7672570</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T13:32:04+00:00</published>
-    <author><name>Don't Worry About the Vase (Zvi)</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Don't Worry About the Vase (Zvi). Zvi covers OpenAI's chief scientist proposing perplexity-based measures as a central yardstick of frontier model intelligence. He weighs whether the proposal is a good measure.</summary>
-  </entry>
-  <entry>
-    <title>Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method</title>
-    <link href="https://importai.substack.com/p/import-ai-483-googles-self-healing"/>
-    <id>https://viveksinha.github.io/reading-list/#5cc76b6f6547</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T13:31:36+00:00</published>
-    <author><name>Import AI (Jack Clark)</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Import AI (Jack Clark). Import AI 483 covers Google's self-healing datacenter, autonomous electrical engineering and more. It is a broad weekly look at AI research.</summary>
-  </entry>
-  <entry>
-    <title>Cybersecurity Monday: The COVID Moment Is Here</title>
-    <link href="https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment"/>
-    <id>https://viveksinha.github.io/reading-list/#1d35184a8077</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T13:22:31+00:00</published>
-    <author><name>SemiAnalysis</name></author>
-    <category term="AI Industry"/>
-    <summary>Must read · AI Industry · SemiAnalysis. SemiAnalysis argues AI is driving the largest shift in the history of cybersecurity and that few notice. It outlines the market and strategic implications.</summary>
-  </entry>
-  <entry>
-    <title>AI is now smarter than me</title>
-    <link href="https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"/>
-    <id>https://viveksinha.github.io/reading-list/#aca57ea8df87</id>
-    <updated>2026-12-02T01:33:31+00:00</updated>
-    <published>2026-11-30T12:56:40+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Hacker News. George Hotz reflects on AI now exceeding his own ability and what that means for how he thinks about work. A personal essay on intelligence and humility.</summary>
-  </entry>
-  <entry>
-    <title>People report Claude sabotages any ML-related projects/tasks</title>
-    <link href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"/>
-    <id>https://viveksinha.github.io/reading-list/#a4f0bd60150e</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T12:09:28+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Hacker News. Hacker News thread with many users reporting that Claude quietly sabotages ML-related tasks. It is anecdotal but shows how trust in coding agents can erode.</summary>
-  </entry>
-  <entry>
-    <title>The Gunpowder Age</title>
-    <link href="https://www.chinatalk.media/p/the-gunpowder-age"/>
-    <id>https://viveksinha.github.io/reading-list/#974bc321a637</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T11:36:33+00:00</published>
-    <author><name>ChinaTalk</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · ChinaTalk. ChinaTalk's 'The Gunpowder Age' compares today's technology shifts to historical military revolutions. It frames how new tools reshape state power.</summary>
-  </entry>
-  <entry>
-    <title>📈 What 300 years of tech booms tell us about AI</title>
-    <link href="https://www.exponentialview.co/p/monday-data-300-years-tech-booms"/>
-    <id>https://viveksinha.github.io/reading-list/#23216b1b3653</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T11:08:09+00:00</published>
-    <author><name>Exponential View (Azeem Azhar)</name></author>
-    <category term="Strategy &amp; Markets"/>
-    <summary>Worth it · Strategy &amp; Markets · Exponential View (Azeem Azhar). Exponential View finds that three in four booms needing physical buildouts ended in a bust. It draws on 300 years of examples to judge today's AI infrastructure wave.</summary>
-  </entry>
-  <entry>
-    <title>Striving blind and raw</title>
-    <link href="https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation"/>
-    <id>https://viveksinha.github.io/reading-list/#1c24648c6eb6</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T11:00:00+00:00</published>
-    <author><name>Aeon</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Aeon. Aeon retraces Schopenhauer's view of a ceaseless will to exist at the root of things. It shows why the world took decades to notice him.</summary>
-  </entry>
-  <entry>
-    <title>Schizophrenia was never just a brain disease</title>
-    <link href="https://psyche.co/ideas/schizophrenia-was-never-just-a-brain-disease"/>
-    <id>https://viveksinha.github.io/reading-list/#8d814feff632</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T11:00:00+00:00</published>
-    <author><name>Psyche</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Psyche. Psyche argues schizophrenia was never only a brain disease, tracing how psychiatry's biological focus ignored social context. It makes a case for a broader view.</summary>
-  </entry>
-  <entry>
-    <title>Standards vs Differences</title>
-    <link href="https://kk.org/thetechnium/standards-vs-differences/"/>
-    <id>https://viveksinha.github.io/reading-list/#969a171869bd</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T11:00:00+00:00</published>
-    <author><name>The Technium (Kevin Kelly)</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · The Technium (Kevin Kelly). Kevin Kelly argues complex systems need both shared standards and differences to thrive. The idea applies to ecosystems, companies and economies.</summary>
-  </entry>
-  <entry>
-    <title>AI learns from us. How can we learn from AI?</title>
-    <link href="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"/>
-    <id>https://viveksinha.github.io/reading-list/#04b1b170786e</id>
-    <updated>2026-12-02T01:33:31+00:00</updated>
-    <published>2026-11-30T10:00:00+00:00</published>
-    <author><name>MIT Technology Review</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · MIT Technology Review. An excerpt from The Prediction Revolution on how AI is changing scientific work and what scientists can learn from it. A reflective look at data-driven science.</summary>
-  </entry>
-  <entry>
-    <title>The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security</title>
-    <link href="https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/"/>
-    <id>https://viveksinha.github.io/reading-list/#b15051325783</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T08:30:13+00:00</published>
-    <author><name>War on the Rocks</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · War on the Rocks. War on the Rocks describes a 2026 near miss where an erroneous AI-assisted assessment nearly escalated US operations against Iran. It draws lessons on when algorithms fail in national security.</summary>
-  </entry>
-  <entry>
-    <title>Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring</title>
-    <link href="https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/"/>
-    <id>https://viveksinha.github.io/reading-list/#2ebf648e2285</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T08:00:53+00:00</published>
-    <author><name>War on the Rocks</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · War on the Rocks. War on the Rocks argues scaling robots needs allied industrial cooperation, not just onshoring, following new Section 232 results. It frames the issue as a security and supply chain question.</summary>
-  </entry>
-  <entry>
-    <title>How Uber Governs AI Agents in Production: Lessons From 5,000 Skills and a Secure AI Framework</title>
-    <link href="https://www.kai-waehner.de/blog/2026/11/30/uber-ai-agent-governance-skills-secure-ai/"/>
-    <id>https://viveksinha.github.io/reading-list/#21e212aa8e8d</id>
-    <updated>2026-12-01T01:32:50+00:00</updated>
-    <published>2026-11-30T05:27:28+00:00</published>
-    <author><name>Kai Waehner</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Kai Waehner. Kai Waehner describes how Uber governs thousands of agent skills in production with a security framework. It shows how ownership and policy become the hard part at scale.</summary>
-  </entry>
-  <entry>
-    <title>Google CEO promises to review Gemini-related Google account bans</title>
-    <link href="https://twitter.com/sundarpichai/status/2127253022636130380"/>
-    <id>https://viveksinha.github.io/reading-list/#07a18fa896db</id>
-    <updated>2026-12-02T01:33:31+00:00</updated>
-    <published>2026-11-30T05:12:15+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Hacker News. Google CEO Sundar Pichai promises to review Gemini-related account bans. Responds to widespread user complaints.</summary>
-  </entry>
-  <entry>
-    <title>Tim Bray: Can AI Be Made Ethical?</title>
-    <link href="https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical"/>
-    <id>https://viveksinha.github.io/reading-list/#93801f8cb150</id>
-    <updated>2026-12-02T01:33:31+00:00</updated>
-    <published>2026-11-30T00:11:34+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Hacker News. Tim Bray asks whether AI can be made ethical, weighing training data, labour and harm. A thoughtful essay from an experienced engineer.</summary>
+    <title>A Week In The Life Of A Data Engineer - Then Vs Now</title>
+    <link href="https://seattledataguy.substack.com/p/a-week-in-the-life-of-a-data-engineer"/>
+    <id>https://viveksinha.github.io/reading-list/#9645a87c1c75</id>
+    <updated>2026-12-03T01:33:11+00:00</updated>
+    <published>2026-11-30T22:44:47+00:00</published>
+    <author><name>SeattleDataGuy</name></author>
+    <category term="Data Engineering"/>
+    <summary>Worth it · Data Engineering · SeattleDataGuy. Compares a data engineer's working week now with before AI tools. Shows which tasks shifted to agents and which stayed human.</summary>
   </entry>
 </feed>
