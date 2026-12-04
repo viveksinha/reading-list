@@ -1,5 +1,805 @@
 [
  {
+  "id": "00183b004892",
+  "title": "Personal Finance in Claude",
+  "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-04T00:23:05+00:00",
+  "summary": "Anthropic adds personal finance features to Claude, letting users connect accounts and ask questions about spending and budgets. It extends the assistant into a high-trust consumer domain.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "claude",
+   "consumer",
+   "finance"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50754549",
+  "points": 43,
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
+  "minutes": 3
+ },
+ {
+  "id": "530be11e0b22",
+  "title": "In the era of vibe coding, what's the point of software?",
+  "url": "https://clickhouse.com/blog/vibe-coding-whats-the-point-of-software",
+  "source": "ClickHouse",
+  "source_id": "clickhouse",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-04T00:00:00+00:00",
+  "summary": "ClickHouse's Mike Shi argues that vibe coding makes building software easier but production experience still decides what lasts. A company-perspective essay on where software value sits.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "vibe-coding",
+   "software",
+   "production"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2F727924169_f2fe05a1_41bc_4362_a714_845f4169c8b9_f03fbcbc4a.png&w=1200&h=630&q=75",
+  "minutes": 5
+ },
+ {
+  "id": "7e5884cee72d",
+  "title": "AI Watersheds: A Call For More Data on AI",
+  "url": "https://secondthoughts.ai/p/ai-watersheds",
+  "source": "Second Thoughts (Steve Newman)",
+  "source_id": "second-thoughts",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-03T21:47:36+00:00",
+  "summary": "Argues for collecting far more data on how AI is actually used and diffused, since questions about its effects are outpacing the evidence. Makes the case for better measurement before policy debates harden.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "economics",
+   "measurement",
+   "data"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!vrn1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F627bcafd-589c-4e4b-aa9c-c165bf8df7a0_1536x1024.png",
+  "minutes": 10
+ },
+ {
+  "id": "35cb52bc8533",
+  "title": "6 mistakes to avoid when searching for a job",
+  "url": "https://www.elenaverna.com/p/6-mistakes-to-avoid-when-searching",
+  "source": "Elena's Growth Scoop",
+  "source_id": "elena-verna",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-03T21:20:37+00:00",
+  "summary": "Elena Verna lists common mistakes people make when job hunting during what she calls another great reshuffle in tech. Practical framing for a tougher hiring market.",
+  "category": "Engineering Culture",
+  "importance": 2,
+  "tags": [
+   "careers",
+   "job-search",
+   "tech"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!v8KW!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fafb2e72e-f4d5-4a51-84dd-1201511dbd6f_576x329.jpeg",
+  "minutes": 9
+ },
+ {
+  "id": "ce627ddeb03d",
+  "title": "Beyond the semantic model: composable metrics for AI agents",
+  "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-03T21:17:56+00:00",
+  "summary": "Databricks argues that fixed semantic models fall short for AI agents and proposes composable metrics that agents can assemble on demand. Signals where governed-metrics layers are heading.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "semantic-layer",
+   "agents",
+   "metrics"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://www.databricks.com/sites/default/files/blog_images/beyond-the-semantic-model-composable-metrics-for-blog-img-og.png",
+  "minutes": 11
+ },
+ {
+  "id": "4e8d4627758b",
+  "title": "Redmond WA Police secretly implemented AI mass surveillance",
+  "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-03T20:58:47+00:00",
+  "summary": "Local reporting says a Washington police department quietly rolled out AI-driven mass surveillance without public disclosure. An example of the oversight gaps around municipal AI deployments.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "surveillance",
+   "policing"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50752383",
+  "points": 221,
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "",
+  "minutes": 3
+ },
+ {
+  "id": "3b223486ebd1",
+  "title": "Real Americans On AI",
+  "url": "https://www.astralcodexten.com/p/real-americans-on-ai",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-03T20:10:01+00:00",
+  "summary": "Scott Alexander examines what ordinary Americans actually think about AI, as opposed to what elites assume. Useful grounding for debates on regulation and politics.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "governance",
+   "public-opinion",
+   "politics"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!KcEJ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd60fc1ce-dfcf-4688-aaeb-544dae53556a_1536x1024.png",
+  "minutes": 5
+ },
+ {
+  "id": "dbf0cc4ac7eb",
+  "title": "Infinite Hands: Healthcare’s Robotics Moment",
+  "url": "https://www.a16z.news/p/infinite-hands-healthcares-robotics",
+  "source": "a16z",
+  "source_id": "a16z",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-03T18:30:55+00:00",
+  "summary": "a16z argues healthcare is nearing a robotics moment, with labour shortages and rising demand pushing machines into care work. Lays out where physical AI could first change clinical settings.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "medicine",
+   "robotics",
+   "healthcare"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!gHTN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8623302d-9b59-44ae-b4db-2f511734e311_1456x728.webp",
+  "minutes": 9
+ },
+ {
+  "id": "157dc7ef0522",
+  "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+  "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-03T17:59:50+00:00",
+  "summary": "Goldman Sachs reports early signs that AI is displacing American jobs. A notable data point from a major bank in the ongoing debate over AI's labour impact.",
+  "category": "AI & Society",
+  "importance": 3,
+  "tags": [
+   "jobs",
+   "economics",
+   "labour-market"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50749819",
+  "points": 103,
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://s.yimg.com/lo/mysterio/api/bd22ce00c6a6c4040798007ff6b9cdd7bd78771842d96ad1243c8c5ef6f1bb2a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2026-02%2F5a1de930-028d-11f1-af1f-146963aafdc6",
+  "minutes": 2
+ },
+ {
+  "id": "27013ee30fa1",
+  "title": "Prelude 9B open European model",
+  "url": "https://openeurollm.eu/blog/prelude-announcement",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-03T17:32:51+00:00",
+  "summary": "An open European research collective releases Prelude, a 9B-parameter open model. It highlights growing efforts to build sovereign, openly licensed alternatives to US and Chinese models.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "open-models",
+   "europe",
+   "llm"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50749376",
+  "points": 807,
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://openeurollm.eu/opengraph-image.jpg",
+  "minutes": 2
+ },
+ {
+  "id": "8a663291f2a4",
+  "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+  "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+  "source": "The Pragmatic Engineer",
+  "source_id": "pragmatic-engineer",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-03T17:20:57+00:00",
+  "summary": "The Pragmatic Engineer covers a new gig paying developers $150-250 an hour to train AI models, among other big-tech news. Shows how AI labs are buying engineering expertise.",
+  "category": "Engineering Culture",
+  "importance": 2,
+  "tags": [
+   "ai-training",
+   "gig-work",
+   "careers"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!LTaV!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54ffc450-435d-46ab-b037-491aa96b2864_1084x394.png",
+  "minutes": 1
+ },
+ {
+  "id": "e320273d07e8",
+  "title": "How Far Behind Are Open-Weight Models?",
+  "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-03T16:22:57+00:00",
+  "summary": "Sebastian Raschka assesses how far open-weight models trail the closed frontier, using recent benchmarks and releases. A clear, well-grounded read on the state of open versus proprietary models.",
+  "category": "AI Models & Research",
+  "importance": 3,
+  "tags": [
+   "open-weights",
+   "benchmarks",
+   "llm"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50748168",
+  "points": 504,
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp",
+  "minutes": 1
+ },
+ {
+  "id": "90fd00ecc53c",
+  "title": "The Limits of Scale",
+  "url": "https://www.palladiummag.com/2026/12/03/the-limits-of-scale/",
+  "source": "Palladium",
+  "source_id": "palladium",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-03T15:58:39+00:00",
+  "summary": "Examines what has driven AI progress over four years and whether the belief in scale can continue. A big-picture look at the limits of the scaling thesis.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "scaling",
+   "progress",
+   "ai-strategy"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://pdmedia.b-cdn.net/2026/12/gabriel-sollmann-Y7d265_7i08-unsplash-scaled.jpg",
+  "minutes": 16
+ },
+ {
+  "id": "c794660dc50f",
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "url": "https://huggingface.co/blog/allenai/molmo3",
+  "source": "Hugging Face",
+  "source_id": "huggingface",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-03T15:55:32+00:00",
+  "summary": "Ai2 releases Molmo 3, an open vision-language model with 3D understanding and grounding. Extends open multimodal models to spatial tasks.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "vision-language",
+   "open-models",
+   "3d"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+  "minutes": 10
+ },
+ {
+  "id": "386f9e1a0080",
+  "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+  "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-03T15:52:34+00:00",
+  "summary": "MiniMax releases M4, an open-weight, natively multimodal mixture-of-experts model. Adds another strong open option to the Chinese model ecosystem.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "open-weights",
+   "multimodal",
+   "moe"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50747624",
+  "points": 403,
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "d9c08b1ba8ad",
+  "title": "AI #197: Beware the Handover",
+  "url": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-03T15:29:32+00:00",
+  "summary": "Zvi's weekly roundup of AI developments, this time themed around handing work over to AI. Dense coverage of models, policy and industry news.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "news",
+   "roundup",
+   "ai-progress"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!YGKZ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F41479453-18d8-4113-987e-f7b7b95b3889_1036x303.png",
+  "minutes": 84
+ },
+ {
+  "id": "909feda73861",
+  "title": "Money, Machines, and Malice: The AI Race Against Ourselves",
+  "url": "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/",
+  "source": "War on the Rocks",
+  "source_id": "war-on-the-rocks",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-03T15:11:23+00:00",
+  "summary": "Three experts discuss the economic and security dynamics of the AI race and its risks of escalation. A policy-level look at how competition shapes military and civilian AI.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "defence",
+   "ai-race",
+   "policy"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48893-7fbf3184fed0.jpg",
+  "minutes": 0
+ },
+ {
+  "id": "f04e77c33255",
+  "title": "AI for human judgment: the winners",
+  "url": "https://blog.cosmos-institute.org/p/ai-for-human-judgment-the-winners",
+  "source": "Cosmos Institute",
+  "source_id": "cosmos",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-03T15:01:45+00:00",
+  "summary": "Cosmos Institute names the winners of a project funding AI tools that strengthen human judgment rather than replace it. Gives concrete examples of AI designed to support thinking.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "ai-philosophy",
+   "judgment",
+   "human-agency"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!SqjD!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c4932ae-3165-4ba8-aa58-d31dcb402c87_1458x972.png",
+  "minutes": 15
+ },
+ {
+  "id": "25e8d7178483",
+  "title": "Intellectual Debt After Generative AI",
+  "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+  "source": "Noema",
+  "source_id": "noema",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-03T14:19:30+00:00",
+  "summary": "Extends Ward Cunningham's idea of technical debt to knowledge: generative AI lets people produce answers they do not understand. Considers what that intellectual debt means for science and learning.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "ai-philosophy",
+   "technical-debt",
+   "knowledge"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+  "minutes": 20
+ },
+ {
+  "id": "7c9dac1b864a",
+  "title": "One attempt isn't enough: Letting coding agents try again changes the leaderboard",
+  "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-03T14:00:00+00:00",
+  "summary": "Databricks shows that allowing coding agents multiple attempts changes how they rank on leaderboards. A reminder that single-run benchmarks can mislead.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "coding-agents",
+   "evals",
+   "benchmarks"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://www.databricks.com/sites/default/files/2026-12/2026-11-Blog-Try-Again-Beyond-One-Shot-Coding-Benchmarks-OG-1200x628-2x-1.png",
+  "minutes": 6
+ },
+ {
+  "id": "e6feb77fd1b3",
+  "title": "Introducing Mistral Crash Dynamics.",
+  "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+  "source": "Mistral AI",
+  "source_id": "mistral",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-03T12:00:09+00:00",
+  "summary": "Mistral introduces a model that predicts full-vehicle crash trajectories in seconds. A domain-specific product that pushes the company into engineering simulation.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "simulation",
+   "automotive",
+   "mistral"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png",
+  "minutes": 13
+ },
+ {
+  "id": "f510ebd30c49",
+  "title": "Cognition at $78B",
+  "url": "https://cognition.com/blog/cognition-at-78b",
+  "source": "Cognition",
+  "source_id": "cognition",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-03T12:00:00+00:00",
+  "summary": "Cognition shares its latest financing and progress at a reported $78B valuation. A marker of how richly AI coding companies are being valued.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "funding",
+   "coding-agents",
+   "valuation"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://cognition.com/images/cognition-at-78b/cover.png",
+  "minutes": 1
+ },
+ {
+  "id": "957ea9742b8b",
+  "title": "Should women be kings?",
+  "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+  "source": "Aeon",
+  "source_id": "aeon",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-03T11:00:00+00:00",
+  "summary": "Considers why voters rarely elect women as rulers and how women have led differently. A historical and political essay on power and gender.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "gender",
+   "leadership",
+   "politics"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://images.aeonmedia.co/images/03309417-8c7f-4a76-b482-4ab454c65c98/essay-panos_00147920.jpg?width=1200&quality=75&format=jpeg",
+  "minutes": 24
+ },
+ {
+  "id": "2922c2c14343",
+  "title": "If US AI slows down, what happens to Chinese AI?",
+  "url": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
+  "source": "ChinaTalk",
+  "source_id": "chinatalk",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-03T10:58:26+00:00",
+  "summary": "ChinaTalk asks what would happen to Chinese AI if US development slowed, whether by choice or constraint. Explores how dependent China's labs are on US progress.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "china",
+   "geopolitics",
+   "ai-race"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!7tv7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5027:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fab0b7f14-d37b-4a5e-bac8-2a809bdba98a_1520x980.png",
+  "minutes": 30
+ },
+ {
+  "id": "c1929d823f6f",
+  "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
+  "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-03T10:20:19+00:00",
+  "summary": "A Dutch data company sues OpenAI for 155 million euros and demands its data be removed from ChatGPT. Another test of how training on scraped data is treated under law.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "lawsuit",
+   "data",
+   "openai"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50743541",
+  "points": 45,
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-icecat-openai-lawsuit-1.jpg",
+  "minutes": 6
+ },
+ {
+  "id": "c047a641b3fd",
+  "title": "Democrats must reject degrowth",
+  "url": "https://www.noahpinion.blog/p/democrats-must-reject-degrowth",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-03T09:03:47+00:00",
+  "summary": "Noah Smith argues Democrats should reject degrowth and back abundance policies, citing a permitting reform bill passing. Links growth, energy and housing to political strategy.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "economics",
+   "energy",
+   "permitting"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!BLeY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fbe96f4-535b-40b7-8dfb-8cbaf634f067_1080x607.jpeg",
+  "minutes": 10
+ },
+ {
+  "id": "47330bd1bbc9",
+  "title": "Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.",
+  "url": "https://warontherocks.com/cogs-of-war/most-of-you-are-wrong-bureaucracy-will-win-us-the-next-drone-war-seriously/",
+  "source": "War on the Rocks",
+  "source_id": "war-on-the-rocks",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-03T09:00:29+00:00",
+  "summary": "Argues that bureaucracy and procurement, not technology, will decide the next drone war. A defence view on why institutions matter as much as hardware.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "defence",
+   "drones",
+   "procurement"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48848-5d92f585a568.jpg",
+  "minutes": 11
+ },
+ {
+  "id": "945a856223db",
+  "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+  "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-03T06:03:43+00:00",
+  "summary": "Latent Space's news roundup on the NSA, frontier labs and hyperscalers raising alerts to move to post-quantum cryptography. Collects the wider reaction to the joint push.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "post-quantum",
+   "security",
+   "newsletter"
+  ],
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://latent.space/og/card/post/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/9c7332fea7656e60fb17dab94bde91b89aac7d51033d4cb59383399d7b6da2a7.png",
+  "minutes": 34
+ },
+ {
+  "id": "3d3cb9f0960c",
+  "title": "The “Project Of Software” Has Always Been Complete",
+  "url": "https://www.astralcodexten.com/p/the-project-of-software-has-always",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-03T05:32:29+00:00",
+  "summary": "Scott Alexander argues that the project of software has always been complete in some sense, and asks what AI changes. A reflective essay on what building software is for.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "ai-philosophy",
+   "software",
+   "essay"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!0UeU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F87254400-ce55-4a43-8ba1-eb89fad6ef24_2183x1436.jpeg",
+  "minutes": 2
+ },
+ {
+  "id": "c02452975a80",
+  "title": "Jeff Dean's startup raises $1.2B",
+  "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-03T04:29:02+00:00",
+  "summary": "Jeff Dean's new startup announces a $1.2B seed round. One of the largest early-stage raises in AI and a sign of how much capital follows top researchers.",
+  "category": "AI Industry",
+  "importance": 3,
+  "tags": [
+   "funding",
+   "startups",
+   "research"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50740755",
+  "points": 107,
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://www.discoveryloop.com/assets/share-image.png",
+  "minutes": 3
+ },
+ {
+  "id": "69a7a6e56b25",
+  "title": "Agent harnesses need their eBPF",
+  "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-03T03:55:54+00:00",
+  "summary": "Argues agent frameworks need a low-level observability and control layer, like eBPF for operating systems. Frames a gap in tooling for running agents safely.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "observability",
+   "harness"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50740535",
+  "points": 283,
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "",
+  "minutes": 23
+ },
+ {
+  "id": "5c7705228016",
+  "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+  "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-03T02:15:24+00:00",
+  "summary": "A conversation on whether AI will learn to pick the next experiment before it understands cell biology. Discusses how the scientific method may be automated ahead of biological modelling.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "biology",
+   "ai-for-science",
+   "experiments"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://latent.space/og/card/post/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/b12342cf489869b5d74aef99e3e211072c8f890d99f32a0c88a274a1da6845a4.png",
+  "minutes": 3
+ },
+ {
+  "id": "5867cfbc5e22",
+  "title": "Sanders Declares a National Emergency on AI",
+  "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-03T01:34:12+00:00",
+  "summary": "Senator Bernie Sanders declares a national emergency on AI in prepared remarks. A high-profile sign of AI becoming a central political issue.",
+  "category": "AI & Society",
+  "importance": 3,
+  "tags": [
+   "governance",
+   "politics",
+   "policy"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50739428",
+  "points": 57,
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "",
+  "minutes": 7
+ },
+ {
+  "id": "d099e7acdfe5",
+  "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+  "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-03T00:23:12+00:00",
+  "summary": "Iran threatens to attack AI data centres, and US residents circulate facility addresses. Shows how AI infrastructure is becoming a security target.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "data-centers",
+   "security"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50738805",
+  "points": 51,
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://cdn.mos.cms.futurecdn.net/53mSHDphWVmvmQEBfcugp6-2000-80.jpg",
+  "minutes": 4
+ },
+ {
+  "id": "e6f3711b912e",
+  "title": "Securing internet commerce with post-quantum cryptography (PQC)",
+  "url": "https://stripe.com/blog/pqc",
+  "source": "Stripe",
+  "source_id": "stripe",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-03T00:00:00+00:00",
+  "summary": "Stripe explains how it is migrating payments infrastructure to post-quantum cryptography while keeping reliability. Shows how a large payments firm balances urgency with stability.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "post-quantum",
+   "payments",
+   "security"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://images.stripeassets.com/fzn2n1nzq965/1OVfiFK8GkFkRA0iopuPa9/4a85c31ac3e0a1b02b60e03f0c0c9542/social-card-pqc.png?q=80",
+  "minutes": 1
+ },
+ {
+  "id": "a28997ade90e",
+  "title": "Even Faster Ducks: DuckDB 2.0 on MotherDuck",
+  "url": "https://motherduck.com/blog/even-faster-ducks-duckdb-2-0-on-motherduck",
+  "source": "MotherDuck",
+  "source_id": "motherduck",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-03T00:00:00+00:00",
+  "summary": "MotherDuck adds support for DuckDB 2.0, a major release of the embedded analytics engine. Signals the pace of change in the lightweight analytics ecosystem.",
+  "category": "Databases & Systems",
+  "importance": 2,
+  "tags": [
+   "duckdb",
+   "motherduck",
+   "analytics"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://motherduck-com-web-prod.s3.us-east-1.amazonaws.com/assets/img/even_faster_ducks_duckdb_2_0_thumbnail_a61d0ee538.png",
+  "minutes": 7
+ },
+ {
+  "id": "6c93be3b957b",
+  "title": "How to Build a Software Factory",
+  "url": "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+  "source": "Tomasz Tunguz",
+  "source_id": "tunguz",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-03T00:00:00+00:00",
+  "summary": "Tomasz Tunguz recounts how one company merged 72,000 pull requests in 13 weeks with a small team using agent-driven development. Illustrates the software-factory model.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "software-factory",
+   "agents",
+   "productivity"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/uploads/imports-unnamed-9f5b557b9539.png",
+  "minutes": 3
+ },
+ {
   "id": "426b7b9c43d8",
   "title": "What Outlier Career Success Takes From You",
   "url": "https://shreyasdoshi.substack.com/p/what-outlier-career-success-takes",
@@ -64,6 +864,27 @@
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://therightsmonster.org/og-image?v=01M8A3P50RMFW6GG2SF73FRT29.01M8A3P5XVQTCF0W8MWQ2F5VAK.png",
   "minutes": 55
+ },
+ {
+  "id": "6b4001240cfc",
+  "title": "So You Want to Change Your Life",
+  "url": "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-02T20:54:18+00:00",
+  "summary": "Maria Popova reflects on what it takes to change one's life, beyond moving places. A short, literary essay on transformation.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "meaning",
+   "change",
+   "essay"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2026/12/mountains_mariapopova.jpg?fit=1200%2C630&ssl=1",
+  "minutes": 1
  },
  {
   "id": "1648bc87b2cc",
@@ -460,6 +1281,27 @@
   "minutes": 24
  },
  {
+  "id": "6a8b66cc15e6",
+  "title": "Klein and Taylor at Colonus",
+  "url": "https://thepointmag.com/criticism/klein-and-taylor-at-colonus/",
+  "source": "The Point",
+  "source_id": "the-point",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-02T14:00:47+00:00",
+  "summary": "A review of Klein and Taylor's End Times Fascism, engaging with its argument as a work of political thought. Sets the book in a wider debate on authoritarian politics.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "politics",
+   "book-review",
+   "fascism"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://thepointmag.com/wp-content/uploads/2026/12/New-Gaza.jpg",
+  "minutes": 15
+ },
+ {
   "id": "18ca5a69a381",
   "title": "My Essay on Michael Levin in LIFE",
   "url": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life",
@@ -522,6 +1364,29 @@
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!0Hk1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdcbb455f-df6b-43e7-808b-c53001475e3b_413x640.jpeg",
   "minutes": 8
+ },
+ {
+  "id": "488644cd2609",
+  "title": "The bitter lesson ate your AI factory",
+  "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-02T11:52:13+00:00",
+  "summary": "Argues the bitter lesson undermines elaborate hand-built AI pipelines as general models improve. A pointed take on over-engineering around models.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "bitter-lesson",
+   "agents",
+   "architecture"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50727922",
+  "points": 419,
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://zmievsa.org/static/social-card.png?v=a51d6c5a9c0070f0",
+  "minutes": 2
  },
  {
   "id": "b8210a65cb89",
@@ -844,6 +1709,49 @@
   "minutes": 17
  },
  {
+  "id": "5c2ffaef248a",
+  "title": "Joint statement on post-quantum cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+  "source": "Anthropic",
+  "source_id": "anthropic",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-02T00:00:00+00:00",
+  "summary": "Anthropic's version of the joint statement backing the transition to post-quantum cryptography. Adds the company's own framing of the timeline and urgency.",
+  "category": "Strategy & Markets",
+  "importance": 2,
+  "tags": [
+   "post-quantum",
+   "security",
+   "policy"
+  ],
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+  "minutes": 0
+ },
+ {
+  "id": "dc7c531835cd",
+  "title": "Launch global cards faster with Stripe’s managed stablecoin card program",
+  "url": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+  "source": "Stripe",
+  "source_id": "stripe",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-02T00:00:00+00:00",
+  "summary": "Stripe launches a managed stablecoin card programme so businesses can issue global cards faster. An example of stablecoins moving into mainstream payments.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "stablecoins",
+   "payments",
+   "cards"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://images.stripeassets.com/fzn2n1nzq965/1yJ5eIadIEbGFoAvGTMCJm/0328e7b5f5de9df041f35e0fe55e6287/HEADER_-Graphic_concept__UI_image___Prebuilt_card_capabilities_and_digital_wallet_design-.jpg?q=80",
+  "minutes": 2
+ },
+ {
   "id": "5ec669379166",
   "title": "How to dehumanize AI chatbots",
   "url": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
@@ -888,6 +1796,27 @@
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-2216108329-e1796060458515.jpg?resize=1200,600",
   "minutes": 4
+ },
+ {
+  "id": "fdc41eb2cfd3",
+  "title": "Shared Pools, Individual Limits: How Pinterest Budgets AI Tools",
+  "url": "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4",
+  "source": "Pinterest Engineering",
+  "source_id": "pinterest",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-01T20:31:01+00:00",
+  "summary": "Pinterest describes giving teams shared pools with individual limits to budget AI tool spend. A view into governing AI usage costs at scale.",
+  "category": "Engineering Culture",
+  "importance": 1,
+  "tags": [
+   "ai-tools",
+   "budgeting",
+   "platform"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "8b8a419f005f",
@@ -1132,6 +2061,29 @@
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
   "minutes": 2
+ },
+ {
+  "id": "61444d911f5b",
+  "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+  "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-01T16:27:59+00:00",
+  "summary": "Compares Claude's 5-minute prompt cache with GPT's 30-minute cache and what pauses cost in agent workflows. Useful for reasoning about inference cost design.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "prompt-caching",
+   "costs",
+   "claude"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50717029",
+  "points": 461,
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
+  "minutes": 11
  },
  {
   "id": "33b211b9deed",
@@ -1461,6 +2413,27 @@
   "added": "2026-12-02T01:33:31+00:00",
   "image": "",
   "minutes": 0
+ },
+ {
+  "id": "bf78953fb714",
+  "title": "Adaptive Goals Are Partisan",
+  "url": "https://www.overcomingbias.com/p/adaptive-goals-are-partisan",
+  "source": "Overcoming Bias (Robin Hanson)",
+  "source_id": "overcoming-bias",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-01T02:39:24+00:00",
+  "summary": "Robin Hanson examines how adaptive goals become partisan. A short note on group behaviour and explicit goals.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "goals",
+   "politics",
+   "groups"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!2h70!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff2066802-6c59-44c3-84fe-24dc8037f020_1200x675.webp",
+  "minutes": 2
  },
  {
   "id": "65c9ed2ea181",
@@ -6373,6 +7346,27 @@
   "minutes": 34
  },
  {
+  "id": "ec02305e0a9f",
+  "title": "How we measure alignment",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-11-22T00:00:00+00:00",
+  "summary": "OpenAI describes how it measures alignment, from static evals to monitoring during training and deployment. Offers a look at the practice behind safety claims.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "alignment",
+   "evals",
+   "safety"
+  ],
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+  "minutes": 5
+ },
+ {
   "id": "de5cd1a6d51d",
   "title": "Perplexity and Intelligence",
   "url": "https://openai.com/index/perplexity-and-intelligence",
@@ -8352,6 +9346,28 @@
   ],
   "image": "https://charonhub.deeplearning.ai/content/images/2026/10/Futuristic-Space-Station-Classroom-Crew.webp",
   "minutes": 12
+ },
+ {
+  "id": "97eeb16efc6f",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-10-21T12:00:00+00:00",
+  "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back a US plan to move to post-quantum cryptography. A rare industry-wide commitment on a major security transition.",
+  "category": "Strategy & Markets",
+  "importance": 3,
+  "tags": [
+   "post-quantum",
+   "security",
+   "policy"
+  ],
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-04T01:32:57+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+  "minutes": 0
  },
  {
   "id": "f40066880a48",
