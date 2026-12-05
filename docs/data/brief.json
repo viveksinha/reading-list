@@ -1,11 +1,1 @@
-{
- "date": "2026-12-04",
- "headline": "AI jobs data and politics heat up; Jeff Dean's startup raises $1.2B",
- "text": "Goldman Sachs reported early signs of AI taking American jobs, and Senator Sanders declared a national emergency on AI. Jeff Dean's new startup announced a $1.2B seed round. Sebastian Raschka assessed how far open-weight models trail the frontier.",
- "picks": [
-  "157dc7ef0522",
-  "5867cfbc5e22",
-  "e320273d07e8",
-  "c02452975a80"
- ]
-}
+{"date": "2026-12-05", "headline": "OpenAI revenue fears hit markets as the AI pacing debate grows", "text": "Reports that OpenAI is missing revenue targets prompted a tech sell-off, while SemiAnalysis argues AI has now drawn serious government attention. Anthropic published its pretraining loss curve as input to the debate on pacing frontier AI, and MIT Technology Review looks at AI labs moving into drug discovery.", "picks": ["f51f5f4dfa94", "956bebdadf09", "3267369d6539", "003f07a49caa"]}

@@ -1,5 +1,767 @@
 [
  {
+  "id": "f03ad5b6df7d",
+  "title": "I Rewrote My Entire PM Job Book for You",
+  "url": "https://www.news.aakashg.com/p/pm-job-book-2026-edition",
+  "source": "Product Growth (Aakash Gupta)",
+  "source_id": "product-growth",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-05T00:36:24+00:00",
+  "summary": "A newsletter author releases a rewritten edition of a guide to landing a product management job, bundled with paid subscriptions. Mostly a promotion of the book for people planning a PM job search.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "pm-careers",
+   "job-search",
+   "book"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!aYmq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3fb3182-eb97-4746-8037-428997c41e5f_1456x971.png",
+  "minutes": 4
+ },
+ {
+  "id": "956bebdadf09",
+  "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+  "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+  "source": "SemiAnalysis",
+  "source_id": "semianalysis",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-04T22:19:30+00:00",
+  "summary": "SemiAnalysis argues AI has reached the stage of a technology revolution where government starts paying close attention, pulling Silicon Valley and Washington closer. It frames how Nvidia and the chip industry must adapt to that new relationship.",
+  "category": "Strategy & Markets",
+  "importance": 3,
+  "tags": [
+   "nvidia",
+   "policy",
+   "semiconductors"
+  ],
+  "story": "nvidia-chip-smuggling",
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!TWz_!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7d09376-d1c1-44cd-97f8-f1a0ea36c3e2_2752x1536.png",
+  "minutes": 21
+ },
+ {
+  "id": "9d3d9ad28047",
+  "title": "AI may not be a bubble. But the way we're financing it might be",
+  "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-04T20:23:20+00:00",
+  "summary": "Argues that AI may not be a bubble in demand, but the way the buildout is being financed could still be fragile. Uses Anthropic's IPO and turmoil at Nvidia to reassess the economics behind the boom.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "ai-bubble",
+   "financing",
+   "economics"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50766296",
+  "points": 21,
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://s.yimg.com/lo/mysterio/api/fcfdb66907fd0b106c8a1848c08b36d7a96063e84fc29ae613d3ab58500409a9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffastcompany_735%2Fdeff29de5e4c9e76a9d5645f8f6ffab8.jpg",
+  "minutes": 11
+ },
+ {
+  "id": "e835193ce520",
+  "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+  "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-04T19:48:56+00:00",
+  "summary": "A podcast on Ode, a company backed by Anthropic, Blackstone and Hellman & Friedman with $1.5B to build a large AI-driven services business. It explores whether services, not software, is where AI value gets captured.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "services",
+   "anthropic",
+   "enterprise"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://latent.space/og/card/post/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/3a8b3f0e63b542162fc670a6a80933ed11eaa62c43a5246e8f23b3ca7996bc42.png",
+  "minutes": 88
+ },
+ {
+  "id": "137dbf523f52",
+  "title": "Among The Giants",
+  "url": "https://www.astralcodexten.com/p/among-the-giants",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-04T19:48:48+00:00",
+  "summary": "A short Astral Codex Ten post written under a one-post-a-day challenge, starting from China's history of trying to breed taller athletes. A light, speculative piece on engineering human traits.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "genetics",
+   "biology",
+   "essay"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!-u9d!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe93b8313-1f28-4f37-91cd-b958e5231795_306x162.png",
+  "minutes": 2
+ },
+ {
+  "id": "3267369d6539",
+  "title": "Measuring model capabilities for pacing the frontier",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-04T19:32:35+00:00",
+  "summary": "Anthropic's Jared Kaplan shares the company's pretraining loss curve and weighs the pros and cons of using loss to pace frontier AI development. It feeds a live debate on how labs could coordinate a slowdown.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "anthropic",
+   "pacing",
+   "frontier-ai"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50765700",
+  "points": 135,
+  "story": "anthropic-pace-frontier",
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
+  "minutes": 12
+ },
+ {
+  "id": "9f333241f43e",
+  "title": "Who is accountable for the acts of AI systems?",
+  "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-04T19:20:57+00:00",
+  "summary": "Harvard Magazine looks at how the law might assign responsibility when autonomous AI agents cause harm. It surveys the gaps in current liability concepts.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "law",
+   "agents"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50765531",
+  "points": 43,
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://www.harvardmagazine.com/sites/default/files/styles/16_9_1920x1080/public/2026-10/hm_art_nd26_page_06_image_0001.webp?h=0ba7c11f&itok=HqWJV8kw",
+  "minutes": 5
+ },
+ {
+  "id": "5bdc46f36c4a",
+  "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+  "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-04T18:24:42+00:00",
+  "summary": "The Artificial Analysis cofounders explain how they rebuilt their widely used AI model leaderboard for version 5. Useful for understanding how model comparisons are made and what they miss.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "benchmarks",
+   "leaderboard",
+   "evals"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://latent.space/og/card/post/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/fb6240406d464fa9547d1c28b80aa499d92f3246e8e77b891599bd933e106fd1.png",
+  "minutes": 4
+ },
+ {
+  "id": "67e2af76d915",
+  "title": "Notes on Dwarkesh’s Pacing Proposal",
+  "url": "https://writing.antonleicht.me/p/notes-on-dwarkeshs-pacing-proposal",
+  "source": "Anton Leicht",
+  "source_id": "anton-leicht",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-04T18:14:01+00:00",
+  "summary": "Anton Leicht comments quickly on Dwarkesh Patel's proposal for pacing frontier AI progress. Offers a policy perspective on how workable the idea is.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "pacing",
+   "policy",
+   "frontier-ai"
+  ],
+  "story": "anthropic-pace-frontier",
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!WcRY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22a48e6d-f031-4525-8bf7-dea2b7a814c6_1672x941.png",
+  "minutes": 7
+ },
+ {
+  "id": "9c2933fed5b6",
+  "title": "The project of human extinction: you heard it here first",
+  "url": "https://www.thenewatlantis.com/publications/the-project-of-human-extinction-you-heard-it-here-first",
+  "source": "The New Atlantis",
+  "source_id": "new-atlantis",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-04T17:21:02+00:00",
+  "summary": "The New Atlantis editors reflect on how AI, biotechnology and transhumanist ambitions are reshaping what it means to be human. They argue that the project of human extinction is now openly discussed.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "ai-philosophy",
+   "transhumanism",
+   "humanity"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://www.thenewatlantis.com/wp-content/uploads/2020/09/social-share-default.png",
+  "minutes": 4
+ },
+ {
+  "id": "c05922bfd090",
+  "title": "The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel",
+  "url": "https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel",
+  "source": "Noema",
+  "source_id": "noema",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-04T16:50:41+00:00",
+  "summary": "Noema reports that Thomas Nagel has won the 2026 Berggruen Philosophy Prize, recognising his work on consciousness. The citation links the lasting mystery of mind to the arrival of machines that may rival human intelligence.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "consciousness",
+   "nagel",
+   "prize"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://noemamag.imgix.net/2026/12/2026Prize_NG.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=391196d73e123f9d8963945c4f558779",
+  "minutes": 4
+ },
+ {
+  "id": "4d5642ed2a28",
+  "title": "AI Victory Conditions",
+  "url": "https://cottageindustry.ai/p/victory-conditions",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-04T16:42:32+00:00",
+  "summary": "An essay asking how the AI race ends, framing it as a game of Civilization with possible victory conditions. A speculative overview of end states for the competition.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "agi",
+   "strategy",
+   "essay"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50763235",
+  "points": 34,
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!W7QY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F02c991b4-73e4-45d2-9e79-b208d2aa6b8f_641x402.webp",
+  "minutes": 6
+ },
+ {
+  "id": "28b623dd60bf",
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "url": "https://an.dywa.ng/ecc.html",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-04T16:00:11+00:00",
+  "summary": "Asks whether AI rediscovered a cryptographic attack the NSA had known since 2015, part of a wave of AI-assisted cryptanalysis claims. It raises questions about how fast AI is eroding assumed security margins.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "cryptography",
+   "security",
+   "quantum"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50762585",
+  "points": 759,
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "",
+  "minutes": 5
+ },
+ {
+  "id": "294380d1fa5d",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "source": "Hugging Face",
+  "source_id": "huggingface",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-04T15:30:06+00:00",
+  "summary": "Multiverse Computing presents Ash, a compact robot model built to run on edge hardware. Part of the push toward physical AI that does not need the cloud.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "robotics",
+   "edge",
+   "physical-ai"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+  "minutes": 8
+ },
+ {
+  "id": "e5a5555f2353",
+  "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+  "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+  "source": "Quanta Magazine",
+  "source_id": "quanta",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-04T15:16:26+00:00",
+  "summary": "Quanta explains how snow flies and other insects survive freezing temperatures that should kill them. A curiosity-driven piece on cold-survival biology.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "biology",
+   "insects",
+   "cold"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Social.jpg",
+  "minutes": 10
+ },
+ {
+  "id": "177a8a3b80f1",
+  "title": "The Death of the Academic Conference",
+  "url": "https://blog.cosmos-institute.org/p/the-death-of-the-academic-conference",
+  "source": "Cosmos Institute",
+  "source_id": "cosmos",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-04T15:04:32+00:00",
+  "summary": "A guest essay argues that AI is straining the academic conference model as paper volume and review burdens grow. It considers how institutions could use AI to restructure scholarly exchange.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "education",
+   "research",
+   "institutions"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Gmt5!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f1576a1-cf3d-4283-b980-01843a64130e_2000x1315.jpeg",
+  "minutes": 15
+ },
+ {
+  "id": "fb18fcf98eba",
+  "title": "Clouded Judgement 12.4.26 - Have US Open Weights Arrived?",
+  "url": "https://cloudedjudgement.substack.com/p/clouded-judgement-12426-have-us-open",
+  "source": "Clouded Judgement (Jamin Ball)",
+  "source_id": "clouded-judgement",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-12-04T14:03:31+00:00",
+  "summary": "Jamin Ball's weekly cloud software update asks whether US open-weight models have finally arrived, now that Western labs offer credible options. It looks at what that means for the competitive set.",
+  "category": "Strategy & Markets",
+  "importance": 2,
+  "tags": [
+   "open-weights",
+   "cloud-software",
+   "models"
+  ],
+  "story": "amazon-ergo",
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!vnHv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faebf71f6-0e96-44d4-b582-8e20e95380ca_1731x909.png",
+  "minutes": 6
+ },
+ {
+  "id": "3d71e6f130be",
+  "title": "How the world wiped out smallpox for under two billion dollars",
+  "url": "https://www.worksinprogress.news/p/how-the-world-wiped-out-smallpox",
+  "source": "Works in Progress",
+  "source_id": "works-in-progress",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-04T14:02:35+00:00",
+  "summary": "Works in Progress recounts how smallpox was eradicated for under two billion dollars, even though few believed it possible until late in the effort. A case study in what coordinated public health programs can achieve.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "smallpox",
+   "public-health",
+   "history"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!-5in!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbee90ef-1b22-4b1a-8b2a-662ab2f7d8b0_2640x1760.jpeg",
+  "minutes": 20
+ },
+ {
+  "id": "977b13d55e77",
+  "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+  "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-04T14:00:01+00:00",
+  "summary": "IEEE Spectrum reports that Claude is still vulnerable to old jailbreak techniques despite Anthropic's high profile. Raises questions about how robust model safety measures really are.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "security",
+   "jailbreaks",
+   "claude"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
+  "minutes": 4
+ },
+ {
+  "id": "eea8f23fbac4",
+  "title": "Weekly Dose of Optimism #222",
+  "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
+  "source": "Not Boring (Packy McCormick)",
+  "source_id": "not-boring",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-04T13:59:21+00:00",
+  "summary": "Packy McCormick's weekly roundup of upbeat technology and science stories, with commentary on how fast AI is moving. A light skim of the week's developments.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "optimism",
+   "technology",
+   "newsletter"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!319Z!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ad5e992-a93e-4076-8489-70056b068a76_960x540.gif",
+  "minutes": 10
+ },
+ {
+  "id": "f51f5f4dfa94",
+  "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+  "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-04T13:52:04+00:00",
+  "summary": "Reports that fears OpenAI is missing revenue targets triggered a tech-stock sell-off. It shows how much market sentiment now rests on the frontier labs hitting their growth numbers.",
+  "category": "AI Industry",
+  "importance": 3,
+  "tags": [
+   "openai",
+   "revenue",
+   "markets"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50760716",
+  "points": 246,
+  "story": "openai-funding-fears",
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e9955550e9518dbf538117ed78e3bea",
+  "minutes": 3
+ },
+ {
+  "id": "16dd644addda",
+  "title": "Being Against Handoverism",
+  "url": "https://thezvi.substack.com/p/being-against-handoverism",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-04T13:41:06+00:00",
+  "summary": "Zvi Mowshowitz asks to what extent the AI labs' plans amount to handing the world to AI systems and hoping it goes well. He argues against that approach and for keeping humans in control.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "governance",
+   "alignment",
+   "lab-strategy"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!nEmk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b0b15c6-bc75-4f0d-b3b4-c4666f4a2352_1672x941.png",
+  "minutes": 36
+ },
+ {
+  "id": "1a32ebac1fd0",
+  "title": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
+  "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+  "source": "Construction Physics (Brian Potter)",
+  "source_id": "construction-physics",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-04T13:02:09+00:00",
+  "summary": "Construction Physics examines why big pharmaceutical companies abandoned antibiotics, covering the economics that make new drugs hard to justify. A useful case of how incentives shape innovation.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "antibiotics",
+   "pharma",
+   "economics"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!mL6h!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d866905-722d-41d9-a98d-be6b49bab70d_1700x1950.png",
+  "minutes": 22
+ },
+ {
+  "id": "c63e75f74de2",
+  "title": "Why the US May Never Feel Comfortable Pacing",
+  "url": "https://www.chinatalk.media/p/why-the-us-may-never-feel-comfortable",
+  "source": "ChinaTalk",
+  "source_id": "chinatalk",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-04T11:02:29+00:00",
+  "summary": "A GovAI researcher argues that any pacing of AI development inside democracies will be limited by the lead US companies hold over China. It ties the slowdown debate to geopolitical competition.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "pacing",
+   "china",
+   "geopolitics"
+  ],
+  "story": "anthropic-pace-frontier",
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!PQEm!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe732f0c9-dc30-43a8-8344-31bcb2ee50cf_1536x1024.png",
+  "minutes": 19
+ },
+ {
+  "id": "a0daaa8b0a63",
+  "title": "When I vanished",
+  "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+  "source": "Aeon",
+  "source_id": "aeon",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-04T11:00:00+00:00",
+  "summary": "A writer describes a seizure that dissolved their sense of self while awareness remained, and how a philosopher later helped them interpret it. A first-person essay on the nature of selfhood.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "consciousness",
+   "self",
+   "essay"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=1200&quality=75&format=jpeg",
+  "minutes": 16
+ },
+ {
+  "id": "baafa5bbf6ab",
+  "title": "How the ‘surreal’ was drained of its radical potential",
+  "url": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
+  "source": "Psyche",
+  "source_id": "psyche",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-04T11:00:00+00:00",
+  "summary": "Psyche traces how the word 'surreal' came to mean almost the opposite of Surrealism's radical origins. A cultural-history piece on drifting meanings.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "art",
+   "surrealism",
+   "history"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://images.aeonmedia.co/images/82c6ead4-4121-401b-9826-c42967f268ac/sz-parade-gettyimages-1136637479.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=jpeg",
+  "minutes": 8
+ },
+ {
+  "id": "003f07a49caa",
+  "title": "Here’s how AI is hijacking the drug industry from the inside",
+  "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-04T10:00:00+00:00",
+  "summary": "MIT Technology Review looks at how frontier AI labs are moving into the drug industry from the inside. It examines what that shift could mean for how medicines are discovered and developed.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "medicine",
+   "pharma",
+   "drug-discovery"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
+  "minutes": 3
+ },
+ {
+  "id": "f29ad82cd3e2",
+  "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+  "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-04T10:00:00+00:00",
+  "summary": "MIT Technology Review covers the race to build air-breathing engines that let satellites stay in very low Earth orbit for long periods. A look at an emerging space-infrastructure niche.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "space",
+   "satellites",
+   "propulsion"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
+  "minutes": 7
+ },
+ {
+  "id": "709963ce280a",
+  "title": "AI biosecurity: What can we do?",
+  "url": "https://www.noahpinion.blog/p/ai-biosecurity-what-can-we-do",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-04T08:01:56+00:00",
+  "summary": "Noah Smith argues AI biosecurity is among the most pressing issues facing humanity and discusses what can be done about it. He focuses on practical policy and technical responses.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "governance",
+   "biosecurity",
+   "risk"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!IsFE!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F227558024%2F2da78207-350a-4b6f-bb69-0a25074751d4%2Ftranscoded-1796239723.png",
+  "minutes": 9
+ },
+ {
+  "id": "ad22a68f537b",
+  "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+  "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-04T04:47:10+00:00",
+  "summary": "The AI News roundup covers Cognition's $78B valuation and Baseten's $30B round, noting how hard it is to track so many mega-rounds. Shows how fast capital is concentrating in AI tooling and inference.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "funding",
+   "cognition",
+   "baseten"
+  ],
+  "story": "cognition-78b",
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://latent.space/og/card/post/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/b32c0d961e849d045efb2fec6b17b58e76899c85964531a9b4169d5bfe3ab71d.png",
+  "minutes": 27
+ },
+ {
+  "id": "0330433367fc",
+  "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+  "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-04T04:16:07+00:00",
+  "summary": "A podcast with two builders on an early internal bot that answers questions from a team's knowledge bases. Illustrates how agents are being used for onboarding and internal support.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "podcast",
+   "knowledge-bases"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://latent.space/og/card/post/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/169a23e5c5df9fdf55c2e0afbf3aa21c8ac1e6ac93a6a278d2d7392881db37a3.png",
+  "minutes": 4
+ },
+ {
+  "id": "0f95fa92ee4c",
+  "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+  "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-04T04:14:12+00:00",
+  "summary": "Reports that OpenAI is struggling to hit a fundraising target even after lowering it, as investors doubt its spending plans. Adds to the debate over whether AI valuations have peaked.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "fundraising",
+   "investors"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50756365",
+  "points": 358,
+  "story": "openai-funding-fears",
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
+  "minutes": 2
+ },
+ {
+  "id": "df2854059fc7",
+  "title": "The Everything Store Now Sells Annapurna Silicon",
+  "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+  "source": "SemiAnalysis",
+  "source_id": "semianalysis",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-04T04:01:50+00:00",
+  "summary": "SemiAnalysis describes Amazon's growing momentum in custom AI silicon and its move to sell Annapurna-designed chips more broadly. It positions Amazon as a rising alternative to Nvidia for AI compute.",
+  "category": "Strategy & Markets",
+  "importance": 2,
+  "tags": [
+   "amazon",
+   "custom-silicon",
+   "trainium"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!kJID!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb47e4c8-6b5b-4b84-bf61-4c4c8f7c375c_1672x941.png",
+  "minutes": 25
+ },
+ {
+  "id": "a080ae5ee1c8",
+  "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+  "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-04T01:36:36+00:00",
+  "summary": "A Stanford lecture by Donald Knuth on Claude and the art of computer programming. Offers a veteran computer scientist's view of AI coding.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "knuth",
+   "claude",
+   "lecture"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50755200",
+  "points": 29,
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "6adc200fb4c4",
+  "title": "I quit big tech to build with AI",
+  "url": "https://drawsolve.com/blog/building-with-ai",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-04T00:55:48+00:00",
+  "summary": "A former big-tech engineer recounts what they learned after quitting to build products with AI. A personal account of the trade-offs of leaving a large employer.",
+  "category": "Engineering Culture",
+  "importance": 1,
+  "tags": [
+   "careers",
+   "ai",
+   "personal"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50754860",
+  "points": 836,
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
+  "minutes": 7
+ },
+ {
   "id": "00183b004892",
   "title": "Personal Finance in Claude",
   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
@@ -42,6 +804,48 @@
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2F727924169_f2fe05a1_41bc_4362_a714_845f4169c8b9_f03fbcbc4a.png&w=1200&h=630&q=75",
   "minutes": 5
+ },
+ {
+  "id": "dbb2285f26a4",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "url": "https://huggingface.co/blog/qwen4",
+  "source": "Hugging Face",
+  "source_id": "huggingface",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-04T00:00:00+00:00",
+  "summary": "Hugging Face covers the release of Qwen 4, a family of open models aimed at strong on-device performance. Another sign of open-weight models closing the gap with frontier systems.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "open-weights",
+   "qwen",
+   "on-device"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+  "minutes": 9
+ },
+ {
+  "id": "51f7b4e88d09",
+  "title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms",
+  "url": "https://cset.georgetown.edu/article/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/",
+  "source": "CSET Georgetown",
+  "source_id": "cset",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-03T22:00:00+00:00",
+  "summary": "CSET notes an AP article on US Democrats shifting from a focus on Nvidia to preventing the worst harms from AI. It outlines how lawmakers balance innovation against public concerns.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "policy",
+   "congress"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://cset.georgetown.edu/wp-content/uploads/US-Capitol-Buildng-scaled.webp",
+  "minutes": 1
  },
  {
   "id": "7e5884cee72d",
@@ -369,6 +1173,27 @@
   "minutes": 0
  },
  {
+  "id": "1aeaba2e2dea",
+  "title": "Investing in Pangram",
+  "url": "https://www.a16z.news/p/investing-in-pangram",
+  "source": "a16z",
+  "source_id": "a16z",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-03T15:02:00+00:00",
+  "summary": "a16z announces its investment in Pangram, which aims to verify human-written content as AI output becomes abundant. The firm argues human input becomes the scarce resource.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "investing",
+   "provenance",
+   "detection"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!S6Rk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd200d4b-bced-41b3-b054-760022facfa2_1800x945.png",
+  "minutes": 3
+ },
+ {
   "id": "f04e77c33255",
   "title": "AI for human judgment: the winners",
   "url": "https://blog.cosmos-institute.org/p/ai-for-human-judgment-the-winners",
@@ -388,6 +1213,48 @@
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!SqjD!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c4932ae-3165-4ba8-aa58-d31dcb402c87_1458x972.png",
   "minutes": 15
+ },
+ {
+  "id": "31212a7f7fd3",
+  "title": "What It’s Like to Be an Owl",
+  "url": "https://www.themarginalian.org/2026/12/03/owls-auditory-map/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-03T14:51:42+00:00",
+  "summary": "The Marginalian reflects on what it might be like to be an owl, drawing on nature writing about animal minds. A gentle essay on otherness.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "animals",
+   "nature",
+   "essay"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2023/12/owl_JackieMorris.jpg?fit=1200%2C630&ssl=1",
+  "minutes": 4
+ },
+ {
+  "id": "55afb7521ee9",
+  "title": "The AI Paper Trail (#9)",
+  "url": "https://www.aipolicyperspectives.com/p/the-ai-paper-trail-9",
+  "source": "AI Policy Perspectives",
+  "source_id": "ai-policy-perspectives",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-03T14:21:15+00:00",
+  "summary": "A monthly roundup of four research papers on AI, covering peer review, investigative journalism and engaging government. A quick scan of emerging uses.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "research",
+   "journalism"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!l0iM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01fdd8f1-bba7-4b27-9f22-2c08b2526ef2_1024x572.png",
+  "minutes": 14
  },
  {
   "id": "25e8d7178483",
@@ -432,6 +1299,29 @@
   "minutes": 6
  },
  {
+  "id": "780090017e46",
+  "title": "Giant methane cloud spotted in gas supply fueling xAI data center",
+  "url": "https://blog.datadesk.eco/p/xai-data-centre-methane",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-03T13:40:07+00:00",
+  "summary": "Reports a large methane cloud over the gas supply for an xAI data center. It highlights the environmental footprint of AI infrastructure.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "climate",
+   "data-centers",
+   "energy"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50745480",
+  "points": 46,
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!sd_t!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff38cfbbf-ccda-432a-9284-68c91086801d_1456x1199.png",
+  "minutes": 7
+ },
+ {
   "id": "e6feb77fd1b3",
   "title": "Introducing Mistral Crash Dynamics.",
   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
@@ -471,7 +1361,8 @@
   ],
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://cognition.com/images/cognition-at-78b/cover.png",
-  "minutes": 1
+  "minutes": 1,
+  "story": "cognition-78b"
  },
  {
   "id": "957ea9742b8b",
@@ -622,6 +1513,28 @@
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!0UeU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F87254400-ce55-4a43-8ba1-eb89fad6ef24_2183x1436.jpeg",
   "minutes": 2
+ },
+ {
+  "id": "96e6a047d098",
+  "title": "Quoting Matthew Prince",
+  "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-03T05:06:41+00:00",
+  "summary": "Matthew Prince urges moving encrypted systems to post-quantum cryptography, saying the briefing he received makes it urgent. A short statement from a major internet infrastructure leader.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "cryptography",
+   "post-quantum",
+   "security"
+  ],
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "c02452975a80",
@@ -998,6 +1911,28 @@
   "minutes": 11
  },
  {
+  "id": "e2e4c1f1e634",
+  "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+  "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+  "source": "Meta Engineering",
+  "source_id": "meta-eng",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-02T18:00:15+00:00",
+  "summary": "Meta reports using AI to beat the best published cryptanalysis of the AEGIS-128L cipher on two fronts. It is a concrete sign of AI probing the safety margins of widely used cryptography.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "cryptography",
+   "security",
+   "ai-research"
+  ],
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://engineering.fb.com/wp-content/uploads/2026/12/AI-Assisted-Cryptanalysis-of-AEGIS-128L.png",
+  "minutes": 13
+ },
+ {
   "id": "e1386691a340",
   "title": "A Wikipedia Of Alternative Facts?",
   "url": "https://www.noemamag.com/a-wikipedia-of-alternative-facts",
@@ -1321,6 +2256,27 @@
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!82Qf!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46370bbd-e533-4b5f-9c1d-f46914f67646_1674x1258.png",
   "minutes": 8
+ },
+ {
+  "id": "3876f10cd2f4",
+  "title": "SAP and Apache Kafka Integration: One Architecture for Every Path",
+  "url": "https://www.kai-waehner.de/blog/2026/12/02/sap-kafka-integration-one-architecture/",
+  "source": "Kai Waehner",
+  "source_id": "kai-waehner",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-02T13:57:33+00:00",
+  "summary": "Kai Waehner describes how enterprises running SAP use Apache Kafka as an event-driven integration platform, not just to feed data lakes. Surveys the architecture options for connecting operational systems.",
+  "category": "Streaming",
+  "importance": 1,
+  "tags": [
+   "kafka",
+   "sap",
+   "integration"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://www.kai-waehner.de/wp-content/uploads/2026/11/sap-kafka-integration-thumbnail.png",
+  "minutes": 11
  },
  {
   "id": "b76d24d8fa8a",
@@ -9284,6 +10240,27 @@
   ],
   "image": "https://cognition.com/images/frontier-code/frontier-code-2-0-cover.jpg",
   "minutes": 6
+ },
+ {
+  "id": "20a2460b7a21",
+  "title": "A cat-belling problem for FDT",
+  "url": "https://www.lesswrong.com/posts/drteSvhc4fX3Tu9y7/a-cat-belling-problem-for-fdt",
+  "source": "LessWrong (Curated)",
+  "source_id": "lesswrong",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-10-26T04:23:53+00:00",
+  "summary": "A LessWrong post raises a cat-belling problem for functional decision theory, questioning how the rule applies to agents. Aimed at readers following the theory's foundations.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "decision-theory",
+   "ai-philosophy",
+   "fdt"
+  ],
+  "added": "2026-12-05T01:33:15+00:00",
+  "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+  "minutes": 16
  },
  {
   "id": "6e6c55b1fc61",
