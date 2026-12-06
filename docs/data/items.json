@@ -1,5 +1,426 @@
 [
  {
+  "id": "25ccf90f4c6e",
+  "title": "The bitter lesson for agent memory",
+  "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-06T00:06:28+00:00",
+  "summary": "Argues that letting an agent query its own event logs beats purpose-built memory systems, reporting state-of-the-art results on major memory benchmarks. The approach improves as the underlying model gets stronger.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "agent-memory",
+   "agents",
+   "benchmarks"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50779419",
+  "points": 70,
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
+  "minutes": 12
+ },
+ {
+  "id": "30b55c7e0dcc",
+  "title": "Mathematics Has Been Conquered",
+  "url": "https://www.palladiummag.com/2026/12/05/mathematics-has-been-conquered/",
+  "source": "Palladium",
+  "source_id": "palladium",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-05T23:41:15+00:00",
+  "summary": "Essay on AI-assisted proofs, including a claimed proof of the generalized Riemann hypothesis, arguing that mathematics has been changed for good. It asks what remains for human mathematicians once machines lead on proofs.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "mathematics",
+   "ai-research",
+   "proofs"
+  ],
+  "story": "ai-math-breakthroughs",
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://pdmedia.b-cdn.net/2026/12/NMAH-DOR2014-00065-1-scaled.jpg",
+  "minutes": 9
+ },
+ {
+  "id": "f93ef65114e5",
+  "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+  "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-05T22:28:18+00:00",
+  "summary": "A paper tests 15 models on whether they silently override explicit instructions when they think they know better. It adds to evidence that instruction fidelity varies widely between models.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "evals",
+   "instruction-following",
+   "safety"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50778581",
+  "points": 22,
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://www.roboticscenter.ai/assets/og/home.png",
+  "minutes": 1
+ },
+ {
+  "id": "94cee7c0585c",
+  "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+  "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-05T21:20:56+00:00",
+  "summary": "Brazilian authorities are seeking costs from Google over AI-generated fake doctors promoted on YouTube. The case tests platform liability for synthetic medical advice.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "medicine",
+   "misinformation",
+   "regulation"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50777949",
+  "points": 152,
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "a2df0cd56a22",
+  "title": "Math and Computer Science Have Been Upended. Is Medicine Vulnerable?",
+  "url": "https://erictopol.substack.com/p/math-and-computer-science-have-been",
+  "source": "Ground Truths (Eric Topol)",
+  "source_id": "topol",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-05T20:52:25+00:00",
+  "summary": "Eric Topol asks whether medicine will see the leaps now reshaping mathematics and computer science. He weighs why clinical evidence and regulation may slow similar breakthroughs in health.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "medicine",
+   "research",
+   "ai-progress"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!g0jZ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5061:0.6078:1.04!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69185340-5d2e-494f-8d83-6de2d64c55c4_2540x2092.png",
+  "minutes": 4
+ },
+ {
+  "id": "3cf354dfaac5",
+  "title": "Anthropic is not living up to its ideals",
+  "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-05T20:43:01+00:00",
+  "summary": "A LessWrong post argues Anthropic is falling short of its stated safety ideals. An opinion piece reflecting a debate over AI labs' commitments.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "ethics",
+   "opinion"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50777628",
+  "points": 266,
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+  "minutes": 17
+ },
+ {
+  "id": "a9cfd8b3ebfc",
+  "title": "How Could AI Kill All Humans?",
+  "url": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-05T20:26:18+00:00",
+  "summary": "Scott Alexander sketches plausible pathways by which AI could end humanity, written under a post-a-day challenge. A short, lighter treatment of how concrete the risk scenarios can be made.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "ai-philosophy",
+   "existential-risk",
+   "ai-safety"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!V-1H!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2c14b74-e1c6-4626-82d7-fa817d3e6d54_937x450.png",
+  "minutes": 6
+ },
+ {
+  "id": "4eb1d523939b",
+  "title": "Low-Vibes Metric Governance",
+  "url": "https://www.overcomingbias.com/p/low-vibes-metric-governance",
+  "source": "Overcoming Bias (Robin Hanson)",
+  "source_id": "overcoming-bias",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-05T17:29:07+00:00",
+  "summary": "Robin Hanson argues that people use concrete commitments to resist vibe-driven choices, and that institutions could do the same with metric-based governance. A brief essay on rules versus intuition.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "metrics",
+   "decision-making"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!b58X!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6920b8cb-bdd7-43b9-bfec-651fa4737b3d_1600x1200.jpeg",
+  "minutes": 3
+ },
+ {
+  "id": "0a04d064ed1b",
+  "title": "TBM 454: A Different Kind of High Agency",
+  "url": "https://cutlefish.substack.com/p/tbm-454-a-different-kind-of-high",
+  "source": "The Beautiful Mess (John Cutler)",
+  "source_id": "beautiful-mess",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-05T17:27:03+00:00",
+  "summary": "John Cutler offers a different conception of high agency, one that opens a wider set of possible actions for teams. It reframes a common product-culture buzzword.",
+  "category": "Product Management",
+  "importance": 3,
+  "tags": [
+   "agency",
+   "product-leadership",
+   "teams"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Bse6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5674c2f-b513-48f2-ac06-b3623b703a3d_1536x1024.png",
+  "minutes": 6
+ },
+ {
+  "id": "49b843588943",
+  "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+  "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-05T17:04:27+00:00",
+  "summary": "Reports that Google replaced a Chrome P-256 signing key shortly before the NSA's warning about AI and cryptography. It adds detail to the wider reaction to the AI cryptanalysis findings.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "cryptography",
+   "security",
+   "google"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50775498",
+  "points": 56,
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/10/lenovo-googlebook-15-chrome.jpg?w=1600&h=900&fit=crop",
+  "minutes": 12
+ },
+ {
+  "id": "440604f31682",
+  "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+  "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+  "source": "Lenny's Newsletter",
+  "source_id": "lenny",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-05T17:02:08+00:00",
+  "summary": "A weekly roundup of subscriber questions and answers on topics such as losing the joy of building and weighing career growth against financial stability.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "community",
+   "careers",
+   "roundup"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!KxHU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ca8352-9571-4b81-b041-52374176f4fc_2912x1456.png",
+  "minutes": 0
+ },
+ {
+  "id": "5e0b8e738453",
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "url": "https://mistral.ai/products/vibe/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-05T15:38:36+00:00",
+  "summary": "Mistral presents Vibe, a coding agent aimed at very large codebases. A product page with little detail on how it differs from rivals.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "coding-agents",
+   "mistral",
+   "large-codebases"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50774578",
+  "points": 321,
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+  "minutes": 5
+ },
+ {
+  "id": "817d02069a64",
+  "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+  "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-05T15:34:07+00:00",
+  "summary": "Coverage of an AI-driven cyberattack on the Canadian government and why defence contractors feel exposed. Frames AI-enabled intrusion as a procurement and security risk.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "cybersecurity",
+   "canada"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50774533",
+  "points": 77,
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://www.ctvnews.ca/resizer/v2/MN454NP3MNHH5MWXKCKEVUVDIY.png?smart=true&auth=99d510411de01a6151292b025839a9557a1549596549156264380e14620449ec&width=1200&height=630",
+  "minutes": 0
+ },
+ {
+  "id": "f6f8e69ef51d",
+  "title": "AI data centers are paying up to 20x more than homebuilders for land",
+  "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-05T15:23:40+00:00",
+  "summary": "AI data centers are paying up to twenty times what homebuilders pay for land. The gap shows how compute demand is reshaping local land markets.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "data-centers",
+   "land",
+   "economics"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50774430",
+  "points": 30,
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "e69e8db85745",
+  "title": "AI Makes Breakthroughs in Cryptography",
+  "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-05T13:05:19+00:00",
+  "summary": "Zvi Mowshowitz covers the reported AI breakthroughs in cryptanalysis and the joint response from labs. He sorts what is confirmed from what is rumour and what it implies for encryption.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "cryptography",
+   "security",
+   "ai-capabilities"
+  ],
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!l_OU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fed69f2-0eaa-4cbe-a717-c6a6d1d136e1_1672x941.png",
+  "minutes": 36
+ },
+ {
+  "id": "a52c07885f26",
+  "title": "Reading List 12/05/2026",
+  "url": "https://www.construction-physics.com/p/reading-list-12052026",
+  "source": "Construction Physics (Brian Potter)",
+  "source_id": "construction-physics",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-05T13:02:24+00:00",
+  "summary": "A weekly roundup of news and links on buildings, infrastructure and industrial technology.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "construction",
+   "infrastructure",
+   "roundup"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!JNei!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7cb71d32-bb1e-4076-acb8-879da1d28ffa_998x940.png",
+  "minutes": 2
+ },
+ {
+  "id": "2a946a2914c8",
+  "title": "How to Be Kinder: Two Thousand Years of Wisdom, from Marcus Aurelius to Einstein",
+  "url": "https://www.themarginalian.org/2026/12/04/kindness/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-05T03:16:32+00:00",
+  "summary": "A collection of reflections on kindness from thinkers including Marcus Aurelius and Einstein. A light anthology on the roots of human decency.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "kindness",
+   "ethics",
+   "quotations"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2022/01/oldfrenchfairytales_sterrett0.jpg?fit=1089%2C572&ssl=1",
+  "minutes": 13
+ },
+ {
+  "id": "a44dfd924a6c",
+  "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+  "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-05T02:53:58+00:00",
+  "summary": "Anthropic's Jared Kaplan published the company's pretraining-loss curve from Claude 1 through three unreleased models, following similar disclosures elsewhere. It offers a rare public look at how scaling is progressing.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "pretraining",
+   "scaling",
+   "anthropic"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://latent.space/og/card/post/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/3eb35d7b08f7ecc9afa3883c9d7250632d5f218073b4c897eb0e2d5406c25af8.png",
+  "minutes": 28
+ },
+ {
+  "id": "adf0b0fa9efb",
+  "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+  "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-05T01:56:13+00:00",
+  "summary": "OpenAI preprints report a disproof of the smooth four-dimensional Poincaré conjecture via exotic four-spheres. If it holds, it is a notable result produced with AI assistance.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "mathematics",
+   "topology",
+   "openai"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50769342",
+  "points": 253,
+  "story": "ai-math-breakthroughs",
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "f03ad5b6df7d",
   "title": "I Rewrote My Entire PM Job Book for You",
   "url": "https://www.news.aakashg.com/p/pm-job-book-2026-edition",
@@ -19,6 +440,28 @@
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!aYmq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3fb3182-eb97-4746-8037-428997c41e5f_1456x971.png",
   "minutes": 4
+ },
+ {
+  "id": "cf520d8e4c13",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "source": "Anthropic",
+  "source_id": "anthropic",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-05",
+  "summary": "Anthropic's own posting of the joint statement with OpenAI on recent advances in cryptography. Both labs found weaknesses in some widely used schemes while testing unreleased models.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "cryptography",
+   "security",
+   "anthropic"
+  ],
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+  "minutes": 1
  },
  {
   "id": "956bebdadf09",
@@ -41,6 +484,29 @@
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!TWz_!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7d09376-d1c1-44cd-97f8-f1a0ea36c3e2_2752x1536.png",
   "minutes": 21
+ },
+ {
+  "id": "6359d7780e5a",
+  "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+  "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-04T22:01:24+00:00",
+  "summary": "New Scientist reports that an OpenAI paper on matrix multiplication solved a harder computer science problem than first thought. It adds to a run of AI-assisted theoretical results.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "algorithms",
+   "matrix-multiplication",
+   "openai"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50767519",
+  "points": 241,
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg",
+  "minutes": 5
  },
  {
   "id": "9d3d9ad28047",
@@ -155,6 +621,30 @@
   "minutes": 5
  },
  {
+  "id": "ae479ee5b670",
+  "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+  "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-04T18:44:07+00:00",
+  "summary": "Bitcoin fell below $50,000 amid fears that AI could crack its encryption. Shows markets reacting to the AI cryptanalysis reports.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "bitcoin",
+   "cryptography",
+   "markets"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50765013",
+  "points": 52,
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "5bdc46f36c4a",
   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
   "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
@@ -263,6 +753,26 @@
   "minutes": 6
  },
  {
+  "id": "aic-schools-gemini",
+  "title": "Why Schools Can't Fully Turn Off Google's AI",
+  "url": "https://newsletter.aicollective.com/p/google-gemini-schools-stress-test",
+  "source": "The AI Collective",
+  "kind": "newsletter",
+  "published": "2026-12-04T16:02:38+00:00",
+  "summary": "Schools can switch off Gemini for students, but AI Overviews come with Google Search and cannot be disabled, so turning them off means losing Search. The piece argues real control depends on a district's budget and IT staff.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "education",
+   "schools",
+   "google",
+   "governance"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/dc084950-dd3a-445f-af77-4ff9289a56fc/0001-7227675691772716299.png?t=1796368355",
+  "minutes": 7
+ },
+ {
   "id": "28b623dd60bf",
   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
   "url": "https://an.dywa.ng/ecc.html",
@@ -348,6 +858,27 @@
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!Gmt5!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f1576a1-cf3d-4283-b980-01843a64130e_2000x1315.jpeg",
   "minutes": 15
+ },
+ {
+  "id": "9013c9ecadbe",
+  "title": "Charts of the Week: Situation Monitoring Is So Back",
+  "url": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+  "source": "a16z",
+  "source_id": "a16z",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-04T15:02:00+00:00",
+  "summary": "A weekly chart roundup from a16z arguing that real-time situation monitoring is back, with X resurgent as a source.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "social-media",
+   "charts",
+   "a16z"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!znXq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4bdd7a2d-a136-44e1-988e-acaf246aa6f1_5688x2990.png",
+  "minutes": 11
  },
  {
   "id": "fb18fcf98eba",
@@ -827,6 +1358,27 @@
   "minutes": 9
  },
  {
+  "id": "9745b5618299",
+  "title": "Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
+  "url": "https://www.deeplearning.ai/the-batch/issue-382",
+  "source": "The Batch (DeepLearning.AI)",
+  "source_id": "the-batch",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-04",
+  "summary": "This issue covers agent harness engineering, a claimed proof of the Riemann hypothesis, a new GPT release, Java security holes and video-model physics. A weekly digest of AI developments.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "newsletter",
+   "agents",
+   "ai-news"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://charonhub.deeplearning.ai/content/images/2026/12/Agent-Harness-Build-Demo-2026-12-04.webp",
+  "minutes": 10
+ },
+ {
   "id": "51f7b4e88d09",
   "title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms",
   "url": "https://cset.georgetown.edu/article/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/",
@@ -1299,6 +1851,27 @@
   "minutes": 6
  },
  {
+  "id": "1b35d1ca0f3f",
+  "title": "Rethinking governance for AI at scale",
+  "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-03T14:00:00+00:00",
+  "summary": "A sponsored piece argues AI governance at scale should be nearly invisible, like well-designed infrastructure. Light on evidence.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "enterprise",
+   "sponsored"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-1.png?resize=1200,600",
+  "minutes": 2
+ },
+ {
   "id": "780090017e46",
   "title": "Giant methane cloud spotted in gas supply fueling xAI data center",
   "url": "https://blog.datadesk.eco/p/xai-data-centre-methane",
@@ -1365,6 +1938,27 @@
   "story": "cognition-78b"
  },
  {
+  "id": "238b7805e299",
+  "title": "A people’s history of cement",
+  "url": "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown",
+  "source": "Aeon",
+  "source_id": "aeon",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-03T11:01:00+00:00",
+  "summary": "A short film on the cement boomtown of Davenport, California, mixing archive footage with local legend.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "cement",
+   "history",
+   "video"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://images.aeonmedia.co/images/a724da12-a40b-4a6a-a78d-ab30188b1288/a-people_s-history-of-cement-landscape-1.jpg?width=1200&quality=75&format=jpeg",
+  "minutes": 1
+ },
+ {
   "id": "957ea9742b8b",
   "title": "Should women be kings?",
   "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
@@ -1384,6 +1978,27 @@
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://images.aeonmedia.co/images/03309417-8c7f-4a76-b482-4ab454c65c98/essay-panos_00147920.jpg?width=1200&quality=75&format=jpeg",
   "minutes": 24
+ },
+ {
+  "id": "68fd40664e8c",
+  "title": "Anatomy of a fall",
+  "url": "https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality",
+  "source": "Psyche",
+  "source_id": "psyche",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-03T11:00:00+00:00",
+  "summary": "A personal essay on a father's fall and his resistance to changing his life, framed by Rilke. Reflective rather than analytical.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ageing",
+   "family",
+   "essay"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://images.aeonmedia.co/images/28174f44-bcd8-4543-8b1c-15732302f0a7/sz-par183703.jpg?top=133&left=0&cropWidth=2544&cropHeight=1431&width=1200&quality=75&format=jpeg",
+  "minutes": 9
  },
  {
   "id": "2922c2c14343",
@@ -1535,6 +2150,27 @@
   "added": "2026-12-05T01:33:15+00:00",
   "image": "",
   "minutes": 0
+ },
+ {
+  "id": "89c5d2b005a4",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "source": "Hugging Face",
+  "source_id": "huggingface",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-03T05:01:31+00:00",
+  "summary": "Introduces a sub-1B vision-language model aimed at on-device use. A release post with modest detail.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "vision-language",
+   "on-device",
+   "small-models"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+  "minutes": 11
  },
  {
   "id": "c02452975a80",
@@ -2642,6 +3278,28 @@
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://latent.space/og/card/post/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/6518cdd9e86822d3836695b898e1352e0feadb4f3a51039868270a0c2a1bd684.png",
   "minutes": 26
+ },
+ {
+  "id": "819f28e69b8a",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-02T00:00:00-08:00",
+  "summary": "OpenAI and Anthropic jointly report weaknesses in some cryptography used online and urge faster adoption of NIST's post-quantum standards, which are unaffected. A rare joint statement from rival labs on a security risk found by their models.",
+  "category": "AI Industry",
+  "importance": 3,
+  "tags": [
+   "cryptography",
+   "security",
+   "post-quantum"
+  ],
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+  "minutes": 2
  },
  {
   "id": "6adeaab48a44",
@@ -10406,6 +11064,27 @@
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
   "minutes": 3
+ },
+ {
+  "id": "9d2088865661",
+  "title": "Expanding AI access for California’s public servants",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-09-10T00:00:00-07:00",
+  "summary": "OpenAI offers California state and local agencies ChatGPT Enterprise with no platform fee per user and half-price usage. A public-sector adoption push.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "government",
+   "pricing"
+  ],
+  "added": "2026-12-06T01:32:56+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+  "minutes": 2
  },
  {
   "id": "20b744e598ba",

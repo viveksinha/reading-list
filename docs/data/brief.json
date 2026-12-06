@@ -1,1 +1,11 @@
-{"date": "2026-12-05", "headline": "OpenAI revenue fears hit markets as the AI pacing debate grows", "text": "Reports that OpenAI is missing revenue targets prompted a tech sell-off, while SemiAnalysis argues AI has now drawn serious government attention. Anthropic published its pretraining loss curve as input to the debate on pacing frontier AI, and MIT Technology Review looks at AI labs moving into drug discovery.", "picks": ["f51f5f4dfa94", "956bebdadf09", "3267369d6539", "003f07a49caa"]}
+{
+ "date": "2026-12-06",
+ "headline": "OpenAI and Anthropic warn of weaknesses in widely used encryption",
+ "text": "OpenAI and Anthropic jointly reported weaknesses in some cryptography used online and urged faster adoption of NIST's post-quantum standards. Anthropic also published its pretraining-loss curve, and Eric Topol asks whether medicine will see the breakthroughs now arriving in mathematics. John Cutler offers a different take on high agency for product teams.",
+ "picks": [
+  "cf520d8e4c13",
+  "a44dfd924a6c",
+  "a2df0cd56a22",
+  "0a04d064ed1b"
+ ]
+}
