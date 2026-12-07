@@ -1,5 +1,286 @@
 [
  {
+  "id": "0065d752cf56",
+  "title": "The Case for AI Systems Engineering",
+  "url": "https://latent.space/p/aisys/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-06T21:52:58+00:00",
+  "summary": "Argues that AI engineering discourse has stalled on whether software engineering is solved, and that the field needs systems thinking: evals, infrastructure and reliability around models. Written up from a NeurIPS-week keynote.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "ai-engineering",
+   "systems",
+   "agents"
+  ],
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://latent.space/og/card/post/aisys/b39a225a222e8dc77942eed8c6cdb1d15a461ee2fd75b17c113854fa317ed717.png",
+  "minutes": 9
+ },
+ {
+  "id": "6df41ea5cfed",
+  "title": "A requiem for Bitcoin",
+  "url": "https://www.noahpinion.blog/p/a-requiem-for-bitcoin",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-06T18:52:35+00:00",
+  "summary": "A personal look back at holding Bitcoin through its latest crash to about $43,000, with a modest annualized return. Mostly a reflection on the hype cycle rather than new analysis.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "bitcoin",
+   "markets",
+   "crypto"
+  ],
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!bzVr!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3b3ec41-a3eb-48a4-90ff-ed575fbc4d76_928x696.jpeg",
+  "minutes": 6
+ },
+ {
+  "id": "0579a732d0de",
+  "title": "Congress Roasts Jensen Huang",
+  "url": "https://thezvi.substack.com/p/congress-roasts-jensen-huang",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-06T16:53:15+00:00",
+  "summary": "Covers Jensen Huang's testimony before Congress, where lawmakers pressed Nvidia over its conduct and its role in chip export policy. A window into how political scrutiny of AI hardware is hardening.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "nvidia",
+   "policy",
+   "chips"
+  ],
+  "story": "nvidia-chip-smuggling",
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!D_jb!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb781754f-9e17-45ac-818c-50ecaa48fe9d_678x452.jpeg",
+  "minutes": 38
+ },
+ {
+  "id": "f2d94beae2b6",
+  "title": "Making open-source models reliable research assistants for mathematicians",
+  "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-06T16:04:41+00:00",
+  "summary": "Tencent describes making open-source models dependable research assistants for mathematicians. It drew strong interest as evidence that open models are closing in on frontier maths tools.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "math",
+   "open-models",
+   "research"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50784883",
+  "points": 770,
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "b1a4ec50e878",
+  "title": "Notes From the Road: Perspectives From the Front Lines of Data and AI During the Interregnum",
+  "url": "https://joereis.substack.com/p/notes-from-the-road-perspectives",
+  "source": "Joe Reis",
+  "source_id": "joe-reis",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-12-06T15:24:16+00:00",
+  "summary": "Field notes from months of conversations with data and AI practitioners, on bubbles in finance, media and the data profession itself. Useful as a read on how data teams are adjusting to AI.",
+  "category": "Data Engineering",
+  "importance": 2,
+  "tags": [
+   "data",
+   "ai",
+   "industry"
+  ],
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!i7C5!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde793ad6-c73b-467c-8dff-c6df62167b0a_768x1024.jpeg",
+  "minutes": 9
+ },
+ {
+  "id": "87d1cf356f2b",
+  "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+  "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-06T14:46:23+00:00",
+  "summary": "A post claims OpenAI's CFO acknowledged that a reported $3B ad run rate was annualized from a single day of revenue. A reminder to treat run-rate figures from AI companies cautiously.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "advertising",
+   "revenue"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50784182",
+  "points": 339,
+  "story": "openai-funding-fears",
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&name=large",
+  "minutes": 0
+ },
+ {
+  "id": "734b28b978bc",
+  "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+  "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+  "source": "Lenny's Newsletter",
+  "source_id": "lenny",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-06T13:31:28+00:00",
+  "summary": "An interview on forward deployed engineering, a role whose job postings have grown about 400% in a year. Explains what these engineers do day to day and why AI-era products lean on them.",
+  "category": "Product Management",
+  "importance": 2,
+  "tags": [
+   "forward-deployed",
+   "careers",
+   "ai-startups"
+  ],
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!J4k3!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00ceb8ae-bf0e-4f78-aecc-e8043b32db0d_2048x2048.png",
+  "minutes": 2
+ },
+ {
+  "id": "df95929291e6",
+  "title": "BookTalk: The Social History of the Machine Gun",
+  "url": "https://www.chinatalk.media/p/booktalk-the-social-history-of-the",
+  "source": "ChinaTalk",
+  "source_id": "chinatalk",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-06T12:58:28+00:00",
+  "summary": "Opens a podcast series on older books that speak to AI, starting with a 1975 social history of the machine gun. Discusses how a weapon reshaped war and what that suggests about new military technology.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "history",
+   "technology"
+  ],
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!gf3B!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.2719!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85a2dcec-f887-483e-8841-c3f806b0b1f5_929x1200.png",
+  "minutes": 32
+ },
+ {
+  "id": "e7fba0029b55",
+  "title": "Local models are good enough now",
+  "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-06T12:32:50+00:00",
+  "summary": "A heavy LLM user explains why they cancelled a paid subscription: a 27B open-weight model now handles nearly every task they have. Argues local inference will only improve from here.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "local-models",
+   "open-weights",
+   "inference"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50783316",
+  "points": 518,
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "",
+  "minutes": 5
+ },
+ {
+  "id": "1378af0d78ea",
+  "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushing, crushing boredom",
+  "url": "https://www.henrikkarlsson.xyz/p/boredom",
+  "source": "Escaping Flatland (Henrik Karlsson)",
+  "source_id": "escaping-flatland",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-06T11:06:08+00:00",
+  "summary": "Explores David Foster Wallace's claim that deep joy lies beyond intense boredom, drawing on painters and contemplative practice. An essay on attention and what we lose by always avoiding dullness.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "boredom",
+   "attention",
+   "meaning"
+  ],
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!NKEl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc49b9603-9bfa-403d-8486-ca761a942a3f_2000x1510.png",
+  "minutes": 21
+ },
+ {
+  "id": "8c8ad7bcd4cb",
+  "title": "🔮 The internet under attack; the first month above 2°C & human-robot love++",
+  "url": "https://www.exponentialview.co/p/ev-613",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-06T09:55:01+00:00",
+  "summary": "Weekly briefing covering rising cybersecurity threats to the internet, a record-warm November that pushes past 2°C, and AI's influence on culture. Includes short notes on human-robot relationships and repurposed cancer drugs.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "climate",
+   "cybersecurity",
+   "ai"
+  ],
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!ox4z!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.7637!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd6cd17c-df93-4ee6-ad64-8c648a74eaa7_726x1024.webp",
+  "minutes": 5
+ },
+ {
+  "id": "4889ad4e5a3e",
+  "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+  "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-06T05:37:01+00:00",
+  "summary": "A curated tour of alphaXiv's most-read papers of 2026, grouped around recursive agents, self-distillation and faster inference. Handy as a reading map ahead of NeurIPS.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "papers",
+   "neurips",
+   "agents"
+  ],
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://latent.space/og/card/post/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/b2e288b2266a38ea42abf6d1b5e92318262d239362178f8aeb214184c607d4e0.png",
+  "minutes": 5
+ },
+ {
+  "id": "3f41b2c119c7",
+  "title": "AI: A Perfect Storm of Conflicting Abstractions",
+  "url": "https://www.overcomingbias.com/p/ai-a-perfect-storm-of-abstractions",
+  "source": "Overcoming Bias (Robin Hanson)",
+  "source_id": "overcoming-bias",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-06T02:24:04+00:00",
+  "summary": "Argues that AI can be fitted into several competing categories, so analogy-based predictions about it conflict. Explains why forecasting something new is hard when no single reference class applies.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "ai-philosophy",
+   "forecasting",
+   "analogies"
+  ],
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!h0Jv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbc7a544-0c01-494e-bc91-0161d68d47ea_320x1444.png",
+  "minutes": 1
+ },
+ {
   "id": "25ccf90f4c6e",
   "title": "The bitter lesson for agent memory",
   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
@@ -154,6 +435,51 @@
   "added": "2026-12-06T01:32:56+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!V-1H!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2c14b74-e1c6-4626-82d7-fa817d3e6d54_937x450.png",
   "minutes": 6
+ },
+ {
+  "id": "5ab60cf688f4",
+  "title": "AI is to academic research what the tractor was to farming",
+  "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-05T19:11:37+00:00",
+  "summary": "Compares AI's effect on academic research to the tractor on farming: fewer people can do more, so smaller teams will win. A short opinion piece without supporting data.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "education",
+   "research",
+   "science"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50776770",
+  "points": 21,
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://lemire.me/blog/wp-content/uploads/2026/12/smaller-teams-cover-1024x683.jpg",
+  "minutes": 2
+ },
+ {
+  "id": "9ed20d42d186",
+  "title": "Quoting Joint statement from OpenAI and Anthropic",
+  "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-05T18:13:53+00:00",
+  "summary": "OpenAI and Anthropic jointly disclose that, while testing unreleased models, each found weaknesses in mathematics underlying some internet cryptography. They say the flaws have always existed and do not affect NIST's post-quantum standards.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "security",
+   "cryptography",
+   "openai"
+  ],
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "4eb1d523939b",
@@ -421,6 +747,54 @@
   "minutes": 0
  },
  {
+  "id": "12c0107f271e",
+  "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+  "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-05T01:54:12+00:00",
+  "summary": "Examines the dispute over a claimed debunking of a Claude-assisted Riemann hypothesis proof, and the people involved. Shows how hard it is to judge AI-produced mathematics in public.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "math",
+   "proofs",
+   "claude"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50769329",
+  "points": 43,
+  "story": "ai-math-breakthroughs",
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!SHmn!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f3866f1-141d-43cc-aace-ca58026bacfe_1456x1048.png",
+  "minutes": 15
+ },
+ {
+  "id": "4087016f96fa",
+  "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+  "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-05T01:08:51+00:00",
+  "summary": "OpenAI posts preprints claiming exotic four-spheres detected via Khovanov homology, which would make the smooth Poincaré conjecture false in four dimensions. If it holds up, it is a landmark AI-assisted result in pure mathematics.",
+  "category": "AI Models & Research",
+  "importance": 3,
+  "tags": [
+   "math",
+   "openai",
+   "topology"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50769076",
+  "points": 98,
+  "story": "ai-math-breakthroughs",
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "f03ad5b6df7d",
   "title": "I Rewrote My Entire PM Job Book for You",
   "url": "https://www.news.aakashg.com/p/pm-job-book-2026-edition",
@@ -440,6 +814,29 @@
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!aYmq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3fb3182-eb97-4746-8037-428997c41e5f_1456x971.png",
   "minutes": 4
+ },
+ {
+  "id": "2ced144ca303",
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "url": "https://echo.ls/dots-cwc/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-05T00:32:42+00:00",
+  "summary": "A skeptic of OpenAI's always-on 'dots' agents describes one that surfaced a useful discovery unprompted after months of ignored updates. An anecdote on the promise of background agents.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "openai",
+   "always-on"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50768834",
+  "points": 813,
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "",
+  "minutes": 2
  },
  {
   "id": "cf520d8e4c13",
@@ -507,6 +904,27 @@
   "added": "2026-12-06T01:32:56+00:00",
   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg",
   "minutes": 5
+ },
+ {
+  "id": "2027d28752c0",
+  "title": "Fair and adaptive admission control for multi-tenant systems",
+  "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-04T21:20:00+00:00",
+  "summary": "Databricks describes admission control that shares capacity fairly among many tenants on a large platform. Engineering-oriented, with limited broader takeaways.",
+  "category": "Databases & Systems",
+  "importance": 1,
+  "tags": [
+   "multi-tenancy",
+   "databricks",
+   "scheduling"
+  ],
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://www.databricks.com/sites/default/files/blog_images/fair-and-adaptive-admission-control-for-multi-blog-img-og.png",
+  "minutes": 8
  },
  {
   "id": "9d3d9ad28047",
@@ -618,6 +1036,27 @@
   "points": 43,
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://www.harvardmagazine.com/sites/default/files/styles/16_9_1920x1080/public/2026-10/hm_art_nd26_page_06_image_0001.webp?h=0ba7c11f&itok=HqWJV8kw",
+  "minutes": 5
+ },
+ {
+  "id": "2188180bade5",
+  "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+  "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+  "source": "Meta Engineering",
+  "source_id": "meta-eng",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-04T18:56:54+00:00",
+  "summary": "Meta explains how it uses retrieval-style techniques from LLMs to bring longer user history into ads recommendation models. Relevant mainly as an example of long-context modelling in production.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "recommendation",
+   "ads",
+   "rag"
+  ],
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Long-Memory-Search-Modeling.png",
   "minutes": 5
  },
  {
@@ -1011,6 +1450,27 @@
   "minutes": 36
  },
  {
+  "id": "8b9275e53cda",
+  "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+  "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-04T13:10:00+00:00",
+  "summary": "Daily digest covering the race to fly air-breathing satellites in very low Earth orbit and AI companies taking over parts of the drug industry. Headlines only.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "space",
+   "drug-discovery",
+   "ai"
+  ],
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
+  "minutes": 4
+ },
+ {
   "id": "1a32ebac1fd0",
   "title": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
   "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
@@ -1030,6 +1490,72 @@
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!mL6h!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d866905-722d-41d9-a98d-be6b49bab70d_1700x1950.png",
   "minutes": 22
+ },
+ {
+  "id": "b88a03974097",
+  "title": "Snowflake Hydra: One Picture for Space Force Mission Data",
+  "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/space-force-hydra-common-tactical-picture",
+  "source": "Snowflake",
+  "source_id": "snowflake",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-04T12:06:37-08:00",
+  "summary": "Snowflake presents a prototype that federates existing Space Force data systems into one operational picture instead of replacing them. A vendor demo of defence data integration.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "data-platform",
+   "snowflake"
+  ],
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "fa19eb68830b",
+  "title": "Browser Automation as a Code Optimization Problem",
+  "url": "https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem",
+  "source": "Ramp Builders",
+  "source_id": "ramp-builders",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-04T12:00:00+00:00",
+  "summary": "Ramp describes making its browser agent faster and cheaper by having it write code instead of clicking, then letting other agents optimize that code. The optimizer discards lucky wins to avoid overfitting.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "agents",
+   "browser",
+   "optimization"
+  ],
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "https://assets.ramp.com/builders-blog/ramp_engineering.png",
+  "minutes": 0
+ },
+ {
+  "id": "a90ac2224173",
+  "title": "OpenAI trails internal targets in year-end push to increase revenue",
+  "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-04T11:26:34+00:00",
+  "summary": "The WSJ reports OpenAI is behind its internal revenue targets going into year-end. It lands as investors weigh OpenAI's funding needs against Anthropic's IPO plans.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "openai",
+   "revenue",
+   "funding"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50759372",
+  "points": 53,
+  "story": "openai-funding-fears",
+  "added": "2026-12-07T01:32:54+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "c63e75f74de2",

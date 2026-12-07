@@ -5,7 +5,97 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-06T01:32:59+00:00</updated>
+  <updated>2026-12-07T01:32:56+00:00</updated>
+  <entry>
+    <title>The Case for AI Systems Engineering</title>
+    <link href="https://latent.space/p/aisys/"/>
+    <id>https://viveksinha.github.io/reading-list/#0065d752cf56</id>
+    <updated>2026-12-07T01:32:54+00:00</updated>
+    <published>2026-12-06T21:52:58+00:00</published>
+    <author><name>Latent Space</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Latent Space. Argues that AI engineering discourse has stalled on whether software engineering is solved, and that the field needs systems thinking: evals, infrastructure and reliability around models. Written up from a NeurIPS-week keynote.</summary>
+  </entry>
+  <entry>
+    <title>Congress Roasts Jensen Huang</title>
+    <link href="https://thezvi.substack.com/p/congress-roasts-jensen-huang"/>
+    <id>https://viveksinha.github.io/reading-list/#0579a732d0de</id>
+    <updated>2026-12-07T01:32:54+00:00</updated>
+    <published>2026-12-06T16:53:15+00:00</published>
+    <author><name>Don't Worry About the Vase (Zvi)</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Don't Worry About the Vase (Zvi). Covers Jensen Huang's testimony before Congress, where lawmakers pressed Nvidia over its conduct and its role in chip export policy. A window into how political scrutiny of AI hardware is hardening.</summary>
+  </entry>
+  <entry>
+    <title>Making open-source models reliable research assistants for mathematicians</title>
+    <link href="https://hy.tencent.ai/research/hymath?langVersion=en"/>
+    <id>https://viveksinha.github.io/reading-list/#f2d94beae2b6</id>
+    <updated>2026-12-07T01:32:54+00:00</updated>
+    <published>2026-12-06T16:04:41+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Hacker News. Tencent describes making open-source models dependable research assistants for mathematicians. It drew strong interest as evidence that open models are closing in on frontier maths tools.</summary>
+  </entry>
+  <entry>
+    <title>Notes From the Road: Perspectives From the Front Lines of Data and AI During the Interregnum</title>
+    <link href="https://joereis.substack.com/p/notes-from-the-road-perspectives"/>
+    <id>https://viveksinha.github.io/reading-list/#b1a4ec50e878</id>
+    <updated>2026-12-07T01:32:54+00:00</updated>
+    <published>2026-12-06T15:24:16+00:00</published>
+    <author><name>Joe Reis</name></author>
+    <category term="Data Engineering"/>
+    <summary>Worth it · Data Engineering · Joe Reis. Field notes from months of conversations with data and AI practitioners, on bubbles in finance, media and the data profession itself. Useful as a read on how data teams are adjusting to AI.</summary>
+  </entry>
+  <entry>
+    <title>Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)</title>
+    <link href="https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role"/>
+    <id>https://viveksinha.github.io/reading-list/#734b28b978bc</id>
+    <updated>2026-12-07T01:32:54+00:00</updated>
+    <published>2026-12-06T13:31:28+00:00</published>
+    <author><name>Lenny's Newsletter</name></author>
+    <category term="Product Management"/>
+    <summary>Worth it · Product Management · Lenny's Newsletter. An interview on forward deployed engineering, a role whose job postings have grown about 400% in a year. Explains what these engineers do day to day and why AI-era products lean on them.</summary>
+  </entry>
+  <entry>
+    <title>Local models are good enough now</title>
+    <link href="https://www.potluria.com/blog/local-models-are-good-enough-now"/>
+    <id>https://viveksinha.github.io/reading-list/#e7fba0029b55</id>
+    <updated>2026-12-07T01:32:54+00:00</updated>
+    <published>2026-12-06T12:32:50+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Hacker News. A heavy LLM user explains why they cancelled a paid subscription: a 27B open-weight model now handles nearly every task they have. Argues local inference will only improve from here.</summary>
+  </entry>
+  <entry>
+    <title>Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushing, crushing boredom</title>
+    <link href="https://www.henrikkarlsson.xyz/p/boredom"/>
+    <id>https://viveksinha.github.io/reading-list/#1378af0d78ea</id>
+    <updated>2026-12-07T01:32:54+00:00</updated>
+    <published>2026-12-06T11:06:08+00:00</published>
+    <author><name>Escaping Flatland (Henrik Karlsson)</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Worth it · Philosophy &amp; Ideas · Escaping Flatland (Henrik Karlsson). Explores David Foster Wallace's claim that deep joy lies beyond intense boredom, drawing on painters and contemplative practice. An essay on attention and what we lose by always avoiding dullness.</summary>
+  </entry>
+  <entry>
+    <title>🔮 The internet under attack; the first month above 2°C &amp; human-robot love++</title>
+    <link href="https://www.exponentialview.co/p/ev-613"/>
+    <id>https://viveksinha.github.io/reading-list/#8c8ad7bcd4cb</id>
+    <updated>2026-12-07T01:32:54+00:00</updated>
+    <published>2026-12-06T09:55:01+00:00</published>
+    <author><name>Exponential View (Azeem Azhar)</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Exponential View (Azeem Azhar). Weekly briefing covering rising cybersecurity threats to the internet, a record-warm November that pushes past 2°C, and AI's influence on culture. Includes short notes on human-robot relationships and repurposed cancer drugs.</summary>
+  </entry>
+  <entry>
+    <title>AI: A Perfect Storm of Conflicting Abstractions</title>
+    <link href="https://www.overcomingbias.com/p/ai-a-perfect-storm-of-abstractions"/>
+    <id>https://viveksinha.github.io/reading-list/#3f41b2c119c7</id>
+    <updated>2026-12-07T01:32:54+00:00</updated>
+    <published>2026-12-06T02:24:04+00:00</published>
+    <author><name>Overcoming Bias (Robin Hanson)</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Worth it · Philosophy &amp; Ideas · Overcoming Bias (Robin Hanson). Argues that AI can be fitted into several competing categories, so analogy-based predictions about it conflict. Explains why forecasting something new is hard when no single reference class applies.</summary>
+  </entry>
   <entry>
     <title>The bitter lesson for agent memory</title>
     <link href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"/>
@@ -47,6 +137,16 @@
     <summary>Worth it · Philosophy &amp; Ideas · Astral Codex Ten. Scott Alexander sketches plausible pathways by which AI could end humanity, written under a post-a-day challenge. A short, lighter treatment of how concrete the risk scenarios can be made.</summary>
   </entry>
   <entry>
+    <title>Quoting Joint statement from OpenAI and Anthropic</title>
+    <link href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"/>
+    <id>https://viveksinha.github.io/reading-list/#9ed20d42d186</id>
+    <updated>2026-12-07T01:32:54+00:00</updated>
+    <published>2026-12-05T18:13:53+00:00</published>
+    <author><name>Simon Willison</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Simon Willison. OpenAI and Anthropic jointly disclose that, while testing unreleased models, each found weaknesses in mathematics underlying some internet cryptography. They say the flaws have always existed and do not affect NIST's post-quantum standards.</summary>
+  </entry>
+  <entry>
     <title>TBM 454: A Different Kind of High Agency</title>
     <link href="https://cutlefish.substack.com/p/tbm-454-a-different-kind-of-high"/>
     <id>https://viveksinha.github.io/reading-list/#0a04d064ed1b</id>
@@ -85,6 +185,26 @@
     <author><name>Hacker News</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Worth it · AI Models &amp; Research · Hacker News. OpenAI preprints report a disproof of the smooth four-dimensional Poincaré conjecture via exotic four-spheres. If it holds, it is a notable result produced with AI assistance.</summary>
+  </entry>
+  <entry>
+    <title>The Woman Who "Debunked" the Claude-Alpöge Riemann Proof</title>
+    <link href="https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman"/>
+    <id>https://viveksinha.github.io/reading-list/#12c0107f271e</id>
+    <updated>2026-12-07T01:32:54+00:00</updated>
+    <published>2026-12-05T01:54:12+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Hacker News. Examines the dispute over a claimed debunking of a Claude-assisted Riemann hypothesis proof, and the people involved. Shows how hard it is to judge AI-produced mathematics in public.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false</title>
+    <link href="https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"/>
+    <id>https://viveksinha.github.io/reading-list/#4087016f96fa</id>
+    <updated>2026-12-07T01:32:54+00:00</updated>
+    <published>2026-12-05T01:08:51+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Must read · AI Models &amp; Research · Hacker News. OpenAI posts preprints claiming exotic four-spheres detected via Khovanov homology, which would make the smooth Poincaré conjecture false in four dimensions. If it holds up, it is a landmark AI-assisted result in pure mathematics.</summary>
   </entry>
   <entry>
     <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
@@ -255,6 +375,26 @@
     <author><name>Construction Physics (Brian Potter)</name></author>
     <category term="Science &amp; Progress"/>
     <summary>Worth it · Science &amp; Progress · Construction Physics (Brian Potter). Construction Physics examines why big pharmaceutical companies abandoned antibiotics, covering the economics that make new drugs hard to justify. A useful case of how incentives shape innovation.</summary>
+  </entry>
+  <entry>
+    <title>Browser Automation as a Code Optimization Problem</title>
+    <link href="https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem"/>
+    <id>https://viveksinha.github.io/reading-list/#fa19eb68830b</id>
+    <updated>2026-12-07T01:32:54+00:00</updated>
+    <published>2026-12-04T12:00:00+00:00</published>
+    <author><name>Ramp Builders</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Ramp Builders. Ramp describes making its browser agent faster and cheaper by having it write code instead of clicking, then letting other agents optimize that code. The optimizer discards lucky wins to avoid overfitting.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI trails internal targets in year-end push to increase revenue</title>
+    <link href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"/>
+    <id>https://viveksinha.github.io/reading-list/#a90ac2224173</id>
+    <updated>2026-12-07T01:32:54+00:00</updated>
+    <published>2026-12-04T11:26:34+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Hacker News. The WSJ reports OpenAI is behind its internal revenue targets going into year-end. It lands as investors weigh OpenAI's funding needs against Anthropic's IPO plans.</summary>
   </entry>
   <entry>
     <title>Why the US May Never Feel Comfortable Pacing</title>
@@ -465,145 +605,5 @@
     <author><name>War on the Rocks</name></author>
     <category term="AI &amp; Society"/>
     <summary>Worth it · AI &amp; Society · War on the Rocks. Three experts discuss the economic and security dynamics of the AI race and its risks of escalation. A policy-level look at how competition shapes military and civilian AI.</summary>
-  </entry>
-  <entry>
-    <title>AI for human judgment: the winners</title>
-    <link href="https://blog.cosmos-institute.org/p/ai-for-human-judgment-the-winners"/>
-    <id>https://viveksinha.github.io/reading-list/#f04e77c33255</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T15:01:45+00:00</published>
-    <author><name>Cosmos Institute</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Cosmos Institute. Cosmos Institute names the winners of a project funding AI tools that strengthen human judgment rather than replace it. Gives concrete examples of AI designed to support thinking.</summary>
-  </entry>
-  <entry>
-    <title>Intellectual Debt After Generative AI</title>
-    <link href="https://www.noemamag.com/intellectual-debt-after-generative-ai"/>
-    <id>https://viveksinha.github.io/reading-list/#25e8d7178483</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T14:19:30+00:00</published>
-    <author><name>Noema</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Noema. Extends Ward Cunningham's idea of technical debt to knowledge: generative AI lets people produce answers they do not understand. Considers what that intellectual debt means for science and learning.</summary>
-  </entry>
-  <entry>
-    <title>Cognition at $78B</title>
-    <link href="https://cognition.com/blog/cognition-at-78b"/>
-    <id>https://viveksinha.github.io/reading-list/#f510ebd30c49</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T12:00:00+00:00</published>
-    <author><name>Cognition</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Cognition. Cognition shares its latest financing and progress at a reported $78B valuation. A marker of how richly AI coding companies are being valued.</summary>
-  </entry>
-  <entry>
-    <title>If US AI slows down, what happens to Chinese AI?</title>
-    <link href="https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens"/>
-    <id>https://viveksinha.github.io/reading-list/#2922c2c14343</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T10:58:26+00:00</published>
-    <author><name>ChinaTalk</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · ChinaTalk. ChinaTalk asks what would happen to Chinese AI if US development slowed, whether by choice or constraint. Explores how dependent China's labs are on US progress.</summary>
-  </entry>
-  <entry>
-    <title>Democrats must reject degrowth</title>
-    <link href="https://www.noahpinion.blog/p/democrats-must-reject-degrowth"/>
-    <id>https://viveksinha.github.io/reading-list/#c047a641b3fd</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T09:03:47+00:00</published>
-    <author><name>Noahpinion (Noah Smith)</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Noahpinion (Noah Smith). Noah Smith argues Democrats should reject degrowth and back abundance policies, citing a permitting reform bill passing. Links growth, energy and housing to political strategy.</summary>
-  </entry>
-  <entry>
-    <title>Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.</title>
-    <link href="https://warontherocks.com/cogs-of-war/most-of-you-are-wrong-bureaucracy-will-win-us-the-next-drone-war-seriously/"/>
-    <id>https://viveksinha.github.io/reading-list/#47330bd1bbc9</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T09:00:29+00:00</published>
-    <author><name>War on the Rocks</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · War on the Rocks. Argues that bureaucracy and procurement, not technology, will decide the next drone war. A defence view on why institutions matter as much as hardware.</summary>
-  </entry>
-  <entry>
-    <title>The “Project Of Software” Has Always Been Complete</title>
-    <link href="https://www.astralcodexten.com/p/the-project-of-software-has-always"/>
-    <id>https://viveksinha.github.io/reading-list/#3d3cb9f0960c</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T05:32:29+00:00</published>
-    <author><name>Astral Codex Ten</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Astral Codex Ten. Scott Alexander argues that the project of software has always been complete in some sense, and asks what AI changes. A reflective essay on what building software is for.</summary>
-  </entry>
-  <entry>
-    <title>Jeff Dean's startup raises $1.2B</title>
-    <link href="https://www.discoveryloop.com/blog/our-seed-round/"/>
-    <id>https://viveksinha.github.io/reading-list/#c02452975a80</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T04:29:02+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Industry"/>
-    <summary>Must read · AI Industry · Hacker News. Jeff Dean's new startup announces a $1.2B seed round. One of the largest early-stage raises in AI and a sign of how much capital follows top researchers.</summary>
-  </entry>
-  <entry>
-    <title>🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant</title>
-    <link href="https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/"/>
-    <id>https://viveksinha.github.io/reading-list/#5c7705228016</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T02:15:24+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Latent Space. A conversation on whether AI will learn to pick the next experiment before it understands cell biology. Discusses how the scientific method may be automated ahead of biological modelling.</summary>
-  </entry>
-  <entry>
-    <title>Sanders Declares a National Emergency on AI</title>
-    <link href="https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/"/>
-    <id>https://viveksinha.github.io/reading-list/#5867cfbc5e22</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T01:34:12+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Must read · AI &amp; Society · Hacker News. Senator Bernie Sanders declares a national emergency on AI in prepared remarks. A high-profile sign of AI becoming a central political issue.</summary>
-  </entry>
-  <entry>
-    <title>Even Faster Ducks: DuckDB 2.0 on MotherDuck</title>
-    <link href="https://motherduck.com/blog/even-faster-ducks-duckdb-2-0-on-motherduck"/>
-    <id>https://viveksinha.github.io/reading-list/#a28997ade90e</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T00:00:00+00:00</published>
-    <author><name>MotherDuck</name></author>
-    <category term="Databases &amp; Systems"/>
-    <summary>Worth it · Databases &amp; Systems · MotherDuck. MotherDuck adds support for DuckDB 2.0, a major release of the embedded analytics engine. Signals the pace of change in the lightweight analytics ecosystem.</summary>
-  </entry>
-  <entry>
-    <title>How to Build a Software Factory</title>
-    <link href="https://tomtunguz.com/dan-shiebler-office-hours-debrief/"/>
-    <id>https://viveksinha.github.io/reading-list/#6c93be3b957b</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T00:00:00+00:00</published>
-    <author><name>Tomasz Tunguz</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Tomasz Tunguz. Tomasz Tunguz recounts how one company merged 72,000 pull requests in 13 weeks with a small team using agent-driven development. Illustrates the software-factory model.</summary>
-  </entry>
-  <entry>
-    <title>What Outlier Career Success Takes From You</title>
-    <link href="https://shreyasdoshi.substack.com/p/what-outlier-career-success-takes"/>
-    <id>https://viveksinha.github.io/reading-list/#426b7b9c43d8</id>
-    <updated>2026-12-03T01:33:11+00:00</updated>
-    <published>2026-12-02T23:15:15+00:00</published>
-    <author><name>Shreyas Doshi</name></author>
-    <category term="Engineering Culture"/>
-    <summary>Worth it · Engineering Culture · Shreyas Doshi. Argues that outlier career success demands real trade-offs in time, relationships and balance. Useful framing for deciding how much of that cost to accept.</summary>
-  </entry>
-  <entry>
-    <title>Steve Strogatz and What is Happening in Math?</title>
-    <link href="https://erictopol.substack.com/p/steve-strogatz-and-what-is-happening"/>
-    <id>https://viveksinha.github.io/reading-list/#3c474837497e</id>
-    <updated>2026-12-03T01:33:11+00:00</updated>
-    <published>2026-12-02T21:56:07+00:00</published>
-    <author><name>Ground Truths (Eric Topol)</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Ground Truths (Eric Topol). Interview with mathematician Steven Strogatz on how AI is changing mathematical discovery and what counts as proof. A look at where the field is heading.</summary>
   </entry>
 </feed>
