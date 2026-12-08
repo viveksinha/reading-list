@@ -97,11 +97,6 @@ h3 { font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color:
 .seg { display: flex; background: var(--surface-2); border-radius: 10px; padding: 3px; gap: 2px; }
 .seg button { flex: 1; border: 0; background: transparent; padding: 7px 6px; border-radius: 8px; font-size: .8rem; cursor: pointer; color: var(--muted); min-height: 36px; white-space: nowrap; }
 .seg button[aria-pressed="true"] { background: var(--surface); color: var(--text); font-weight: 600; box-shadow: var(--shadow); }
-.tabs { display: flex; gap: 28px; border-bottom: 1px solid var(--border); margin-bottom: 18px; }
-.tabs button { background: none; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 4px 0 10px; font: inherit; font-size: .9rem; font-weight: 600; color: var(--faint); cursor: pointer; }
-.tabs button:hover { color: var(--text); }
-.tabs button[aria-pressed="true"] { color: var(--text); border-bottom-color: var(--accent); }
-.tabs button:focus:not(:focus-visible) { outline: none; }
 .f-sans { font-family: var(--font-sans); }
 .f-serif { font-family: var(--font-serif); }
 

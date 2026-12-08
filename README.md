@@ -21,7 +21,7 @@ Gmail "Newsletters" label (email-only sources) ───────────
   papers, and email-only newsletters.
 - **High level only:** implementation internals, release notes, tutorials, CVE write-ups and
   customer case studies are skipped (rules in `interests.md`).
-- **Annuities & Insurance:** a separate tab, off by default, for the US annuity and life
+- **Annuities & Insurance:** a separate list behind a filter (off by default) for the US annuity and life
   insurance market (Wink, Retirement Income Journal, and annuity posts filtered from
   InvestmentNews and Insurance Business). Its items stay out of the main list, the daily brief and the RSS feed.
 - **Scoring:** one of 16 categories, importance 1–3 (Must read / Worth it / Skim), 2–4 tags, and a

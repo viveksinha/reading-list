@@ -10,7 +10,7 @@ and how AI is changing the wider world: defence, medicine, the economy and jobs,
 security, poverty and opportunity, and what it means to be human.
 
 A separate **Annuities & Insurance** section serves a second reader: a competitive analyst and
-strategist in the US annuity market. It sits on its own tab, hidden from the main list and the
+strategist in the US annuity market. It sits behind its own filter (off by default), hidden from the main list and the
 RSS feed, and is scored by its own rules below.
 
 ## Categories (pick exactly one)

@@ -10,7 +10,7 @@
 
   const KINDS = { newsletter: "Newsletters", blog: "Blogs", news: "Trade press", paper: "Papers", community: "HN & Lobsters", saved: "Saved" };
   const DEFAULT_FILTERS = { tab: "main", importance: "2", when: "30", show: "all", len: "any", sort: "new", kinds: [], cats: [], q: "" };
-  // Annuities & Insurance items live only on their own tab, which is off by default.
+  // Annuities & Insurance items show only when that filter is on (off by default), and then alone.
   const ANNUITY = "Annuities & Insurance";
   const onTab = (it) => (it.category === ANNUITY) === (filters.tab === "annuity");
   const DEFAULT_PREFS = { v: 2, theme: "sepia", size: "m", font: "sans", density: "comfortable" };
@@ -70,7 +70,7 @@
 
   // ---------- filtering ----------
   function matches(it, ignore) {
-    if (!onTab(it)) return false;
+    if (ignore !== "tab" && !onTab(it)) return false;
     if (ignore !== "importance" && it.importance < +filters.importance) return false;
     if (filters.when !== "all" && Date.now() - new Date(it.published) > filters.when * 864e5) return false;
     if (ignore !== "show") {
@@ -81,7 +81,7 @@
     if (filters.len === "quick" && !(it.minutes > 0 && it.minutes < 5)) return false;
     if (filters.len === "long" && !(it.minutes >= 10)) return false;
     if (ignore !== "kinds" && filters.kinds.length && !filters.kinds.includes(it.kind)) return false;
-    if (ignore !== "cats" && filters.tab === "main" && filters.cats.length && !filters.cats.includes(it.category)) return false;
+    if (ignore !== "cats" && it.category !== ANNUITY && filters.cats.length && !filters.cats.includes(it.category)) return false;
     if (filters.q) {
       const hay = `${it.title} ${it.summary} ${it.source} ${it.category} ${(it.tags || []).join(" ")}`.toLowerCase();
       if (!filters.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
@@ -97,7 +97,7 @@
     for (const it of list) if (it.story && (!lead.has(it.story) || it.importance > lead.get(it.story).importance)) lead.set(it.story, it);
     list = list.filter((it) => !it.story || lead.get(it.story) === it);
 
-    $("#top").innerHTML = newBar() + briefHtml() + trendHtml();
+    $("#top").innerHTML = scopeBar() + newBar() + briefHtml() + trendHtml();
     $("#count").textContent = `${list.length} ${list.length === 1 ? "article" : "articles"}`;
     const out = [];
     let lastDay = "";
@@ -115,13 +115,19 @@
     renderChips();
     syncSegs();
     const active = (filters.importance !== DEFAULT_FILTERS.importance) + (filters.when !== DEFAULT_FILTERS.when) +
-      (filters.show !== "all") + (filters.len !== "any") + filters.kinds.length + filters.cats.length;
+      (filters.show !== "all") + (filters.len !== "any") + filters.kinds.length + filters.cats.length + (filters.tab !== "main");
     const b = $("#filterBadge");
     b.hidden = !active; b.textContent = active;
     store.set("rl.filters", { ...filters, q: "" });
   }
 
-  // ---------- top of the list: new since last visit, daily brief, trending ----------
+  // ---------- top of the list: filter scope, new since last visit, daily brief, trending ----------
+  function scopeBar() {
+    if (filters.tab !== "annuity") return "";
+    return `<div class="newbar" role="status"><span>Showing <strong>${esc(ANNUITY)}</strong> only</span>
+      <span class="newbar-acts"><button class="link-btn" data-tab-toggle>Back to the reading list</button></span></div>`;
+  }
+
   function newBar() {
     const fresh = items.filter((i) => isNew(i) && matches(i, "show")).length;
     document.title = fresh ? `(${fresh}) Reading List` : "Reading List";
@@ -205,11 +211,14 @@
       return m;
     };
     const kc = count("kinds", "kind");
-    $("#kindChips").innerHTML = Object.entries(KINDS).filter(([k]) => items.some((i) => i.kind === k))
+    $("#kindChips").innerHTML = Object.entries(KINDS).filter(([k]) => items.some((i) => i.kind === k && onTab(i)))
       .map(([k, label]) => `<button class="chip" data-kind="${k}" aria-pressed="${filters.kinds.includes(k)}">${label}<span class="n">${kc.get(k) || 0}</span></button>`).join("");
     const cc = count("cats", "category");
     const cats = [...new Set(items.map((i) => i.category))].filter((c) => c !== ANNUITY).sort((a, b) => (cc.get(b) || 0) - (cc.get(a) || 0) || a.localeCompare(b));
     $("#catSection").hidden = filters.tab !== "main";
+    const ac = items.filter((i) => i.category === ANNUITY && matches(i, "tab")).length;
+    $("#annuityChip").setAttribute("aria-pressed", filters.tab === "annuity");
+    $("#annuityChip").innerHTML = `${esc(ANNUITY)}<span class="n">${ac}</span>`;
     $("#catChips").innerHTML = cats
       .map((c) => `<button class="chip" data-cat="${esc(c)}" aria-pressed="${filters.cats.includes(c)}">${esc(c)}<span class="n">${cc.get(c) || 0}</span></button>`).join("");
   }
@@ -252,7 +261,7 @@
   // ---------- actions ----------
   const toggle = (arr, v) => { const i = arr.indexOf(v); i < 0 ? arr.push(v) : arr.splice(i, 1); };
   const flip = (set, v) => (set.has(v) ? set.delete(v) : set.add(v));
-  function resetFilters() { filters = { ...DEFAULT_FILTERS, tab: filters.tab }; $("#q").value = ""; render(); }
+  function resetFilters() { filters = { ...DEFAULT_FILTERS }; $("#q").value = ""; render(); }
   function markRead(id) { if (!read.has(id)) { read.add(id); store.set("rl.read", [...read]); setTimeout(render, 300); } }
   function setQuery(q) { filters.q = q; $("#q").value = q; render(); }
 
@@ -310,6 +319,7 @@
     if (t.dataset.cat) { toggle(filters.cats, t.dataset.cat); return render(); }
     if (t.dataset.tag) return setQuery(filters.q === t.dataset.tag ? "" : t.dataset.tag);
     if (t.hasAttribute("data-reset")) return resetFilters();
+    if (t.hasAttribute("data-tab-toggle")) { filters.tab = filters.tab === "annuity" ? "main" : "annuity"; return render(); }
     if (t.hasAttribute("data-close")) return close();
     if (t.hasAttribute("data-help")) return open($("#help"));
     if (t.hasAttribute("data-shownew")) { filters.show = filters.show === "new" ? "all" : "new"; return render(); }
