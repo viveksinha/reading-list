@@ -13,6 +13,21 @@
   // Annuities & Insurance items show only when that filter is on (off by default), and then alone.
   const ANNUITY = "Annuities & Insurance";
   const onTab = (it) => (it.category === ANNUITY) === (filters.tab === "annuity");
+  // Category filters live in the URL as ?cat=lakehouse,streaming (and ?cat=annuities-insurance for that list).
+  const slug = (c) => c.toLowerCase().replace(/&/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  function readUrl() {
+    const m = location.search.match(/[?&]cat=([^&]*)/);
+    if (!m) return;
+    const names = new Map([...new Set(items.map((i) => i.category))].map((c) => [slug(c), c]));
+    const cats = decodeURIComponent(m[1]).split(",").map((s) => names.get(s)).filter(Boolean);
+    filters.tab = cats.includes(ANNUITY) ? "annuity" : "main";
+    filters.cats = cats.filter((c) => c !== ANNUITY);
+  }
+  function syncUrl() {
+    const cats = filters.tab === "annuity" ? [ANNUITY] : filters.cats;
+    const search = cats.length ? `?cat=${cats.map(slug).join(",")}` : "";
+    if (search !== location.search) history.replaceState(null, "", `${location.pathname}${search}${location.hash}`);
+  }
   const DEFAULT_PREFS = { v: 2, theme: "sepia", size: "m", font: "sans", density: "comfortable" };
 
   let items = [];
@@ -119,6 +134,7 @@
     const b = $("#filterBadge");
     b.hidden = !active; b.textContent = active;
     store.set("rl.filters", { ...filters, q: "" });
+    syncUrl();
   }
 
   // ---------- top of the list: filter scope, new since last visit, daily brief, trending ----------
@@ -402,6 +418,7 @@
       for (const it of items) if (it.story) (byStory.get(it.story) || byStory.set(it.story, []).get(it.story)).push(it);
       const latest = items[0];
       $("#updated").textContent = latest ? `${items.length} articles · newest from ${day(latest.published)}` : "";
+      readUrl();
       render();
       jumpToHash();
     })

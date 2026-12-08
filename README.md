@@ -60,6 +60,8 @@ python3 -m http.server -d docs 8000      # preview the site at http://localhost:
   `?` lists keys. Links to a single pick (`#a-<id>`) scroll to and highlight it.
 - Filters by importance, time range, read state, type and category; star and mark-as-read;
   source logos and thumbnails; five themes, four text sizes, sans or serif, compact spacing.
+- Category links: the URL tracks the Category filter, e.g. `?cat=lakehouse,streaming`;
+  `?cat=annuities-insurance` opens the Annuities & Insurance list.
 - RSS: [`feed.xml`](https://viveksinha.github.io/reading-list/feed.xml) carries Must read and Worth it picks.
 
 Reading state and settings stay in your browser.
