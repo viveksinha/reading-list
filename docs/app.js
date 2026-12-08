@@ -13,19 +13,37 @@
   // Annuities & Insurance items show only when that filter is on (off by default), and then alone.
   const ANNUITY = "Annuities & Insurance";
   const onTab = (it) => (it.category === ANNUITY) === (filters.tab === "annuity");
-  // Category filters live in the URL as ?cat=lakehouse,streaming (and ?cat=annuities-insurance for that list).
+  // Filters live in the URL so any view can be shared, e.g. ?cat=lakehouse,streaming&imp=must-read&type=newsletter
+  // (?cat=annuities-insurance opens that list). Only non-default values are written.
   const slug = (c) => c.toLowerCase().replace(/&/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const IMP = { 3: "must-read", 2: "worth-it", 1: "all" };
+  const SORT = { new: "newest", imp: "important" };
+  const keyOf = (map, v) => Object.keys(map).find((k) => map[k] === v);
+  // A link with any filter parameter sets all of these filters (missing ones fall back to defaults);
+  // a bare link keeps the visitor's saved filters.
   function readUrl() {
-    const m = location.search.match(/[?&]cat=([^&]*)/);
-    if (!m) return;
+    const p = new URLSearchParams(location.search);
+    if (!["cat", "type", "len", "imp", "sort"].some((k) => p.has(k))) return;
+    const list = (k) => (p.get(k) || "").split(",").filter(Boolean);
     const names = new Map([...new Set(items.map((i) => i.category))].map((c) => [slug(c), c]));
-    const cats = decodeURIComponent(m[1]).split(",").map((s) => names.get(s)).filter(Boolean);
-    filters.tab = cats.includes(ANNUITY) ? "annuity" : "main";
-    filters.cats = cats.filter((c) => c !== ANNUITY);
+    const cats = list("cat").map((s) => names.get(s)).filter(Boolean);
+    filters = { ...filters,
+      tab: cats.includes(ANNUITY) ? "annuity" : "main",
+      cats: cats.filter((c) => c !== ANNUITY),
+      kinds: list("type").filter((k) => k in KINDS),
+      len: ["quick", "long"].includes(p.get("len")) ? p.get("len") : DEFAULT_FILTERS.len,
+      importance: keyOf(IMP, p.get("imp")) || DEFAULT_FILTERS.importance,
+      sort: keyOf(SORT, p.get("sort")) || DEFAULT_FILTERS.sort };
   }
   function syncUrl() {
     const cats = filters.tab === "annuity" ? [ANNUITY] : filters.cats;
-    const search = cats.length ? `?cat=${cats.map(slug).join(",")}` : "";
+    const parts = [];
+    if (cats.length) parts.push(`cat=${cats.map(slug).join(",")}`);
+    if (filters.kinds.length) parts.push(`type=${filters.kinds.join(",")}`);
+    if (filters.len !== DEFAULT_FILTERS.len) parts.push(`len=${filters.len}`);
+    if (filters.importance !== DEFAULT_FILTERS.importance) parts.push(`imp=${IMP[filters.importance]}`);
+    if (filters.sort !== DEFAULT_FILTERS.sort) parts.push(`sort=${SORT[filters.sort]}`);
+    const search = parts.length ? `?${parts.join("&")}` : "";
     if (search !== location.search) history.replaceState(null, "", `${location.pathname}${search}${location.hash}`);
   }
   const DEFAULT_PREFS = { v: 2, theme: "sepia", size: "m", font: "sans", density: "comfortable" };
@@ -230,13 +248,11 @@
     $("#kindChips").innerHTML = Object.entries(KINDS).filter(([k]) => items.some((i) => i.kind === k && onTab(i)))
       .map(([k, label]) => `<button class="chip" data-kind="${k}" aria-pressed="${filters.kinds.includes(k)}">${label}<span class="n">${kc.get(k) || 0}</span></button>`).join("");
     const cc = count("cats", "category");
-    const cats = [...new Set(items.map((i) => i.category))].filter((c) => c !== ANNUITY).sort((a, b) => (cc.get(b) || 0) - (cc.get(a) || 0) || a.localeCompare(b));
-    $("#catSection").hidden = filters.tab !== "main";
+    const cats = [...new Set(items.map((i) => i.category))].filter((c) => c !== ANNUITY && filters.tab === "main").sort((a, b) => (cc.get(b) || 0) - (cc.get(a) || 0) || a.localeCompare(b));
     const ac = items.filter((i) => i.category === ANNUITY && matches(i, "tab")).length;
-    $("#annuityChip").setAttribute("aria-pressed", filters.tab === "annuity");
-    $("#annuityChip").innerHTML = `${esc(ANNUITY)}<span class="n">${ac}</span>`;
     $("#catChips").innerHTML = cats
-      .map((c) => `<button class="chip" data-cat="${esc(c)}" aria-pressed="${filters.cats.includes(c)}">${esc(c)}<span class="n">${cc.get(c) || 0}</span></button>`).join("");
+      .map((c) => `<button class="chip" data-cat="${esc(c)}" aria-pressed="${filters.cats.includes(c)}">${esc(c)}<span class="n">${cc.get(c) || 0}</span></button>`).join("") +
+      `<button class="chip" data-tab-toggle aria-pressed="${filters.tab === "annuity"}">${esc(ANNUITY)}<span class="n">${ac}</span></button>`;
   }
 
   function syncSegs() {
