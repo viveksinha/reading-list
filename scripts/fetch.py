@@ -102,6 +102,7 @@ DATE_PATTERNS = [  # best first: explicit publish metadata, then JSON, then a <t
     r'"datePublished"\s*:\s*"([^"]+)"',
     r'"(?:publishedAt|published_at|publishDate|publishedOn|firstPublishedAt)"\s*:\s*"([^"]+)"',
     r'<time[^>]+datetime="([^"]+)"',
+    r'<time[^>]*>\s*([A-Z][a-z]+ \d{1,2}, \d{4})\s*</time>',  # last resort: a visible date, e.g. "November 30, 2026"
 ]
 
 
@@ -112,6 +113,11 @@ def article_date(page: str):
             raw = m.group(1).strip()
             if re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw):
                 raw += "T12:00:00+00:00"  # date only: assume midday UTC
+            elif re.fullmatch(r"[A-Z][a-z]+ \d{1,2}, \d{4}", raw):
+                try:
+                    raw = datetime.strptime(raw, "%B %d, %Y").strftime("%Y-%m-%dT12:00:00+00:00")
+                except ValueError:
+                    continue
             d = parse_date(raw)
             if d and datetime(2000, 1, 1, tzinfo=timezone.utc) < d <= datetime.now(timezone.utc) + timedelta(days=1):
                 return d
@@ -200,6 +206,9 @@ def fetch_hn(cfg, since: datetime):
     })
     hits = json.loads(get(f"https://hn.algolia.com/api/v1/search_by_date?{q}"))["hits"]
     kws = [k.lower() for k in cfg["keywords"]]
+    # General AI stories flood HN, so they need far more points than data and product stories.
+    ai_kws = [k.lower() for k in cfg.get("ai_keywords", [])]
+    ai_min = cfg.get("ai_min_points", cfg["min_points"])
     # Watch terms (people, publications) are taken at any score: their posts often get few points.
     watch = [w.lower() for w in cfg.get("watch", [])]
     for w in watch:
@@ -211,8 +220,12 @@ def fetch_hn(cfg, since: datetime):
     out, seen = [], set()
     for h in hits:
         title = h.get("title") or ""
-        if h["objectID"] in seen or not any(k in f" {title.lower()} " for k in kws + watch):
+        t = f" {title.lower()} "
+        if h["objectID"] in seen:
             continue
+        if not any(k in t for k in kws + watch):
+            if not (any(k in t for k in ai_kws) and (h.get("points") or 0) >= ai_min):
+                continue
         seen.add(h["objectID"])
         hn_url = f"https://news.ycombinator.com/item?id={h['objectID']}"
         out.append({

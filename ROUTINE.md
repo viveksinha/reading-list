@@ -19,6 +19,8 @@ Run by a scheduled Claude cloud routine once a day. Steps:
    Then run `python3 scripts/enrich.py`: preview images, reading times, new source logos
    (`docs/logos/`), a date check against each new article page, and the Atom feed (`docs/feed.xml`).
    Then write `docs/data/brief.json` as described in `interests.md` (picks from the last 3 days only).
+   On Mondays, also write `docs/data/weekly.json`: the top 10 of the week that just ended
+   (rules in `interests.md`, "Weekly top 10").
 3a. **New sources** — for each Hacker News or Gmail item scored Must read or Worth it whose site is
    not in `sources.json`, check the site for an RSS/Atom feed (`<link rel="alternate">` or `/feed.xml`,
    `/rss`, `/index.xml`). If it is a blog or newsletter that publishes regularly on topics in

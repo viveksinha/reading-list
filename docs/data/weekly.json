@@ -1,0 +1,7 @@
+{
+ "week_start": "2026-11-30",
+ "week_end": "2026-12-06",
+ "headline": "Confluent launches Streamhouse as DuckDB goes distributed",
+ "text": "Confluent launched Streamhouse to join real-time streams with lakehouse storage, DuckDB Scales took the single-node engine distributed, and ClickHouse Cloud added GA support for Amazon S3 Tables. Snowflake previewed always-on agents for data teams, and Databricks argued that agents need composable metrics rather than fixed semantic models.",
+ "picks": ["131d6394f8d6", "35e13e71c667", "f45aaf2f41d4", "81195f87792a", "ce627ddeb03d", "e320273d07e8", "956bebdadf09", "0a04d064ed1b", "f8260f9d76ef", "157dc7ef0522"]
+}

@@ -8,12 +8,22 @@
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } },
   };
 
-  const KINDS = { newsletter: "Newsletters", blog: "Blogs", news: "Trade press", paper: "Papers", community: "HN & Lobsters", saved: "Saved" };
-  const DEFAULT_FILTERS = { tab: "main", importance: "2", when: "30", show: "all", len: "any", sort: "new", kinds: [], cats: [], q: "" };
+  const DEFAULT_FILTERS = { tab: "main", view: "all", importance: "2", when: "30", show: "all", len: "any", sort: "new", cats: [], q: "" };
+  // The sidebar filters by these groups; cards still show the finer category.
+  const GROUPS = {
+    "Data & Analytics": ["Real-time Analytics", "Streaming", "Lakehouse", "Data Engineering", "Databases & Systems"],
+    "AI Engineering & Research": ["AI Models & Research", "AI Engineering"],
+    "AI Industry & Society": ["AI Industry", "AI & Society"],
+    "Product & Strategy": ["Product Management", "Growth & GTM", "Strategy & Markets", "Engineering Culture"],
+    "Science & Ideas": ["Science & Progress", "Philosophy & Ideas"],
+  };
+  const groupOf = (c) => Object.keys(GROUPS).find((g) => GROUPS[g].includes(c)) || c;
+  // Work view: data infrastructure topics, plus anything from the data vendors' own blogs.
+  const isWork = (it) => groupOf(it.category) === "Data & Analytics" || it.group === "data";
   // Annuities & Insurance items show only when that filter is on (off by default), and then alone.
   const ANNUITY = "Annuities & Insurance";
   const onTab = (it) => (it.category === ANNUITY) === (filters.tab === "annuity");
-  // Filters live in the URL so any view can be shared, e.g. ?cat=lakehouse,streaming&imp=must-read&type=newsletter
+  // Filters live in the URL so any view can be shared, e.g. ?view=work&cat=data-analytics&imp=must-read
   // (?cat=annuities-insurance opens that list). Only non-default values are written.
   const slug = (c) => c.toLowerCase().replace(/&/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   const IMP = { 3: "must-read", 2: "worth-it", 1: "all" };
@@ -23,14 +33,17 @@
   // a bare link keeps the visitor's saved filters.
   function readUrl() {
     const p = new URLSearchParams(location.search);
-    if (!["cat", "type", "len", "imp", "sort"].some((k) => p.has(k))) return;
+    if (!["cat", "len", "imp", "sort", "view"].some((k) => p.has(k))) return;
     const list = (k) => (p.get(k) || "").split(",").filter(Boolean);
-    const names = new Map([...new Set(items.map((i) => i.category))].map((c) => [slug(c), c]));
-    const cats = list("cat").map((s) => names.get(s)).filter(Boolean);
+    // Old links name a single category (?cat=lakehouse): open its group.
+    const names = new Map([[slug(ANNUITY), ANNUITY],
+      ...Object.keys(GROUPS).map((g) => [slug(g), g]),
+      ...Object.values(GROUPS).flat().map((c) => [slug(c), groupOf(c)])]);
+    const cats = [...new Set(list("cat").map((s) => names.get(s)).filter(Boolean))];
     filters = { ...filters,
       tab: cats.includes(ANNUITY) ? "annuity" : "main",
+      view: ["work", "week"].includes(p.get("view")) && !cats.includes(ANNUITY) ? p.get("view") : "all",
       cats: cats.filter((c) => c !== ANNUITY),
-      kinds: list("type").filter((k) => k in KINDS),
       len: ["quick", "long"].includes(p.get("len")) ? p.get("len") : DEFAULT_FILTERS.len,
       importance: keyOf(IMP, p.get("imp")) || DEFAULT_FILTERS.importance,
       sort: keyOf(SORT, p.get("sort")) || DEFAULT_FILTERS.sort };
@@ -38,8 +51,8 @@
   function syncUrl() {
     const cats = filters.tab === "annuity" ? [ANNUITY] : filters.cats;
     const parts = [];
+    if (filters.view !== "all") parts.push(`view=${filters.view}`);
     if (cats.length) parts.push(`cat=${cats.map(slug).join(",")}`);
-    if (filters.kinds.length) parts.push(`type=${filters.kinds.join(",")}`);
     if (filters.len !== DEFAULT_FILTERS.len) parts.push(`len=${filters.len}`);
     if (filters.importance !== DEFAULT_FILTERS.importance) parts.push(`imp=${IMP[filters.importance]}`);
     if (filters.sort !== DEFAULT_FILTERS.sort) parts.push(`sort=${SORT[filters.sort]}`);
@@ -53,10 +66,13 @@
   const byStory = new Map(); // story key -> every item covering it
   let logos = {};
   let brief = null;
+  let weekly = null;
   let kbId = null; // card selected with j/k
   const genericImages = new Set(); // share images reused by 3+ posts are site banners, not article art
   let filters = { ...DEFAULT_FILTERS, ...store.get("rl.filters", {}), q: "" };
   if (filters.show === "new") filters.show = "all";
+  delete filters.kinds; // the Type filter is gone
+  filters.cats = (filters.cats || []).filter((g) => g in GROUPS); // saved filters may hold old categories
   const saved = store.get("rl.prefs", {});
   if (saved.v !== 2) { delete saved.theme; saved.v = 2; } // Sepia became the default in v2
   let prefs = { ...DEFAULT_PREFS, ...saved };
@@ -104,6 +120,7 @@
   // ---------- filtering ----------
   function matches(it, ignore) {
     if (ignore !== "tab" && !onTab(it)) return false;
+    if (filters.view === "work" && !isWork(it)) return false;
     if (ignore !== "importance" && it.importance < +filters.importance) return false;
     if (filters.when !== "all" && Date.now() - new Date(it.published) > filters.when * 864e5) return false;
     if (ignore !== "show") {
@@ -113,8 +130,7 @@
     }
     if (filters.len === "quick" && !(it.minutes > 0 && it.minutes < 5)) return false;
     if (filters.len === "long" && !(it.minutes >= 10)) return false;
-    if (ignore !== "kinds" && filters.kinds.length && !filters.kinds.includes(it.kind)) return false;
-    if (ignore !== "cats" && it.category !== ANNUITY && filters.cats.length && !filters.cats.includes(it.category)) return false;
+    if (ignore !== "cats" && it.category !== ANNUITY && filters.cats.length && !filters.cats.includes(groupOf(it.category))) return false;
     if (filters.q) {
       const hay = `${it.title} ${it.summary} ${it.source} ${it.category} ${(it.tags || []).join(" ")}`.toLowerCase();
       if (!filters.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
@@ -123,6 +139,8 @@
   }
 
   function render() {
+    document.body.dataset.view = filters.view;
+    if (filters.view === "week") return renderWeek();
     let list = items.filter((it) => matches(it));
     if (filters.sort === "imp") list.sort((a, b) => b.importance - a.importance || b.published.localeCompare(a.published));
     // One card per story: the most important post leads, the rest are listed on it.
@@ -148,11 +166,31 @@
     renderChips();
     syncSegs();
     const active = (filters.importance !== DEFAULT_FILTERS.importance) + (filters.when !== DEFAULT_FILTERS.when) +
-      (filters.show !== "all") + (filters.len !== "any") + filters.kinds.length + filters.cats.length + (filters.tab !== "main");
+      (filters.show !== "all") + (filters.len !== "any") + filters.cats.length + (filters.tab !== "main");
     const b = $("#filterBadge");
     b.hidden = !active; b.textContent = active;
+    save();
+  }
+  function save() {
     store.set("rl.filters", { ...filters, q: "" });
     syncUrl();
+  }
+
+  // ---------- weekly top 10: a fixed, ranked list; the sidebar filters do not apply ----------
+  function renderWeek() {
+    const picks = weekly ? weekly.picks.map((id) => byId.get(id)).filter(Boolean) : [];
+    const range = weekly ? `${day(`${weekly.week_start}T12:00:00`)} – ${day(`${weekly.week_end}T12:00:00`)}` : "";
+    $("#top").innerHTML = weekly ? `<section class="brief" aria-labelledby="weekTitle">
+      <div class="brief-head"><span class="kicker">Top 10 of the week · ${esc(range)}</span></div>
+      <h2 id="weekTitle">${esc(weekly.headline)}</h2>
+      <p>${esc(weekly.text)}</p></section>` : "";
+    $("#count").textContent = "";
+    $("#items").innerHTML = picks.length ? picks.map((it, i) => card(it, i + 1)).join("") :
+      `<div class="empty"><p><strong>No weekly top 10 yet.</strong></p><p>It is written every Monday for the week before.</p></div>`;
+    if (kbId) $(`.card[data-id="${kbId}"]`)?.classList.add("kb");
+    renderChips();
+    syncSegs();
+    save();
   }
 
   // ---------- top of the list: filter scope, new since last visit, daily brief, trending ----------
@@ -173,7 +211,7 @@
   }
 
   function briefHtml() {
-    if (!brief || filters.q || filters.show !== "all" || filters.tab !== "main") return "";
+    if (!brief || filters.q || filters.show !== "all" || filters.tab !== "main" || filters.view !== "all") return "";
     const date = new Date(`${brief.date}T12:00:00`);
     if (now - date > 7 * 864e5) return "";
     if (store.get("rl.briefHidden") === brief.date) return `<button class="link-btn brief-show" data-brief="show">Show the daily brief</button>`;
@@ -191,7 +229,7 @@
     if (filters.show === "starred") return "";
     const n = new Map();
     for (const it of items) {
-      if (!onTab(it) || it.importance < 2 || now - new Date(it.published) > 7 * 864e5) continue;
+      if (!onTab(it) || (filters.view === "work" && !isWork(it)) || it.importance < 2 || now - new Date(it.published) > 7 * 864e5) continue;
       for (const t of it.tags || []) if (!GENERIC_TAGS.has(t)) n.set(t, (n.get(t) || 0) + 1);
     }
     const top = [...n].filter(([, c]) => c >= 2).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 10);
@@ -211,7 +249,7 @@
   }
   const pic = (it) => (it.image && !genericImages.has(it.image) ? it.image : "");
 
-  function card(it) {
+  function card(it, rank) {
     const isRead = read.has(it.id), isStar = starred.has(it.id);
     const tags = (it.tags || []).map((t) => `<button class="tag" data-tag="${esc(t)}">${esc(t)}</button>`).join("");
     const disc = it.discussion_url
@@ -224,7 +262,7 @@
     return `<article class="card${isRead ? " read" : ""}${img ? " has-thumb" : ""}" tabindex="-1" data-id="${esc(it.id)}" data-imp="${it.importance}"${it.story ? ` data-story="${esc(it.story)}"` : ""}>
       <div class="bar" aria-hidden="true"></div>
       <div class="body">
-        <div class="meta">${sourceMark(it)}<span class="src">${esc(it.source)}</span><span>·</span><span class="cat">${esc(it.category)}</span><span>·</span><time datetime="${esc(it.published)}">${rel(it.published)}</time>${it.minutes ? `<span>·</span><span>${it.minutes} min</span>` : ""}${isNew(it) ? '<span class="new">New</span>' : ""}${it.importance === 3 ? '<span class="imp">Must read</span>' : ""}</div>
+        <div class="meta">${rank ? `<span class="rank">${rank}</span>` : ""}${sourceMark(it)}<span class="src">${esc(it.source)}</span><span>·</span><span class="cat">${esc(it.category)}</span><span>·</span><time datetime="${esc(it.published)}">${rel(it.published)}</time>${it.minutes ? `<span>·</span><span>${it.minutes} min</span>` : ""}${isNew(it) ? '<span class="new">New</span>' : ""}${it.importance === 3 ? '<span class="imp">Must read</span>' : ""}</div>
         <a class="title" href="${esc(it.url)}" target="_blank" rel="noopener" data-open>${esc(it.title)}</a>
         <p class="summary">${esc(it.summary)}</p>
         ${alsoHtml}
@@ -244,11 +282,9 @@
       for (const it of items) if (matches(it, key)) m.set(it[field], (m.get(it[field]) || 0) + 1);
       return m;
     };
-    const kc = count("kinds", "kind");
-    $("#kindChips").innerHTML = Object.entries(KINDS).filter(([k]) => items.some((i) => i.kind === k && onTab(i)))
-      .map(([k, label]) => `<button class="chip" data-kind="${k}" aria-pressed="${filters.kinds.includes(k)}">${label}<span class="n">${kc.get(k) || 0}</span></button>`).join("");
-    const cc = count("cats", "category");
-    const cats = [...new Set(items.map((i) => i.category))].filter((c) => c !== ANNUITY && filters.tab === "main").sort((a, b) => (cc.get(b) || 0) - (cc.get(a) || 0) || a.localeCompare(b));
+    const cc = new Map();
+    for (const [c, n] of count("cats", "category")) cc.set(groupOf(c), (cc.get(groupOf(c)) || 0) + n);
+    const cats = filters.tab === "main" ? Object.keys(GROUPS) : [];
     const ac = items.filter((i) => i.category === ANNUITY && matches(i, "tab")).length;
     $("#catChips").innerHTML = cats
       .map((c) => `<button class="chip" data-cat="${esc(c)}" aria-pressed="${filters.cats.includes(c)}">${esc(c)}<span class="n">${cc.get(c) || 0}</span></button>`).join("") +
@@ -344,14 +380,17 @@
     const t = e.target.closest("button, a");
     if (!t) return;
     const seg = t.closest("[data-filter]");
-    if (seg && t.dataset.v) { filters[seg.dataset.filter] = t.dataset.v; return render(); }
+    if (seg && t.dataset.v) {
+      filters[seg.dataset.filter] = t.dataset.v;
+      if (seg.dataset.filter === "view") { filters.tab = "main"; scrollTo(0, 0); }
+      return render();
+    }
     const pseg = t.closest("[data-pref]");
     if (pseg && t.dataset.v) { prefs[pseg.dataset.pref] = t.dataset.v; return applyPrefs(); }
-    if (t.dataset.kind) { toggle(filters.kinds, t.dataset.kind); return render(); }
     if (t.dataset.cat) { toggle(filters.cats, t.dataset.cat); return render(); }
     if (t.dataset.tag) return setQuery(filters.q === t.dataset.tag ? "" : t.dataset.tag);
     if (t.hasAttribute("data-reset")) return resetFilters();
-    if (t.hasAttribute("data-tab-toggle")) { filters.tab = filters.tab === "annuity" ? "main" : "annuity"; return render(); }
+    if (t.hasAttribute("data-tab-toggle")) { filters.tab = filters.tab === "annuity" ? "main" : "annuity"; filters.view = "all"; return render(); }
     if (t.hasAttribute("data-close")) return close();
     if (t.hasAttribute("data-help")) return open($("#help"));
     if (t.hasAttribute("data-shownew")) { filters.show = filters.show === "new" ? "all" : "new"; return render(); }
@@ -422,8 +461,9 @@
   // ---------- boot ----------
   applyPrefs();
   const json = (url, fallback) => fetch(url, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : fallback)).catch(() => fallback);
-  Promise.all([fetch("data/items.json", { cache: "no-cache" }).then((r) => r.json()), json("logos/index.json", {}), json("data/brief.json", null)])
-    .then(([data, logoIndex, briefData]) => {
+  Promise.all([fetch("data/items.json", { cache: "no-cache" }).then((r) => r.json()), json("logos/index.json", {}), json("data/brief.json", null), json("data/weekly.json", null)])
+    .then(([data, logoIndex, briefData, weeklyData]) => {
+      weekly = weeklyData && Array.isArray(weeklyData.picks) && weeklyData.headline ? weeklyData : null;
       logos = Object.fromEntries(Object.entries(logoIndex).filter(([, v]) => v));
       brief = briefData && briefData.date && briefData.headline ? briefData : null;
       const uses = new Map();

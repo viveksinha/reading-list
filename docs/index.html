@@ -87,10 +87,6 @@
       </div>
     </section>
     <section>
-      <h3>Type</h3>
-      <div class="chips" id="kindChips"></div>
-    </section>
-    <section>
       <h3>Category</h3>
       <div class="chips" id="catChips"></div>
     </section>
@@ -107,6 +103,11 @@
   </aside>
 
   <main id="list" tabindex="-1">
+    <nav class="tabs" data-filter="view" aria-label="View">
+      <button data-v="all">All</button>
+      <button data-v="work">Work</button>
+      <button data-v="week">Top 10 this week</button>
+    </nav>
     <div id="top"></div>
     <div class="list-head">
       <p id="count" aria-live="polite"></p>

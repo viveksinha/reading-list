@@ -1,13 +1,12 @@
 # Reader profile and scoring guide
 
-The reader is a product manager at a real-time analytics company (Apache Pinot / StarTree Cloud).
-Their work touches: real-time OLAP, streaming ingestion (Kafka, Kinesis, Flink), lakehouse and
-open table formats (Iceberg, Delta, Hudi, Unity / Polaris / Glue catalogs), query performance,
-indexing, cloud data platform UX, and AI on top of data (agents, MCP, text-to-SQL, observability).
-They also care about product management craft, B2B SaaS growth and pricing, and where AI is heading.
-Outside work they read philosophy and big-idea essays (ethics, mind, meaning, science and society),
-and how AI is changing the wider world: defence, medicine, the economy and jobs, welfare and social
-security, poverty and opportunity, and what it means to be human.
+The main list is for a reader who follows data infrastructure first: real-time OLAP, streaming
+(Kafka, Kinesis, Flink), lakehouse and open table formats (Iceberg, Delta, Hudi, Unity / Polaris /
+Glue catalogs), query engines and cloud data platforms, and AI on top of data (agents, MCP,
+text-to-SQL, observability). The vendors in this market and their moves matter most. After that come
+how AI systems are built, product management craft, B2B SaaS growth and pricing, and where technology
+is heading. General AI news, AI and society, and philosophy are a small side dish, not the main course
+(see "Daily cap").
 
 A separate **Annuities & Insurance** section serves a second reader: a competitive analyst and
 strategist in the US annuity market. It sits behind its own filter (off by default), hidden from the main list and the
@@ -36,13 +35,24 @@ RSS feed, and is scored by its own rules below.
 
 ## Importance (1-3)
 
-- **3 = Must read.** Direct impact on StarTree's market or roadmap (competitor launches, real-time /
-  lakehouse / streaming shifts, AI-on-data moves by major vendors), major AI model or platform
-  shifts, or exceptional PM / strategy writing.
-- **2 = Worth reading.** Solid, relevant, would make the reader better at the job.
-- **1 = Skim.** Tangential, promotional, routine release notes, tutorials, or weak relevance.
+- **3 = Must read.** Moves that shift the data infrastructure market (vendor launches, funding and
+  M&A, real-time / lakehouse / streaming shifts, AI-on-data moves by major vendors), major AI model
+  or platform shifts, or exceptional PM / strategy writing.
+- **2 = Worth reading.** The bar is high: something a busy reader would regret missing this week.
+  An original argument, new data, or a material announcement, on a core topic. A solid, competent
+  post that adds nothing new is 1. When unsure between 1 and 2, pick 1.
+- **1 = Skim.** Tangential, promotional, routine release notes, tutorials, news recaps, takes on
+  news already covered elsewhere, or weak relevance.
 
 Vendor marketing posts default to 1 unless they announce something material.
+
+## Daily cap
+
+`scripts/merge.py` shows at most **10** Must read / Worth it cards per publish day, and at most
+**20%** of them from AI & Society, AI Industry and Philosophy & Ideas. The rest drop to Skim
+(their scored importance is kept in `capped_from`). Ties go to the story covered by more sources,
+then data topics, then Hacker News points. Score honestly; the cap does the trimming. Annuities &
+Insurance is outside the cap.
 
 ## Keep it high level (skip low-level posts)
 
@@ -148,9 +158,25 @@ After scoring, write `docs/data/brief.json`:
 {"date": "YYYY-MM-DD", "headline": "...", "text": "...", "picks": ["<id>", "..."]}
 ```
 
-- `picks`: 3-5 ids of the most important items **published in the last 3 days**, never from
+- `picks`: 3-5 ids of the most important items **published in the last 3 days**, at importance 2
+  or 3 after the cap, at most one from AI & Society, AI Industry or Philosophy & Ideas, never from
   Annuities & Insurance (the brief belongs to the main list) (check each
   item's `published`; never pick an older item, however important).
 - `headline`: one line, under 90 characters, naming what changed, not a teaser.
 - `text`: 2-3 plain sentences tying the picks together. State only what the picked items say,
   and don't call anything "this week" or "today" unless its `published` date says so.
+
+## Weekly top 10
+
+On Mondays (or if `docs/data/weekly.json` covers an older week), write the top 10 of the week
+that just ended, Monday to Sunday:
+
+```json
+{"week_start": "YYYY-MM-DD", "week_end": "YYYY-MM-DD", "headline": "...", "text": "...", "picks": ["<id>", "..."]}
+```
+
+- `picks`: exactly 10 ids, best first, from items **published in that week** at importance 2 or 3,
+  never from Annuities & Insurance. One pick per story. At most two from AI & Society, AI Industry
+  or Philosophy & Ideas; lead with data infrastructure and the vendors in it when the week had any.
+- `headline`: one line, under 90 characters, naming the week's main shift.
+- `text`: 2-3 plain sentences on what the week added up to, stating only what the picks say.

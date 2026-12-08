@@ -1,1 +1,6 @@
-{"date": "2026-12-08", "headline": "OpenAI's chief scientist calls for an AI stopping point", "text": "MIT Technology Review interviews OpenAI's chief scientist, who says the industry must establish a stopping point. Interconnects looks at the human factors limiting recursive self-improvement, Exponential View puts AI revenue at $372 billion, and Databricks pitches real-time analytics on live Lakebase data.", "picks": ["5e10a11d0cd5","a8432a9cc1f1","480e134639a5","9719505c3df3","90d1e0458730"]}
+{
+ "date": "2026-12-08",
+ "headline": "Databricks runs analytics on live Postgres data; Meta hands Velox to the Linux Foundation",
+ "text": "Databricks says Lakebase Postgres now runs analytics directly on live operational data, and Meta is donating its Velox execution engine to the Linux Foundation. Interconnects argues human bottlenecks will set the pace of recursive self-improvement, a16z says LLMs revive the Innovator's Dilemma, and OpenAI's chief scientist calls for an industry stopping point.",
+ "picks": ["90d1e0458730", "6db8a6417ca0", "a8432a9cc1f1", "17ec4e85d9e4", "5e10a11d0cd5"]
+}

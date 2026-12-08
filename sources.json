@@ -36,20 +36,6 @@
       "url": "https://clickhouse.com/rss.xml"
     },
     {
-      "id": "imply",
-      "name": "Imply",
-      "group": "data",
-      "kind": "blog",
-      "url": "https://imply.io/feed/"
-    },
-    {
-      "id": "tinybird",
-      "name": "Tinybird",
-      "group": "data",
-      "kind": "blog",
-      "url": "https://www.tinybird.co/blog-posts/rss.xml"
-    },
-    {
       "id": "motherduck",
       "name": "MotherDuck",
       "group": "data",
@@ -148,20 +134,6 @@
       "url": "https://mistral.ai/news/rss"
     },
     {
-      "id": "materialized-view",
-      "name": "Materialized View (Chris Riccomini)",
-      "group": "data",
-      "kind": "newsletter",
-      "url": "https://materializedview.io/feed"
-    },
-    {
-      "id": "benn",
-      "name": "benn.substack",
-      "group": "data",
-      "kind": "newsletter",
-      "url": "https://benn.substack.com/feed"
-    },
-    {
       "id": "joe-reis",
       "name": "Joe Reis",
       "group": "data",
@@ -169,39 +141,11 @@
       "url": "https://joereis.substack.com/feed"
     },
     {
-      "id": "data-products",
-      "name": "Data Products (Chad Sanderson)",
-      "group": "data",
-      "kind": "newsletter",
-      "url": "https://dataproducts.substack.com/feed"
-    },
-    {
       "id": "dew",
       "name": "Data Engineering Weekly",
       "group": "data",
       "kind": "newsletter",
       "url": "https://www.dataengineeringweekly.com/feed"
-    },
-    {
-      "id": "ae-roundup",
-      "name": "Analytics Engineering Roundup",
-      "group": "data",
-      "kind": "newsletter",
-      "url": "https://roundup.getdbt.com/feed"
-    },
-    {
-      "id": "dataexpert",
-      "name": "DataExpert (Zach Wilson)",
-      "group": "data",
-      "kind": "newsletter",
-      "url": "https://blog.dataexpert.io/feed"
-    },
-    {
-      "id": "streaming-journal",
-      "name": "Data Streaming Journal (Yaroslav Tkachenko)",
-      "group": "data",
-      "kind": "newsletter",
-      "url": "https://www.streamingdata.tech/feed"
     },
     {
       "id": "clouded-judgement",
@@ -223,13 +167,6 @@
       "group": "data",
       "kind": "newsletter",
       "url": "https://seattledataguy.substack.com/feed"
-    },
-    {
-      "id": "vanlightly",
-      "name": "Jack Vanlightly",
-      "group": "data",
-      "kind": "blog",
-      "url": "https://jack-vanlightly.com/blog?format=rss"
     },
     {
       "id": "kai-waehner",
@@ -258,6 +195,27 @@
       "group": "data",
       "kind": "blog",
       "url": "https://fsdatalab.github.io/feed.xml"
+    },
+    {
+      "id": "starrocks",
+      "name": "StarRocks",
+      "group": "data",
+      "kind": "blog",
+      "url": "https://www.starrocks.io/blog/rss.xml"
+    },
+    {
+      "id": "singlestore",
+      "name": "SingleStore",
+      "group": "data",
+      "kind": "blog",
+      "url": "https://www.singlestore.com/blog/feed.xml"
+    },
+    {
+      "id": "dremio",
+      "name": "Dremio",
+      "group": "data",
+      "kind": "blog",
+      "url": "https://www.dremio.com/blog/feed/"
     },
     {
       "id": "brooker",
@@ -309,32 +267,11 @@
       "url": "https://magazine.sebastianraschka.com/feed"
     },
     {
-      "id": "chip-huyen",
-      "name": "Chip Huyen",
-      "group": "ai",
-      "kind": "blog",
-      "url": "https://huyenchip.com/feed.xml"
-    },
-    {
       "id": "eugene-yan",
       "name": "Eugene Yan",
       "group": "ai",
       "kind": "blog",
       "url": "https://eugeneyan.com/rss/"
-    },
-    {
-      "id": "hamel",
-      "name": "Hamel Husain",
-      "group": "ai",
-      "kind": "blog",
-      "url": "https://hamel.dev/index.xml"
-    },
-    {
-      "id": "lilian-weng",
-      "name": "Lilian Weng",
-      "group": "ai",
-      "kind": "blog",
-      "url": "https://lilianweng.github.io/index.xml"
     },
     {
       "id": "lenny",
@@ -386,13 +323,6 @@
       "url": "https://cutlefish.substack.com/feed"
     },
     {
-      "id": "svpg",
-      "name": "SVPG (Marty Cagan)",
-      "group": "pm",
-      "kind": "blog",
-      "url": "https://www.svpg.com/feed/"
-    },
-    {
       "id": "product-talk",
       "name": "Product Talk (Teresa Torres)",
       "group": "pm",
@@ -407,20 +337,6 @@
       "url": "https://www.mironov.com/rss/"
     },
     {
-      "id": "karpathy",
-      "name": "Andrej Karpathy",
-      "group": "ai",
-      "kind": "blog",
-      "url": "https://karpathy.bearblog.dev/feed/"
-    },
-    {
-      "id": "sama",
-      "name": "Sam Altman",
-      "group": "ai",
-      "kind": "blog",
-      "url": "https://blog.samaltman.com/posts.atom"
-    },
-    {
       "id": "dwarkesh",
       "name": "Dwarkesh Patel",
       "group": "ai",
@@ -428,53 +344,11 @@
       "url": "https://www.dwarkesh.com/feed"
     },
     {
-      "id": "jxnl",
-      "name": "Jason Liu",
-      "group": "ai",
-      "kind": "blog",
-      "url": "https://jxnl.co/feed_rss_created.xml"
-    },
-    {
-      "id": "fidji",
-      "name": "Fidji Simo",
-      "group": "ai",
-      "kind": "newsletter",
-      "url": "https://fidjisimo.substack.com/feed"
-    },
-    {
-      "id": "julie-zhuo",
-      "name": "The Looking Glass (Julie Zhuo)",
-      "group": "pm",
-      "kind": "newsletter",
-      "url": "https://lg.substack.com/feed"
-    },
-    {
       "id": "shreyas",
       "name": "Shreyas Doshi",
       "group": "pm",
       "kind": "newsletter",
       "url": "https://shreyasdoshi.substack.com/feed"
-    },
-    {
-      "id": "andrew-chen",
-      "name": "Andrew Chen",
-      "group": "pm",
-      "kind": "newsletter",
-      "url": "https://andrewchen.substack.com/feed"
-    },
-    {
-      "id": "casey-winters",
-      "name": "Casey Winters",
-      "group": "pm",
-      "kind": "blog",
-      "url": "https://caseyaccidental.com/feed"
-    },
-    {
-      "id": "april-dunford",
-      "name": "April Dunford",
-      "group": "pm",
-      "kind": "newsletter",
-      "url": "https://aprildunford.substack.com/feed"
     },
     {
       "id": "aeon",
@@ -582,13 +456,6 @@
       "url": "https://www.exponentialview.co/feed"
     },
     {
-      "id": "for-our-posterity",
-      "name": "For Our Posterity (Leopold Aschenbrenner)",
-      "group": "ai",
-      "kind": "blog",
-      "url": "https://www.forourposterity.com/blog/rss/"
-    },
-    {
       "id": "works-in-progress",
       "name": "Works in Progress",
       "group": "future",
@@ -615,13 +482,6 @@
       "group": "future",
       "kind": "newsletter",
       "url": "https://newsletter.semianalysis.com/feed"
-    },
-    {
-      "id": "ben-evans",
-      "name": "Benedict Evans",
-      "group": "future",
-      "kind": "blog",
-      "url": "https://www.ben-evans.com/benedictevans?format=rss"
     },
     {
       "id": "quanta",
@@ -757,13 +617,6 @@
       "url": "https://epochai.substack.com/feed"
     },
     {
-      "id": "rising-tide",
-      "name": "Rising Tide (Helen Toner)",
-      "group": "society",
-      "kind": "blog",
-      "url": "https://helentoner.substack.com/feed"
-    },
-    {
       "id": "anton-leicht",
       "name": "Anton Leicht",
       "group": "society",
@@ -790,13 +643,6 @@
       "group": "ideas",
       "kind": "blog",
       "url": "https://vitalik.eth.limo/feed.xml"
-    },
-    {
-      "id": "carlsmith",
-      "name": "Joe Carlsmith",
-      "group": "ideas",
-      "kind": "blog",
-      "url": "https://joecarlsmith.com/rss.xml"
     },
     {
       "id": "palladium",
@@ -827,13 +673,6 @@
       "url": "https://www.thenewatlantis.com/feed"
     },
     {
-      "id": "conversation-philosophy",
-      "name": "The Conversation: Philosophy",
-      "group": "ideas",
-      "kind": "blog",
-      "url": "https://theconversation.com/global/topics/philosophy-1157/articles.atom"
-    },
-    {
       "id": "wink",
       "name": "Wink (annuity news)",
       "group": "insurance",
@@ -862,6 +701,14 @@
       "kind": "news",
       "url": "https://www.insurancebusinessmag.com/us/rss/",
       "match": "annuit|\\bRILA|MYGA|LIMRA|life.insur|lifetime income|retirement income|longevity|pension risk|Athene|Brighthouse|Corebridge|Jackson Financial|Lincoln Financial|Allianz Life|\\bF&G\\b|Global Atlantic|Sammons|MassMutual"
+    },
+    {
+      "id": "prnewswire-insurance",
+      "name": "PR Newswire (insurance)",
+      "group": "insurance",
+      "kind": "news",
+      "url": "https://www.prnewswire.com/rss/financial-services-latest-news/insurance-list.rss",
+      "match": "annuit|\\bRILA\\b|MYGA|LIMRA|lifetime income|retirement income|pension risk"
     }
   ],
   "pages": [
@@ -900,6 +747,24 @@
       "url": "https://cognition.com/blog",
       "pattern": "^/blog/[a-z0-9.-]+$",
       "base": "https://cognition.com"
+    },
+    {
+      "id": "onehouse",
+      "name": "Onehouse",
+      "group": "data",
+      "kind": "blog",
+      "url": "https://www.onehouse.ai/blog",
+      "pattern": "^/blog/[a-z0-9-]+$",
+      "base": "https://www.onehouse.ai"
+    },
+    {
+      "id": "starburst",
+      "name": "Starburst",
+      "group": "data",
+      "kind": "blog",
+      "url": "https://www.starburst.io/blog/",
+      "pattern": "^/blog/[a-z0-9-]+/$",
+      "base": "https://www.starburst.io"
     }
   ],
   "hackernews": {
@@ -933,6 +798,14 @@
       "index",
       "distributed",
       "consensus",
+      "product manager",
+      "product management",
+      "pricing",
+      "saas",
+      "startup"
+    ],
+    "ai_min_points": 150,
+    "ai_keywords": [
       "llm",
       "gpt",
       "claude",
@@ -944,12 +817,7 @@
       "embedding",
       "inference",
       "model",
-      "ai ",
-      "product manager",
-      "product management",
-      "pricing",
-      "saas",
-      "startup"
+      "ai "
     ],
     "watch": [
       "aschenbrenner",

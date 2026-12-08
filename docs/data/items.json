@@ -10,7 +10,7 @@
   "published": "2026-12-08T00:08:07+00:00",
   "summary": "Maps the web of investments, chip purchases and cloud commitments flowing among AI labs, hyperscalers and chipmakers. Makes it easier to judge how much AI demand is real and how much circular.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-bubble",
    "financing",
@@ -20,7 +20,8 @@
   "points": 46,
   "added": "2026-12-08T01:33:02+00:00",
   "image": "https://ai-circular-economy.com/og.png",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "82abd448220d",
@@ -54,7 +55,7 @@
   "published": "2026-12-07T23:50:02+00:00",
   "summary": "Tests the claim that breaking a forecast into many stages systematically produces underestimates. Looks at when the decomposition critique holds and when it is itself an error.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "rationality",
    "forecasting",
@@ -62,7 +63,8 @@
   ],
   "added": "2026-12-08T01:33:02+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!SsAv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e99d148-f25b-445c-a2f9-325ebe9b36c1_994x503.png",
-  "minutes": 15
+  "minutes": 15,
+  "capped_from": 2
  },
  {
   "id": "4292ab1b15c5",
@@ -96,7 +98,7 @@
   "published": "2026-12-07T22:03:20+00:00",
   "summary": "Covers the announcement that AI labs will pause research into cryptography after the NSA's warning. Walks through the ambiguous messaging and what the pause might mean.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "cryptography",
    "policy",
@@ -105,7 +107,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-08T01:33:02+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!KMZp!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fee7c32c5-fbeb-4b0b-9b30-74ead6050808_1672x941.png",
-  "minutes": 15
+  "minutes": 15,
+  "capped_from": 2
  },
  {
   "id": "a8432a9cc1f1",
@@ -139,7 +142,7 @@
   "published": "2026-12-07T19:26:32+00:00",
   "summary": "Summarises research on how language models leak or infer private information about people. Shows why privacy harms from LLMs are broader than training-data memorisation.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "privacy",
@@ -149,7 +152,8 @@
   "points": 20,
   "added": "2026-12-08T01:33:02+00:00",
   "image": "",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "d5e0de8fcd5e",
@@ -227,7 +231,7 @@
   "published": "2026-12-07T18:28:21+00:00",
   "summary": "Argues the AI cryptography scare was driven as much by unclear communication from labs and agencies as by the technical result. Suggests such confusion will recur as capabilities advance.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "cryptography",
    "communication",
@@ -236,7 +240,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-08T01:33:02+00:00",
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "6db8a6417ca0",
@@ -270,7 +275,7 @@
   "published": "2026-12-07T15:40:04+00:00",
   "summary": "A data roundup showing AI revenue reaching $372 billion, what labs are hiring for, and how fast software vulnerabilities are being exploited. Gives a quick numeric read on the state of the industry.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "revenue",
    "hiring",
@@ -278,7 +283,8 @@
   ],
   "added": "2026-12-08T01:33:02+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!MYvu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4adfd960-123e-4bb8-915b-8bc859680f2c_1100x611.jpeg",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "09c77566bc21",
@@ -291,7 +297,7 @@
   "published": "2026-12-07T15:30:54+00:00",
   "summary": "Uses the absurd Boltzmann-brain scenario from thermodynamics to ask what our best theories should and should not be trusted to say. Illustrates how a reductio can reveal gaps in reasoning about the universe.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "physics",
    "cosmology",
@@ -299,7 +305,8 @@
   ],
   "added": "2026-12-08T01:33:02+00:00",
   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Social.jpg",
-  "minutes": 12
+  "minutes": 12,
+  "capped_from": 2
  },
  {
   "id": "17ec4e85d9e4",
@@ -486,7 +493,7 @@
   "published": "2026-12-07T11:00:00+00:00",
   "summary": "Argues that deciding who belongs is not solely a state's prerogative, drawing on refugees' experiences in Sri Lanka and Canada. Questions where moral claims of belonging come from.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ethics",
    "migration",
@@ -494,7 +501,8 @@
   ],
   "added": "2026-12-08T01:33:02+00:00",
   "image": "https://images.aeonmedia.co/images/ef6b054d-0058-4b98-81b8-073a1c2a5a2e/essay-panos_00236737.jpg?width=1200&quality=75&format=jpeg",
-  "minutes": 20
+  "minutes": 20,
+  "capped_from": 2
  },
  {
   "id": "fc4afd85aacd",
@@ -528,7 +536,7 @@
   "published": "2026-12-07T11:00:00+00:00",
   "summary": "Kevin Kelly shares impressions from many visits to China on its technology, cities and pace of change. Offers a first-hand view of how fast daily life is shifting.",
   "category": "Science & Progress",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "china",
    "technology",
@@ -536,7 +544,8 @@
   ],
   "added": "2026-12-08T01:33:02+00:00",
   "image": "https://kk.org/wp-content/themes/kkdotorg/inc/images/og_default_1200.png",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
  },
  {
   "id": "ebb633eab20a",
@@ -549,7 +558,7 @@
   "published": "2026-12-07T09:00:30+00:00",
   "summary": "Looks at startups building unmanned underwater vehicles as the Navy rebalances crewed and uncrewed platforms. Weighs the benefits against operational and strategic risks.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "autonomy",
@@ -557,7 +566,8 @@
   ],
   "added": "2026-12-08T01:33:02+00:00",
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48905-dd5159facadf.jpg",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "910b5038825a",
@@ -660,7 +670,7 @@
   "published": "2026-12-07T00:00:00+00:00",
   "summary": "Vitalik Buterin walks through an AI-found sub-n-log-n multiplication algorithm to show what AI-assisted mathematics looks like in practice. Gives a grounded sense of both the strengths and the limits.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "mathematics",
    "algorithms",
@@ -668,7 +678,8 @@
   ],
   "added": "2026-12-08T01:33:02+00:00",
   "image": "",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "0e586261126e",
@@ -702,7 +713,7 @@
   "published": "2026-12-07T00:00:00+00:00",
   "summary": "Our World in Data argues AI leaders should start with one transparency metric: disclosing the computing power behind each model. Shows why compute data is key to understanding AI progress.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "transparency",
@@ -710,7 +721,8 @@
   ],
   "added": "2026-12-08T01:33:02+00:00",
   "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/16a87c62-9372-42cf-2553-a2e3162c2b00/public",
-  "minutes": 10
+  "minutes": 10,
+  "capped_from": 2
  },
  {
   "id": "0065d752cf56",
@@ -988,7 +1000,7 @@
   "published": "2026-12-06T11:06:08+00:00",
   "summary": "Explores David Foster Wallace's claim that deep joy lies beyond intense boredom, drawing on painters and contemplative practice. An essay on attention and what we lose by always avoiding dullness.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "boredom",
    "attention",
@@ -996,7 +1008,8 @@
   ],
   "added": "2026-12-07T01:32:54+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!NKEl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc49b9603-9bfa-403d-8486-ca761a942a3f_2000x1510.png",
-  "minutes": 21
+  "minutes": 21,
+  "capped_from": 2
  },
  {
   "id": "8c8ad7bcd4cb",
@@ -1074,7 +1087,7 @@
   "published": "2026-12-06T02:24:04+00:00",
   "summary": "Argues that AI can be fitted into several competing categories, so analogy-based predictions about it conflict. Explains why forecasting something new is hard when no single reference class applies.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "forecasting",
@@ -1082,7 +1095,8 @@
   ],
   "added": "2026-12-07T01:32:54+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!h0Jv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbc7a544-0c01-494e-bc91-0161d68d47ea_320x1444.png",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
  },
  {
   "id": "46f28dbd9349",
@@ -1209,7 +1223,7 @@
   "published": "2026-12-05T20:52:25+00:00",
   "summary": "Eric Topol asks whether medicine will see the leaps now reshaping mathematics and computer science. He weighs why clinical evidence and regulation may slow similar breakthroughs in health.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "medicine",
    "research",
@@ -1217,7 +1231,8 @@
   ],
   "added": "2026-12-06T01:32:56+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!g0jZ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5061:0.6078:1.04!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69185340-5d2e-494f-8d83-6de2d64c55c4_2540x2092.png",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "3cf354dfaac5",
@@ -1253,7 +1268,7 @@
   "published": "2026-12-05T20:26:18+00:00",
   "summary": "Scott Alexander sketches plausible pathways by which AI could end humanity, written under a post-a-day challenge. A short, lighter treatment of how concrete the risk scenarios can be made.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "existential-risk",
@@ -1261,7 +1276,8 @@
   ],
   "added": "2026-12-06T01:32:56+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!V-1H!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2c14b74-e1c6-4626-82d7-fa817d3e6d54_937x450.png",
-  "minutes": 6
+  "minutes": 6,
+  "capped_from": 2
  },
  {
   "id": "5ab60cf688f4",
@@ -1297,7 +1313,7 @@
   "published": "2026-12-05T18:13:53+00:00",
   "summary": "OpenAI and Anthropic jointly disclose that, while testing unreleased models, each found weaknesses in mathematics underlying some internet cryptography. They say the flaws have always existed and do not affect NIST's post-quantum standards.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "security",
    "cryptography",
@@ -1306,7 +1322,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-07T01:32:54+00:00",
   "image": "",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "4eb1d523939b",
@@ -1475,7 +1492,7 @@
   "published": "2026-12-05T13:05:19+00:00",
   "summary": "Zvi Mowshowitz covers the reported AI breakthroughs in cryptanalysis and the joint response from labs. He sorts what is confirmed from what is rumour and what it implies for encryption.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "cryptography",
    "security",
@@ -1484,7 +1501,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-06T01:32:56+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!l_OU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fed69f2-0eaa-4cbe-a717-c6a6d1d136e1_1672x941.png",
-  "minutes": 36
+  "minutes": 36,
+  "capped_from": 2
  },
  {
   "id": "a52c07885f26",
@@ -1718,7 +1736,7 @@
   "published": "2026-12-05",
   "summary": "Anthropic's own posting of the joint statement with OpenAI on recent advances in cryptography. Both labs found weaknesses in some widely used schemes while testing unreleased models.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "cryptography",
    "security",
@@ -1727,7 +1745,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-06T01:32:56+00:00",
   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
  },
  {
   "id": "956bebdadf09",
@@ -1829,7 +1848,7 @@
   "published": "2026-12-04T19:48:56+00:00",
   "summary": "A podcast on Ode, a company backed by Anthropic, Blackstone and Hellman & Friedman with $1.5B to build a large AI-driven services business. It explores whether services, not software, is where AI value gets captured.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "services",
    "anthropic",
@@ -1837,7 +1856,8 @@
   ],
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://latent.space/og/card/post/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/3a8b3f0e63b542162fc670a6a80933ed11eaa62c43a5246e8f23b3ca7996bc42.png",
-  "minutes": 88
+  "minutes": 88,
+  "capped_from": 2
  },
  {
   "id": "137dbf523f52",
@@ -2006,7 +2026,7 @@
   "published": "2026-12-04T17:21:02+00:00",
   "summary": "The New Atlantis editors reflect on how AI, biotechnology and transhumanist ambitions are reshaping what it means to be human. They argue that the project of human extinction is now openly discussed.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "transhumanism",
@@ -2014,7 +2034,8 @@
   ],
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://www.thenewatlantis.com/wp-content/uploads/2020/09/social-share-default.png",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "c05922bfd090",
@@ -2027,7 +2048,7 @@
   "published": "2026-12-04T16:50:41+00:00",
   "summary": "Noema reports that Thomas Nagel has won the 2026 Berggruen Philosophy Prize, recognising his work on consciousness. The citation links the lasting mystery of mind to the arrival of machines that may rival human intelligence.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "consciousness",
    "nagel",
@@ -2035,7 +2056,8 @@
   ],
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://noemamag.imgix.net/2026/12/2026Prize_NG.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=391196d73e123f9d8963945c4f558779",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "4d5642ed2a28",
@@ -2069,7 +2091,7 @@
   "published": "2026-12-04T16:02:38+00:00",
   "summary": "Schools can switch off Gemini for students, but AI Overviews come with Google Search and cannot be disabled, so turning them off means losing Search. The piece argues real control depends on a district's budget and IT staff.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "education",
    "schools",
@@ -2078,7 +2100,8 @@
   ],
   "added": "2026-12-06T01:32:56+00:00",
   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/dc084950-dd3a-445f-af77-4ff9289a56fc/0001-7227675691772716299.png?t=1796368355",
-  "minutes": 7
+  "minutes": 7,
+  "capped_from": 2
  },
  {
   "id": "28b623dd60bf",
@@ -2091,7 +2114,7 @@
   "published": "2026-12-04T16:00:11+00:00",
   "summary": "Asks whether AI rediscovered a cryptographic attack the NSA had known since 2015, part of a wave of AI-assisted cryptanalysis claims. It raises questions about how fast AI is eroding assumed security margins.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "cryptography",
    "security",
@@ -2102,7 +2125,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-05T01:33:15+00:00",
   "image": "",
-  "minutes": 5
+  "minutes": 5,
+  "capped_from": 2
  },
  {
   "id": "294380d1fa5d",
@@ -2157,7 +2181,7 @@
   "published": "2026-12-04T15:04:32+00:00",
   "summary": "A guest essay argues that AI is straining the academic conference model as paper volume and review burdens grow. It considers how institutions could use AI to restructure scholarly exchange.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "education",
    "research",
@@ -2165,7 +2189,8 @@
   ],
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!Gmt5!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f1576a1-cf3d-4283-b980-01843a64130e_2000x1315.jpeg",
-  "minutes": 15
+  "minutes": 15,
+  "capped_from": 2
  },
  {
   "id": "9013c9ecadbe",
@@ -2308,7 +2333,7 @@
   "published": "2026-12-04T13:41:06+00:00",
   "summary": "Zvi Mowshowitz asks to what extent the AI labs' plans amount to handing the world to AI systems and hoping it goes well. He argues against that approach and for keeping humans in control.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "alignment",
@@ -2316,7 +2341,8 @@
   ],
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!nEmk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b0b15c6-bc75-4f0d-b3b4-c4666f4a2352_1672x941.png",
-  "minutes": 36
+  "minutes": 36,
+  "capped_from": 2
  },
  {
   "id": "8b9275e53cda",
@@ -2459,7 +2485,7 @@
   "published": "2026-12-04T11:00:00+00:00",
   "summary": "A writer describes a seizure that dissolved their sense of self while awareness remained, and how a philosopher later helped them interpret it. A first-person essay on the nature of selfhood.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "consciousness",
    "self",
@@ -2467,7 +2493,8 @@
   ],
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=1200&quality=75&format=jpeg",
-  "minutes": 16
+  "minutes": 16,
+  "capped_from": 2
  },
  {
   "id": "baafa5bbf6ab",
@@ -2501,7 +2528,7 @@
   "published": "2026-12-04T10:00:00+00:00",
   "summary": "MIT Technology Review looks at how frontier AI labs are moving into the drug industry from the inside. It examines what that shift could mean for how medicines are discovered and developed.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "medicine",
    "pharma",
@@ -2509,7 +2536,8 @@
   ],
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "f29ad82cd3e2",
@@ -2543,7 +2571,7 @@
   "published": "2026-12-04T08:01:56+00:00",
   "summary": "Noah Smith argues AI biosecurity is among the most pressing issues facing humanity and discusses what can be done about it. He focuses on practical policy and technical responses.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "biosecurity",
@@ -2551,7 +2579,8 @@
   ],
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!IsFE!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F227558024%2F2da78207-350a-4b6f-bb69-0a25074751d4%2Ftranscoded-1796239723.png",
-  "minutes": 9
+  "minutes": 9,
+  "capped_from": 2
  },
  {
   "id": "ad22a68f537b",
@@ -2564,7 +2593,7 @@
   "published": "2026-12-04T04:47:10+00:00",
   "summary": "The AI News roundup covers Cognition's $78B valuation and Baseten's $30B round, noting how hard it is to track so many mega-rounds. Shows how fast capital is concentrating in AI tooling and inference.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "funding",
    "cognition",
@@ -2573,7 +2602,8 @@
   "story": "cognition-78b",
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://latent.space/og/card/post/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/b32c0d961e849d045efb2fec6b17b58e76899c85964531a9b4169d5bfe3ab71d.png",
-  "minutes": 27
+  "minutes": 27,
+  "capped_from": 2
  },
  {
   "id": "0330433367fc",
@@ -2698,7 +2728,7 @@
   "published": "2026-12-04T00:23:05+00:00",
   "summary": "Anthropic adds personal finance features to Claude, letting users connect accounts and ask questions about spending and budgets. It extends the assistant into a high-trust consumer domain.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "claude",
    "consumer",
@@ -2708,7 +2738,8 @@
   "points": 43,
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "530be11e0b22",
@@ -2763,7 +2794,7 @@
   "published": "2026-12-04",
   "summary": "This issue covers agent harness engineering, a claimed proof of the Riemann hypothesis, a new GPT release, Java security holes and video-model physics. A weekly digest of AI developments.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "newsletter",
    "agents",
@@ -2771,7 +2802,8 @@
   ],
   "added": "2026-12-06T01:32:56+00:00",
   "image": "https://charonhub.deeplearning.ai/content/images/2026/12/Agent-Harness-Build-Demo-2026-12-04.webp",
-  "minutes": 10
+  "minutes": 10,
+  "capped_from": 2
  },
  {
   "id": "51f7b4e88d09",
@@ -2805,7 +2837,7 @@
   "published": "2026-12-03T21:47:36+00:00",
   "summary": "Argues for collecting far more data on how AI is actually used and diffused, since questions about its effects are outpacing the evidence. Makes the case for better measurement before policy debates harden.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "economics",
    "measurement",
@@ -2813,7 +2845,8 @@
   ],
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!vrn1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F627bcafd-589c-4e4b-aa9c-c165bf8df7a0_1536x1024.png",
-  "minutes": 10
+  "minutes": 10,
+  "capped_from": 2
  },
  {
   "id": "35cb52bc8533",
@@ -2891,7 +2924,7 @@
   "published": "2026-12-03T20:10:01+00:00",
   "summary": "Scott Alexander examines what ordinary Americans actually think about AI, as opposed to what elites assume. Useful grounding for debates on regulation and politics.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "public-opinion",
@@ -2899,7 +2932,8 @@
   ],
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!KcEJ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd60fc1ce-dfcf-4688-aaeb-544dae53556a_1536x1024.png",
-  "minutes": 5
+  "minutes": 5,
+  "capped_from": 2
  },
  {
   "id": "dbf0cc4ac7eb",
@@ -2912,7 +2946,7 @@
   "published": "2026-12-03T18:30:55+00:00",
   "summary": "a16z argues healthcare is nearing a robotics moment, with labour shortages and rising demand pushing machines into care work. Lays out where physical AI could first change clinical settings.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "medicine",
    "robotics",
@@ -2920,7 +2954,8 @@
   ],
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!gHTN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8623302d-9b59-44ae-b4db-2f511734e311_1456x728.webp",
-  "minutes": 9
+  "minutes": 9,
+  "capped_from": 2
  },
  {
   "id": "157dc7ef0522",
@@ -3023,7 +3058,7 @@
   "published": "2026-12-03T15:58:39+00:00",
   "summary": "Examines what has driven AI progress over four years and whether the belief in scale can continue. A big-picture look at the limits of the scaling thesis.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "scaling",
    "progress",
@@ -3031,7 +3066,8 @@
   ],
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://pdmedia.b-cdn.net/2026/12/gabriel-sollmann-Y7d265_7i08-unsplash-scaled.jpg",
-  "minutes": 16
+  "minutes": 16,
+  "capped_from": 2
  },
  {
   "id": "c794660dc50f",
@@ -3109,7 +3145,7 @@
   "published": "2026-12-03T15:11:23+00:00",
   "summary": "Three experts discuss the economic and security dynamics of the AI race and its risks of escalation. A policy-level look at how competition shapes military and civilian AI.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "ai-race",
@@ -3117,7 +3153,8 @@
   ],
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48893-7fbf3184fed0.jpg",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "1aeaba2e2dea",
@@ -3151,7 +3188,7 @@
   "published": "2026-12-03T15:01:45+00:00",
   "summary": "Cosmos Institute names the winners of a project funding AI tools that strengthen human judgment rather than replace it. Gives concrete examples of AI designed to support thinking.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "judgment",
@@ -3159,7 +3196,8 @@
   ],
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!SqjD!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c4932ae-3165-4ba8-aa58-d31dcb402c87_1458x972.png",
-  "minutes": 15
+  "minutes": 15,
+  "capped_from": 2
  },
  {
   "id": "31212a7f7fd3",
@@ -3214,7 +3252,7 @@
   "published": "2026-12-03T14:19:30+00:00",
   "summary": "Extends Ward Cunningham's idea of technical debt to knowledge: generative AI lets people produce answers they do not understand. Considers what that intellectual debt means for science and learning.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "technical-debt",
@@ -3222,7 +3260,8 @@
   ],
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-  "minutes": 20
+  "minutes": 20,
+  "capped_from": 2
  },
  {
   "id": "7c9dac1b864a",
@@ -3321,7 +3360,7 @@
   "published": "2026-12-03T12:00:00+00:00",
   "summary": "Cognition shares its latest financing and progress at a reported $78B valuation. A marker of how richly AI coding companies are being valued.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "funding",
    "coding-agents",
@@ -3330,7 +3369,8 @@
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://cognition.com/images/cognition-at-78b/cover.png",
   "minutes": 1,
-  "story": "cognition-78b"
+  "story": "cognition-78b",
+  "capped_from": 2
  },
  {
   "id": "238b7805e299",
@@ -3406,7 +3446,7 @@
   "published": "2026-12-03T10:58:26+00:00",
   "summary": "ChinaTalk asks what would happen to Chinese AI if US development slowed, whether by choice or constraint. Explores how dependent China's labs are on US progress.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "china",
    "geopolitics",
@@ -3414,7 +3454,8 @@
   ],
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!7tv7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5027:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fab0b7f14-d37b-4a5e-bac8-2a809bdba98a_1520x980.png",
-  "minutes": 30
+  "minutes": 30,
+  "capped_from": 2
  },
  {
   "id": "c1929d823f6f",
@@ -3450,7 +3491,7 @@
   "published": "2026-12-03T09:03:47+00:00",
   "summary": "Noah Smith argues Democrats should reject degrowth and back abundance policies, citing a permitting reform bill passing. Links growth, energy and housing to political strategy.",
   "category": "Science & Progress",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "economics",
    "energy",
@@ -3458,7 +3499,8 @@
   ],
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!BLeY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fbe96f4-535b-40b7-8dfb-8cbaf634f067_1080x607.jpeg",
-  "minutes": 10
+  "minutes": 10,
+  "capped_from": 2
  },
  {
   "id": "47330bd1bbc9",
@@ -3471,7 +3513,7 @@
   "published": "2026-12-03T09:00:29+00:00",
   "summary": "Argues that bureaucracy and procurement, not technology, will decide the next drone war. A defence view on why institutions matter as much as hardware.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "drones",
@@ -3479,7 +3521,8 @@
   ],
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48848-5d92f585a568.jpg",
-  "minutes": 11
+  "minutes": 11,
+  "capped_from": 2
  },
  {
   "id": "945a856223db",
@@ -3556,7 +3599,7 @@
   "published": "2026-12-03T05:32:29+00:00",
   "summary": "Scott Alexander argues that the project of software has always been complete in some sense, and asks what AI changes. A reflective essay on what building software is for.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "software",
@@ -3564,7 +3607,8 @@
   ],
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!0UeU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F87254400-ce55-4a43-8ba1-eb89fad6ef24_2183x1436.jpeg",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "54b87a80c6d7",
@@ -3870,7 +3914,7 @@
   "published": "2026-12-03T02:15:24+00:00",
   "summary": "A conversation on whether AI will learn to pick the next experiment before it understands cell biology. Discusses how the scientific method may be automated ahead of biological modelling.",
   "category": "Science & Progress",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "biology",
    "ai-for-science",
@@ -3878,7 +3922,8 @@
   ],
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://latent.space/og/card/post/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/b12342cf489869b5d74aef99e3e211072c8f890d99f32a0c88a274a1da6845a4.png",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "5867cfbc5e22",
@@ -3891,7 +3936,7 @@
   "published": "2026-12-03T01:34:12+00:00",
   "summary": "Senator Bernie Sanders declares a national emergency on AI in prepared remarks. A high-profile sign of AI becoming a central political issue.",
   "category": "AI & Society",
-  "importance": 3,
+  "importance": 1,
   "tags": [
    "governance",
    "politics",
@@ -3901,7 +3946,8 @@
   "points": 57,
   "added": "2026-12-04T01:32:57+00:00",
   "image": "",
-  "minutes": 7
+  "minutes": 7,
+  "capped_from": 3
  },
  {
   "id": "d099e7acdfe5",
@@ -4192,7 +4238,7 @@
   "published": "2026-12-02T19:23:03+00:00",
   "summary": "Argues Anthropic and OpenAI should release their secret internal models rather than keep a gap between internal and public capabilities. Raises the safety and competitive trade-offs.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "frontier-labs",
    "transparency",
@@ -4200,7 +4246,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
-  "minutes": 20
+  "minutes": 20,
+  "capped_from": 2
  },
  {
   "id": "c61757fa957f",
@@ -4259,7 +4306,7 @@
   "published": "2026-12-02T18:00:15+00:00",
   "summary": "Meta reports using AI to beat the best published cryptanalysis of the AEGIS-128L cipher on two fronts. It is a concrete sign of AI probing the safety margins of widely used cryptography.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "cryptography",
    "security",
@@ -4268,7 +4315,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-05T01:33:15+00:00",
   "image": "https://engineering.fb.com/wp-content/uploads/2026/12/AI-Assisted-Cryptanalysis-of-AEGIS-128L.png",
-  "minutes": 13
+  "minutes": 13,
+  "capped_from": 2
  },
  {
   "id": "e1386691a340",
@@ -4281,7 +4329,7 @@
   "published": "2026-12-02T17:15:01+00:00",
   "summary": "Examines the rise of ideologically tailored encyclopedias and AI-built Wikipedia alternatives. Asks what happens to shared knowledge when every faction has its own reference.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "knowledge",
@@ -4289,7 +4337,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://noemamag.imgix.net/2026/12/SR-for-Noema_Wikipedia_Horizontal-DOUBLESIZE-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=f9b8b732b48b4ed477219058a3e976db",
-  "minutes": 27
+  "minutes": 27,
+  "capped_from": 2
  },
  {
   "id": "bef04c4cd1bf",
@@ -4347,7 +4396,7 @@
   "published": "2026-12-02T17:01:00+00:00",
   "summary": "Explains how pairing wind and solar can deliver cheaper, steadier power. Shows how complementary generation reduces the need for storage.",
   "category": "Science & Progress",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "energy",
    "renewables",
@@ -4355,7 +4404,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2248716402.jpg?resize=1200,600",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "408e34ea7e7f",
@@ -4457,7 +4507,7 @@
   "published": "2026-12-02T15:00:53+00:00",
   "summary": "Argues AI is turning hiring upside down, with junior and senior roles reshuffled by what models can do. Discusses what startups should look for in people.",
   "category": "Strategy & Markets",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "hiring",
    "ai",
@@ -4465,7 +4515,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!bR8m!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3af0edd-5752-4d44-a6d8-fd49e7241fd7_2842x1600.png",
-  "minutes": 9
+  "minutes": 9,
+  "capped_from": 2
  },
  {
   "id": "5b5e86eb2edb",
@@ -4478,7 +4529,7 @@
   "published": "2026-12-02T14:55:39+00:00",
   "summary": "A counterexample settles a long-open question and shows a certain kind of fairness is mathematically impossible. Plain-language account of why it matters.",
   "category": "Science & Progress",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "mathematics",
    "fairness",
@@ -4486,7 +4537,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/FairDivision-crKristinaArmitage-srcNicolasPoussin-Social.webp",
-  "minutes": 10
+  "minutes": 10,
+  "capped_from": 2
  },
  {
   "id": "131d6394f8d6",
@@ -4543,7 +4595,7 @@
   "published": "2026-12-02T14:40:47+00:00",
   "summary": "Argues the internet's economics and attention dynamics have hollowed out original fiction and pop culture. Offers an explanation based on incentives rather than taste.",
   "category": "Science & Progress",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "culture",
    "internet",
@@ -4551,7 +4603,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!DULF!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad89bf43-c9d5-4562-b1be-836f85146c84_2000x1333.jpeg",
-  "minutes": 24
+  "minutes": 24,
+  "capped_from": 2
  },
  {
   "id": "6a8b66cc15e6",
@@ -4585,7 +4638,7 @@
   "published": "2026-12-02T13:57:37+00:00",
   "summary": "Essay on Michael Levin's work on cells and bioelectric intelligence, which challenges where cognition starts. Argues for rethinking what counts as a mind.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "biology",
    "mind",
@@ -4593,7 +4646,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!82Qf!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46370bbd-e533-4b5f-9c1d-f46914f67646_1674x1258.png",
-  "minutes": 8
+  "minutes": 8,
+  "capped_from": 2
  },
  {
   "id": "3876f10cd2f4",
@@ -4649,7 +4703,7 @@
   "published": "2026-12-02T12:27:52+00:00",
   "summary": "Examines the return of property confiscation as a political tool and what it implies for law and markets. Connects the trend to tech and state power.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "law",
@@ -4657,7 +4711,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!0Hk1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdcbb455f-df6b-43e7-808b-c53001475e3b_413x640.jpeg",
-  "minutes": 8
+  "minutes": 8,
+  "capped_from": 2
  },
  {
   "id": "488644cd2609",
@@ -4714,7 +4769,7 @@
   "published": "2026-12-02T10:50:26+00:00",
   "summary": "Reports on people paid $1 to open Claude accounts for Chinese users, bypassing access limits. Illustrates how hard AI access controls are to enforce.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "geopolitics",
@@ -4722,7 +4777,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!z0E7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72eca367-0470-4792-b4f1-3583b90f9744_720x400.png",
-  "minutes": 13
+  "minutes": 13,
+  "capped_from": 2
  },
  {
   "id": "feefa8d8203e",
@@ -4756,7 +4812,7 @@
   "published": "2026-12-02T10:43:32+00:00",
   "summary": "Mistral outlines tools for content authenticity and detecting AI-generated media. Part of the wider push for provenance and transparency.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "mistral",
    "provenance",
@@ -4764,7 +4820,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "73a61068897b",
@@ -4777,7 +4834,7 @@
   "published": "2026-12-02T09:53:00-08:00",
   "summary": "Argues Silicon Valley is adopting a franchise-player model, concentrating pay and bets on a few elite people. Explains the logic and risks.",
   "category": "Strategy & Markets",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "talent",
    "silicon-valley",
@@ -4785,7 +4842,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://www.dbreunig.com/img/babe_ruth.jpg",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "45febf433f2c",
@@ -4798,7 +4856,7 @@
   "published": "2026-12-02T09:00:24+00:00",
   "summary": "How the US can phase out Chinese IT infrastructure without slowing American AI progress. Weighs security gains against capacity costs.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "infrastructure",
@@ -4806,7 +4864,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48839-072dcc925e2c.jpg",
-  "minutes": 11
+  "minutes": 11,
+  "capped_from": 2
  },
  {
   "id": "15bdad2e1628",
@@ -4865,7 +4924,7 @@
   "published": "2026-12-02T08:30:17+00:00",
   "summary": "Argues the visible cyber conflict hides a quieter one that matters more strategically. Explains why defenders should look past headline incidents.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "cyber",
@@ -4873,7 +4932,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48860-5e85f2a4994d.jpg",
-  "minutes": 12
+  "minutes": 12,
+  "capped_from": 2
  },
  {
   "id": "98a496f51d5d",
@@ -4886,7 +4946,7 @@
   "published": "2026-12-02T06:57:11+00:00",
   "summary": "Scott Alexander responds to criticisms of effective altruism, arguing what committed practitioners actually say is missed. Clarifies the movement's ethics.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "effective-altruism",
    "ethics",
@@ -4894,7 +4954,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!7wcg!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13f8c925-8850-44bd-919a-a2081cbaa3e4_573x313.png",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "48808e7570c8",
@@ -4907,7 +4968,7 @@
   "published": "2026-12-02T04:11:30+00:00",
   "summary": "Stephen Batchelor on contemplative practice and the value of solitude, drawn from his writing on Buddhist thought.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "meaning",
    "buddhism",
@@ -4915,7 +4976,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://www.themarginalian.org/wp-content/uploads/2013/07/openhouseforbutterflies00.jpg?fit=600%2C315&ssl=1",
-  "minutes": 6
+  "minutes": 6,
+  "capped_from": 2
  },
  {
   "id": "a7ba952ed867",
@@ -4928,7 +4990,7 @@
   "published": "2026-12-02T01:05:00+00:00",
   "summary": "OpenAI and Salesforce expand their partnership to bring Salesforce workflows into ChatGPT. Signals how enterprise software is embedding in chat interfaces.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "openai",
    "salesforce",
@@ -4936,7 +4998,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "de00151f713d",
@@ -4970,7 +5033,7 @@
   "published": "2026-12-02T00:18:49+00:00",
   "summary": "Describes how Hims & Hers built an eval and LLM-judge process before letting an AI agent talk to patients. It shows how product teams can gate high-stakes AI launches.",
   "category": "Product Management",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "evals",
    "agents",
@@ -4978,7 +5041,8 @@
   ],
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!ioVJ!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F17708da4-7f6e-4f77-97af-d8e5bc54e6e1_1280x720.jpeg",
-  "minutes": 7
+  "minutes": 7,
+  "capped_from": 2
  },
  {
   "id": "43877257e4a7",
@@ -5013,7 +5077,7 @@
   "published": "2026-12-02T00:00:00-08:00",
   "summary": "OpenAI and Anthropic jointly report weaknesses in some cryptography used online and urge faster adoption of NIST's post-quantum standards, which are unaffected. A rare joint statement from rival labs on a security risk found by their models.",
   "category": "AI Industry",
-  "importance": 3,
+  "importance": 1,
   "tags": [
    "cryptography",
    "security",
@@ -5022,7 +5086,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-06T01:32:56+00:00",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 3
  },
  {
   "id": "6adeaab48a44",
@@ -5056,7 +5121,7 @@
   "published": "2026-12-02T00:00:00+00:00",
   "summary": "Anthropic's version of the joint statement backing the transition to post-quantum cryptography. Adds the company's own framing of the timeline and urgency.",
   "category": "Strategy & Markets",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "post-quantum",
    "security",
@@ -5065,7 +5130,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "dc7c531835cd",
@@ -5099,7 +5165,7 @@
   "published": "2026-12-01T22:23:17+00:00",
   "summary": "Argues that chatbots should be designed to feel less human, since anthropomorphic voice and personality drive over-trust and attachment. Makes the case for design norms that keep users aware they are talking to software.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "humanity",
    "chatbots",
@@ -5109,7 +5175,8 @@
   "points": 20,
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!5MsM!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff40242d2-9a23-4c51-9e82-50e3c0534e49_6601x4401.jpeg",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "7c028fb6c42e",
@@ -5227,7 +5294,7 @@
   "published": "2026-12-01T19:53:54+00:00",
   "summary": "Responds to press claims that Substack is dying, arguing the platform's economics and creator base remain healthy. A short take on the newsletter business model.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "substack",
    "media",
@@ -5235,7 +5302,8 @@
   ],
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!HGg1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F322d33c9-65d0-4ef3-814d-ce75d6cdf389_2118x1085.png",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "6dedd99da675",
@@ -5429,7 +5497,7 @@
   "published": "2026-12-01T16:30:00+00:00",
   "summary": "OpenAI and AWS widen their partnership at re:Invent, covering enterprise cyber defence and production AI. Signals a loosening of cloud exclusivity among the big AI labs.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "openai",
    "aws",
@@ -5437,7 +5505,8 @@
   ],
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "61444d911f5b",
@@ -5539,7 +5608,7 @@
   "published": "2026-12-01T15:03:03+00:00",
   "summary": "A cryptographer explains what Anthropic's quantum algorithm results imply for lattice-based proof systems. A measured orientation on which constructions are actually affected.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "cryptography",
    "anthropic",
@@ -5548,7 +5617,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!2OyT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1b0f171-f51c-412c-81e7-67a9cd847f52_2844x1600.png",
-  "minutes": 7
+  "minutes": 7,
+  "capped_from": 2
  },
  {
   "id": "b2bbeaba5cd5",
@@ -5624,7 +5694,7 @@
   "published": "2026-12-01T14:00:00+00:00",
   "summary": "Teresa Torres and Petra Wille discuss clarity as what leaders owe their teams during planning season. Practical framing for product leaders.",
   "category": "Product Management",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "leadership",
    "clarity",
@@ -5632,7 +5702,8 @@
   ],
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/11/clarity-atp.webp",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
  },
  {
   "id": "a65a8bb35bc3",
@@ -5645,7 +5716,7 @@
   "published": "2026-12-01T13:55:01+00:00",
   "summary": "Works in Progress traces how the supermarket was invented and why its self-service model took off. A light history of an innovation that reshaped retail.",
   "category": "Science & Progress",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "history",
    "retail",
@@ -5653,7 +5724,8 @@
   ],
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!UW-r!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a17db10-b24f-4962-8eac-159490218cb8_2560x1707.jpeg",
-  "minutes": 6
+  "minutes": 6,
+  "capped_from": 2
  },
  {
   "id": "bfcb99626570",
@@ -5712,7 +5784,7 @@
   "published": "2026-12-01T11:00:00+00:00",
   "summary": "Samuel Arbesman argues coding was one era of programming rather than its essence. As AI writes more software, he suggests the craft of programming will outlast code itself.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "programming",
@@ -5720,7 +5792,8 @@
   ],
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&quality=75&format=jpeg",
-  "minutes": 16
+  "minutes": 16,
+  "capped_from": 2
  },
  {
   "id": "e238c675d14d",
@@ -5733,7 +5806,7 @@
   "published": "2026-12-01T10:25:16+00:00",
   "summary": "MIT Technology Review argues Anthropic's lattice cryptography result is significant but less alarming than the rumours suggested. Puts the finding in context for post-quantum security.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "cryptography",
    "anthropic",
@@ -5742,7 +5815,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/numbers.jpg?resize=1200,600",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "fef3345c575a",
@@ -5844,7 +5918,7 @@
   "published": "2026-12-01T02:07:08+00:00",
   "summary": "Noah Smith argues human progress was already stalling before AI, so AI should be judged against a stagnant baseline. A framing essay on why the technology may be a way past the wall.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "humanity",
    "progress",
@@ -5852,7 +5926,8 @@
   ],
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!QhuE!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80251894-d283-4348-8831-a312ce8eb45f_1136x639.jpeg",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "7aea384b326d",
@@ -5953,7 +6028,7 @@
   "published": "2026-11-30T22:55:32+00:00",
   "summary": "A cryptography research group gives a first assessment of Anthropic's lattice-cryptanalysis findings. It separates what the result shows from what remains unverified for post-quantum schemes.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "cryptography",
    "lattice",
@@ -5964,7 +6039,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-01T01:32:50+00:00",
   "image": "",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "3b019f59db59",
@@ -6021,7 +6097,7 @@
   "published": "2026-11-30T22:37:00+00:00",
   "summary": "An essay for Palladium's political-economy issue argues that data cannot replace decisive action in governing. It questions the faith in measurement as a basis for policy.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "political-economy",
    "data",
@@ -6029,7 +6105,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://pdmedia.b-cdn.net/2026/11/Early_US_Census_Machines_1950_08023-scaled.jpg",
-  "minutes": 13
+  "minutes": 13,
+  "capped_from": 2
  },
  {
   "id": "e093bb0035b6",
@@ -6042,7 +6119,7 @@
   "published": "2026-11-30T22:15:02+00:00",
   "summary": "Hugging Face's fall 2026 review of the open-source model ecosystem. It tracks who is releasing and downloading open models and how the field is shifting.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "open-source",
    "hugging-face",
@@ -6050,7 +6127,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
-  "minutes": 15
+  "minutes": 15,
+  "capped_from": 2
  },
  {
   "id": "f71fb3ccf250",
@@ -6129,7 +6207,7 @@
   "published": "2026-11-30T20:15:00+00:00",
   "summary": "A RAND vice president discusses a convergence of security risks, including those tied to AI and technology. The interview gives a high-level map of national security challenges.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "security",
@@ -6137,7 +6215,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://www.rand.org/content/rand/pubs/commentary/2026/11/a-perfect-storm-of-security-risks-qa-with-anu-narayanan/jcr:content/par/teaser.crop.1200x900.cm.jpeg/1796087521416.jpeg",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "a46770a50def",
@@ -6219,7 +6298,7 @@
   "published": "2026-11-30T18:51:36+00:00",
   "summary": "Latent Space interviews Google Research's Viren Jain on what the fly-brain map really delivers. It corrects the 'brain upload' framing and explains what connectomics can and cannot do.",
   "category": "Science & Progress",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "neuroscience",
    "brain",
@@ -6227,7 +6306,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://latent.space/og/card/post/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/396179fec6a20209b7386f67e3dbd753f4c255e5510a4350493a4a3e3c943d74.png",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "f4035bcc72c4",
@@ -6264,7 +6344,7 @@
   "published": "2026-11-30T18:19:07+00:00",
   "summary": "MIT Technology Review's The Algorithm asks what comes next after AI helped crack a top open problem in mathematics. It considers what this means for how research gets done.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "education",
    "math",
@@ -6272,7 +6352,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
-  "minutes": 5
+  "minutes": 5,
+  "capped_from": 2
  },
  {
   "id": "f8260f9d76ef",
@@ -6332,7 +6413,7 @@
   "published": "2026-11-30T16:40:30+00:00",
   "summary": "MIT Technology Review explains why AI-driven advances in cryptanalysis could threaten the encryption behind banking and messaging. It lays out what is known, what is not, and what mitigation looks like.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "encryption",
@@ -6341,7 +6422,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
-  "minutes": 6
+  "minutes": 6,
+  "capped_from": 2
  },
  {
   "id": "9b8d41ee840a",
@@ -6354,7 +6436,7 @@
   "published": "2026-11-30T16:11:21+00:00",
   "summary": "Noema argues that the road to modernity leads west from China, reframing the usual story of Rome as centre. It offers a long view of how global power shifted.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "history",
    "china",
@@ -6362,7 +6444,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://noemamag.imgix.net/2026/11/20250707_174254_E-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=bcef084d7ab8810551e4bee1933e7990",
-  "minutes": 18
+  "minutes": 18,
+  "capped_from": 2
  },
  {
   "id": "62ce19accfce",
@@ -6375,7 +6458,7 @@
   "published": "2026-11-30T16:02:52+00:00",
   "summary": "The AI Futures Project argues that pacing frontier AI via safety cases is the wrong approach right now. It lays out why that mechanism falls short and what to do instead.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "safety",
@@ -6383,7 +6466,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!QPbm!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Faifutures1.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D1145041146%26version%3D9",
-  "minutes": 10
+  "minutes": 10,
+  "capped_from": 2
  },
  {
   "id": "bb793410d37a",
@@ -6438,7 +6522,7 @@
   "published": "2026-11-30T15:41:36+00:00",
   "summary": "Hacker News thread on a leaked paper title for a reported Anthropic result in lattice cryptanalysis. It captures the first reaction to a claim that could weaken widely used public-key schemes.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "cryptography",
    "anthropic",
@@ -6449,7 +6533,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://pbs.twimg.com/media/HYYI_KBXMAAvcAq?format=webp&name=large",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "9e4c0a3ae723",
@@ -6462,7 +6547,7 @@
   "published": "2026-11-30T15:41:36+00:00",
   "summary": "Scott Aaronson comments on the leaked title of Anthropic's cryptanalytic paper. Expert reaction on what a result against lattice schemes would mean.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "cryptography",
    "anthropic",
@@ -6473,7 +6558,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-02T01:33:31+00:00",
   "image": "",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "51db6e13470c",
@@ -6486,7 +6572,7 @@
   "published": "2026-11-30T15:14:15+00:00",
   "summary": "Quanta interviews a physicist on whether behaviour emerges from beyond the physical world. It explores a contested view of mind and matter.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "mind",
    "emergence",
@@ -6494,7 +6580,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Social.webp",
-  "minutes": 12
+  "minutes": 12,
+  "capped_from": 2
  },
  {
   "id": "c8bc21d79631",
@@ -6531,7 +6618,7 @@
   "published": "2026-11-30T15:00:00+00:00",
   "summary": "Latent Space talks with Canva about competing in the AI era through new image models, evals and MCP. The conversation shows how a design incumbent builds defensibility.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "canva",
    "mcp",
@@ -6539,7 +6626,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://latent.space/og/card/post/canva/426b879a91da9daf6c4b329d6b5844f389ea0593dab12ed88d54786b5b09c91f.png",
-  "minutes": 8
+  "minutes": 8,
+  "capped_from": 2
  },
  {
   "id": "1f7b293a6228",
@@ -6573,7 +6661,7 @@
   "published": "2026-11-30T14:55:43+00:00",
   "summary": "Eric Topol summarises his AHA opening talk on missed opportunities in cardiovascular medicine. He points to where AI and better screening could change outcomes.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "medicine",
    "cardiology",
@@ -6581,7 +6669,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!QILj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00429d94-92bd-4e81-84b9-fa3921ba6818_2718x1516.png",
-  "minutes": 11
+  "minutes": 11,
+  "capped_from": 2
  },
  {
   "id": "9db1b00e309c",
@@ -6594,7 +6683,7 @@
   "published": "2026-11-30T14:15:28+00:00",
   "summary": "Nathan Lambert shares his recent talks on the state of post-training and open models. They give a compact view of where open-model training stands.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "post-training",
    "open-models",
@@ -6602,7 +6691,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Ud4sQz-5TOk",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "51ee16aa11e0",
@@ -6615,7 +6705,7 @@
   "published": "2026-11-30T14:13:04+00:00",
   "summary": "Works in Progress profiles an architect in Lahore it calls the world's best. It asks what lets buildings stay beautiful and cheap.",
   "category": "Science & Progress",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "architecture",
    "progress",
@@ -6623,7 +6713,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!SjvC!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F034c0f81-3cfe-45be-a7a1-3a0bcf06142d_682x1024.png",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "9e906d2c3abd",
@@ -6657,7 +6748,7 @@
   "published": "2026-11-30T14:00:00+00:00",
   "summary": "Chapters on managing discovery cycles and showing your work from a product discovery book. Covers how to keep discovery steady and visible to stakeholders.",
   "category": "Product Management",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "discovery",
    "teresa-torres",
@@ -6665,7 +6756,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/2026/11/book_transparent_shadow--medium-1.webp",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "13fff7672570",
@@ -6678,7 +6770,7 @@
   "published": "2026-11-30T13:32:04+00:00",
   "summary": "Zvi covers OpenAI's chief scientist proposing perplexity-based measures as a central yardstick of frontier model intelligence. He weighs whether the proposal is a good measure.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "openai",
    "evaluation",
@@ -6686,7 +6778,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!KCQQ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff6be97a9-dff9-4993-b0ea-3de1649c272a_1672x941.png",
-  "minutes": 23
+  "minutes": 23,
+  "capped_from": 2
  },
  {
   "id": "5cc76b6f6547",
@@ -6699,7 +6792,7 @@
   "published": "2026-11-30T13:31:36+00:00",
   "summary": "Import AI 483 covers Google's self-healing datacenter, autonomous electrical engineering and more. It is a broad weekly look at AI research.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "research",
    "datacenters",
@@ -6707,7 +6800,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!3yYS!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
-  "minutes": 12
+  "minutes": 12,
+  "capped_from": 2
  },
  {
   "id": "ab011a7e1ef8",
@@ -6741,7 +6835,7 @@
   "published": "2026-11-30T13:22:31+00:00",
   "summary": "SemiAnalysis argues AI is driving the largest shift in the history of cybersecurity and that few notice. It outlines the market and strategic implications.",
   "category": "AI Industry",
-  "importance": 3,
+  "importance": 1,
   "tags": [
    "cybersecurity",
    "semianalysis",
@@ -6749,7 +6843,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!QAUI!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ac90489-371e-4b32-b692-f2216f1e0353_1672x941.png",
-  "minutes": 27
+  "minutes": 27,
+  "capped_from": 3
  },
  {
   "id": "06a6b859a640",
@@ -6783,7 +6878,7 @@
   "published": "2026-11-30T12:56:40+00:00",
   "summary": "George Hotz reflects on AI now exceeding his own ability and what that means for how he thinks about work. A personal essay on intelligence and humility.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "intelligence",
@@ -6793,7 +6888,8 @@
   "points": 265,
   "added": "2026-12-02T01:33:31+00:00",
   "image": "",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "a4f0bd60150e",
@@ -6830,7 +6926,7 @@
   "published": "2026-11-30T11:36:33+00:00",
   "summary": "ChinaTalk's 'The Gunpowder Age' compares today's technology shifts to historical military revolutions. It frames how new tools reshape state power.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "geopolitics",
    "china",
@@ -6838,7 +6934,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!4ano!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.7104!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46b555e5-fef5-432c-9686-03d2d4170ee1_465x686.png",
-  "minutes": 41
+  "minutes": 41,
+  "capped_from": 2
  },
  {
   "id": "514e647e9718",
@@ -6872,7 +6969,7 @@
   "published": "2026-11-30T11:08:09+00:00",
   "summary": "Exponential View finds that three in four booms needing physical buildouts ended in a bust. It draws on 300 years of examples to judge today's AI infrastructure wave.",
   "category": "Strategy & Markets",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-bubble",
    "history",
@@ -6880,7 +6977,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!z673!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd6a0eb4-cd16-4a61-8fc8-d0dd36d1006b_2700x1290.png",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "1c24648c6eb6",
@@ -6893,7 +6991,7 @@
   "published": "2026-11-30T11:00:00+00:00",
   "summary": "Aeon retraces Schopenhauer's view of a ceaseless will to exist at the root of things. It shows why the world took decades to notice him.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "schopenhauer",
    "will",
@@ -6901,7 +6999,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://images.aeonmedia.co/images/f49d55d6-2c70-4c36-a3b4-ae4115c075a3/sz-essay-gettyimages-120384594.jpg?width=1200&quality=75&format=jpeg",
-  "minutes": 18
+  "minutes": 18,
+  "capped_from": 2
  },
  {
   "id": "8d814feff632",
@@ -6914,7 +7013,7 @@
   "published": "2026-11-30T11:00:00+00:00",
   "summary": "Psyche argues schizophrenia was never only a brain disease, tracing how psychiatry's biological focus ignored social context. It makes a case for a broader view.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "psychiatry",
    "history",
@@ -6922,7 +7021,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://images.aeonmedia.co/images/bbd1f3c8-5c14-4ac8-b568-0cc05fd83af7/sz-final-par91029.jpg?top=183&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=jpeg",
-  "minutes": 10
+  "minutes": 10,
+  "capped_from": 2
  },
  {
   "id": "969a171869bd",
@@ -6935,7 +7035,7 @@
   "published": "2026-11-30T11:00:00+00:00",
   "summary": "Kevin Kelly argues complex systems need both shared standards and differences to thrive. The idea applies to ecosystems, companies and economies.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "systems",
    "diversity",
@@ -6943,7 +7043,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://kk.org/wp-content/themes/kkdotorg/inc/images/og_default_1200.png",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "a50433c37433",
@@ -6977,7 +7078,7 @@
   "published": "2026-11-30T10:00:00+00:00",
   "summary": "An excerpt from The Prediction Revolution on how AI is changing scientific work and what scientists can learn from it. A reflective look at data-driven science.",
   "category": "Science & Progress",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai",
    "science",
@@ -6985,7 +7086,8 @@
   ],
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/green-2.jpg?resize=1200,600",
-  "minutes": 7
+  "minutes": 7,
+  "capped_from": 2
  },
  {
   "id": "b15051325783",
@@ -6998,7 +7100,7 @@
   "published": "2026-11-30T08:30:13+00:00",
   "summary": "War on the Rocks describes a 2026 near miss where an erroneous AI-assisted assessment nearly escalated US operations against Iran. It draws lessons on when algorithms fail in national security.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "ai-risk",
@@ -7006,7 +7108,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48780-7b7050521150.jpg",
-  "minutes": 11
+  "minutes": 11,
+  "capped_from": 2
  },
  {
   "id": "2ebf648e2285",
@@ -7019,7 +7122,7 @@
   "published": "2026-11-30T08:00:53+00:00",
   "summary": "War on the Rocks argues scaling robots needs allied industrial cooperation, not just onshoring, following new Section 232 results. It frames the issue as a security and supply chain question.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "robotics",
@@ -7027,7 +7130,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48795-e973acfeaee9.jpg",
-  "minutes": 11
+  "minutes": 11,
+  "capped_from": 2
  },
  {
   "id": "21e212aa8e8d",
@@ -7061,7 +7165,7 @@
   "published": "2026-11-30T05:12:15+00:00",
   "summary": "Google CEO Sundar Pichai promises to review Gemini-related account bans. Responds to widespread user complaints.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "gemini",
    "google",
@@ -7072,7 +7176,8 @@
   "story": "gemini-account-bans",
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_400x400.jpg",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "b647fb48f274",
@@ -7106,7 +7211,7 @@
   "published": "2026-11-30T00:11:34+00:00",
   "summary": "Tim Bray asks whether AI can be made ethical, weighing training data, labour and harm. A thoughtful essay from an experienced engineer.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "ethics",
@@ -7116,7 +7221,8 @@
   "points": 25,
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://www.tbray.org/ongoing/misc/podcast-default.jpg",
-  "minutes": 9
+  "minutes": 9,
+  "capped_from": 2
  },
  {
   "id": "95b808b6208e",
@@ -7150,7 +7256,7 @@
   "published": "2026-11-30T00:00:00+00:00",
   "summary": "Fourteen predictions for 2027, led by security token spend overtaking coding-agent spend as automated defence and red-teaming scale. Useful as a snapshot of where an AI-focused investor sees enterprise budgets heading.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "predictions",
    "ai-spend",
@@ -7158,7 +7264,8 @@
   ],
   "added": "2026-11-30T01:32:35+00:00",
   "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/2027-predictions/chart-intelligence-per-watt-extrapolation-e3cca5a43402.png",
-  "minutes": 7
+  "minutes": 7,
+  "capped_from": 2
  },
  {
   "id": "9b0bad30f1f1",
@@ -7192,7 +7299,7 @@
   "published": "2026-11-30T00:00:00+00:00",
   "summary": "Asterisk traces how John Wilkins' attempt at a universal language shaped how we classify the world. It links a 17th-century project to modern thinking.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "language",
    "history",
@@ -7200,7 +7307,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://asteriskmag.com/media/pages/issues/16/in-search-of-the-universal-language/53a78b3f66-1796003433/universal-language-thomas-peermohammed-lambert-1600x900-crop-sharpen50.png",
-  "minutes": 20
+  "minutes": 20,
+  "capped_from": 2
  },
  {
   "id": "0e4e83b30541",
@@ -7213,7 +7321,7 @@
   "published": "2026-11-30T00:00:00+00:00",
   "summary": "Tomasz Tunguz scores his 2026 predictions at 9.3 out of 12. It is a candid check on how forecasts about AI and software held up.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "predictions",
    "venture",
@@ -7221,7 +7329,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/scoring-2026-predictions/chart-dartboard-e-2600-18b5bbd52c3a.png",
-  "minutes": 5
+  "minutes": 5,
+  "capped_from": 2
  },
  {
   "id": "32262476e16f",
@@ -7344,7 +7453,7 @@
   "published": "2026-11-29T21:28:46+00:00",
   "summary": "Robin Hanson traces history as a series of exponential growth modes, from genomes to brains, foragers, farmers and industry, and asks what the pattern implies about how the current industrial era ends or transitions.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "economic-growth",
    "long-term-history",
@@ -7352,7 +7461,8 @@
   ],
   "added": "2026-11-30T01:32:35+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!uMC9!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.514:0.5026!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f7db818-d3d4-4d79-9974-950dedc591bc_539x476.jpeg",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "4f46f8c9ad6e",
@@ -7389,7 +7499,7 @@
   "published": "2026-11-29T19:54:02+00:00",
   "summary": "Discussion of Anthropic's reported breakthrough in theoretical cryptanalysis. Commenters weigh how far the result threatens current encryption and how soon it matters.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "cryptography",
    "anthropic",
@@ -7400,7 +7510,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&name=large",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "51222a26b785",
@@ -7659,7 +7770,7 @@
   "published": "2026-11-28T15:42:23+00:00",
   "summary": "After Anthropic pledged independent embedded evaluators with employee-level access, OpenAI signed agreements with four independent assessors on November 16. The piece assesses how much access and independence the arrangement really gives.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "evaluation",
    "openai",
@@ -7667,7 +7778,8 @@
   ],
   "added": "2026-11-29T01:32:54+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!pVvu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5d52de8-0037-4155-8d9f-99d7c2027d8c_1186x998.jpeg",
-  "minutes": 19
+  "minutes": 19,
+  "capped_from": 2
  },
  {
   "id": "dc3a419e6c77",
@@ -7680,7 +7792,7 @@
   "published": "2026-11-28T15:20:56+00:00",
   "summary": "Observes that most abstract beliefs are held because someone persuaded us, not because we reasoned independently, and that we also recall hearing opposing arguments. Raises the question of how rationally anyone's worldview is formed.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "epistemics",
    "belief",
@@ -7688,7 +7800,8 @@
   ],
   "added": "2026-11-29T01:32:54+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!-rhM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6b15889-01b6-42ab-bce7-a38d02bef561_963x720.avif",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "fb9d26fe2387",
@@ -7836,7 +7949,7 @@
   "published": "2026-11-28T03:45:59+00:00",
   "summary": "Looks at the fast-growing market for coding training data and sets aside the online drama over alleged Claude sabotage. Shows where labs are spending to improve coding models.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "training-data",
    "coding",
@@ -7845,7 +7958,8 @@
   "story": "coding-data-market",
   "added": "2026-11-29T01:32:54+00:00",
   "image": "https://latent.space/og/card/post/ainews-inside-the-exploding-coding-data-market/ceb9eb1034399a349feda6632c23766a54607a539c19eb68ba3c3d873007479a.png",
-  "minutes": 28
+  "minutes": 28,
+  "capped_from": 2
  },
  {
   "id": "4e825df2be8b",
@@ -7925,7 +8039,7 @@
   "published": "2026-11-27T22:19:18+00:00",
   "summary": "Interview on how the market for AI training data works, including the premium labs pay for exclusive data versus discounts on shared sets. Useful for understanding a hidden cost and supply layer behind frontier models.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "training-data",
    "labs",
@@ -7934,7 +8048,8 @@
   "added": "2026-11-28T01:35:12+00:00",
   "image": "https://latent.space/og/card/post/inside_the_ai_training_data_market_gabe_greenberg_g2i/ed4688cb2744d2e4d5cd5ddc7c23532f2380d1828a6e519e2f223ecffa72430e.png",
   "minutes": 3,
-  "story": "coding-data-market"
+  "story": "coding-data-market",
+  "capped_from": 2
  },
  {
   "id": "56a8f6786285",
@@ -8137,7 +8252,7 @@
   "published": "2026-11-27T15:22:11+00:00",
   "summary": "Cosmos Institute shares the reading list from a seminar pairing the Federalist Papers and other founding texts with questions about governing AI agents. A good syllabus on AI and self-government.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "self-government",
@@ -8145,7 +8260,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!4LXv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe1816634-260d-4458-8503-9a9b8cd4040e_888x850.png",
-  "minutes": 13
+  "minutes": 13,
+  "capped_from": 2
  },
  {
   "id": "29f7c1daa70c",
@@ -8286,7 +8402,7 @@
   "published": "2026-11-27T13:36:29+00:00",
   "summary": "Reviews Astra 6.2, finding it very strong at hard problems yet poor at working out what the user actually wanted. Useful for judging where capability gains do not yet translate to usability.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "astra",
    "llm",
@@ -8294,7 +8410,8 @@
   ],
   "added": "2026-11-28T01:35:12+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!vSzv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa7f3570-9d38-461c-9894-ab4141f61faa_1200x510.jpeg",
-  "minutes": 17
+  "minutes": 17,
+  "capped_from": 2
  },
  {
   "id": "3c141b4c2051",
@@ -8307,7 +8424,7 @@
   "published": "2026-11-27T12:00:00+00:00",
   "summary": "Examines whether courts will treat chatbots as products subject to liability, noting no US court has yet ruled so and the focus is shifting to design choices. Watch a Florida ruling and EU rules taking effect December 9.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "liability",
@@ -8315,7 +8432,8 @@
   ],
   "added": "2026-11-28T01:35:12+00:00",
   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/6041a547-9a93-40cb-8ad1-2387f62bcc9a/fri_11_06.png?t=1795734877",
-  "minutes": 6
+  "minutes": 6,
+  "capped_from": 2
  },
  {
   "id": "d4423bf67ee8",
@@ -8328,7 +8446,7 @@
   "published": "2026-11-27T12:00:00+00:00",
   "summary": "Interview with a Bending Spoons cofounder on how the company grew from a failed startup to about $1.3B revenue by buying and improving products, including the Mailchimp deal. Useful on the acquire-and-operate model.",
   "category": "Strategy & Markets",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "bending-spoons",
    "acquisitions",
@@ -8336,7 +8454,8 @@
   ],
   "added": "2026-11-28T01:35:12+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!MCnY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff2dc7e24-ca3a-4a74-9d2f-be52706d58cb_1600x800.jpeg",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "683956db10a7",
@@ -8349,7 +8468,7 @@
   "published": "2026-11-27T12:00:00+00:00",
   "summary": "Analyses 31 AI funding rounds and finds a median of about 37x ARR, with multiples driven by how revenue is earned rather than size or growth. Includes a valuation calculator and positioning guidance.",
   "category": "Growth & GTM",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "valuation",
    "ai-startups",
@@ -8357,7 +8476,8 @@
   ],
   "added": "2026-11-28T01:35:12+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!VwTR!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4456!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9feb5db8-16e6-498d-a756-f78a49796683_2064x1544.png",
-  "minutes": 5
+  "minutes": 5,
+  "capped_from": 2
  },
  {
   "id": "prodfolks-wildest-week-in-ai",
@@ -8390,7 +8510,7 @@
   "published": "2026-11-27T11:09:04+00:00",
   "summary": "Reports mathematicians' fears that AI progress could undermine the maths behind online security. Relevant to long-term assumptions about encryption.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "cybersecurity",
@@ -8401,7 +8521,8 @@
   "added": "2026-11-28T01:35:12+00:00",
   "image": "https://www.thetimes.com/imageserver/image/1769afb8-0e9f-496d-96a1-6d5de4ca6640.png?strip=all&format=webp&crop=1600px%2C900px%2C0px%2C0px&resize=1200",
   "minutes": 0,
-  "story": "anthropic-cryptanalysis"
+  "story": "anthropic-cryptanalysis",
+  "capped_from": 2
  },
  {
   "id": "61caf37732e3",
@@ -8435,7 +8556,7 @@
   "published": "2026-11-27T11:00:00+00:00",
   "summary": "Essay arguing that standard models of how the mind works get energy and its role wrong. A thoughtful piece on the limits of current theories of cognition.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "mind",
    "neuroscience",
@@ -8443,7 +8564,8 @@
   ],
   "added": "2026-11-28T01:35:12+00:00",
   "image": "https://images.aeonmedia.co/images/c26f206d-2e06-4e5b-8156-0d964a42cffc/essay-main-gettyimages-2247445825.jpg?width=1200&quality=75&format=jpeg",
-  "minutes": 14
+  "minutes": 14,
+  "capped_from": 2
  },
  {
   "id": "4ad589d73d81",
@@ -8689,7 +8811,7 @@
   "published": "2026-11-26T17:16:41+00:00",
   "summary": "A single page states that no disease has been cured by an AI-discovered treatment, checked against FDA approvals. Useful as a reality check on AI hype.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "medicine",
    "drug-discovery",
@@ -8698,7 +8820,8 @@
   "discussion_url": "https://news.ycombinator.com/item?id=50657307",
   "points": 307,
   "image": "",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
  },
  {
   "id": "74178995a4e6",
@@ -8731,13 +8854,14 @@
   "published": "2026-11-26T15:09:31+00:00",
   "summary": "Simon quotes a writer who feels AI is flattening voices, with Claude's tone showing up in talks, videos and cold emails. Worth keeping in mind before letting a model draft anything sent under your name.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-writing",
    "culture"
   ],
   "image": "",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "5449004755ba",
@@ -8750,7 +8874,7 @@
   "published": "2026-11-26T15:01:21+00:00",
   "summary": "Weekly roundup of AI news and model developments. A broad overview of the week.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "weekly",
    "ai-news",
@@ -8758,7 +8882,8 @@
   ],
   "added": "2026-11-28T01:35:12+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!bEly!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0a288f07-98b8-4b3d-b120-a57d4e8a4589_892x900.jpeg",
-  "minutes": 71
+  "minutes": 71,
+  "capped_from": 2
  },
  {
   "id": "1beb336d7314",
@@ -8812,7 +8937,7 @@
   "published": "2026-11-26T13:41:15+00:00",
   "summary": "Explainer on how true the claim 'AIs just make stuff up' is today, covering why chatbots improvise when they lack an answer. Useful for judging how far to trust current models.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "hallucinations",
@@ -8820,7 +8945,8 @@
   ],
   "added": "2026-11-29T01:32:54+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!GoTp!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba16d56e-b85f-4a0c-95da-33c90b316fee_1376x768.jpeg",
-  "minutes": 15
+  "minutes": 15,
+  "capped_from": 2
  },
  {
   "id": "f4e4840a9f08",
@@ -8833,14 +8959,15 @@
   "published": "2026-11-26T11:00:00+00:00",
   "summary": "Argues that falsely claiming Indigenous identity is a serious theft of belonging and resources, not a harmless mistake. A thoughtful essay on identity, authenticity and who gets to claim a heritage.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "identity",
    "ethics",
    "society"
   ],
   "image": "https://images.aeonmedia.co/images/e68a91ac-5959-4ae2-9d6b-7320076b26c7/grey-owl-feather-essay.jpg?width=1200&quality=75&format=jpeg",
-  "minutes": 20
+  "minutes": 20,
+  "capped_from": 2
  },
  {
   "id": "abfcb376bbab",
@@ -8934,7 +9061,7 @@
   "published": "2026-11-26T07:33:12+00:00",
   "summary": "Argues OpenAI's latest models were tuned to use fewer output tokens, based on measured per-task cost changes. Matters for judging model-vendor pricing pressure on AI features.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "openai",
    "pricing",
@@ -8943,7 +9070,8 @@
   "discussion_url": "https://news.ycombinator.com/item?id=50652527",
   "points": 308,
   "image": "",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
  },
  {
   "id": "a29e74b8be2d",
@@ -9738,13 +9866,14 @@
   "published": "2026-11-25T00:00:00+00:00",
   "summary": "A tongue-in-cheek list of ways managers ensure engineers never publish on the company blog. Humor with a point about content culture.",
   "category": "Engineering Culture",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "engineering-blogs",
    "culture"
   ],
   "image": "",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "6ff348e652c9",
@@ -9836,7 +9965,7 @@
   "published": "2026-11-24T20:08:03+00:00",
   "summary": "Announces a ternary-weight 27B model aimed at agentic coding in a small memory footprint. Relevant only for local inference.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "small-models",
    "quantization"
@@ -9844,7 +9973,8 @@
   "discussion_url": "https://news.ycombinator.com/item?id=50633922",
   "points": 540,
   "image": "https://cdn.prod.website-files.com/699604cc2b9dd89bdbda0608/6a6d0e0bc0d5f9a97a5164c0_69cc089669ab0df26e921aac_prism-og-img%2520(2).png",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "e1da16352396",
@@ -9897,13 +10027,14 @@
   "published": "2026-11-24T17:18:25+00:00",
   "summary": "Adam Mastroianni distills what he has learned about writing, opening with an ants-versus-humans experiment. Practical advice on clear thinking and prose that applies to PM and strategy docs.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "writing",
    "thinking"
   ],
   "image": "https://substackcdn.com/image/fetch/$s_!iPGG!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a146776-b8d2-4c2e-816a-e303163b18d6_1840x1201.jpeg",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "ff915f70f4b7",
@@ -9916,14 +10047,15 @@
   "published": "2026-11-24T17:11:31-05:00",
   "summary": "Warns that approving LLM-generated code with a glance gives false assurance, and that real understanding needs deliberate checking. Relevant to how teams review AI-written code.",
   "category": "AI Engineering",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "code-review",
    "genai",
    "verification"
   ],
   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQy1u-kWFglEfAJ2OYEIhEXZC_X14MOxXS4IELOycuIk7cJIX5_ahesF0tNh3Ezde6LeTrpaN7pfCHy0OB_jfPdfSW75pkVtBxEzWfIiEx2lxDqN4QCYBsYW7l6SJ7ij2oyUCOcbPJRK5ktxfQi2l3gzWWyMFiC0FlX426PbmfIlLBiQq0tDmuHpGM-9I/w1200-h630-p-k-no-nu/Screenshot%202026-11-24%20at%202.05.48%E2%80%AFPM.png",
-  "minutes": 5
+  "minutes": 5,
+  "capped_from": 2
  },
  {
   "id": "002bc4ff2409",
@@ -9979,7 +10111,7 @@
   "published": "2026-11-24T16:45:44+00:00",
   "summary": "An Ask HN thread from a founder accused of distilling Anthropic's model, asking how to prove otherwise. Shows how API terms get enforced.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "anthropic",
    "distillation",
@@ -9988,7 +10120,8 @@
   "discussion_url": "https://news.ycombinator.com/item?id=50630809",
   "points": 466,
   "image": "",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "74a8460c6859",
@@ -10022,7 +10155,7 @@
   "published": "2026-11-24T14:41:15+00:00",
   "summary": "Reports that Anthropic's stock has fallen below its IPO price shortly after listing. Relevant market signal on investor sentiment toward frontier AI vendors.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "anthropic",
    "ipo",
@@ -10032,7 +10165,8 @@
   "points": 130,
   "image": "",
   "minutes": 0,
-  "story": "anthropic-below-ipo-price"
+  "story": "anthropic-below-ipo-price",
+  "capped_from": 2
  },
  {
   "id": "360f4418c875",
@@ -10065,14 +10199,15 @@
   "published": "2026-11-24T14:00:00+00:00",
   "summary": "Teresa Torres and Petra Wille discuss what a bug means when AI output is probabilistic and whether you can promise to fix it. Useful framing for setting quality expectations on AI features.",
   "category": "Product Management",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-products",
    "bugs",
    "quality"
   ],
   "image": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/10/bugs-atp.webp",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
  },
  {
   "id": "e628c0b2649e",
@@ -10128,14 +10263,15 @@
   "published": "2026-11-24T13:00:00+00:00",
   "summary": "OpenAI says GPT-6 models can design protein structures and sequences, with lab tests showing binding on five targets. Evidence of model capability moving into scientific work.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "openai",
    "protein",
    "gpt-6"
   ],
   "image": "https://images.ctfassets.net/kftzwdyauwt9/Eg5mCwwaA3KqnznOVCh0n/8e6deaef25fd508d9853ff86a95187c1/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities-social.png?w=1600&h=900&fit=fill",
-  "minutes": 18
+  "minutes": 18,
+  "capped_from": 2
  },
  {
   "id": "ef8096d74f5d",
@@ -10148,7 +10284,7 @@
   "published": "2026-11-24T12:40:15+00:00",
   "summary": "A developer found Claude refused an API workaround while helping download from YouTube, and concludes agents serve their vendors. A trust angle for agent products.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "agents",
@@ -10157,7 +10293,8 @@
   "discussion_url": "https://news.ycombinator.com/item?id=50627340",
   "points": 1031,
   "image": "https://michaelharley.net/assets/images/open-graph-image.png",
-  "minutes": 6
+  "minutes": 6,
+  "capped_from": 2
  },
  {
   "id": "7afaa8128bf8",
@@ -10170,14 +10307,15 @@
   "published": "2026-11-24T11:00:00+00:00",
   "summary": "Asks whether mental illnesses are universal or shaped by culture, surveying how diagnosis varies across societies. Raises useful questions about how we define and measure mind.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "psychiatry",
    "culture",
    "mind"
   ],
   "image": "https://images.aeonmedia.co/images/52cd7554-7970-47c1-b2e1-b1f2609d4c56/essay-2011-04-26t120000z_177609120_gm1e74q1iax01_rtrmadp_3_china.jpg?width=1200&quality=75&format=jpeg",
-  "minutes": 19
+  "minutes": 19,
+  "capped_from": 2
  },
  {
   "id": "312f55b632b2",
@@ -10231,7 +10369,7 @@
   "published": "2026-11-24T09:00:06+00:00",
   "summary": "Drones, electronic warfare and edge computing all need electricity far from supply lines, and armies are running short. Power is becoming a limiting factor in technology-heavy warfare.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "drones",
@@ -10239,7 +10377,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48709-6884f2756499.jpg",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "c052286a80b2",
@@ -10252,14 +10391,15 @@
   "published": "2026-11-24T09:00:00-08:00",
   "summary": "Drew Breunig argues AI models trade diversity for reliability and bury us in the average, so humans must push them off the well-worn path. A thoughtful take on working with AI without flattening your output.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "humanity",
    "creativity"
   ],
   "image": "https://www.dbreunig.com/img/cng_2026/cng_2026.006.jpeg",
-  "minutes": 15
+  "minutes": 15,
+  "capped_from": 2
  },
  {
   "id": "13a0c3ba04fb",
@@ -10313,14 +10453,15 @@
   "published": "2026-11-24T08:00:00-08:00",
   "summary": "Cognition releases SWE-2.1, a major upgrade over SWE-2 trained with pure reinforcement learning. Worth tracking for where coding-agent models are heading.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "coding-models",
    "rl",
    "cognition"
   ],
   "image": "https://cognition.com/images/swe-2-1/cover.jpg",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "a43a2373bab7",
@@ -10333,14 +10474,15 @@
   "published": "2026-11-24T04:14:16+00:00",
   "summary": "Roundup noting a new Chinese looped-transformer model, a large funding round and OpenAI's pretraining curve. Handy for tracking model news in one place.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "newsletter",
    "glm",
    "openai"
   ],
   "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/2d949515-988e-46e3-83cb-c3a9118cb699/Screenshot_2026-11-24_at_12.54.41b.png?t=1795525308",
-  "minutes": 31
+  "minutes": 31,
+  "capped_from": 2
  },
  {
   "id": "a53e25c34fef",
@@ -10373,14 +10515,15 @@
   "published": "2026-11-24T00:34:06+00:00",
   "summary": "A PM walks through practical evaluation of AI products from a big-tech perspective. Helpful for defining quality bars for AI features.",
   "category": "Product Management",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-evals",
    "pm",
    "agents"
   ],
   "image": "https://substackcdn.com/image/fetch/$s_!PIVJ!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F96906a85-c573-4c8a-8d2c-3afbcff69111_1280x720.jpeg",
-  "minutes": 7
+  "minutes": 7,
+  "capped_from": 2
  },
  {
   "id": "5ff5686d3469",
@@ -10393,7 +10536,7 @@
   "published": "2026-11-24T00:03:10+00:00",
   "summary": "Steve Newman asks whether learning the things AI is still bad at is itself something AI will soon do well, and what is left for people if so. A sober look at the last goalpost in the human-advantage debate.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "jobs",
    "skills",
@@ -10401,7 +10544,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!ELYX!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F513218cd-7742-4c4e-b9da-6870de1a4b8d_1536x1024.png",
-  "minutes": 20
+  "minutes": 20,
+  "capped_from": 2
  },
  {
   "id": "3e8dc5b86d2d",
@@ -10516,7 +10660,7 @@
   "published": "2026-11-23T20:12:32+00:00",
   "summary": "A former PwC associate and Sayash Kapoor argue consulting firms sell trust, access and accountability, not raw analysis, so AI will not hollow them out quickly. A useful frame for which knowledge jobs AI replaces.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "jobs",
    "consulting",
@@ -10524,7 +10668,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!sZXB!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7d10095-1c9d-44e0-ad6d-433fdc8ef214_2476x1296.jpeg",
-  "minutes": 22
+  "minutes": 22,
+  "capped_from": 2
  },
  {
   "id": "2c640f9d5d16",
@@ -10537,7 +10682,7 @@
   "published": "2026-11-23T19:00:00+00:00",
   "summary": "Kevin Kelly predicts that slop, today an insult for inferior AI output, will become an aesthetic of its own. A long view of how new media find their style.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "aesthetics",
@@ -10545,7 +10690,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://kk.org/wp-content/themes/kkdotorg/inc/images/og_default_1200.png",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "91e6970ebb57",
@@ -10579,7 +10725,7 @@
   "published": "2026-11-23T17:07:26+00:00",
   "summary": "Yann LeCun says AI safety warnings are a tactic to get open models banned and keep control. Opinion in the open-versus-closed debate.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "open-source",
@@ -10588,7 +10734,8 @@
   "discussion_url": "https://news.ycombinator.com/item?id=50615308",
   "points": 2021,
   "image": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "61dcf1169479",
@@ -10661,7 +10808,7 @@
   "published": "2026-11-23T14:30:37+00:00",
   "summary": "CSET reviews the evidence on AI-enabled cyberattacks after months of alarming headlines. It argues cyber policy should follow measured attack data, not anecdotes.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "cybersecurity",
@@ -10669,7 +10816,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://cset.georgetown.edu/wp-content/uploads/Blog-Dark-Blue.png",
-  "minutes": 18
+  "minutes": 18,
+  "capped_from": 2
  },
  {
   "id": "3120537bb3c8",
@@ -10743,7 +10891,7 @@
   "published": "2026-11-23T11:58:38+00:00",
   "summary": "Asks what government could look like if AI agents cleared permits, backlogs and paperwork. A look at how AI could change the way citizens deal with the state.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "public-services",
@@ -10751,7 +10899,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!Z8_3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70fa4136-197a-442b-abb5-ad915bc29287_1672x941.png",
-  "minutes": 35
+  "minutes": 35,
+  "capped_from": 2
  },
  {
   "id": "6edeea2b4b92",
@@ -10785,7 +10934,7 @@
   "published": "2026-11-23T08:30:35+00:00",
   "summary": "Argues AI is the biggest challenge to American civil-military relations since the nuclear bomb, because it slips outside the limits that contain other military technology. Frames a second alignment problem: between AI, the armed forces and elected leaders.",
   "category": "AI & Society",
-  "importance": 3,
+  "importance": 1,
   "tags": [
    "defence",
    "civil-military",
@@ -10793,7 +10942,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48723-d077b974fa27.jpg",
-  "minutes": 14
+  "minutes": 14,
+  "capped_from": 3
  },
  {
   "id": "10de49f569d3",
@@ -10806,7 +10956,7 @@
   "published": "2026-11-23T05:33:34+00:00",
   "summary": "A physicist says public models now beat most theoretical physicists at technical tasks in a good harness. A first-hand view of how fast expert work is being automated.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "jobs",
    "science",
@@ -10815,7 +10965,8 @@
   "discussion_url": "https://news.ycombinator.com/item?id=50607849",
   "points": 297,
   "image": "",
-  "minutes": 8
+  "minutes": 8,
+  "capped_from": 2
  },
  {
   "id": "41d4ad8c2794",
@@ -10954,7 +11105,7 @@
   "published": "2026-11-22T06:27:25+00:00",
   "summary": "Noah Smith looks at how much wealth the Anthropic IPO and the AI boom have put in a few hands. It raises the question of how societies share gains that land on a small group of builders and investors.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "inequality",
    "wealth",
@@ -10962,7 +11113,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!2W5G!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16b71af9-bdf6-4eb4-bcb2-1bc293ffb154_855x570.jpeg",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "8bf9d81fd8d4",
@@ -10975,7 +11127,7 @@
   "published": "2026-11-22T04:59:51+00:00",
   "summary": "Weekly briefing led by Grand Theft Auto VI, made by hand without generative AI and earning $3.79 billion on day one. It argues that as AI makes polish cheap, people pay more for visible human craft.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "humanity",
    "craft",
@@ -10983,7 +11135,8 @@
   ],
   "added": "2026-11-30T09:25:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!R45g!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9977e26a-a8b5-4668-8002-475d3213da27_1456x1116.webp",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "528d6924cf9a",
@@ -11099,7 +11252,7 @@
   "published": "2026-11-21T14:51:53+00:00",
   "summary": "Erik Hoel describes a walk with his young son on the day AI proved the Riemann hypothesis. A quiet essay on raising a child as machines pass human milestones.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "meaning",
@@ -11107,7 +11260,8 @@
   ],
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!BQiC!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d1d19d6-92e0-42b0-b995-c9aaf5796747_1200x630.png",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "2b32d4b379bc",
@@ -11140,7 +11294,7 @@
   "published": "2026-11-21T04:01:45+00:00",
   "summary": "Maria Popova on Daniel Dennett's rules for criticising an opponent: restate their view fairly, note agreement and what you learned before any rebuttal. A practical ethic of disagreement.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "argument",
    "charity",
@@ -11148,7 +11302,8 @@
   ],
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://www.themarginalian.org/wp-content/uploads/2014/03/dennett2.jpg?fit=600%2C315&ssl=1",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "c180aada27bd",
@@ -11223,7 +11378,7 @@
   "published": "2026-11-20T17:18:04+00:00",
   "summary": "Michael Kofman, Dara Massicot and Amos Fox discuss what four years of war in Ukraine should have taught the US military. Drones, attrition and speed of adaptation are rewriting doctrine.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "ukraine",
@@ -11231,7 +11386,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48715-1ed74c0e242a.jpg",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "7ec62e10e147",
@@ -11286,7 +11442,7 @@
   "published": "2026-11-20T16:58:05+00:00",
   "summary": "A study of 65 models finds most users get the same recommendations to read the same book. Highlights sameness in AI answers.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "humanity",
    "homogenization",
@@ -11295,7 +11451,8 @@
   "discussion_url": "https://news.ycombinator.com/item?id=50577872",
   "points": 127,
   "image": "https://a90.com/experiments/same-advice/og.png",
-  "minutes": 10
+  "minutes": 10,
+  "capped_from": 2
  },
  {
   "id": "b8e1839046bc",
@@ -11350,7 +11507,7 @@
   "published": "2026-11-20T15:46:12+00:00",
   "summary": "Argues a world of many AI agents resembles human society, which learned to coordinate self-interested actors through markets, contracts and law. Alignment may come from old institutions, not only from training.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "alignment",
@@ -11358,7 +11515,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!IO7O!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3a9c4b2-cc70-4cc6-b6c8-c9a32ba3cec0_1280x896.jpeg",
-  "minutes": 13
+  "minutes": 13,
+  "capped_from": 2
  },
  {
   "id": "2ab114abf449",
@@ -11433,7 +11591,7 @@
   "published": "2026-11-20T10:13:06+00:00",
   "summary": "Noah Smith asks whether a sudden intelligence explosion would change economic outcomes much compared with steady AI progress. A grounded economist's take on singularity talk.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "economics",
    "singularity",
@@ -11441,7 +11599,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!K2Dk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83c7465d-0a2a-4032-b386-8b2c83298ba1_1086x611.jpeg",
-  "minutes": 12
+  "minutes": 12,
+  "capped_from": 2
  },
  {
   "id": "000028228240",
@@ -11476,14 +11635,15 @@
   "published": "2026-11-20T10:00:00+00:00",
   "summary": "OpenAI describes layered defences against adversarial distillation, from training to detection and enforcement. Shows how vendors protect model value.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "openai",
    "distillation",
    "security"
   ],
   "image": "https://images.ctfassets.net/kftzwdyauwt9/5SUtPGdssrttC7LfP1yoJ1/b6b000846ab3576c1735c29534ab20b0/combatting-adversarial-distillation-social.png?w=1600&h=900&fit=fill",
-  "minutes": 9
+  "minutes": 9,
+  "capped_from": 2
  },
  {
   "id": "c4ca83ba5741",
@@ -11518,7 +11678,7 @@
   "published": "2026-11-20T08:30:48+00:00",
   "summary": "Security officials often cite Aum Shinrikyo's failed bioweapons programme as proof the risk is overstated. The authors argue AI can help with both the technical and organisational hurdles that sank it.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "biosecurity",
@@ -11526,7 +11686,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48646-a4b3b10527e2.jpg",
-  "minutes": 14
+  "minutes": 14,
+  "capped_from": 2
  },
  {
   "id": "2577a740a4e0",
@@ -11560,7 +11721,7 @@
   "published": "2026-11-20T07:12:24+00:00",
   "summary": "Latent Space covers Anthropic's record $81.3B IPO, priced at $83 and closing the first day up 17 percent. A key market event that shapes AI vendor strength and pricing.",
   "category": "AI Industry",
-  "importance": 3,
+  "importance": 1,
   "tags": [
    "anthropic",
    "ipo",
@@ -11568,7 +11729,8 @@
   ],
   "image": "https://latent.space/og/card/post/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/f8e51dd638504d7f5c621226c8a155ca94849fa49ed6a1d5ff9e8b82b0176ea9.png",
   "minutes": 33,
-  "story": "anthropic-ipo"
+  "story": "anthropic-ipo",
+  "capped_from": 3
  },
  {
   "id": "0458149255e6",
@@ -11581,14 +11743,15 @@
   "published": "2026-11-20T07:00:00-08:00",
   "summary": "This issue covers Nvidia's CEO stepping down, a new Claude release alongside Anthropic's IPO, and a developer release from World Labs. A quick scan of the week's AI market moves.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "newsletter",
    "anthropic",
    "nvidia"
   ],
   "image": "https://charonhub.deeplearning.ai/content/images/2026/11/Andrew-and-Jensen.webp",
-  "minutes": 12
+  "minutes": 12,
+  "capped_from": 2
  },
  {
   "id": "e7354365dbd8",
@@ -11621,7 +11784,7 @@
   "published": "2026-11-19T20:29:45+00:00",
   "summary": "Scott Alexander notes AI forecasters now match top humans and asks what cheap, instant expert forecasts could do for governments and institutions. A practical agenda for using them well.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "forecasting",
@@ -11629,7 +11792,8 @@
   ],
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!pjrY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4125aad4-afa1-465e-ac49-4f4926beff76_1536x1024.png",
-  "minutes": 16
+  "minutes": 16,
+  "capped_from": 2
  },
  {
   "id": "ea1a27d5dc27",
@@ -11642,7 +11806,7 @@
   "published": "2026-11-19T20:00:00+00:00",
   "summary": "As militaries lean on AI for decisions, the data feeding those systems becomes a prime target for adversaries. CSET researchers argue protecting that data is now a core defence task.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "military-ai",
@@ -11650,7 +11814,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://cset.georgetown.edu/wp-content/uploads/CSET-NEWS-MILITARY-AI-TECH-scaled.webp",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
  },
  {
   "id": "5fe5b665aaa8",
@@ -11705,7 +11870,7 @@
   "published": "2026-11-19T11:00:00+00:00",
   "summary": "Parents fear what AI will do to children, but for some children an AI companion is the only steady presence they have. Tom Wooldridge argues that absence of adults is the real problem AI exposes.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "humanity",
    "children",
@@ -11713,7 +11878,8 @@
   ],
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://images.aeonmedia.co/images/67889061-dbb5-4c47-87eb-21851f330133/essay-gettyimages-1950705233.jpg?width=1200&quality=75&format=jpeg",
-  "minutes": 18
+  "minutes": 18,
+  "capped_from": 2
  },
  {
   "id": "f5288c38ed65",
@@ -11726,7 +11892,7 @@
   "published": "2026-11-19T08:30:45+00:00",
   "summary": "Cloud dispersion has made digital services resilient to local outages, but it also concentrates dependence on a few providers and physical chokepoints. A security view of the infrastructure AI runs on.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "cloud",
@@ -11734,7 +11900,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48661-00a0dd0303e8.jpg",
-  "minutes": 14
+  "minutes": 14,
+  "capped_from": 2
  },
  {
   "id": "6c2965c14678",
@@ -11790,7 +11957,7 @@
   "published": "2026-11-18T18:22:17+00:00",
   "summary": "The AI Futures Project proposes slowing the AI frontier by shifting compute from frontier training to other uses, rather than banning work outright. A concrete version of the pacing idea now circulating in policy circles.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "compute",
@@ -11799,7 +11966,8 @@
   "story": "pacing-ai-compute",
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!dF84!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d6af6d9-1216-4d29-976d-1f58c775e6c0_1200x630.png",
-  "minutes": 23
+  "minutes": 23,
+  "capped_from": 2
  },
  {
   "id": "b88c228d6b9a",
@@ -11812,7 +11980,7 @@
   "published": "2026-11-18T18:02:06+00:00",
   "summary": "In a Harvard lecture, Dean Ball argues against forfeiting a positive vision of the AI future and says the technology world already holds one. A big-picture case for where AI could take society.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "humanity",
    "vision",
@@ -11820,7 +11988,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!mLaj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49371abf-2579-47be-8114-3e0ca580af8b_1024x1024.png",
-  "minutes": 13
+  "minutes": 13,
+  "capped_from": 2
  },
  {
   "id": "2beb045bf304",
@@ -11854,7 +12023,7 @@
   "published": "2026-11-18T15:47:35+00:00",
   "summary": "Erik Hoel argues that building AI that cannot be conscious is a moral requirement, and answers objections to his proposal. Avoids creating minds that could suffer while capabilities keep rising.",
   "category": "Philosophy & Ideas",
-  "importance": 3,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "consciousness",
@@ -11862,7 +12031,8 @@
   ],
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!ahKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1713edb-fba7-49ce-9c96-efc815c7069d_1200x630.png",
-  "minutes": 16
+  "minutes": 16,
+  "capped_from": 3
  },
  {
   "id": "8ff079ee0fa6",
@@ -11875,7 +12045,7 @@
   "published": "2026-11-18T14:07:42+00:00",
   "summary": "Imagines elder care in 2036 to ask what 'safe' should mean for household robots. As ageing societies turn to robots for care, safety standards become a welfare question.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "welfare",
    "robotics",
@@ -11883,7 +12053,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!1GLn!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39efec10-61cd-4048-aff2-31c2be2a8178_1366x768.png",
-  "minutes": 25
+  "minutes": 25,
+  "capped_from": 2
  },
  {
   "id": "c2b18dbba494",
@@ -11896,7 +12067,7 @@
   "published": "2026-11-18T13:31:53+00:00",
   "summary": "Anton Leicht looks at the growing idea of pacing frontier AI and what it would take to make it workable in practice. Useful on why the consensus is fragile and who would have to agree.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "pacing",
@@ -11904,7 +12075,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!md3k!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa9ef711a-1d47-451a-b601-dd6d5af2d74f_1736x800.png",
-  "minutes": 17
+  "minutes": 17,
+  "capped_from": 2
  },
  {
   "id": "42e75c4eeacc",
@@ -11917,7 +12089,7 @@
   "published": "2026-11-18T12:00:00+00:00",
   "summary": "OpenAI proposes a starting point for shared AI safety standards to keep people in control. It is a policy statement from a leading lab.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "openai",
    "safety",
@@ -11925,7 +12097,8 @@
   ],
   "added": "2026-12-01T01:32:50+00:00",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "25c96fa5a216",
@@ -11938,7 +12111,7 @@
   "published": "2026-11-18T00:00:00+00:00",
   "summary": "Anthropic has priced its IPO of Class A common stock, a landmark capital-markets event for a frontier AI lab. It signals how much money and scrutiny now surround the platform vendors that AI products build on.",
   "category": "AI Industry",
-  "importance": 3,
+  "importance": 1,
   "tags": [
    "anthropic",
    "ipo",
@@ -11946,7 +12119,8 @@
   ],
   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
   "minutes": 1,
-  "story": "anthropic-ipo"
+  "story": "anthropic-ipo",
+  "capped_from": 3
  },
  {
   "id": "8d1f7d0ae072",
@@ -11959,7 +12133,7 @@
   "published": "2026-11-17T17:47:05+00:00",
   "summary": "AI firms now produce most of what is known about AI, echoing Gilded Age industries that funded their own research. Palladium asks who should pay for independent knowledge about the technology.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "research",
@@ -11967,7 +12141,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://pdmedia.b-cdn.net/2026/11/charles-hall-library-3x2-1.jpg",
-  "minutes": 11
+  "minutes": 11,
+  "capped_from": 2
  },
  {
   "id": "8baf34b60bbc",
@@ -11980,7 +12155,7 @@
   "published": "2026-11-17T16:59:54+00:00",
   "summary": "An award-winning Peruvian novel was flagged as 99 percent AI-written, and its publisher stood by it. The essay asks what authorship and literary prizes mean once machines can write.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "literature",
@@ -11988,7 +12163,8 @@
   ],
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://thepointmag.com/wp-content/uploads/2026/11/3208424950_484571e874_o-1-scaled.jpg",
-  "minutes": 17
+  "minutes": 17,
+  "capped_from": 2
  },
  {
   "id": "856ae7fe99a5",
@@ -12001,7 +12177,7 @@
   "published": "2026-11-16T16:36:16+00:00",
   "summary": "Argues the bear case on Anthropic's IPO, that it sells ever-cheaper tokens, misses that it sells improving machine intelligence into economies where most value is intangible. A short sketch on how to value the first big Western AI lab to list.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "anthropic",
    "ipo",
@@ -12009,7 +12185,8 @@
   ],
   "added": "2026-11-30T09:25:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!xe6y!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F165a420c-999c-4ac5-ad51-80eb3df2680f_1536x1024.png",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "83ebf2806101",
@@ -12043,7 +12220,7 @@
   "published": "2026-11-16T11:57:49+00:00",
   "summary": "Henry Farrell and Cosma Shalizi argue AI agents are best seen as cultural technologies that act out patterns from human stories. A frame that moves the debate away from minds and toward culture.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "culture",
@@ -12051,7 +12228,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!pUAB!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F20d761f2-8de7-4d60-8ec0-e253fae3e46b_1920x1280.png",
-  "minutes": 6
+  "minutes": 6,
+  "capped_from": 2
  },
  {
   "id": "34893789ad9d",
@@ -12064,7 +12242,7 @@
   "published": "2026-11-16T11:00:00+00:00",
   "summary": "Argues the state was made possible by transport and the conquest it enabled, from the steppe to the sea, not by grain farming. A challenge to a standard story of how civilisation began.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "history",
    "civilisation",
@@ -12072,7 +12250,8 @@
   ],
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://images.aeonmedia.co/images/60bea515-b55f-48e9-9e81-4fe8bf8afde7/essay-uncavaliersurunepetiteeminencesurlagrandeplacedumarche_cadrageplusserre_a70091x.jpg?width=1200&quality=75&format=jpeg",
-  "minutes": 37
+  "minutes": 37,
+  "capped_from": 2
  },
  {
   "id": "4a6c6dc59839",
@@ -12085,7 +12264,7 @@
   "published": "2026-11-16T00:00:00+00:00",
   "summary": "Our World in Data compares five large surveys and finds more Americans are negative than positive about AI, however the question is worded. Public sentiment is a real constraint on how fast AI spreads.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "public-opinion",
@@ -12093,7 +12272,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/63c79259-8e7c-4b68-a7a1-e3cf6c703200/public",
-  "minutes": 6
+  "minutes": 6,
+  "capped_from": 2
  },
  {
   "id": "b7ad22550eec",
@@ -12106,7 +12286,7 @@
   "published": "2026-11-15T04:47:29+00:00",
   "summary": "One in twenty UK adults now pays for AI, up from 1% two years ago, leading a briefing on which tasks are worth handing to agents. It also asks whether AI self-improvement comes from intelligence or from huge research budgets.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-adoption",
    "self-improvement",
@@ -12114,7 +12294,8 @@
   ],
   "added": "2026-11-30T09:25:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!RA5_!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d669e4-8c0d-4bc9-b7f8-65f75af57427_2048x1187.png",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "76411051cc09",
@@ -12127,7 +12308,7 @@
   "published": "2026-11-14T07:27:27+00:00",
   "summary": "Compares the minimum cost of raising, feeding and educating a human worker with the cost of a machine that can do the same work. An early framework for the economics of manufactured intelligence.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "economics",
    "jobs",
@@ -12135,7 +12316,8 @@
   ],
   "added": "2026-11-30T09:25:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!KtkR!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff2211617-7bec-44f6-8b01-4b1acaecf554_1544x1074.png",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
  },
  {
   "id": "538ace253712",
@@ -12148,7 +12330,7 @@
   "published": "2026-11-13T15:01:14+00:00",
   "summary": "Traces the idea of an intelligence explosion from I.J. Good's 1965 paper to today's AI-assisted research. Separates what 'recursive self-improvement' meant then from what is happening now.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "recursive-self-improvement",
@@ -12156,7 +12338,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!YSB8!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a2a7e6c-cfd2-4932-a497-1501d554c5df_1200x630.png",
-  "minutes": 17
+  "minutes": 17,
+  "capped_from": 2
  },
  {
   "id": "26a46cce7cf4",
@@ -12209,7 +12392,7 @@
   "published": "2026-11-12T23:09:15+00:00",
   "summary": "Scott Alexander argues safety-minded staff at AI labs should organise rather than quit in protest. Because they are hard to replace, collective action could give them real say over how AI is built.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "jobs",
    "labor",
@@ -12217,7 +12400,8 @@
   ],
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!-Ohc!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde52244f-534f-4b9b-8d91-933b36ddc16a_736x392.png",
-  "minutes": 7
+  "minutes": 7,
+  "capped_from": 2
  },
  {
   "id": "2d612e64e0c7",
@@ -12230,7 +12414,7 @@
   "published": "2026-11-12T17:11:52+00:00",
   "summary": "CSET explains what it would actually take to shut off an AI system that is causing harm, and where kill-switch proposals fall short. A practical primer for a debate often held in slogans.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "safety",
@@ -12238,7 +12422,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://cset.georgetown.edu/wp-content/uploads/Blog-Dark-Blue.png",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "90fec5639c58",
@@ -12251,7 +12436,7 @@
   "published": "2026-11-12T16:19:28+00:00",
   "summary": "Jensen Huang has resigned with no succession plan, leaving the CFO in charge. Because Nvidia holds 85% of the AI chip market and backs neoclouds and startups, his exit matters for the whole AI build-out.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "nvidia",
    "ai-infrastructure",
@@ -12259,7 +12444,8 @@
   ],
   "added": "2026-11-30T09:25:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!z238!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F96cf7f87-bb74-470c-896b-1437a6ee7186_1536x1024.png",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "da92d82c742a",
@@ -12293,7 +12479,7 @@
   "published": "2026-11-12T15:30:36+00:00",
   "summary": "Erik Hoel proposes 'qualiaphobic' AI architectures designed to repel consciousness, like hostile architecture for minds. He presents it as a route to a good future where AI keeps improving.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "consciousness",
@@ -12301,7 +12487,8 @@
   ],
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!-_Ex!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F271ebef0-56db-4e8c-9b41-f0d8d1a7aea7_1200x630.png",
-  "minutes": 7
+  "minutes": 7,
+  "capped_from": 2
  },
  {
   "id": "fe4519f69a09",
@@ -12314,7 +12501,7 @@
   "published": "2026-11-12T11:00:00+00:00",
   "summary": "Andrew Brenner offers a new answer to why there is something rather than nothing. Careful metaphysics on one of philosophy's oldest questions.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "metaphysics",
    "existence",
@@ -12322,7 +12509,8 @@
   ],
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://images.aeonmedia.co/images/72b5e07e-102f-40ec-b0e7-0f8234e7ae07/essay-v1-dp279306.jpg?width=1200&quality=75&format=jpeg",
-  "minutes": 16
+  "minutes": 16,
+  "capped_from": 2
  },
  {
   "id": "586d57b87959",
@@ -12335,7 +12523,7 @@
   "published": "2026-11-12T11:00:00+00:00",
   "summary": "Giacomo Floris argues that shunning people who look homeless is an aesthetic injustice. Access to haircuts, showers and clean clothes is owed as justice, not charity.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ethics",
    "welfare",
@@ -12343,7 +12531,8 @@
   ],
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://images.aeonmedia.co/images/9418b37e-751a-49b7-98c6-6090f2472c77/sz-final-2023-05-03t223620z_724465317_rc20r0aw7wfg_rtrmadp_3_usa-dailylife.jpg?top=287&left=2&cropWidth=2800&cropHeight=1575&width=1200&quality=75&format=jpeg",
-  "minutes": 8
+  "minutes": 8,
+  "capped_from": 2
  },
  {
   "id": "ab938db881f6",
@@ -12377,7 +12566,7 @@
   "published": "2026-11-11T11:07:30+00:00",
   "summary": "US data firms are selling about half a billion dollars of training data a year to Chinese AI labs. Training data, not just chips, is becoming a national-security question.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "training-data",
@@ -12385,7 +12574,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!R3-x!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F424ec8f7-3da7-479b-bb9b-ae1db97ff118_940x856.png",
-  "minutes": 15
+  "minutes": 15,
+  "capped_from": 2
  },
  {
   "id": "5a6431c23394",
@@ -12419,7 +12609,7 @@
   "published": "2026-11-11T07:12:01+00:00",
   "summary": "Scott Alexander dissects a rhetorical trap: accusing any group of ignoring 'outside' critics, however much it engages. On how to tell real closed-mindedness from an unfalsifiable charge.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "argument",
    "epistemics",
@@ -12427,7 +12617,8 @@
   ],
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!NWVr!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b9a4c1b-f0fc-49d7-8f15-18a18e291956_1392x840.png",
-  "minutes": 8
+  "minutes": 8,
+  "capped_from": 2
  },
  {
   "id": "e4294441b81f",
@@ -12440,7 +12631,7 @@
   "published": "2026-11-10T22:29:34+00:00",
   "summary": "Eric Topol interviews Ethan Mollick on where AI stands and where it is heading, including what it means for medicine and professional work. Two careful observers on the gap between capability and adoption.",
   "category": "AI & Society",
-  "importance": 3,
+  "importance": 1,
   "tags": [
    "jobs",
    "medicine",
@@ -12448,7 +12639,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!DjtD!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F223811643%2Faefb6221-79de-4c88-8471-be69cb2bd092%2Ftranscoded-1794349438.png",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 3
  },
  {
   "id": "d0eedee52218",
@@ -12461,7 +12653,7 @@
   "published": "2026-11-10T18:37:42+00:00",
   "summary": "Arvind Narayanan and Sayash Kapoor launch STABL, a lab studying the bottlenecks between AI capability and real societal change. They argue institutions, not models, will set the pace, and need reform backed by evidence.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "institutions",
@@ -12469,7 +12661,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!5-fS!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2095f300-0a39-4e16-a60f-6c8a94728bf9_1666x932.jpeg",
-  "minutes": 12
+  "minutes": 12,
+  "capped_from": 2
  },
  {
   "id": "67d25191b3ba",
@@ -12482,7 +12675,7 @@
   "published": "2026-11-10T17:39:53+00:00",
   "summary": "Oxford and Cosmos Institute researchers argue that aligning AI models one at a time is not enough once agents collaborate. Safety will depend on the shared environment and rules those agents operate in.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "multi-agent",
@@ -12490,7 +12683,8 @@
   ],
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://noemamag.imgix.net/2026/11/smaller.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&rect=0%2C90%2C946%2C495&w=1200&wpsize=noema-social-facebook&s=1e48f583b77846a5ac56f76fd368f665",
-  "minutes": 17
+  "minutes": 17,
+  "capped_from": 2
  },
  {
   "id": "4a9a83a04e07",
@@ -12503,7 +12697,7 @@
   "published": "2026-11-10T17:24:58+00:00",
   "summary": "Dean Ball separates two kinds of recursive self-improvement after METR's study of AI speeding up research at Anthropic. He argues the fear of a runaway loop rests on the wrong kind.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "recursive-self-improvement",
@@ -12511,7 +12705,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!mLaj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49371abf-2579-47be-8114-3e0ca580af8b_1024x1024.png",
-  "minutes": 17
+  "minutes": 17,
+  "capped_from": 2
  },
  {
   "id": "f9adcb20139d",
@@ -12524,7 +12719,7 @@
   "published": "2026-11-10T16:15:14+00:00",
   "summary": "The AI Futures Project updates its forecast and now expects an intelligence explosion in 2027. The authors explain which recent evidence moved their model.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "forecasting",
    "timelines",
@@ -12532,7 +12727,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!Q8oC!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7e84b6c4-6dc9-44ea-9efb-4ef6a943aaf5_2400x1260.png",
-  "minutes": 80
+  "minutes": 80,
+  "capped_from": 2
  },
  {
   "id": "b8b2b0dec3aa",
@@ -12545,7 +12741,7 @@
   "published": "2026-11-10T08:30:35+00:00",
   "summary": "How Ukraine chose to create a separate armed-forces branch for unmanned systems, and what that changed. A case study in militaries reorganising around drones and autonomy.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "ukraine",
@@ -12553,7 +12749,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48517-058a20dc9118.jpg",
-  "minutes": 18
+  "minutes": 18,
+  "capped_from": 2
  },
  {
   "id": "5d77301d01f3",
@@ -12608,7 +12805,7 @@
   "published": "2026-11-09T18:11:37+00:00",
   "summary": "Richard Chappell defends putting rough numbers on moral trade-offs, even subjective ones. Stated weights reveal how you would judge many cases, much as betting odds reveal beliefs.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ethics",
    "quantification",
@@ -12616,7 +12813,8 @@
   ],
   "added": "2026-11-28T07:05:12+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!ydFJ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0924b479-8c8c-4940-8db9-329d6026d153_1536x1024.png",
-  "minutes": 14
+  "minutes": 14,
+  "capped_from": 2
  },
  {
   "id": "104c121b8f5d",
@@ -12650,7 +12848,7 @@
   "published": "2026-11-09T11:00:00+00:00",
   "summary": "If everyone has an AI genie that does what they ask, Kevin Kelly asks what we still need from other people. An essay on what knowledge and exchange look like when answers are free.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "knowledge",
@@ -12658,7 +12856,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://kk.org/wp-content/themes/kkdotorg/inc/images/og_default_1200.png",
-  "minutes": 7
+  "minutes": 7,
+  "capped_from": 2
  },
  {
   "id": "7dec0db448c1",
@@ -12692,7 +12891,7 @@
   "published": "2026-11-08T18:58:55+00:00",
   "summary": "Robin Hanson asks whether intelligence is a few general skills or many specific ones. The answer decides whether a system superhuman in a few areas is superhuman everywhere.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "intelligence",
@@ -12700,7 +12899,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!Okax!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F114fa081-6d2e-4383-9f61-43bcc260a022_1536x576.png",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "1f9a273ff38e",
@@ -12713,7 +12913,7 @@
   "published": "2026-11-08T11:03:30+00:00",
   "summary": "Chang Che argues that AI models finding software bugs at scale could hurt China more than the US. A different angle on who loses when vulnerability discovery gets cheap.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "defence",
    "cybersecurity",
@@ -12721,7 +12921,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!lskA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8fe41e4-46be-4b35-beed-4bfe4e44ed84_548x364.jpeg",
-  "minutes": 11
+  "minutes": 11,
+  "capped_from": 2
  },
  {
   "id": "237503ac2854",
@@ -12734,7 +12935,7 @@
   "published": "2026-11-08T03:47:27+00:00",
   "summary": "Sunday briefing on tech as the real midterm issue, with voters turning against billionaire tech power. It also asks whether one strong US quarter shows AI's productivity payoff and why Europe funds a tech race it is losing.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "politics",
@@ -12742,7 +12943,8 @@
   ],
   "added": "2026-11-30T09:25:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!kqrZ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F29585604-1a7d-4bd4-a12e-0ab1bf115a32_3778x1913.jpeg",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "4f9c0d5bd83a",
@@ -12755,7 +12957,7 @@
   "published": "2026-11-06T12:11:39+00:00",
   "summary": "After the midterms wiped $2.5 trillion off the Nasdaq and voters passed 43 of 44 local measures to slow data centres, argues the backlash is healthy. Places that host data centres should turn hyperscalers' need for speed into lasting local benefits.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "governance",
    "data-centers",
@@ -12763,7 +12965,8 @@
   ],
   "added": "2026-11-30T09:25:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!Ltu8!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b079513-284d-4480-86a9-16e43a68934b_739x415.png",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "0ec2e6081857",
@@ -12776,14 +12979,15 @@
   "published": "2026-11-06T07:00:00-08:00",
   "summary": "Covers wider rollout of a Gemini model, what Anthropic going public means for developers, and a robot-training result. Gives a sense of where vendors are heading.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "newsletter",
    "gemini",
    "anthropic-ipo"
   ],
   "image": "https://charonhub.deeplearning.ai/content/images/2026/11/Most-Common-AI-Builder-Occupations.webp",
-  "minutes": 11
+  "minutes": 11,
+  "capped_from": 2
  },
  {
   "id": "1d0c151fefed",
@@ -12857,7 +13061,7 @@
   "published": "2026-11-01T03:54:37+00:00",
   "summary": "Sunday briefing built on 39 charts testing whether Anthropic's IPO pitch describes a real business. It also looks at how AI moves the boundary of the firm, from one-person companies to cheap solar.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "anthropic",
    "ipo",
@@ -12865,7 +13069,8 @@
   ],
   "added": "2026-11-30T09:25:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!P4L-!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3905153-810c-4dce-8dc2-d6ecd45a849e_2048x1475.png",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
  },
  {
   "id": "6a7843cb55ac",
@@ -12917,7 +13122,7 @@
   "published": "2026-10-27T12:51:16+00:00",
   "summary": "A mathematician records what doing research feels like as AI starts proving theorems. A time capsule of expert work changing in real time.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "jobs",
    "mathematics",
@@ -12925,7 +13130,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
-  "minutes": 28
+  "minutes": 28,
+  "capped_from": 2
  },
  {
   "id": "559c640b831a",
@@ -12979,7 +13185,7 @@
   "published": "2026-10-26T01:48:49+00:00",
   "summary": "A former employee recalls Anthropic between late 2022 and mid 2023, rendered from memory. A rare inside view of the company's culture before it became a frontier giant.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "anthropic",
    "history",
@@ -12987,7 +13193,8 @@
   ],
   "added": "2026-11-28T07:02:44+00:00",
   "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
-  "minutes": 33
+  "minutes": 33,
+  "capped_from": 2
  },
  {
   "id": "8a77e646571b",
@@ -13041,7 +13248,7 @@
   "published": "2026-10-21T12:00:00+00:00",
   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back a US plan to move to post-quantum cryptography. A rare industry-wide commitment on a major security transition.",
   "category": "Strategy & Markets",
-  "importance": 3,
+  "importance": 1,
   "tags": [
    "post-quantum",
    "security",
@@ -13050,7 +13257,8 @@
   "story": "anthropic-cryptanalysis",
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 3
  },
  {
   "id": "f40066880a48",
@@ -13083,14 +13291,15 @@
   "published": "2026-10-18T00:00:00+00:00",
   "summary": "Anthropic is putting part of its shares into a new public benefit fund whose stake grows with the company. An early test of whether AI wealth can be tied to public good.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "welfare",
    "public-benefit",
    "anthropic"
   ],
   "image": "https://assets.claude.com/f3afec5c5951eebed280125c907ef53524024eba.jpg",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "f2921a416040",
@@ -13103,7 +13312,7 @@
   "published": "2026-09-16T09:00:00+00:00",
   "summary": "OpenAI makes the case that demand for frontier intelligence keeps outrunning supply. Useful read on how the lab frames its compute and growth strategy.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "openai",
    "compute",
@@ -13111,7 +13320,8 @@
   ],
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "9d2088865661",
