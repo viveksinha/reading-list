@@ -9,6 +9,10 @@ Outside work they read philosophy and big-idea essays (ethics, mind, meaning, sc
 and how AI is changing the wider world: defence, medicine, the economy and jobs, welfare and social
 security, poverty and opportunity, and what it means to be human.
 
+A separate **Annuities & Insurance** section serves a second reader: a competitive analyst and
+strategist in the US annuity market. It sits on its own tab, hidden from the main list and the
+RSS feed, and is scored by its own rules below.
+
 ## Categories (pick exactly one)
 
 | Category | Covers |
@@ -28,6 +32,7 @@ security, poverty and opportunity, and what it means to be human.
 | Science & Progress | science news, energy, chips and hardware, biotech, progress studies, how technology changes the economy |
 | AI & Society | how AI changes defence and security, medicine and health, the economy and jobs, welfare and social security, poverty and opportunity, governance and law |
 | Philosophy & Ideas | philosophy, ethics, mind and consciousness, meaning, history of ideas, AI and what it means to be human |
+| Annuities & Insurance | US annuities (fixed, indexed, RILA, variable, MYGA, income), life insurers and their strategy, sales data, regulation, private-equity and reinsurance moves |
 
 ## Importance (1-3)
 
@@ -71,6 +76,29 @@ Defence pieces with no technology angle are skipped.
 
 Philosophy & Ideas is scored on its own terms, not work relevance: a deep, original essay is 2,
 an exceptional one (or one on AI and mind/ethics) is 3; book reviews, news and light pieces are 1.
+
+## Annuities & Insurance
+
+Scored for a competitive analyst and strategist in the US annuity market, not for the main reader.
+Use this category only for US life and annuity business; P&C, health, auto, home and Medicare
+items are skipped. The "keep it high level" rules above do not apply here: carrier news *is*
+the competitive intelligence.
+
+- **3 = Must read.** Quarterly sales results and rankings (LIMRA, Wink, Beacon), product launches,
+  repricing or withdrawals by major carriers, M&A and private-equity or asset-manager deals for
+  insurers (Apollo/Athene, KKR/Global Atlantic, Brookfield, Blackstone), offshore or Bermuda
+  reinsurance, ratings actions on major carriers, and rules that change how annuities are sold
+  (DOL fiduciary rule, NAIC best-interest model, SEC rules for RILAs, state laws).
+- **2 = Worth reading.** Analysis of market trends (rates and spreads, distribution shifts,
+  in-plan annuities, RIA and fee-based annuities, longevity and income design), executive moves
+  at top carriers, earnings commentary on annuity books, private-credit risk in insurer portfolios.
+- **1 = Skim.** Routine hires and awards, small carriers, single-advisor opinion pieces.
+- **Skip:** consumer explainers ("How much does a $100,000 annuity pay"), agent sales tips,
+  lead-generation posts and anything outside the US market.
+
+Tags: 2-4 lowercase keywords, the first naming the product or theme: `fia`, `rila`, `myga`,
+`variable`, `income`, `life`, `regulation`, `pe-insurers`, `reinsurance`, `sales-data`,
+`distribution` or `ratings`. Add the carrier name when one is central (`athene`, `jackson`).
 
 ## People to watch
 
@@ -120,7 +148,8 @@ After scoring, write `docs/data/brief.json`:
 {"date": "YYYY-MM-DD", "headline": "...", "text": "...", "picks": ["<id>", "..."]}
 ```
 
-- `picks`: 3-5 ids of the most important items **published in the last 3 days** (check each
+- `picks`: 3-5 ids of the most important items **published in the last 3 days**, never from
+  Annuities & Insurance (the brief belongs to the main list) (check each
   item's `published`; never pick an older item, however important).
 - `headline`: one line, under 90 characters, naming what changed, not a teaser.
 - `text`: 2-3 plain sentences tying the picks together. State only what the picked items say,

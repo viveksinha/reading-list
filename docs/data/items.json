@@ -152,6 +152,27 @@
   "minutes": 0
  },
  {
+  "id": "d5e0de8fcd5e",
+  "title": "Brighthouse scraps $4.1bn Aquarian sale as buyer’s financing falls short",
+  "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/brighthouse-scraps-4-1bn-aquarian-sale-as-buyers-financing-falls-short-600187.aspx",
+  "source": "Insurance Business (US)",
+  "source_id": "insurance-business-us",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-07T19:21:58+00:00",
+  "summary": "Brighthouse called off its $4.1 billion sale to Aquarian after the buyer's financing fell short, and the insurer is back on the market. Delaware regulators are also tightening scrutiny of private-capital buyers of insurers.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "pe-insurers",
+   "brighthouse",
+   "regulation"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "https://cdn-res.keymedia.com/cms/images/us/003/0270_639322680932329805.jpg",
+  "minutes": 5
+ },
+ {
   "id": "7bee32cfa5b2",
   "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
   "url": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
@@ -3483,6 +3504,48 @@
   "minutes": 34
  },
  {
+  "id": "ef2df008321c",
+  "title": "Wink, Inc. Releases 3rd Quarter, 2026 Annuity Sales Results",
+  "url": "https://www.winkintel.com/2026/12/wink-inc-releases-3rd-quarter-2026-annuity-sales-results/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-03T05:37:35+00:00",
+  "summary": "Wink's Q3 2026 annuity sales release: a record quarter for structured annuities, with results by product line and the top carriers in each. The quarterly benchmark for market share across the US annuity market.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "sales-data",
+   "rila",
+   "wink"
+  ],
+  "story": "wink-q3-2026-annuity-sales",
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "https://www.winkintel.com/wp-content/uploads/2014/03/WINK_Logo.jpg",
+  "minutes": 8
+ },
+ {
+  "id": "ac69e94b89ea",
+  "title": "Moore on the Market, 12/2/2026",
+  "url": "https://www.winkintel.com/2026/12/moore-on-the-market-12-2-2026/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-03T05:36:08+00:00",
+  "summary": "Wink's weekly roundup of life and annuity product changes, including new products, crediting changes and withdrawals from carriers such as Revol One Financial. A quick scan of competitor moves.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "sales-data",
+   "fia"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 1
+ },
+ {
   "id": "3d3cb9f0960c",
   "title": "The “Project Of Software” Has Always Been Complete",
   "url": "https://www.astralcodexten.com/p/the-project-of-software-has-always",
@@ -3501,6 +3564,169 @@
   ],
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!0UeU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F87254400-ce55-4a43-8ba1-eb89fad6ef24_2183x1436.jpeg",
+  "minutes": 2
+ },
+ {
+  "id": "54b87a80c6d7",
+  "title": "Wink: Structured annuity sales soar 22% to record $24.4 billion",
+  "url": "https://www.winkintel.com/2026/12/wink-structured-annuity-sales-soar-22-to-record-24-4-billion/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-03T05:27:26+00:00",
+  "summary": "Structured annuity (RILA) sales hit a record $24.4 billion in Q3 2026, up 22% from a year earlier, while total annuity sales stayed roughly flat. The mix keeps shifting toward RILAs as carriers compete for that segment.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "rila",
+   "sales-data",
+   "wink"
+  ],
+  "story": "wink-q3-2026-annuity-sales",
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "7a523df8edc3",
+  "title": "New products, new benefits: What insurers are bringing to market in 2027",
+  "url": "https://www.winkintel.com/2026/12/new-products-new-benefits-what-insurers-are-bringing-to-market-in-2027/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-03T05:26:48+00:00",
+  "summary": "Carriers are preparing new products and benefit changes for 2027, adjusting coverage, premiums and features. A preview of the competitive product landscape for next year.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "income",
+   "distribution"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "7a481b336977",
+  "title": "Structured Annuity Sales Hit Record in Q3",
+  "url": "https://www.winkintel.com/2026/12/structured-annuity-sales-hit-record-in-q3/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-03T05:26:00+00:00",
+  "summary": "Structured annuity sales rose 22.1% to $24.4 billion in Q3 2026, beating the prior record of $22.1 billion. Another sign RILAs are the growth segment of the annuity market.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "rila",
+   "sales-data"
+  ],
+  "story": "wink-q3-2026-annuity-sales",
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "16b26957c6a2",
+  "title": "Conn. regulator asks court to block class actions against PHL Variable",
+  "url": "https://www.winkintel.com/2026/12/conn-regulator-asks-court-to-block-class-actions-against-phl-variable/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-03T05:23:40+00:00",
+  "summary": "Connecticut's insurance commissioner asked a court to block two class actions against PHL Variable and affiliates while the failed insurer is resolved. The case tests how policyholders are treated when an annuity writer collapses.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "regulation",
+   "phl-variable"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "345a1fa17edf",
+  "title": "Life insurance regulation: The main issues to watch in 2027",
+  "url": "https://www.winkintel.com/2026/12/life-insurance-regulation-the-main-issues-to-watch-in-2027/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-03T05:22:51+00:00",
+  "summary": "State insurance regulators face their heaviest agenda in decades going into 2027. A rundown of the life insurance regulatory issues likely to shape products, capital and sales practices next year.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "regulation",
+   "life"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "ae2fdc7ff733",
+  "title": "Securian Financial Names Sid Gandhi President",
+  "url": "https://www.winkintel.com/2026/12/securian-financial-names-sid-gandhi-president/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-03T05:21:57+00:00",
+  "summary": "Securian Financial named Sid Gandhi president, effective January 1, 2027. A leadership change at a major life and annuity carrier.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "life",
+   "securian"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 3
+ },
+ {
+  "id": "aafe3b0e3017",
+  "title": "The State of Life Insurance: Looking Back, Looking Ahead & Everything in Between",
+  "url": "https://www.winkintel.com/2026/12/the-state-of-life-insurance-looking-back-looking-ahead-everything-in-between/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-03T05:21:22+00:00",
+  "summary": "Wink's Sheryl Moore reviews 2026 in life insurance and looks ahead to the next decade, with her usual data-driven take on products and distribution.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "life",
+   "distribution"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "6e97b2e9405a",
+  "title": "MassMutual Maintains Strong Financial Strength Ratings in 2026",
+  "url": "https://www.winkintel.com/2026/12/massmutual-maintains-strong-financial-strength-ratings-in-2026/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-03T05:18:25+00:00",
+  "summary": "All four major rating agencies affirmed MassMutual's financial strength ratings with a stable outlook.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "ratings",
+   "massmutual"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
   "minutes": 2
  },
  {
@@ -3545,6 +3771,47 @@
   "added": "2026-12-06T01:32:56+00:00",
   "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
   "minutes": 11
+ },
+ {
+  "id": "f3db28cdaa7d",
+  "title": "Atlantic Coast Life seeks to delay surrender payments for up to six months",
+  "url": "https://www.winkintel.com/2026/12/atlantic-coast-life-seeks-to-delay-surrender-payments-for-up-to-six-months/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-03T05:00:44+00:00",
+  "summary": "Atlantic Coast Life asked South Carolina regulators for permission to delay annuity surrender payments for up to six months while it seeks a buyer. A rare surrender freeze at a privately backed annuity writer.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "regulation",
+   "pe-insurers"
+  ],
+  "story": "atlantic-coast-life-surrender-freeze",
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "02bbdc195d3f",
+  "title": "Cognizant Acquires Major Long-Term Care Insurance Claim Administrator",
+  "url": "https://www.winkintel.com/2026/12/cognizant-acquires-major-long-term-care-insurance-claim-administrator/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-03T04:45:01+00:00",
+  "summary": "Cognizant is buying a major long-term care insurance claims administrator, which could change how policyholders and carriers deal with claims handling.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "life",
+   "ltc"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "c02452975a80",
@@ -3660,6 +3927,46 @@
   "minutes": 4
  },
  {
+  "id": "c417947da142",
+  "title": "Retirement Shorts",
+  "url": "https://retirementincomejournal.com/article/retirement-shorts/",
+  "source": "Retirement Income Journal",
+  "source_id": "retirement-income-journal",
+  "group": "insurance",
+  "kind": "newsletter",
+  "published": "2026-12-03T00:19:10+00:00",
+  "summary": "News roundup: Empower combines investments and insurance under one roof, MassMutual and Vestwell launch a pooled employer plan, and New York Life rolls out an AI platform.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "distribution",
+   "income"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "https://rijdev1.wpengine.com//wp-content/themes/JointsWP-CSS-master/assets/images/RIJ-default.png",
+  "minutes": 3
+ },
+ {
+  "id": "cd17ccd49cd8",
+  "title": "Bermuda Shorts",
+  "url": "https://retirementincomejournal.com/article/bermuda-shorts-7/",
+  "source": "Retirement Income Journal",
+  "source_id": "retirement-income-journal",
+  "group": "insurance",
+  "kind": "newsletter",
+  "published": "2026-12-03T00:14:04+00:00",
+  "summary": "Offshore roundup: AM Best affirms Global Atlantic's ratings, and Oceanview and Assured Life Re strike a $1 billion MYGA reinsurance deal. Tracks Bermuda reinsurance flows behind US annuity books.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "reinsurance",
+   "myga"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "https://retirementincomejournal.com/wp-content/uploads/2024/06/bermuda-shorts-plaid-2-125x125.png",
+  "minutes": 2
+ },
+ {
   "id": "e6f3711b912e",
   "title": "Securing internet commerce with post-quantum cryptography (PQC)",
   "url": "https://stripe.com/blog/pqc",
@@ -3721,6 +4028,27 @@
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/uploads/imports-unnamed-9f5b557b9539.png",
   "minutes": 3
+ },
+ {
+  "id": "5d24d24abec2",
+  "title": "It’s Athene vs. New York Life in the Tour de MYGA",
+  "url": "https://retirementincomejournal.com/article/its-athene-vs-new-york-life-in-the-myga-hunt/",
+  "source": "Retirement Income Journal",
+  "source_id": "retirement-income-journal",
+  "group": "insurance",
+  "kind": "newsletter",
+  "published": "2026-12-02T23:54:47+00:00",
+  "summary": "A side-by-side look at MYGAs from Athene and New York Life, the two largest issuers. The products look similar to buyers, but the companies behind them are built very differently.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "myga",
+   "athene",
+   "distribution"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "https://retirementincomejournal.com/wp-content/uploads/2026/12/Racing-cyclists-stock-photo-copy-125x125.png",
+  "minutes": 8
  },
  {
   "id": "426b7b9c43d8",
@@ -4611,6 +4939,27 @@
   "minutes": 4
  },
  {
+  "id": "de00151f713d",
+  "title": "Insurer capital is plentiful but of lower quality: AM Best",
+  "url": "https://retirementincomejournal.com/article/am-best-surveys-l-a-industry/",
+  "source": "Retirement Income Journal",
+  "source_id": "retirement-income-journal",
+  "group": "insurance",
+  "kind": "newsletter",
+  "published": "2026-12-02T00:31:08+00:00",
+  "summary": "AM Best finds insurer capital plentiful but of lower quality, as more of it sits in private credit, Level 3 and affiliated assets. It expects those allocations to keep growing, a risk theme for annuity writers backed by private capital.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "ratings",
+   "pe-insurers",
+   "private-credit"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "https://rijdev1.wpengine.com//wp-content/themes/JointsWP-CSS-master/assets/images/RIJ-default.png",
+  "minutes": 0
+ },
+ {
   "id": "efac54b3a328",
   "title": "How Hims & Hers Uses Evals to Let AI Talk to Patients",
   "url": "https://www.news.aakashg.com/p/evals-llm-judge",
@@ -4786,6 +5135,26 @@
   "minutes": 4
  },
  {
+  "id": "b511769cd62a",
+  "title": "A Larger Language Model for Framing Lifetime Income",
+  "url": "https://retirementincomejournal.com/article/a-larger-language-model-for-framing-lifetime-income/",
+  "source": "Retirement Income Journal",
+  "source_id": "retirement-income-journal",
+  "group": "insurance",
+  "kind": "newsletter",
+  "published": "2026-12-01T20:44:49+00:00",
+  "summary": "How retirement income is described changes how plan participants judge it, and wording is among the cheapest levers available. Relevant to in-plan annuity design and how income products are sold.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "income",
+   "distribution"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "https://rijdev1.wpengine.com//wp-content/themes/JointsWP-CSS-master/assets/images/RIJ-default.png",
+  "minutes": 2
+ },
+ {
   "id": "fdc41eb2cfd3",
   "title": "Shared Pools, Individual Limits: How Pinterest Budgets AI Tools",
   "url": "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4",
@@ -4826,6 +5195,26 @@
   "added": "2026-12-02T01:33:31+00:00",
   "image": "https://latent.space/og/card/post/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/feaf1129008c3ec1dad9e92e1d3ad5b1f749970e1f135d50d847cc81bdf48ef2.png",
   "minutes": 3
+ },
+ {
+  "id": "79c982c7d18b",
+  "title": "Don’t expect record MYGA sales this year: Wink",
+  "url": "https://retirementincomejournal.com/article/mygas-better-than-yourgas/",
+  "source": "Retirement Income Journal",
+  "source_id": "retirement-income-journal",
+  "group": "insurance",
+  "kind": "newsletter",
+  "published": "2026-12-01T20:10:39+00:00",
+  "summary": "Wink's Sheryl Moore expects MYGA sales to fall short of a record this year, even though deferred-annuity rates have been the best in her 27 years in the business. A read on where fixed-rate demand is heading.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "myga",
+   "sales-data"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "https://retirementincomejournal.com/wp-content/uploads/2022/06/Sheryl-Moore-125x125.jpg",
+  "minutes": 4
  },
  {
   "id": "8dfa2c55d443",
@@ -5181,6 +5570,27 @@
   "added": "2026-12-03T01:33:11+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!vjh3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F589e9c7c-89d7-49f3-8842-7d4c74ff821e_1800x945.png",
   "minutes": 4
+ },
+ {
+  "id": "ab0c2e55f7ab",
+  "title": "Court denies surrender freeze at Atlantic Coast Life",
+  "url": "https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/court-denies-surrender-freeze-at-atlantic-coast-life-599446.aspx",
+  "source": "Insurance Business (US)",
+  "source_id": "insurance-business-us",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-01T14:36:35+00:00",
+  "summary": "A court denied Atlantic Coast Life's request to freeze annuity surrenders, leaving producers with a mixed picture alongside a pending buyer bid and Florida's suspension of the carrier.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "regulation",
+   "pe-insurers"
+  ],
+  "story": "atlantic-coast-life-surrender-freeze",
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "https://cdn-res.keymedia.com/cms/images/us/003/0343_639317325711440109.png",
+  "minutes": 3
  },
  {
   "id": "c8300b763e66",
@@ -8600,6 +9010,230 @@
   "minutes": 0
  },
  {
+  "id": "b7d9aceef818",
+  "title": "Third Quarter, 2026 Annuity Sales",
+  "url": "https://www.winkintel.com/2026/11/third-quarter-2026-annuitysales/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-11-26T04:38:48+00:00",
+  "summary": "Wink's full Q3 2026 annuity sales and market-trends report, with links to its sales data hub. The detailed source behind the quarter's headline numbers.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "sales-data",
+   "wink"
+  ],
+  "story": "wink-q3-2026-annuity-sales",
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "https://www.winkintel.com/wp-content/uploads/2019/03/SJM-Professional-1-1024x592.jpg",
+  "minutes": 0
+ },
+ {
+  "id": "f14db18af7a7",
+  "title": "Moore on the Market 11/25/2026",
+  "url": "https://www.winkintel.com/2026/11/moore-on-the-market-11-25-2026/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-11-26T04:37:35+00:00",
+  "summary": "Wink's weekly roundup of life and annuity product news, opening with Talcott Resolution. A quick scan of new launches and changes across carriers.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "sales-data",
+   "fia"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "692ab803a4cd",
+  "title": "Global Atlantic touts lifetime income, flexibility, with new fixed index annuity",
+  "url": "https://www.winkintel.com/2026/11/global-atlantic-touts-lifetime-income-flexibility-with-new-fixed-index-annuity/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-11-26T04:30:56+00:00",
+  "summary": "KKR-owned Global Atlantic launched a fixed index annuity that pairs guaranteed lifetime income with more flexibility than its existing products. A new entrant in the competitive income-FIA segment.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "fia",
+   "income",
+   "global-atlantic"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "600116aa10e7",
+  "title": "Allianz Life Boosts Accumulation Choices with Launch of Two New FIAs",
+  "url": "https://www.winkintel.com/2026/11/allianz-life-boosts-accumulation-choices-with-launch-of-two-new-fias/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-11-26T04:28:43+00:00",
+  "summary": "Allianz Life, the second-largest FIA seller behind Athene with $2.5 billion in Q2 sales, launched two new accumulation-focused fixed index annuities. It widens the choice of accumulation products for advisors.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "fia",
+   "allianz"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "53b3d5afbaa7",
+  "title": "When AI gives advice, who catches the mistake?",
+  "url": "https://www.winkintel.com/2026/11/when-ai-gives-advice-who-catches-the-mistake/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-11-26T04:25:29+00:00",
+  "summary": "An AI-generated annuity comparison can recommend the wrong product for a buyer's real goals, such as a deferred annuity for someone needing cash in two years. Raises who is responsible for checking AI advice in annuity sales.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "distribution",
+   "regulation",
+   "ai"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "5f10239b83b2",
+  "title": "LIMRA: Life insurance sales reach $4.5B as policy sales jump 6%",
+  "url": "https://www.winkintel.com/2026/11/limra-life-insurance-sales-reach-4-5b-as-policy-sales-jump-6/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-11-26T04:23:40+00:00",
+  "summary": "LIMRA: US individual life insurance premiums rose 2% to $4.5 billion in Q3 2026, and policy counts grew 6%, led by whole and term life. Context on the life side of carriers that also write annuities.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "life",
+   "sales-data",
+   "limra"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "7e3553d058f6",
+  "title": "Top 10 Annuity Issuers That Aren’t Public Companies: Midyear 2026",
+  "url": "https://www.winkintel.com/2026/11/top-10-annuity-issuers-that-arent-public-companies-midyear-2026/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-11-26T04:21:37+00:00",
+  "summary": "A ranking of the ten largest US annuity issuers that are not public companies, using first-half 2026 sales. Mutuals and privately held carriers may have grown contract sales faster than listed rivals.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "sales-data",
+   "distribution"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "494d1a9cf3ef",
+  "title": "Federal Appeals Court Ruling Could Kill Secure 2.0 Act",
+  "url": "https://www.winkintel.com/2026/11/federal-appeals-court-ruling-could-kill-secure-2-0-act/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-11-26T04:19:27+00:00",
+  "summary": "A 5th Circuit ruling could threaten the SECURE 2.0 Act, the 2022 retirement law behind several provisions that favor annuities in retirement plans. Its fate matters for in-plan income and retirement product design.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "regulation",
+   "income"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "6bd073e37442",
+  "title": "LPL Asks Court to Dismiss Annuity Buyers’ Updated Suit",
+  "url": "https://www.winkintel.com/2026/11/lpl-asks-court-to-dismiss-annuity-buyers-updated-suit/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-11-26T04:18:01+00:00",
+  "summary": "LPL Financial asked a court to dismiss an amended suit from investors who bought annuities from a failed life insurer through its advisors. The case could set how much distributors are liable for carrier failures.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "distribution",
+   "regulation"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "f6efa26b2de4",
+  "title": "AM Best Affirms Credit Ratings of Global Atlantic Financial Group Limited and Its Subsidiaries",
+  "url": "https://www.winkintel.com/2026/11/am-best-affirms-credit-ratings-of-global-atlantic-financial-group-limited-and-its-subsidiaries-5/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-11-26T04:15:14+00:00",
+  "summary": "AM Best affirmed Global Atlantic's financial strength rating of A (Excellent) and its issuer credit ratings.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "ratings",
+   "global-atlantic"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "c4d27531bba7",
+  "title": "AM Best Affirms Credit Ratings of Ameriprise Financial, Inc. and Its Subsidiaries",
+  "url": "https://www.winkintel.com/2026/11/am-best-affirms-credit-ratings-of-ameriprise-financial-inc-and-its-subsidiaries-8/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-11-26T04:14:41+00:00",
+  "summary": "AM Best affirmed Ameriprise Financial's A+ (Superior) financial strength rating and its issuer credit ratings.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "ratings",
+   "ameriprise"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "244a3e8cb4f1",
   "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
   "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
@@ -8660,6 +9294,46 @@
   ],
   "image": "https://www.themarginalian.org/wp-content/uploads/2025/11/Cloud_Hebert1.jpg?fit=1200%2C630&ssl=1",
   "minutes": 3
+ },
+ {
+  "id": "ad770f3260fb",
+  "title": "Closing the Guaranteed Income Gap: A Growing Priority in Retirement Planning",
+  "url": "https://www.winkintel.com/2026/11/closing-the-guaranteed-income-gap-a-growing-priority-in-retirement-planning/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-11-26T02:22:19+00:00",
+  "summary": "Advisors are shifting from growing savings to securing guaranteed retirement income, which puts annuities and other income tools higher on the planning agenda.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "income",
+   "distribution"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "186850266f25",
+  "title": "Not your grandfather’s annuity: Why RIAs should take another look",
+  "url": "https://www.winkintel.com/2026/11/not-your-grandfathers-annuity-why-rias-should-take-another-look/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-11-26T01:00:49+00:00",
+  "summary": "Annuities draw less attention than ETFs, but RIAs that ignore them risk missing what newer fee-based products now offer clients. Part of the shift of annuity distribution toward advisory channels.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "distribution",
+   "fee-based"
+  ],
+  "added": "2026-12-08T07:33:18+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "cb78c13a3309",

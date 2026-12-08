@@ -205,7 +205,8 @@ SITE = "https://viveksinha.github.io/reading-list/"
 
 
 def write_feed(items, limit=60):
-    picks = [i for i in items if i.get("importance", 1) >= 2][:limit]
+    # Annuities & Insurance has its own tab on the site and stays out of the main feed.
+    picks = [i for i in items if i.get("importance", 1) >= 2 and i.get("category") != "Annuities & Insurance"][:limit]
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     entries = []
     for i in picks:

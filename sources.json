@@ -832,6 +832,36 @@
       "group": "ideas",
       "kind": "blog",
       "url": "https://theconversation.com/global/topics/philosophy-1157/articles.atom"
+    },
+    {
+      "id": "wink",
+      "name": "Wink (annuity news)",
+      "group": "insurance",
+      "kind": "news",
+      "url": "https://www.winkintel.com/feed/"
+    },
+    {
+      "id": "retirement-income-journal",
+      "name": "Retirement Income Journal",
+      "group": "insurance",
+      "kind": "newsletter",
+      "url": "https://retirementincomejournal.com/feed/"
+    },
+    {
+      "id": "investmentnews",
+      "name": "InvestmentNews",
+      "group": "insurance",
+      "kind": "news",
+      "url": "https://www.investmentnews.com/rss",
+      "match": "annuit|\\bRILA|MYGA|LIMRA|life.insur|lifetime income|retirement income|longevity|pension risk|Athene|Brighthouse|Corebridge|Jackson Financial|Lincoln Financial|Allianz Life|\\bF&G\\b|Global Atlantic|Sammons|MassMutual"
+    },
+    {
+      "id": "insurance-business-us",
+      "name": "Insurance Business (US)",
+      "group": "insurance",
+      "kind": "news",
+      "url": "https://www.insurancebusinessmag.com/us/rss/",
+      "match": "annuit|\\bRILA|MYGA|LIMRA|life.insur|lifetime income|retirement income|longevity|pension risk|Athene|Brighthouse|Corebridge|Jackson Financial|Lincoln Financial|Allianz Life|\\bF&G\\b|Global Atlantic|Sammons|MassMutual"
     }
   ],
   "pages": [
@@ -930,7 +960,10 @@
     "Growth Unhinged (Kyle Poyar)",
     "Stratechery (free weekly)",
     "Blind digests",
-    "Saved links sent to the +reading address"
+    "Saved links sent to the +reading address",
+    "InsuranceNewsNet (Annuity News, daily)",
+    "ThinkAdvisor (Annuities / Retirement)",
+    "LIMRA newsroom alerts"
   ],
   "hf_papers": {
     "min_upvotes": 50,

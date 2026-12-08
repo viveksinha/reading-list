@@ -90,7 +90,7 @@
       <h3>Type</h3>
       <div class="chips" id="kindChips"></div>
     </section>
-    <section>
+    <section id="catSection">
       <h3>Category</h3>
       <div class="chips" id="catChips"></div>
     </section>
@@ -107,6 +107,10 @@
   </aside>
 
   <main id="list" tabindex="-1">
+    <div class="seg tabs" data-filter="tab" role="group" aria-label="Section">
+      <button data-v="main">Reading list</button>
+      <button data-v="annuity">Annuities &amp; Insurance</button>
+    </div>
     <div id="top"></div>
     <div class="list-head">
       <p id="count" aria-live="polite"></p>

@@ -275,7 +275,11 @@ def main():
         for src, entries, err in pool.map(fetch_feed, cfg["feeds"]):
             if err:
                 errors[src["id"]] = err
+            # Broad feeds can set "match", a regex on title + excerpt + URL, to keep only on-topic posts.
+            match = re.compile(src["match"], re.I) if src.get("match") else None
             for e in entries:
+                if match and not match.search(f"{e['title']} {e.get('excerpt', '')} {e['url']}"):
+                    continue
                 if e["published"] and e["published"] >= since:
                     add(src, e)
         for src, entries, err in pool.map(fetch_page, cfg.get("pages", [])):

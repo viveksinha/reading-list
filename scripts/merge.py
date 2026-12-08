@@ -21,7 +21,7 @@ CATEGORIES = {
     "Real-time Analytics", "Streaming", "Lakehouse", "Data Engineering", "Databases & Systems",
     "AI Models & Research", "AI Engineering", "AI Industry", "Product Management",
     "Growth & GTM", "Strategy & Markets", "Engineering Culture", "Philosophy & Ideas", "AI & Society",
-    "Science & Progress",
+    "Science & Progress", "Annuities & Insurance",
 }
 KEEP = ("id", "title", "url", "source", "source_id", "group", "kind", "published",
         "summary", "category", "importance", "tags", "discussion_url", "points",

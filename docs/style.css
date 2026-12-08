@@ -97,6 +97,7 @@ h3 { font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color:
 .seg { display: flex; background: var(--surface-2); border-radius: 10px; padding: 3px; gap: 2px; }
 .seg button { flex: 1; border: 0; background: transparent; padding: 7px 6px; border-radius: 8px; font-size: .8rem; cursor: pointer; color: var(--muted); min-height: 36px; white-space: nowrap; }
 .seg button[aria-pressed="true"] { background: var(--surface); color: var(--text); font-weight: 600; box-shadow: var(--shadow); }
+.seg.tabs { max-width: 420px; margin-bottom: 14px; }
 .f-sans { font-family: var(--font-sans); }
 .f-serif { font-family: var(--font-serif); }
 
