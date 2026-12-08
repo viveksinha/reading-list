@@ -961,9 +961,8 @@
     "Stratechery (free weekly)",
     "Blind digests",
     "Saved links sent to the +reading address",
-    "InsuranceNewsNet (Annuity News, daily)",
-    "ThinkAdvisor (Annuities / Retirement)",
-    "LIMRA newsroom alerts"
+    "InsuranceNewsNet (Daily, Annuity Weekly, Washington Insider)",
+    "ThinkAdvisor (Life & Annuity Pro, Life/Health News Flash, Retirement Report)"
   ],
   "hf_papers": {
     "min_upvotes": 50,
