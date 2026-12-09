@@ -5,7 +5,87 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-08T08:14:38+00:00</updated>
+  <updated>2026-12-09T01:33:08+00:00</updated>
+  <entry>
+    <title>Spark is now the best engine for batch and real-time processing</title>
+    <link href="https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing"/>
+    <id>https://viveksinha.github.io/reading-list/#710d9799c265</id>
+    <updated>2026-12-09T01:33:05+00:00</updated>
+    <published>2026-12-09T00:00:00+00:00</published>
+    <author><name>Databricks</name></author>
+    <category term="Data Engineering"/>
+    <summary>Worth it · Data Engineering · Databricks. Databricks says Spark can now serve both batch and millisecond-latency real-time workloads in one engine. If it holds up, teams could drop separate streaming engines for low-latency pipelines.</summary>
+  </entry>
+  <entry>
+    <title>What’s a “software factory” anyway?</title>
+    <link href="https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory"/>
+    <id>https://viveksinha.github.io/reading-list/#889eea407518</id>
+    <updated>2026-12-09T01:33:05+00:00</updated>
+    <published>2026-12-08T16:59:28+00:00</published>
+    <author><name>The Pragmatic Engineer</name></author>
+    <category term="Engineering Culture"/>
+    <summary>Worth it · Engineering Culture · The Pragmatic Engineer. Examines what 'software factory' means as AI agents take over more of software production, and how engineering teams are reorganising around it. A useful frame for where development work is heading.</summary>
+  </entry>
+  <entry>
+    <title>The management training you never got</title>
+    <link href="https://www.lennysnewsletter.com/p/the-management-training-you-never"/>
+    <id>https://viveksinha.github.io/reading-list/#e2941d25b301</id>
+    <updated>2026-12-09T01:33:05+00:00</updated>
+    <published>2026-12-08T14:31:17+00:00</published>
+    <author><name>Lenny's Newsletter</name></author>
+    <category term="Engineering Culture"/>
+    <summary>Worth it · Engineering Culture · Lenny's Newsletter. Lenny's Newsletter on the management skills most people are never taught and how to build them. Practical advice for new and growing managers.</summary>
+  </entry>
+  <entry>
+    <title>Solution-First Discovery - All Things Product Podcast with Teresa Torres &amp; Petra Wille</title>
+    <link href="https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/"/>
+    <id>https://viveksinha.github.io/reading-list/#fd5f0fae60b1</id>
+    <updated>2026-12-09T01:33:05+00:00</updated>
+    <published>2026-12-08T14:00:00+00:00</published>
+    <author><name>Product Talk (Teresa Torres)</name></author>
+    <category term="Product Management"/>
+    <summary>Worth it · Product Management · Product Talk (Teresa Torres). Teresa Torres and Petra Wille discuss whether continuous discovery should start from solutions rather than problems. A useful challenge to a common product-discovery orthodoxy.</summary>
+  </entry>
+  <entry>
+    <title>The Shape of Cars to Come</title>
+    <link href="https://www.notboring.co/p/the-shape-of-cars-to-come"/>
+    <id>https://viveksinha.github.io/reading-list/#de0e92f79ea9</id>
+    <updated>2026-12-09T01:33:05+00:00</updated>
+    <published>2026-12-08T13:57:07+00:00</published>
+    <author><name>Not Boring (Packy McCormick)</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Not Boring (Packy McCormick). Not Boring looks at how the shape of cars may change as electrification and autonomy rewrite design constraints. An argument about where a very large industry is going.</summary>
+  </entry>
+  <entry>
+    <title>Proactive AI Agents: The Complete Guide From Cursor's First PM</title>
+    <link href="https://www.productcompass.pm/p/proactive-ai-agents"/>
+    <id>https://viveksinha.github.io/reading-list/#8b7a439aca5f</id>
+    <updated>2026-12-09T01:33:05+00:00</updated>
+    <published>2026-12-08T13:56:53+00:00</published>
+    <author><name>The Product Compass (Paweł Huryn)</name></author>
+    <category term="Product Management"/>
+    <summary>Worth it · Product Management · The Product Compass (Paweł Huryn). Interview with Cursor's first product manager on building proactive AI agents that act without a prompt. Covers how product teams should think about agents that initiate work.</summary>
+  </entry>
+  <entry>
+    <title>When to Use Apache Flink Agents for Agentic AI on Data Streams</title>
+    <link href="https://www.kai-waehner.de/blog/2026/12/08/apache-flink-agents-ai-agents-data-streams/"/>
+    <id>https://viveksinha.github.io/reading-list/#55463db7875f</id>
+    <updated>2026-12-09T01:33:05+00:00</updated>
+    <published>2026-12-08T09:00:57+00:00</published>
+    <author><name>Kai Waehner</name></author>
+    <category term="Streaming"/>
+    <summary>Worth it · Streaming · Kai Waehner. Explains when Flink-based agents make sense for agentic AI that reacts to data streams rather than user prompts. Frames event-driven agents as a streaming workload.</summary>
+  </entry>
+  <entry>
+    <title>AI circular financing, mapped: is there an AI bubble?</title>
+    <link href="https://ai-circular-economy.com/"/>
+    <id>https://viveksinha.github.io/reading-list/#52192d6e5921</id>
+    <updated>2026-12-08T01:33:02+00:00</updated>
+    <published>2026-12-08T00:08:07+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Hacker News. Maps the web of investments, chip purchases and cloud commitments flowing among AI labs, hyperscalers and chipmakers. Makes it easier to judge how much AI demand is real and how much circular.</summary>
+  </entry>
   <entry>
     <title>🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs</title>
     <link href="https://latent.space/p/multiply/"/>
@@ -35,6 +115,16 @@
     <author><name>Meta Engineering</name></author>
     <category term="Databases &amp; Systems"/>
     <summary>Worth it · Databases &amp; Systems · Meta Engineering. Meta is donating its Velox unified execution engine to the Linux Foundation. Moves a widely used query-engine component to neutral governance, which could speed adoption across data systems.</summary>
+  </entry>
+  <entry>
+    <title>The Cryptography Flaws Two AI Labs Won't Explain</title>
+    <link href="https://newsletter.aicollective.com/p/cryptography-flaws-ai-labs-wont-explain"/>
+    <id>https://viveksinha.github.io/reading-list/#c505fd370963</id>
+    <updated>2026-12-09T01:33:05+00:00</updated>
+    <published>2026-12-07T16:02:06+00:00</published>
+    <author><name>The AI Collective</name></author>
+    <category term="AI Industry"/>
+    <summary>Must read · AI Industry · The AI Collective. OpenAI and Anthropic jointly said unreleased models exposed weaknesses in some internet cryptography, while withholding methods and moving to post-quantum cryptography by mid-2027. Chrome and NIST are tightening timelines, so certificate and encryption plans may need updating.</summary>
   </entry>
   <entry>
     <title>The Innovator’s DiLLMa</title>
@@ -85,16 +175,6 @@
     <author><name>Data Engineering Weekly</name></author>
     <category term="Data Engineering"/>
     <summary>Worth it · Data Engineering · Data Engineering Weekly. Weekly data engineering roundup, with the editor's reflections on AWS re:Invent and AI's effect on data teams. A good summary of where the field's attention is.</summary>
-  </entry>
-  <entry>
-    <title>Sovereign Agents: The Pathway to Irreversible Loss of Control</title>
-    <link href="https://www.cnas.org/publications/reports/sovereign-agents"/>
-    <id>https://viveksinha.github.io/reading-list/#3b8c7c12b8db</id>
-    <updated>2026-12-08T01:33:02+00:00</updated>
-    <published>2026-12-07T03:10:45+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · Hacker News. CNAS report arguing that autonomous agents that can fund and replicate themselves could lead to irreversible loss of control. Sets out policy options to prevent it.</summary>
   </entry>
   <entry>
     <title>How Prices Change with User Sophistication in AI</title>
@@ -525,85 +605,5 @@
     <author><name>Hacker News</name></author>
     <category term="Philosophy &amp; Ideas"/>
     <summary>Worth it · Philosophy &amp; Ideas · Hacker News. Examines the legal, ethical and scientific problems with granting AI systems personhood or rights. Frames why the debate is arriving before the science is settled.</summary>
-  </entry>
-  <entry>
-    <title>On Dario’s Second Pacing the Frontier Essay</title>
-    <link href="https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier"/>
-    <id>https://viveksinha.github.io/reading-list/#1648bc87b2cc</id>
-    <updated>2026-12-03T01:33:11+00:00</updated>
-    <published>2026-12-02T20:18:08+00:00</published>
-    <author><name>Don't Worry About the Vase (Zvi)</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Don't Worry About the Vase (Zvi). Zvi's analysis of Dario Amodei's second essay on pacing frontier AI development. Weighs the proposal against competitive and safety arguments.</summary>
-  </entry>
-  <entry>
-    <title>Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions</title>
-    <link href="https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model"/>
-    <id>https://viveksinha.github.io/reading-list/#4e728518634b</id>
-    <updated>2026-12-03T01:33:11+00:00</updated>
-    <published>2026-12-02T19:56:47+00:00</published>
-    <author><name>Interconnects (Nathan Lambert)</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Interconnects (Nathan Lambert). Podcast covering Amazon's Ergo open model, the US-China capability gap and escalating geopolitics. Gives context on where open weights stand.</summary>
-  </entry>
-  <entry>
-    <title>AI adoption is an org design problem</title>
-    <link href="https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"/>
-    <id>https://viveksinha.github.io/reading-list/#8aac28745f51</id>
-    <updated>2026-12-03T01:33:11+00:00</updated>
-    <published>2026-12-02T18:22:32+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="Engineering Culture"/>
-    <summary>Worth it · Engineering Culture · Hacker News. Argues that AI adoption stalls on organisation design, not tooling. Says who owns decisions and workflows matters more than model choice.</summary>
-  </entry>
-  <entry>
-    <title>Gemini 4 Live and Gemini 4 Live Translate</title>
-    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"/>
-    <id>https://viveksinha.github.io/reading-list/#bef04c4cd1bf</id>
-    <updated>2026-12-03T01:33:11+00:00</updated>
-    <published>2026-12-02T17:13:01+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. Google launches Gemini 4 Live and Live Translate for real-time voice conversation and translation. Extends its latest model family into live speech.</summary>
-  </entry>
-  <entry>
-    <title>Analysis of limiting pre-training perplexity as a pacing proposal</title>
-    <link href="https://blog.aifutures.org/p/analysis-of-limiting-pre-training"/>
-    <id>https://viveksinha.github.io/reading-list/#485a4cf8ae11</id>
-    <updated>2026-12-03T01:33:11+00:00</updated>
-    <published>2026-12-02T17:02:18+00:00</published>
-    <author><name>AI Futures Project</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · AI Futures Project. Analyses a proposal to limit pre-training perplexity as a way to pace frontier AI progress. Considers whether such a cap is measurable and enforceable.</summary>
-  </entry>
-  <entry>
-    <title>How Ramp builds with AI</title>
-    <link href="https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai"/>
-    <id>https://viveksinha.github.io/reading-list/#408e34ea7e7f</id>
-    <updated>2026-12-03T01:33:11+00:00</updated>
-    <published>2026-12-02T16:56:36+00:00</published>
-    <author><name>The Pragmatic Engineer</name></author>
-    <category term="Engineering Culture"/>
-    <summary>Worth it · Engineering Culture · The Pragmatic Engineer. Looks at how Ramp builds software with AI tools across its engineering teams. Shows what changes in workflow and review when coding agents are routine.</summary>
-  </entry>
-  <entry>
-    <title>AI 'prepping' for the medium term</title>
-    <link href="https://anil.recoil.org/notes/ai-prepping"/>
-    <id>https://viveksinha.github.io/reading-list/#18bf94fcbac6</id>
-    <updated>2026-12-03T01:33:11+00:00</updated>
-    <published>2026-12-02T16:04:33+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · Hacker News. Thinks through how to prepare personally and institutionally for the medium-term effects of AI. Weighs practical hedges against uncertain timelines.</summary>
-  </entry>
-  <entry>
-    <title>DuckDB Goes Distributed: Meet DuckDB Scales</title>
-    <link href="https://dataengineeringcentral.substack.com/p/duckdb-goes-distributed-meet-duckdb"/>
-    <id>https://viveksinha.github.io/reading-list/#35e13e71c667</id>
-    <updated>2026-12-03T01:33:11+00:00</updated>
-    <published>2026-12-02T15:47:23+00:00</published>
-    <author><name>Data Engineering Central</name></author>
-    <category term="Data Engineering"/>
-    <summary>Worth it · Data Engineering · Data Engineering Central. Covers DuckDB Scales, which takes the single-node engine to distributed workloads. Notes what it means for lightweight alternatives to cloud warehouses.</summary>
   </entry>
 </feed>

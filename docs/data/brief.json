@@ -1,6 +1,6 @@
 {
- "date": "2026-12-08",
- "headline": "Databricks runs analytics on live Postgres data; Meta hands Velox to the Linux Foundation",
- "text": "Databricks says Lakebase Postgres now runs analytics directly on live operational data, and Meta is donating its Velox execution engine to the Linux Foundation. Interconnects argues human bottlenecks will set the pace of recursive self-improvement, a16z says LLMs revive the Innovator's Dilemma, and OpenAI's chief scientist calls for an industry stopping point.",
- "picks": ["90d1e0458730", "6db8a6417ca0", "a8432a9cc1f1", "17ec4e85d9e4", "5e10a11d0cd5"]
+ "date": "2026-12-09",
+ "headline": "Databricks pitches Spark for real-time; AI labs flag cryptography weaknesses",
+ "text": "Databricks says Spark is now the best engine for both batch and real-time processing, and a Flink-agents piece looks at event-driven agents on data streams. OpenAI and Anthropic jointly said unreleased models exposed weaknesses in some internet cryptography, and a software-factory essay looks at how AI is reorganising software production.",
+ "picks": ["710d9799c265", "c505fd370963", "55463db7875f", "889eea407518", "90d1e0458730"]
 }
