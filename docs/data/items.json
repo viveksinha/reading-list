@@ -1,5 +1,690 @@
 [
  {
+  "id": "d1be8139ce3b",
+  "title": "Running real-time analytics directly on Postgres storage",
+  "url": "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-09T23:17:23+00:00",
+  "summary": "Databricks says its Lakehouse//RT engine can now run analytical queries directly on Lakebase Postgres storage. It blurs the line between transactional and analytical stores and competes with dedicated OLAP systems.",
+  "category": "Real-time Analytics",
+  "importance": 2,
+  "tags": [
+   "lakebase",
+   "postgres",
+   "databricks"
+  ],
+  "story": "lakebase-realtime-analytics",
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://www.databricks.com/sites/default/files/2026-12/lakehouse-rt-cover.png",
+  "minutes": 11
+ },
+ {
+  "id": "46d7acaee717",
+  "title": "Three Experiences I Didn’t Learn Anything From",
+  "url": "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-09T22:01:26+00:00",
+  "summary": "A short blog-a-day post on experiences that taught the author nothing.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "experience",
+   "learning",
+   "essay"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Kr8i!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0d714666-3764-455e-8cd9-7f8feabe97e4_393x259.png",
+  "minutes": 7
+ },
+ {
+  "id": "d2c007683378",
+  "title": "A Historic Victory for American Reindustrialization",
+  "url": "https://www.a16z.news/p/a-historic-victory-for-american-reindustrializat",
+  "source": "a16z",
+  "source_id": "a16z",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-09T21:46:42+00:00",
+  "summary": "a16z welcomes a new US law on reindustrialization and what it means for builders. A venture viewpoint.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "policy",
+   "manufacturing",
+   "venture"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!MKUU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4496:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2334ee1f-165b-4f7d-ba11-8e5626b0ebd1_2844x1600.png",
+  "minutes": 3
+ },
+ {
+  "id": "4b6b0c017ea7",
+  "title": "The AI encryption scare, explained with a minimum of math and jargon",
+  "url": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
+  "source": "Understanding AI (Timothy B. Lee)",
+  "source_id": "understanding-ai",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-09T21:45:40+00:00",
+  "summary": "Explains the recent AI cryptanalysis scare in plain language and argues the Internet is probably not about to break yet. Useful context for a story already widely covered.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "cryptography",
+   "security",
+   "explainer"
+  ],
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!GP4Q!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21e96f62-97c0-4c41-99ea-638caf7561a6_2048x1365.jpeg",
+  "minutes": 13
+ },
+ {
+  "id": "c4255b4e71e4",
+  "title": "StarTree Data Portal 26.11",
+  "url": "https://startree.ai/resources/startree-data-portal-26-11/",
+  "source": "StarTree",
+  "source_id": "startree",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-09T21:13:15+00:00",
+  "summary": "StarTree ships Data Portal 26.11, aimed at making Apache Pinot easier to run and to query data where it already lives. A product update rather than a market shift.",
+  "category": "Real-time Analytics",
+  "importance": 1,
+  "tags": [
+   "pinot",
+   "startree",
+   "release"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://startree.ai/wp-content/uploads/2026/12/dp-announce-26-11b.jpg",
+  "minutes": 0
+ },
+ {
+  "id": "e888e090f183",
+  "title": "Rows and columns, one lake: choosing between Lakebase Postgres and Lakehouse",
+  "url": "https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-09T21:06:04+00:00",
+  "summary": "Databricks lays out when an operational Postgres store fits and when the lakehouse does, using an e-commerce example. A positioning piece for its two-engine architecture.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "lakebase",
+   "postgres",
+   "databricks"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://www.databricks.com/sites/default/files/2026-12/image1.png",
+  "minutes": 6
+ },
+ {
+  "id": "ea44eb69e4ac",
+  "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+  "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-09T18:24:12+00:00",
+  "summary": "A security firm reports an open Chinese model matching a leading frontier model on its new cyber ranges.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "cyber",
+   "open-models",
+   "benchmarks"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50826435",
+  "points": 306,
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
+  "minutes": 5
+ },
+ {
+  "id": "4204234ff773",
+  "title": "Investing in World Mechanics",
+  "url": "https://www.a16z.news/p/investing-in-world-mechanics",
+  "source": "a16z",
+  "source_id": "a16z",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-09T18:15:39+00:00",
+  "summary": "a16z announces an investment in World Mechanics, betting AI will move into the physical world.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "robotics",
+   "venture",
+   "physical-ai"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!5kFs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e5d0fac-a091-40cd-a323-0c7d37a60779_1800x945.png",
+  "minutes": 3
+ },
+ {
+  "id": "e9918c0a1672",
+  "title": "🔮 What would it take for orbital data centers to compete with Earth?",
+  "url": "https://www.exponentialview.co/p/orbital-data-centers-deep-dive",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-09T18:14:51+00:00",
+  "summary": "Asks what it would take for orbital data centers to compete with ground-based ones, weighing power, cooling and launch costs. A useful reality check on a popular AI infrastructure idea.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "space",
+   "data-centers",
+   "energy"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!ngVA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a06132-5d4d-4a3d-8a47-45264659bcf1_1944x1266.png",
+  "minutes": 5
+ },
+ {
+  "id": "fddd7e12a7d6",
+  "title": "Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI",
+  "url": "https://www.a16z.news/p/whose-revenue-is-it-tokens-credits",
+  "source": "a16z",
+  "source_id": "a16z",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-09T17:35:51+00:00",
+  "summary": "Looks at how token and credit-based AI pricing should be recognised as revenue. Useful for finance and pricing teams selling usage-based AI products.",
+  "category": "Growth & GTM",
+  "importance": 2,
+  "tags": [
+   "ai-pricing",
+   "revenue",
+   "tokens"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!L507!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4568:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b479d94-5634-425c-875e-9e30f37b19ce_2844x1600.png",
+  "minutes": 12
+ },
+ {
+  "id": "46b36d30aa79",
+  "title": "Anthropic tries to block Claude from being used to crack security systems",
+  "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-09T17:06:21+00:00",
+  "summary": "Anthropic is trying to stop Claude being used to break security systems. A short news item.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "security",
+   "safeguards"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50825328",
+  "points": 212,
+  "story": "anthropic-cryptanalysis",
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+  "minutes": 3
+ },
+ {
+  "id": "5b66d635f548",
+  "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+  "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+  "source": "Quanta Magazine",
+  "source_id": "quanta",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-09T17:05:25+00:00",
+  "summary": "Reports that AI systems have partially solved a core piece of the Yang-Mills millennium problem in quantum field theory. It is another sign of AI reaching into frontier mathematics and physics.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "physics",
+   "ai",
+   "mathematics"
+  ],
+  "story": "ai-math-breakthroughs",
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg",
+  "minutes": 19
+ },
+ {
+  "id": "ea9365aaf40a",
+  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "source": "Hugging Face",
+  "source_id": "huggingface",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-09T17:04:49+00:00",
+  "summary": "Describes CUGA, an agent that wakes on events, acts and reports back. A technical overview of proactive agent design.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "ibm",
+   "cuga"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
+  "minutes": 6
+ },
+ {
+  "id": "bac50289558f",
+  "title": "Accurate, trustworthy agents via OKF concepts and Apache Ossie models",
+  "url": "https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/",
+  "source": "Google Cloud Data Analytics",
+  "source_id": "gcp-data",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-09T17:00:00+00:00",
+  "summary": "Google describes giving data agents shared definitions of business metrics so their answers stay consistent. Part of the push toward semantic layers for AI on data.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "metrics",
+   "bigquery"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-2500x2500.jpg",
+  "minutes": 4
+ },
+ {
+  "id": "0dde7744e969",
+  "title": "Building a bare-metal cloud provider with 48 people: Railway",
+  "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+  "source": "The Pragmatic Engineer",
+  "source_id": "pragmatic-engineer",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-09T16:27:02+00:00",
+  "summary": "Railway explains how a team of 48 runs its own bare-metal cloud instead of renting from hyperscalers. Interesting as a case of where cloud infrastructure economics may be heading.",
+  "category": "Engineering Culture",
+  "importance": 2,
+  "tags": [
+   "infrastructure",
+   "cloud",
+   "startups"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/youtube/w_728,c_limit/S6r0rjsbcGg",
+  "minutes": 9
+ },
+ {
+  "id": "0a4a7a62903d",
+  "title": "Exploring Perplexity and How to Pace the Frontier",
+  "url": "https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-09T16:15:44+00:00",
+  "summary": "Covers two California AI bills and what pacing the frontier could look like. Commentary on a developing policy story.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "law",
+   "california"
+  ],
+  "story": "california-ai-bills",
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!xnzW!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc92f32f5-7377-4e73-8f36-95976101f57f_1200x675.jpeg",
+  "minutes": 39
+ },
+ {
+  "id": "541f845477ae",
+  "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+  "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-09T14:54:05+00:00",
+  "summary": "Checks a widely cited forecast of AI catastrophe by 2030 against what has actually happened since April 2025. A grounded look at how well AI timelines are holding up.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "governance",
+   "forecasting",
+   "safety"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
+  "minutes": 7
+ },
+ {
+  "id": "048790d8e4ce",
+  "title": "How we cut our coding agent costs by 50% in production with Unity Gateway Smart Router",
+  "url": "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-09T14:46:05+00:00",
+  "summary": "Databricks reports cutting coding agent costs by 50% with a smart router in Unity Gateway.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "coding-agents",
+   "cost",
+   "databricks"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://www.databricks.com/sites/default/files/2026-12/2026-12-HolidAIs-Unity-Gateway-Smart-Routing-2.0-OG-1200x628-2x.png",
+  "minutes": 7
+ },
+ {
+  "id": "d724972858ae",
+  "title": "Why are we taking AI executives seriously?",
+  "url": "https://news.ycombinator.com/item?id=50822944",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-09T14:23:33+00:00",
+  "summary": "Questions why the public takes AI executives at their word on timelines and risk. An opinion piece, light on new evidence.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "opinion",
+   "ai-leaders",
+   "credibility"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50822944",
+  "points": 731,
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "87412bbd4286",
+  "title": "The Future of Engineering | Staff Software Engineer @ Github",
+  "url": "https://dataengineeringcentral.substack.com/p/the-future-of-engineering-staff-software",
+  "source": "Data Engineering Central",
+  "source_id": "de-central",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-12-09T14:22:30+00:00",
+  "summary": "A staff engineer at GitHub considers what makes a good software engineer when AI writes most code, and what happens to junior roles. A grounded view of how the profession is shifting.",
+  "category": "Engineering Culture",
+  "importance": 2,
+  "tags": [
+   "ai-coding",
+   "careers",
+   "future-of-work"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!_4I4!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F228253107%2Fffaf0db1-8103-4e71-8e95-609c87a0e6bf%2Ftranscoded-1796654917.png",
+  "minutes": 1
+ },
+ {
+  "id": "c9066cbdc016",
+  "title": "New Data Center Demos an Energy-Saving Mode",
+  "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-09T14:00:01+00:00",
+  "summary": "A data center demos an energy-saving mode to ease grid strain from AI power demand.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "energy",
+   "data-centers",
+   "grid"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://spectrum.ieee.org/media-library/two-large-industrial-buildings-with-flat-roofs-and-a-row-of-diesel-generators-running-the-length-of-one-of-the-buildings.jpg?id=68830549&width=1200&height=600&coordinates=0%2C168%2C0%2C169",
+  "minutes": 9
+ },
+ {
+  "id": "1bba624f0812",
+  "title": "The Download: AI maps the world, and reverse game theory",
+  "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-09T13:10:00+00:00",
+  "summary": "Daily newsletter roundup on AI mapping the world and reverse game theory.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "newsletter",
+   "maps",
+   "game-theory"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+  "minutes": 4
+ },
+ {
+  "id": "8e85223d587e",
+  "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+  "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+  "source": "Lenny's Newsletter",
+  "source_id": "lenny",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-09T13:02:44+00:00",
+  "summary": "Metaview's CTO explains how the company reached 90% AI adoption across all staff. Practical lessons on driving AI use in an organisation.",
+  "category": "Engineering Culture",
+  "importance": 2,
+  "tags": [
+   "ai-adoption",
+   "agents",
+   "leadership"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!GcNL!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd55e13d8-1952-43ee-9276-3f4cbee0d853_728x524.png",
+  "minutes": 2
+ },
+ {
+  "id": "9edde038a5b0",
+  "title": "One School Subject Is the Best Predictor of Future Earnings",
+  "url": "https://www.rand.org/pubs/commentary/2026/12/one-school-subject-is-the-best-predictor-of-future.html",
+  "source": "RAND",
+  "source_id": "rand",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-09T13:00:00+00:00",
+  "summary": "Research finds math achievement predicts adult earnings more strongly than performance in any other school subject. Relevant to how skills pay off as AI reshapes work.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "education",
+   "economics",
+   "inequality"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://www.rand.org/content/rand/pubs/commentary/2026/12/one-school-subject-is-the-best-predictor-of-future/jcr:content/par/teaser.crop.1200x900.cm.jpeg/1796840601327.jpeg",
+  "minutes": 4
+ },
+ {
+  "id": "c7c4e615f34d",
+  "title": "5 Thinkers You Should Know",
+  "url": "https://www.aipolicyperspectives.com/p/5-thinkers-you-should-know",
+  "source": "AI Policy Perspectives",
+  "source_id": "ai-policy-perspectives",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-09T12:56:30+00:00",
+  "summary": "A year-end list of five thinkers worth knowing in the age of AI agents.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ai-philosophy",
+   "thinkers",
+   "roundup"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!k92a!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F333664db-51dc-4470-a950-4e30e31c73f0_1376x768.png",
+  "minutes": 7
+ },
+ {
+  "id": "e1b34cb7b142",
+  "title": "[AINews] Nano Banana 3: Editability is All You Need",
+  "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-09T12:07:44+00:00",
+  "summary": "Newsletter roundup on Nano Banana 3 and what better image editing means for creative software like Adobe.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "image-generation",
+   "google",
+   "editing"
+  ],
+  "story": "nano-banana-3",
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://latent.space/og/card/post/ainews-nano-banana-3-editability-is-all-you-need/56aefd10acad8d7000efe071b86c7544fca5bb1fdec24850ebcfd81f470cb3b7.png",
+  "minutes": 39
+ },
+ {
+  "id": "6d2b21c3fdaa",
+  "title": "The Rare Earths Industry Has a Grifter Problem",
+  "url": "https://www.chinatalk.media/p/the-rare-earths-industry-has-a-grifter",
+  "source": "ChinaTalk",
+  "source_id": "chinatalk",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-09T11:15:35+00:00",
+  "summary": "Argues the rare earths sector has a grifter problem, citing Evolution Metals.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "rare-earths",
+   "supply-chain",
+   "finance"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!0igb!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F853ae67c-37c9-4123-bb0f-395e26743f6b_542x486.png",
+  "minutes": 14
+ },
+ {
+  "id": "259a27b74a2a",
+  "title": "What an ancient Chinese parable tells us about caring well",
+  "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
+  "source": "Psyche",
+  "source_id": "psyche",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-09T11:00:00+00:00",
+  "summary": "Uses an ancient Chinese parable to argue that caring for those who cannot say what they need requires a know-how of not-knowing.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ethics",
+   "care",
+   "china"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://images.aeonmedia.co/images/19c6891e-beda-4af6-96d2-74ebcae6544a/final-dp-16225-003.jpg?top=134&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=jpeg",
+  "minutes": 8
+ },
+ {
+  "id": "e76431827bf2",
+  "title": "How much water and electricity does AI use?",
+  "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-09T09:00:00+00:00",
+  "summary": "OpenAI publishes estimates of the energy, water and emissions used per ChatGPT and Codex query. Rare first-party data for the AI resource debate.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "energy",
+   "water",
+   "ai-usage"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
+  "minutes": 7
+ },
+ {
+  "id": "b174eada0c10",
+  "title": "Rethinking European Collective Defense, Without Relying as Much on America",
+  "url": "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america/",
+  "source": "War on the Rocks",
+  "source_id": "war-on-the-rocks",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-09T08:30:52+00:00",
+  "summary": "Considers how Europe might share collective defence with less reliance on the United States.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "europe",
+   "security"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48932-d50003cc1ad8.jpg",
+  "minutes": 13
+ },
+ {
+  "id": "3353c6f1f53c",
+  "title": "Analyzing SB 27: Keeping Human Control of AI Act",
+  "url": "https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control",
+  "source": "AI Futures Project",
+  "source_id": "ai-futures",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-09T02:37:53+00:00",
+  "summary": "Analyses California SB 27, which would keep humans in control of AI systems. Part of the wider push for state-level AI rules.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "law",
+   "california"
+  ],
+  "story": "california-ai-bills",
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!R_cZ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe1ef5aad-8ac9-4c27-8092-347cede1d52e_2000x1040.png",
+  "minutes": 43
+ },
+ {
+  "id": "a0756e8065de",
+  "title": "America needs safe subways",
+  "url": "https://www.noahpinion.blog/p/america-needs-safe-subways",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-09T00:36:57+00:00",
+  "summary": "Argues for safer subways following a high-profile attack.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "cities",
+   "transport",
+   "safety"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!-SWe!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbdebc4d-65ce-4790-8f48-ab2817659f42_960x640.jpeg",
+  "minutes": 16
+ },
+ {
   "id": "710d9799c265",
   "title": "Spark is now the best engine for batch and real-time processing",
   "url": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
@@ -31,16 +716,36 @@
   "published": "2026-12-08T23:12:37+00:00",
   "summary": "A close reading of two California AI bills introduced on December 7, with what each would require and where the drafting is weak. Useful detail on how state-level AI regulation is taking shape.",
   "category": "AI & Society",
-  "importance": 1,
+  "importance": 2,
   "tags": [
    "governance",
    "law",
    "california"
   ],
   "added": "2026-12-09T01:33:05+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!R0li!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda29726c-c7f8-41f7-8edd-8bb28c59fb80_1672x941.png",
   "minutes": 25
+ },
+ {
+  "id": "2d52462bbb02",
+  "title": "Databricks Expands Middle East Presence with New Office in the UAE",
+  "url": "https://www.databricks.com/blog/databricks-expands-middle-east-presence-new-office-uae",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-08T22:00:00+00:00",
+  "summary": "Databricks opens an Abu Dhabi office as it expands in the Middle East.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "databricks",
+   "expansion",
+   "middle-east"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://www.databricks.com/sites/default/files/2026-12/2026-12-Blog-Databricks-Expands-Middle-East-Presence-with-New-Office-in-the-UAE-OG-1200x628-2x.png",
+  "minutes": 3
  },
  {
   "id": "c4d12c020c93",
@@ -133,6 +838,70 @@
   "minutes": 3
  },
  {
+  "id": "4d32af698749",
+  "title": "Noema’s Top 10 Reads Of 2026",
+  "url": "https://www.noemamag.com/noemas-top-10-reads-of-2026",
+  "source": "Noema",
+  "source_id": "noema",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-08T17:31:17+00:00",
+  "summary": "Noema's list of its ten most-read pieces of 2026, spanning mind, technology and ideas. A curated index rather than an essay.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ai-philosophy",
+   "mind",
+   "roundup"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://noemamag.imgix.net/2026/12/website-TOP-10-READS-OF-2024-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=4f540d62445f275d6b6d68710def8039",
+  "minutes": 1
+ },
+ {
+  "id": "ed184968b951",
+  "title": "AI Doom Assumes Super-Coordination",
+  "url": "https://www.overcomingbias.com/p/ai-doom-assumes-super-coordination",
+  "source": "Overcoming Bias (Robin Hanson)",
+  "source_id": "overcoming-bias",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-08T17:24:46+00:00",
+  "summary": "Argues that AI doom scenarios quietly assume extraordinary coordination among AI systems, which history gives little reason to expect. A contrarian take that tests a common premise.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ai-philosophy",
+   "risk",
+   "coordination"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!fFoB!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a90ab3e-685d-426b-9f51-3946528f8b2d_547x365.jpeg",
+  "minutes": 8
+ },
+ {
+  "id": "1fc4baac72c3",
+  "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+  "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-08T17:00:00+00:00",
+  "summary": "Niantic Spatial unveils Vega, a model that turns photos and sensor data into accurate 3D maps of the world.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "maps",
+   "niantic",
+   "world-model"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+  "minutes": 5
+ },
+ {
   "id": "889eea407518",
   "title": "What’s a “software factory” anyway?",
   "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
@@ -154,6 +923,27 @@
   "minutes": 13
  },
  {
+  "id": "3ac6c3d1feb1",
+  "title": "Life has seven secrets but I can only remember one at a time",
+  "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+  "source": "Experimental History (Adam Mastroianni)",
+  "source_id": "experimental-history",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-08T16:30:26+00:00",
+  "summary": "A playful essay on the secrets of living well, from a writer promoting an upcoming book.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "psychology",
+   "essay",
+   "meaning"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
+  "minutes": 17
+ },
+ {
   "id": "393f8f7c5fd5",
   "title": "The Missing Timeline in the UK's Algorithmic Transparency Register",
   "url": "https://newsletter.aicollective.com/p/missing-timeline-uk-algorithmic-transparency-register",
@@ -170,9 +960,9 @@
    "uk"
   ],
   "added": "2026-12-09T01:33:05+00:00",
-  "capped_from": 2,
   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/b32e0e97-861b-435f-9c7c-b1bcd281d078/tue_7_14__6_.png?t=1796745967",
-  "minutes": 8
+  "minutes": 8,
+  "capped_from": 2
  },
  {
   "id": "250573c39c7c",
@@ -196,6 +986,29 @@
   "minutes": 4
  },
  {
+  "id": "d61bc9572509",
+  "title": "Anthropic makes first payment in record £1.1B settlement",
+  "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-08T15:34:23+00:00",
+  "summary": "Anthropic makes the first payment in its record £1.1B copyright settlement. News item on a legal story already covered.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "copyright",
+   "settlement"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50809692",
+  "points": 158,
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800",
+  "minutes": 0
+ },
+ {
   "id": "d6082787580b",
   "title": "Robotaxis could be revolutionary for blind people",
   "url": "https://www.understandingai.org/p/robotaxis-could-be-revolutionary",
@@ -213,9 +1026,9 @@
    "autonomy"
   ],
   "added": "2026-12-09T01:33:05+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!shzh!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a66061f-7258-4739-9168-4bdd713a1d08_2048x1365.jpeg",
-  "minutes": 12
+  "minutes": 12,
+  "capped_from": 2
  },
  {
   "id": "45b6c3574e4b",
@@ -241,6 +1054,28 @@
   "minutes": 0
  },
  {
+  "id": "bf2cfc9bf99b",
+  "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+  "url": "https://latent.space/p/time-travel/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-08T15:00:00+00:00",
+  "summary": "Explains how archived web snapshots can be used to post-train models for forecasting without leaking future information. A clever data idea for evaluating predictions.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "forecasting",
+   "post-training",
+   "data"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "capped_from": 2,
+  "image": "https://latent.space/og/card/post/time-travel/4a38e63ed6f32a4c163c1937a59ddc6b0f40bee27bb98de807842690fe47fea4.png",
+  "minutes": 7
+ },
+ {
   "id": "9381283c9090",
   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
@@ -264,6 +1099,27 @@
   "minutes": 12
  },
  {
+  "id": "157a9300e6f8",
+  "title": "Issue 27: the tragedy of Emmanuel Macron",
+  "url": "https://www.worksinprogress.news/p/issue-27-the-tragedy-of-emmanuel",
+  "source": "Works in Progress",
+  "source_id": "works-in-progress",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-08T14:38:35+00:00",
+  "summary": "Works in Progress issue 27, with a cover story on the failure of the Macron presidency. A magazine contents note.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "politics",
+   "europe",
+   "magazine"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!wDzA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4231909-7642-4c32-acc2-d8183d668008_1980x1314.png",
+  "minutes": 6
+ },
+ {
   "id": "e2941d25b301",
   "title": "The management training you never got",
   "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
@@ -283,6 +1139,28 @@
   "added": "2026-12-09T01:33:05+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!xBda!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2758387c-d95d-4665-8f3e-04381a049074_1456x970.png",
   "minutes": 12
+ },
+ {
+  "id": "dae8af6d8553",
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+  "source": "Google DeepMind",
+  "source_id": "deepmind",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-08T14:20:38+00:00",
+  "summary": "Google DeepMind releases Nano Banana 3, adding precise creative control when editing images. A notable step for image models moving into professional workflows.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "image-generation",
+   "google",
+   "editing"
+  ],
+  "story": "nano-banana-3",
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+  "minutes": 4
  },
  {
   "id": "fd5f0fae60b1",
@@ -365,9 +1243,31 @@
    "economics"
   ],
   "added": "2026-12-09T01:33:05+00:00",
-  "capped_from": 2,
   "image": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=jpeg",
-  "minutes": 28
+  "minutes": 28,
+  "capped_from": 2
+ },
+ {
+  "id": "899d90b52bd1",
+  "title": "Your daydreams are stranger than you think",
+  "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+  "source": "Psyche",
+  "source_id": "psyche",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-08T11:00:00+00:00",
+  "summary": "Research on mind-wandering challenges the Cartesian claim that dreams differ in kind from waking thought. A careful look at what daydreams reveal about consciousness.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "mind",
+   "dreams",
+   "neuroscience"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "capped_from": 2,
+  "image": "https://images.aeonmedia.co/images/7916a720-c30c-4221-a2e9-5b09cc0fb7c0/sz-2012-10-14t120000z_1695068494_gm1e8ae0urd01_rtrmadp_3_space-shuttle.jpg?top=133&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=jpeg",
+  "minutes": 8
  },
  {
   "id": "c3bbbb3d1bca",
@@ -387,9 +1287,9 @@
    "espionage"
   ],
   "added": "2026-12-09T01:33:05+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!Xtme!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3413259c-dc27-4606-9ba8-cbd79f331e48_1920x1488.png",
-  "minutes": 34
+  "minutes": 34,
+  "capped_from": 2
  },
  {
   "id": "55463db7875f",
@@ -411,6 +1311,70 @@
   "added": "2026-12-09T01:33:05+00:00",
   "image": "https://www.kai-waehner.de/wp-content/uploads/2026/12/apache-flink-agents-ai-agents-data-streams-thumbnail.png",
   "minutes": 9
+ },
+ {
+  "id": "dda77a7c2a6b",
+  "title": "The Arsenal of Democracy Needs the Credit Market",
+  "url": "https://warontherocks.com/cogs-of-war/the-arsenal-of-democracy-needs-the-credit-market/",
+  "source": "War on the Rocks",
+  "source_id": "war-on-the-rocks",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-08T09:00:42+00:00",
+  "summary": "Argues that rebuilding US missile stocks after heavy use in the Iran War needs credit markets, not only budgets. Links defence production to financing.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "industrial-base",
+   "finance"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "capped_from": 2,
+  "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48928-9fc753971a90.jpg",
+  "minutes": 13
+ },
+ {
+  "id": "239e9fd1b083",
+  "title": "How Snowflake Cut Variance Commentary to Minutes with AI",
+  "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/ai-variance-commentary",
+  "source": "Snowflake",
+  "source_id": "snowflake",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-08T08:00:00+00:00",
+  "summary": "Snowflake describes using AI to cut its monthly variance commentary to minutes. An internal use case.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "finance",
+   "snowflake",
+   "ai-functions"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "4fe9823ebd8f",
+  "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+  "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-08T04:26:52+00:00",
+  "summary": "Newsletter roundup of the top 100 AI papers of 2026 and a NeurIPS field report from Sydney, where submissions rose 42%.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "neurips",
+   "papers",
+   "roundup"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://latent.space/og/card/post/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/4863ea70f4c73ab6402176db2780fdef6e4adf1c4b8a593e0c989a465ba41d40.png",
+  "minutes": 31
  },
  {
   "id": "52192d6e5921",
@@ -453,8 +1417,50 @@
    "market"
   ],
   "added": "2026-12-09T01:33:05+00:00",
-  "capped_from": 2,
   "image": "https://images.stripeassets.com/fzn2n1nzq965/7Kioh3mG44c9tGD5b1Rtb6/11157ab12387b37d666aff6ac313de35/blended-price-decrease.png?q=80",
+  "minutes": 3,
+  "capped_from": 2
+ },
+ {
+  "id": "b1cb14465d41",
+  "title": "Dead Poet Society",
+  "url": "https://asteriskmag.com/issues/16/dead-poet-society",
+  "source": "Asterisk Magazine",
+  "source_id": "asterisk",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-08T00:00:00+00:00",
+  "summary": "Asks whether a mass democracy can produce good poetry. A light cultural essay.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "poetry",
+   "democracy",
+   "culture"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://asteriskmag.com/media/pages/issues/16/dead-poet-society/a4e5553fa3-1796672223/dead-poet-society-owen-yingling-2-1600x900-crop-sharpen50.png",
+  "minutes": 31
+ },
+ {
+  "id": "a9b9cc09ff91",
+  "title": "The Neapolitan AI Harness : Three Flavors for Optimum Performance",
+  "url": "https://tomtunguz.com/the-three-models-every-ai-harness-needs/",
+  "source": "Tomasz Tunguz",
+  "source_id": "tunguz",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-08T00:00:00+00:00",
+  "summary": "Argues an agent harness needs a top model, a decent worker model and a deciding layer to balance cost and quality. A compact framework for building agent systems.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "agents",
+   "harness",
+   "models"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/three-models-harness-diagrams/diagram-cloud-vs-device-9cb46bb2d2bf.png",
   "minutes": 3
  },
  {
@@ -583,9 +1589,9 @@
    "research"
   ],
   "added": "2026-12-09T01:33:05+00:00",
-  "capped_from": 2,
   "image": "https://www.rand.org/content/rand/pubs/commentary/2026/12/when-ai-does-the-homework-students-lose-the-skills/jcr:content/par/teaser.crop.1200x900.cm.jpeg/1796694911250.jpeg",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "8f0b39e840f1",
@@ -652,6 +1658,49 @@
   "added": "2026-12-08T01:33:02+00:00",
   "image": "https://spectrum.ieee.org/media-library/a-group-of-businesspeople-posing-with-trophies-from-the-gen-ai-for-good-challenge.jpg?id=68854298&width=1200&height=600&coordinates=0%2C312%2C0%2C313",
   "minutes": 8
+ },
+ {
+  "id": "0a9233d939a5",
+  "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+  "url": "https://huggingface.co/papers/2612.12838",
+  "source": "Hugging Face Papers",
+  "source_id": "hf-papers",
+  "group": "ai",
+  "kind": "paper",
+  "published": "2026-12-07T19:00:00+00:00",
+  "summary": "Proposes a benchmark for recursive self-improvement based on executable research tasks for LLM agents.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "benchmark",
+   "self-improvement",
+   "agents"
+  ],
+  "points": 70,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.12838.png",
+  "added": "2026-12-10T01:32:43+00:00",
+  "minutes": 2
+ },
+ {
+  "id": "93417fd8c24b",
+  "title": "Accelerating Vector Search in the Lakehouse with Vector Optimization",
+  "url": "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-07T19:00:00+00:00",
+  "summary": "Databricks announces a beta of Vector Optimization for vector search in the lakehouse. A feature release.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "vector-search",
+   "databricks",
+   "beta"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://www.databricks.com/sites/default/files/blog_images/accelerating-vector-search-in-the-lakehouse-with-blog-img-og.png",
+  "minutes": 4
  },
  {
   "id": "e5b760226359",
@@ -3889,6 +4938,27 @@
   "added": "2026-12-04T01:32:57+00:00",
   "image": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png",
   "minutes": 13
+ },
+ {
+  "id": "550e879ddd76",
+  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-03T12:00:00+00:00",
+  "summary": "OpenAI and Moonshot partner on in-chat warnings and temporary account limits to head off violence-related misuse.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "safety",
+   "violence"
+  ],
+  "added": "2026-12-10T01:32:43+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
+  "minutes": 5
  },
  {
   "id": "f510ebd30c49",

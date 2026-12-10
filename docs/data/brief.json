@@ -1,6 +1,1 @@
-{
- "date": "2026-12-09",
- "headline": "Databricks pitches Spark for real-time; AI labs flag cryptography weaknesses",
- "text": "Databricks says Spark is now the best engine for both batch and real-time processing, and a Flink-agents piece looks at event-driven agents on data streams. OpenAI and Anthropic jointly said unreleased models exposed weaknesses in some internet cryptography, and a software-factory essay looks at how AI is reorganising software production.",
- "picks": ["710d9799c265", "c505fd370963", "55463db7875f", "889eea407518", "90d1e0458730"]
-}
+{"date": "2026-12-10", "headline": "Databricks brings analytics to Postgres storage; AI reaches physics", "text": "Databricks says its Lakehouse//RT engine can now run analytical queries directly on Lakebase Postgres storage, while Railway shows how a 48-person team runs a bare-metal cloud. Elsewhere, an analysis asks what orbital data centers would need to compete with Earth, and AI is reported to have partially solved part of the Yang-Mills problem.", "picks": ["d1be8139ce3b", "0dde7744e969", "e9918c0a1672", "5b66d635f548", "fddd7e12a7d6"]}

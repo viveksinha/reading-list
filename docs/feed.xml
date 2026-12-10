@@ -5,7 +5,97 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-09T01:33:08+00:00</updated>
+  <updated>2026-12-10T01:32:49+00:00</updated>
+  <entry>
+    <title>Running real-time analytics directly on Postgres storage</title>
+    <link href="https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage"/>
+    <id>https://viveksinha.github.io/reading-list/#d1be8139ce3b</id>
+    <updated>2026-12-10T01:32:43+00:00</updated>
+    <published>2026-12-09T23:17:23+00:00</published>
+    <author><name>Databricks</name></author>
+    <category term="Real-time Analytics"/>
+    <summary>Worth it · Real-time Analytics · Databricks. Databricks says its Lakehouse//RT engine can now run analytical queries directly on Lakebase Postgres storage. It blurs the line between transactional and analytical stores and competes with dedicated OLAP systems.</summary>
+  </entry>
+  <entry>
+    <title>🔮 What would it take for orbital data centers to compete with Earth?</title>
+    <link href="https://www.exponentialview.co/p/orbital-data-centers-deep-dive"/>
+    <id>https://viveksinha.github.io/reading-list/#e9918c0a1672</id>
+    <updated>2026-12-10T01:32:43+00:00</updated>
+    <published>2026-12-09T18:14:51+00:00</published>
+    <author><name>Exponential View (Azeem Azhar)</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Exponential View (Azeem Azhar). Asks what it would take for orbital data centers to compete with ground-based ones, weighing power, cooling and launch costs. A useful reality check on a popular AI infrastructure idea.</summary>
+  </entry>
+  <entry>
+    <title>Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI</title>
+    <link href="https://www.a16z.news/p/whose-revenue-is-it-tokens-credits"/>
+    <id>https://viveksinha.github.io/reading-list/#fddd7e12a7d6</id>
+    <updated>2026-12-10T01:32:43+00:00</updated>
+    <published>2026-12-09T17:35:51+00:00</published>
+    <author><name>a16z</name></author>
+    <category term="Growth &amp; GTM"/>
+    <summary>Worth it · Growth &amp; GTM · a16z. Looks at how token and credit-based AI pricing should be recognised as revenue. Useful for finance and pricing teams selling usage-based AI products.</summary>
+  </entry>
+  <entry>
+    <title>AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem</title>
+    <link href="https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"/>
+    <id>https://viveksinha.github.io/reading-list/#5b66d635f548</id>
+    <updated>2026-12-10T01:32:43+00:00</updated>
+    <published>2026-12-09T17:05:25+00:00</published>
+    <author><name>Quanta Magazine</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Quanta Magazine. Reports that AI systems have partially solved a core piece of the Yang-Mills millennium problem in quantum field theory. It is another sign of AI reaching into frontier mathematics and physics.</summary>
+  </entry>
+  <entry>
+    <title>Building a bare-metal cloud provider with 48 people: Railway</title>
+    <link href="https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider"/>
+    <id>https://viveksinha.github.io/reading-list/#0dde7744e969</id>
+    <updated>2026-12-10T01:32:43+00:00</updated>
+    <published>2026-12-09T16:27:02+00:00</published>
+    <author><name>The Pragmatic Engineer</name></author>
+    <category term="Engineering Culture"/>
+    <summary>Worth it · Engineering Culture · The Pragmatic Engineer. Railway explains how a team of 48 runs its own bare-metal cloud instead of renting from hyperscalers. Interesting as a case of where cloud infrastructure economics may be heading.</summary>
+  </entry>
+  <entry>
+    <title>A landmark report forecast AI doom by 2030. We checked if it’s on track</title>
+    <link href="https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"/>
+    <id>https://viveksinha.github.io/reading-list/#541f845477ae</id>
+    <updated>2026-12-10T01:32:43+00:00</updated>
+    <published>2026-12-09T14:54:05+00:00</published>
+    <author><name>MIT Technology Review</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · MIT Technology Review. Checks a widely cited forecast of AI catastrophe by 2030 against what has actually happened since April 2025. A grounded look at how well AI timelines are holding up.</summary>
+  </entry>
+  <entry>
+    <title>The Future of Engineering | Staff Software Engineer @ Github</title>
+    <link href="https://dataengineeringcentral.substack.com/p/the-future-of-engineering-staff-software"/>
+    <id>https://viveksinha.github.io/reading-list/#87412bbd4286</id>
+    <updated>2026-12-10T01:32:43+00:00</updated>
+    <published>2026-12-09T14:22:30+00:00</published>
+    <author><name>Data Engineering Central</name></author>
+    <category term="Engineering Culture"/>
+    <summary>Worth it · Engineering Culture · Data Engineering Central. A staff engineer at GitHub considers what makes a good software engineer when AI writes most code, and what happens to junior roles. A grounded view of how the profession is shifting.</summary>
+  </entry>
+  <entry>
+    <title>How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)</title>
+    <link href="https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company"/>
+    <id>https://viveksinha.github.io/reading-list/#8e85223d587e</id>
+    <updated>2026-12-10T01:32:43+00:00</updated>
+    <published>2026-12-09T13:02:44+00:00</published>
+    <author><name>Lenny's Newsletter</name></author>
+    <category term="Engineering Culture"/>
+    <summary>Worth it · Engineering Culture · Lenny's Newsletter. Metaview's CTO explains how the company reached 90% AI adoption across all staff. Practical lessons on driving AI use in an organisation.</summary>
+  </entry>
+  <entry>
+    <title>How much water and electricity does AI use?</title>
+    <link href="https://openai.com/index/how-much-water-and-electricity-does-ai-use"/>
+    <id>https://viveksinha.github.io/reading-list/#e76431827bf2</id>
+    <updated>2026-12-10T01:32:43+00:00</updated>
+    <published>2026-12-09T09:00:00+00:00</published>
+    <author><name>OpenAI</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · OpenAI. OpenAI publishes estimates of the energy, water and emissions used per ChatGPT and Codex query. Rare first-party data for the AI resource debate.</summary>
+  </entry>
   <entry>
     <title>Spark is now the best engine for batch and real-time processing</title>
     <link href="https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing"/>
@@ -15,6 +105,16 @@
     <author><name>Databricks</name></author>
     <category term="Data Engineering"/>
     <summary>Worth it · Data Engineering · Databricks. Databricks says Spark can now serve both batch and millisecond-latency real-time workloads in one engine. If it holds up, teams could drop separate streaming engines for low-latency pipelines.</summary>
+  </entry>
+  <entry>
+    <title>RTFB: California Bills AB 1 and SB 27</title>
+    <link href="https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb"/>
+    <id>https://viveksinha.github.io/reading-list/#44461afc3a15</id>
+    <updated>2026-12-09T01:33:05+00:00</updated>
+    <published>2026-12-08T23:12:37+00:00</published>
+    <author><name>Don't Worry About the Vase (Zvi)</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · Don't Worry About the Vase (Zvi). A close reading of two California AI bills introduced on December 7, with what each would require and where the drafting is weak. Useful detail on how state-level AI regulation is taking shape.</summary>
   </entry>
   <entry>
     <title>What’s a “software factory” anyway?</title>
@@ -35,6 +135,16 @@
     <author><name>Lenny's Newsletter</name></author>
     <category term="Engineering Culture"/>
     <summary>Worth it · Engineering Culture · Lenny's Newsletter. Lenny's Newsletter on the management skills most people are never taught and how to build them. Practical advice for new and growing managers.</summary>
+  </entry>
+  <entry>
+    <title>Nano Banana 3 brings precise creative control to your images</title>
+    <link href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"/>
+    <id>https://viveksinha.github.io/reading-list/#dae8af6d8553</id>
+    <updated>2026-12-10T01:32:43+00:00</updated>
+    <published>2026-12-08T14:20:38+00:00</published>
+    <author><name>Google DeepMind</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Google DeepMind. Google DeepMind releases Nano Banana 3, adding precise creative control when editing images. A notable step for image models moving into professional workflows.</summary>
   </entry>
   <entry>
     <title>Solution-First Discovery - All Things Product Podcast with Teresa Torres &amp; Petra Wille</title>
@@ -85,6 +195,16 @@
     <author><name>Hacker News</name></author>
     <category term="AI Industry"/>
     <summary>Worth it · AI Industry · Hacker News. Maps the web of investments, chip purchases and cloud commitments flowing among AI labs, hyperscalers and chipmakers. Makes it easier to judge how much AI demand is real and how much circular.</summary>
+  </entry>
+  <entry>
+    <title>The Neapolitan AI Harness : Three Flavors for Optimum Performance</title>
+    <link href="https://tomtunguz.com/the-three-models-every-ai-harness-needs/"/>
+    <id>https://viveksinha.github.io/reading-list/#a9b9cc09ff91</id>
+    <updated>2026-12-10T01:32:43+00:00</updated>
+    <published>2026-12-08T00:00:00+00:00</published>
+    <author><name>Tomasz Tunguz</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Tomasz Tunguz. Argues an agent harness needs a top model, a decent worker model and a deciding layer to balance cost and quality. A compact framework for building agent systems.</summary>
   </entry>
   <entry>
     <title>🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs</title>
@@ -485,125 +605,5 @@
     <author><name>Elena's Growth Scoop</name></author>
     <category term="Engineering Culture"/>
     <summary>Worth it · Engineering Culture · Elena's Growth Scoop. Elena Verna lists common mistakes people make when job hunting during what she calls another great reshuffle in tech. Practical framing for a tougher hiring market.</summary>
-  </entry>
-  <entry>
-    <title>Beyond the semantic model: composable metrics for AI agents</title>
-    <link href="https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents"/>
-    <id>https://viveksinha.github.io/reading-list/#ce627ddeb03d</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T21:17:56+00:00</published>
-    <author><name>Databricks</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Databricks. Databricks argues that fixed semantic models fall short for AI agents and proposes composable metrics that agents can assemble on demand. Signals where governed-metrics layers are heading.</summary>
-  </entry>
-  <entry>
-    <title>Goldman Sachs is seeing the first signs of AI taking American jobs</title>
-    <link href="https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html"/>
-    <id>https://viveksinha.github.io/reading-list/#157dc7ef0522</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T17:59:50+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Must read · AI &amp; Society · Hacker News. Goldman Sachs reports early signs that AI is displacing American jobs. A notable data point from a major bank in the ongoing debate over AI's labour impact.</summary>
-  </entry>
-  <entry>
-    <title>Prelude 9B open European model</title>
-    <link href="https://openeurollm.eu/blog/prelude-announcement"/>
-    <id>https://viveksinha.github.io/reading-list/#27013ee30fa1</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T17:32:51+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. An open European research collective releases Prelude, a 9B-parameter open model. It highlights growing efforts to build sovereign, openly licensed alternatives to US and Chinese models.</summary>
-  </entry>
-  <entry>
-    <title>The Pulse: new gig offers devs $150-$250p/h to train AI models</title>
-    <link href="https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150"/>
-    <id>https://viveksinha.github.io/reading-list/#8a663291f2a4</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T17:20:57+00:00</published>
-    <author><name>The Pragmatic Engineer</name></author>
-    <category term="Engineering Culture"/>
-    <summary>Worth it · Engineering Culture · The Pragmatic Engineer. The Pragmatic Engineer covers a new gig paying developers $150-250 an hour to train AI models, among other big-tech news. Shows how AI labs are buying engineering expertise.</summary>
-  </entry>
-  <entry>
-    <title>How Far Behind Are Open-Weight Models?</title>
-    <link href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"/>
-    <id>https://viveksinha.github.io/reading-list/#e320273d07e8</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T16:22:57+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Must read · AI Models &amp; Research · Hacker News. Sebastian Raschka assesses how far open-weight models trail the closed frontier, using recent benchmarks and releases. A clear, well-grounded read on the state of open versus proprietary models.</summary>
-  </entry>
-  <entry>
-    <title>MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model</title>
-    <link href="https://github.com/MiniMax-AI/MiniMax-M4"/>
-    <id>https://viveksinha.github.io/reading-list/#386f9e1a0080</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T15:52:34+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. MiniMax releases M4, an open-weight, natively multimodal mixture-of-experts model. Adds another strong open option to the Chinese model ecosystem.</summary>
-  </entry>
-  <entry>
-    <title>Jeff Dean's startup raises $1.2B</title>
-    <link href="https://www.discoveryloop.com/blog/our-seed-round/"/>
-    <id>https://viveksinha.github.io/reading-list/#c02452975a80</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T04:29:02+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Industry"/>
-    <summary>Must read · AI Industry · Hacker News. Jeff Dean's new startup announces a $1.2B seed round. One of the largest early-stage raises in AI and a sign of how much capital follows top researchers.</summary>
-  </entry>
-  <entry>
-    <title>Even Faster Ducks: DuckDB 2.0 on MotherDuck</title>
-    <link href="https://motherduck.com/blog/even-faster-ducks-duckdb-2-0-on-motherduck"/>
-    <id>https://viveksinha.github.io/reading-list/#a28997ade90e</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T00:00:00+00:00</published>
-    <author><name>MotherDuck</name></author>
-    <category term="Databases &amp; Systems"/>
-    <summary>Worth it · Databases &amp; Systems · MotherDuck. MotherDuck adds support for DuckDB 2.0, a major release of the embedded analytics engine. Signals the pace of change in the lightweight analytics ecosystem.</summary>
-  </entry>
-  <entry>
-    <title>How to Build a Software Factory</title>
-    <link href="https://tomtunguz.com/dan-shiebler-office-hours-debrief/"/>
-    <id>https://viveksinha.github.io/reading-list/#6c93be3b957b</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T00:00:00+00:00</published>
-    <author><name>Tomasz Tunguz</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Tomasz Tunguz. Tomasz Tunguz recounts how one company merged 72,000 pull requests in 13 weeks with a small team using agent-driven development. Illustrates the software-factory model.</summary>
-  </entry>
-  <entry>
-    <title>What Outlier Career Success Takes From You</title>
-    <link href="https://shreyasdoshi.substack.com/p/what-outlier-career-success-takes"/>
-    <id>https://viveksinha.github.io/reading-list/#426b7b9c43d8</id>
-    <updated>2026-12-03T01:33:11+00:00</updated>
-    <published>2026-12-02T23:15:15+00:00</published>
-    <author><name>Shreyas Doshi</name></author>
-    <category term="Engineering Culture"/>
-    <summary>Worth it · Engineering Culture · Shreyas Doshi. Argues that outlier career success demands real trade-offs in time, relationships and balance. Useful framing for deciding how much of that cost to accept.</summary>
-  </entry>
-  <entry>
-    <title>Steve Strogatz and What is Happening in Math?</title>
-    <link href="https://erictopol.substack.com/p/steve-strogatz-and-what-is-happening"/>
-    <id>https://viveksinha.github.io/reading-list/#3c474837497e</id>
-    <updated>2026-12-03T01:33:11+00:00</updated>
-    <published>2026-12-02T21:56:07+00:00</published>
-    <author><name>Ground Truths (Eric Topol)</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Ground Truths (Eric Topol). Interview with mathematician Steven Strogatz on how AI is changing mathematical discovery and what counts as proof. A look at where the field is heading.</summary>
-  </entry>
-  <entry>
-    <title>The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood</title>
-    <link href="https://therightsmonster.org/"/>
-    <id>https://viveksinha.github.io/reading-list/#5f2d4c92d9ef</id>
-    <updated>2026-12-03T01:33:11+00:00</updated>
-    <published>2026-12-02T20:55:39+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Hacker News. Examines the legal, ethical and scientific problems with granting AI systems personhood or rights. Frames why the debate is arriving before the science is settled.</summary>
   </entry>
 </feed>
