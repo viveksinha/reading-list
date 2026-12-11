@@ -1,5 +1,1077 @@
 [
  {
+  "id": "cdb38bf840cf",
+  "title": "On Dwarkesh’s deployment lag proposal",
+  "url": "https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal",
+  "source": "AI Futures Project",
+  "source_id": "ai-futures",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-11T00:30:48+00:00",
+  "summary": "AI Futures Project responds to a proposal that labs release their internal models after a fixed lag, comparing it with earlier lag-on-internal-deployment ideas. It shows how policy designs for pacing frontier AI are converging.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "frontier-models",
+   "safety"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!sy-M!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54474b9e-ff56-4746-a385-b95472e1f3a5_2000x1040.png",
+  "minutes": 29
+ },
+ {
+  "id": "9c5b83e068d1",
+  "title": "Time travel for Apache Iceberg tables in Amazon Redshift",
+  "url": "https://aws.amazon.com/blogs/big-data/time-travel-for-apache-iceberg-tables-in-amazon-redshift/",
+  "source": "AWS Big Data",
+  "source_id": "aws-bigdata",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-11T00:21:09+00:00",
+  "summary": "Amazon Redshift adds time travel queries for Apache Iceberg tables. It is a feature walkthrough that deepens Redshift's Iceberg support.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "iceberg",
+   "redshift",
+   "time-travel"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/24/BDB-6279-featured-image.png",
+  "minutes": 5
+ },
+ {
+  "id": "3fb91f5f0564",
+  "title": "Against “Against ‘Against Handover’”",
+  "url": "https://asteriskmag.com/issues/16/against-against-against-handover",
+  "source": "Asterisk Magazine",
+  "source_id": "asterisk",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-11T00:00:00+00:00",
+  "summary": "Argues that liberal democracy can survive the arrival of superintelligent AI, rebutting the claim that power must be handed over to machines. It is a useful counterpoint in the debate over political order after the Singularity.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "democracy",
+   "singularity"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "capped_from": 2,
+  "image": "https://asteriskmag.com/media/pages/issues/16/against-against-against-handover/8a32c20395-1796945043/handover-goldstein-salib-1600x900-crop-sharpen50.png",
+  "minutes": 24
+ },
+ {
+  "id": "67b0a59eecdd",
+  "title": "Turn usage signals into answers with Computer, by DevRev, in Genie One",
+  "url": "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-10T23:00:00+00:00",
+  "summary": "Databricks highlights a DevRev integration inside Genie One that answers business questions from governed data. A partner-integration post with little new.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "databricks",
+   "genie",
+   "agents"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://www.databricks.com/sites/default/files/2026-12/Copy-of-Industry-Blog-OG-Images-5.png",
+  "minutes": 4
+ },
+ {
+  "id": "424fb6d4e281",
+  "title": "Power Genie Agents with SNOMED CT and other industry ontologies",
+  "url": "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-10T22:00:00+00:00",
+  "summary": "Databricks lets Genie agents use SNOMED CT and other industry ontologies so answers follow standard healthcare vocabularies. It shows the vendor pushing domain semantics into AI-on-data.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "databricks",
+   "genie",
+   "healthcare"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://www.databricks.com/sites/default/files/blog_images/power-genie-agents-with-snomed-ct-and-blog-img-og.png",
+  "minutes": 10
+ },
+ {
+  "id": "86761cf8babb",
+  "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+  "url": "https://latent.space/p/lovable/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-10T21:51:50+00:00",
+  "summary": "A Latent Space interview inside Lovable on how a $13B vibe-coding company runs hundreds of coding agents. It gives a view of how AI-native software companies are built.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "lovable",
+   "vibe-coding",
+   "agents"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "capped_from": 2,
+  "image": "https://latent.space/og/card/post/lovable/c2d86f53a41b83e268ed7f6bd56fec95aee0200c46138a7826cbb45eda2a515c.png",
+  "minutes": 3
+ },
+ {
+  "id": "5912efee0aac",
+  "title": "Grafana introduces open-weight models for Observability",
+  "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-10T19:37:37+00:00",
+  "summary": "Grafana releases open-weight models aimed at observability tasks. It signals observability vendors training their own domain models.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "observability",
+   "open-weight",
+   "grafana"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50843120",
+  "points": 154,
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "5aae65ec6604",
+  "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+  "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-10T19:11:45+00:00",
+  "summary": "DeepSeek is reported to be seeking a $250B valuation in a Shanghai IPO. If true it would be one of the biggest listings of an AI lab and a marker of China's AI capital markets.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "deepseek",
+   "ipo",
+   "china"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50842707",
+  "points": 330,
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-deepseek-ipo-250-billion-en.jpg",
+  "minutes": 6
+ },
+ {
+  "id": "19f07b3c74b5",
+  "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+  "url": "https://twitter.com/superalesha/status/2130956967006908910",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-10T18:59:11+00:00",
+  "summary": "Two House bills would impose KYC checks on open-weight AI use and ban some weight releases. They show US policy moving toward restricting open models.",
+  "category": "AI Industry",
+  "importance": 3,
+  "tags": [
+   "policy",
+   "open-weight",
+   "regulation"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50842509",
+  "points": 176,
+  "story": "open-weight-restrictions",
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://pbs.twimg.com/media/HZKuEC9XQAAeXCF?format=webp&name=large",
+  "minutes": 0
+ },
+ {
+  "id": "20363e127177",
+  "title": "What happens if AI revenue growth doesn't slow?",
+  "url": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth",
+  "source": "Epoch AI",
+  "source_id": "epoch",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-10T18:26:05+00:00",
+  "summary": "A guest analysis on Epoch AI models what happens if AI revenue keeps growing at its current pace rather than slowing. It grounds the debate over AI's economic scale in numbers.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "economics",
+   "revenue",
+   "forecast"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!MccF!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe71cde64-814c-408f-a2cd-c3df87bba279_2400x2400.png",
+  "minutes": 9
+ },
+ {
+  "id": "35ec53f6a662",
+  "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+  "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+  "source": "The Pragmatic Engineer",
+  "source_id": "pragmatic-engineer",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-10T17:36:16+00:00",
+  "summary": "The Pragmatic Engineer covers reports that Anthropic and Microsoft are teaming up to stop capable open models, plus other industry trends. It frames the fight over open weights as a market and policy question.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "open-weight",
+   "policy",
+   "anthropic"
+  ],
+  "story": "open-weight-restrictions",
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!K2oW!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ee0f386-d5f4-493d-9a49-d7f440c09c27_1284x1036.png",
+  "minutes": 1
+ },
+ {
+  "id": "c23bb47c665e",
+  "title": "Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads",
+  "url": "https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/",
+  "source": "Google Cloud Data Analytics",
+  "source_id": "gcp-data",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-10T17:00:00+00:00",
+  "summary": "Google reviews Dataflow's 2026 direction: AI inference at scale, resilient streaming and open lakehouse workloads. It shows where Google's streaming platform is heading.",
+  "category": "Streaming",
+  "importance": 2,
+  "tags": [
+   "dataflow",
+   "gcp",
+   "inference"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-2500x2500.jpg",
+  "minutes": 5
+ },
+ {
+  "id": "3090d38083de",
+  "title": "What’s new with Google Data Cloud",
+  "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+  "source": "Google Cloud Data Analytics",
+  "source_id": "gcp-data",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-10T17:00:00+00:00",
+  "summary": "A weekly roundup of Google Data Cloud launches including BigQuery CI/CD and agent operations.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "google",
+   "bigquery",
+   "roundup"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_data_cloud.max-2500x2500.jpg",
+  "minutes": 25
+ },
+ {
+  "id": "c099fe1c4551",
+  "title": "How to make your agentic workloads in BigQuery cost-effective with fluid scaling",
+  "url": "https://cloud.google.com/blog/products/data-analytics/bigquery-fluid-scaling/",
+  "source": "Google Cloud Data Analytics",
+  "source_id": "gcp-data",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-10T17:00:00+00:00",
+  "summary": "Google explains fluid scaling in BigQuery to keep agent-driven workloads cost-effective. It shows how warehouses are adapting pricing to bursty agent query traffic.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "bigquery",
+   "agents",
+   "cost"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-2500x2500.jpg",
+  "minutes": 5
+ },
+ {
+  "id": "6a8a5d527b61",
+  "title": "Transform data lakes in place with Amazon Redshift and Apache Iceberg v3",
+  "url": "https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/",
+  "source": "AWS Big Data",
+  "source_id": "aws-bigdata",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-10T16:59:44+00:00",
+  "summary": "Amazon Redshift supports Apache Iceberg v3 so teams can transform data lakes in place on a single open copy. It shows a major warehouse adopting the newest table-format spec.",
+  "category": "Lakehouse",
+  "importance": 3,
+  "tags": [
+   "iceberg",
+   "redshift",
+   "v3"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/08/BDB-6244-featured-image.png",
+  "minutes": 7
+ },
+ {
+  "id": "707a85863df8",
+  "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
+  "url": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-10T16:50:00+00:00",
+  "summary": "Databricks makes Genie Code CLI generally available, a local coding agent for data and AI work. It extends the coding-agent race into data engineering.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "databricks",
+   "coding-agents",
+   "genie"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://www.databricks.com/sites/default/files/2026-12/2026-12-Blog-Genie-Code-CLI-is-Generally-Available-a-local-coding-agent-for-data-and-AI-OG-1200x628-2x.png",
+  "minutes": 4
+ },
+ {
+  "id": "9964dd7ffe79",
+  "title": "Uncovering Hidden Giants in the Industrial Stack",
+  "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+  "source": "a16z",
+  "source_id": "a16z",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-10T15:33:06+00:00",
+  "summary": "a16z writes about investing in overlooked industrial-stack companies.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "a16z",
+   "industrial",
+   "investing"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!qtfx!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4347:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9d3fa54-2760-4013-a79f-9382c67d88a0_2844x1600.png",
+  "minutes": 11
+ },
+ {
+  "id": "7fe05aa9615b",
+  "title": "Genie for Financial Services brings proven AI to banks, insurers and capital markets firms, grounded in their own governed data.",
+  "url": "https://www.databricks.com/blog/genie-for-financial-services",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-10T15:00:33+00:00",
+  "summary": "Databricks launches Genie for Financial Services, a vertical AI offering for banks, insurers and capital markets built on governed data. It shows the platform vendors packaging agents by industry.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "databricks",
+   "genie",
+   "financial-services"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://www.databricks.com/sites/default/files/2026-12/2026-12-Genie-FinServ-Blog-PR-OG-1200x628-1.png",
+  "minutes": 7
+ },
+ {
+  "id": "a594780f0f30",
+  "title": "The Mint of Intelligence",
+  "url": "https://www.palladiummag.com/2026/12/10/the-mint-of-intelligence/",
+  "source": "Palladium",
+  "source_id": "palladium",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-10T14:44:25+00:00",
+  "summary": "Palladium asks what happens when the supply of intelligence, long scarce, becomes abundant and mintable. It reframes AI as a change in a basic economic input.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ai-philosophy",
+   "intelligence",
+   "economics"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "capped_from": 2,
+  "image": "https://pdmedia.b-cdn.net/2026/12/laura-ockel-pGVr8YRtQ80-unsplash-scaled.jpg",
+  "minutes": 15
+ },
+ {
+  "id": "1931a214b88c",
+  "title": "AI #198: Introduction to Cryptography",
+  "url": "https://thezvi.substack.com/p/ai-198-introduction-to-cryptography",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-10T14:38:07+00:00",
+  "summary": "Zvi's daily AI roundup, covering cryptography and other developments.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "news",
+   "roundup"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!igPs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13b3e0bc-8e4d-4e0e-ad4a-55bbb5aaa3cf_705x1200.jpeg",
+  "minutes": 58
+ },
+ {
+  "id": "fd18634ec4f6",
+  "title": "How to Measure Your AI Features, with Sumit Chauhan, EVP of Microsoft Office",
+  "url": "https://www.news.aakashg.com/p/excel-agent-ship-decision",
+  "source": "Product Growth (Aakash Gupta)",
+  "source_id": "product-growth",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-10T14:04:15+00:00",
+  "summary": "A Microsoft Office executive explains how to measure AI features, from adoption signals to quality. It gives practical product-metrics guidance from a large AI rollout.",
+  "category": "Product Management",
+  "importance": 2,
+  "tags": [
+   "ai-features",
+   "metrics",
+   "microsoft"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!CQ73!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffdf6ea7f-ffc0-4b24-88fc-51212854f1da_1456x819.jpeg",
+  "minutes": 9
+ },
+ {
+  "id": "282b05c596b1",
+  "title": "Apollo's Rowan warns of insurance company collapses as capital arbitrage faces regulatory squeeze",
+  "url": "https://www.insurancebusinessmag.com/us/news/life-insurance/apollos-rowan-warns-of-insurance-company-collapses-as-capital-arbitrage-faces-regulatory-squeeze-600633.aspx",
+  "source": "Insurance Business (US)",
+  "source_id": "insurance-business-us",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T14:01:05+00:00",
+  "summary": "Apollo's CEO warns of insurer collapses as capital arbitrage faces regulation. It is a notable voice on private-equity-backed insurers' risk.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "pe-insurers",
+   "apollo",
+   "regulation"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://cdn-res.keymedia.com/cms/images/us/003/0359_639325080529780265.png",
+  "minutes": 3
+ },
+ {
+  "id": "309d0c9ecfc1",
+  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+  "source": "Google DeepMind",
+  "source_id": "deepmind",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-10T13:59:25+00:00",
+  "summary": "DeepMind's AlphaFold Kinome uses predicted 3D structures to map the kinase signalling network of cells. It extends structure prediction into systems biology.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "alphafold",
+   "biology",
+   "deepmind"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
+  "minutes": 7
+ },
+ {
+  "id": "b3ecc40d9938",
+  "title": "The Download: An AI doomsday forecast and the end of gas stations",
+  "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-10T13:10:00+00:00",
+  "summary": "MIT Technology Review's newsletter covers an AI doomsday forecast and the end of gas stations.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "climate",
+   "forecast",
+   "energy"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
+  "minutes": 5
+ },
+ {
+  "id": "87891f0ccd87",
+  "title": "The Structure of Technological Search",
+  "url": "https://www.construction-physics.com/p/the-structure-of-technological-search",
+  "source": "Construction Physics (Brian Potter)",
+  "source_id": "construction-physics",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-10T13:01:59+00:00",
+  "summary": "Construction Physics analyses how technological search proceeds, extending recent essays on how new technologies are found. It gives a framework for thinking about progress.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "innovation",
+   "search",
+   "progress"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!uq6U!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf7ee5af-12c3-4f63-bd11-88ca6ff4cf07_1143x797.png",
+  "minutes": 16
+ },
+ {
+  "id": "c5609b679669",
+  "title": "Surface and govern cloud secrets with Unity Catalog",
+  "url": "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-10T11:44:31+00:00",
+  "summary": "Databricks adds discovery and governance of cloud secrets in Unity Catalog. It extends catalog governance beyond data.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "unity-catalog",
+   "secrets",
+   "governance"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://www.databricks.com/sites/default/files/blog_images/ga-announcement-blog-for-external-secrets-in-blog-img-1.png",
+  "minutes": 3
+ },
+ {
+  "id": "630e64ea5aa7",
+  "title": "Macron greenbelted all of France",
+  "url": "https://www.worksinprogress.news/p/the-green-undoing-of-emmanuel-macron",
+  "source": "Works in Progress",
+  "source_id": "works-in-progress",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-10T11:11:21+00:00",
+  "summary": "Works in Progress explains how France's greenbelt policy constrained housing across the country.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "housing",
+   "france",
+   "policy"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!VlaH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb9fb7e8-884d-4498-a9d0-366f6fb58664_2640x1760.jpeg",
+  "minutes": 17
+ },
+ {
+  "id": "a55250de2c3e",
+  "title": "Angels and AI",
+  "url": "https://www.chinatalk.media/p/angels-and-ai",
+  "source": "ChinaTalk",
+  "source_id": "chinatalk",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-10T11:02:42+00:00",
+  "summary": "A ChinaTalk essay by a Shanghai writer on AI and spiritual life.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "humanity",
+   "china",
+   "culture"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!nzrB!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff354ff6-fb05-4a75-bec9-c9f393bcc73d_987x1024.jpeg",
+  "minutes": 18
+ },
+ {
+  "id": "32edf4d74d1c",
+  "title": "How the Pentagon Opened Its Doors to Commercial Technology",
+  "url": "https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology/",
+  "source": "War on the Rocks",
+  "source_id": "war-on-the-rocks",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-10T09:00:36+00:00",
+  "summary": "An interview on how the Pentagon opened up to commercial technology and what changed in defence procurement. It explains the shift behind defence-tech startups.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "procurement",
+   "technology"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "capped_from": 2,
+  "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48971-d59d555e6abc.jpg",
+  "minutes": 8
+ },
+ {
+  "id": "e68558f0f9b4",
+  "title": "AI Data Platform for Agents with OceanLake and Open Source OceanSeek from OceanBase",
+  "url": "https://www.kai-waehner.de/blog/2026/12/10/ai-data-platform-agents-oceanbase-oceanlake-oceanseek/",
+  "source": "Kai Waehner",
+  "source_id": "kai-waehner",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-10T07:39:27+00:00",
+  "summary": "Kai Waehner looks at OceanBase's AI data platform and open-source OceanSeek for agents. A vendor-focused overview.",
+  "category": "Data Engineering",
+  "importance": 1,
+  "tags": [
+   "oceanbase",
+   "ai-data-platform",
+   "open-source"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://www.kai-waehner.de/wp-content/uploads/2026/12/ai-data-platform-oceanbase-oceanlake-oceanseek-thumbnail.png",
+  "minutes": 13
+ },
+ {
+  "id": "a4238b8a95e9",
+  "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+  "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-10T04:44:23+00:00",
+  "summary": "AINews compares the personal-agent leaders, citing Muse at roughly 30M monthly users and 32% day-14 retention. It offers rare usage numbers on the consumer-agent race.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "consumer",
+   "retention"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "capped_from": 2,
+  "image": "https://latent.space/og/card/post/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/acf12919275dd7968be5a40eb3c46efcc26aec51336aa87cf56b74b67f480cb0.png",
+  "minutes": 37
+ },
+ {
+  "id": "daa1c2375493",
+  "title": "Third Quarter, 2026 Life Sales",
+  "url": "https://www.winkintel.com/2026/12/third-quarter-2026-life-sales/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:34:30+00:00",
+  "summary": "Wink publishes third-quarter 2026 life insurance sales and market trends.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "life",
+   "sales-data",
+   "wink"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://www.winkintel.com/wp-content/uploads/2019/03/SJM-Professional-1-1024x592.jpg",
+  "minutes": 0
+ },
+ {
+  "id": "9fed6cb1cec4",
+  "title": "Pacific Life Launches Next-Level RILA",
+  "url": "https://www.winkintel.com/2026/12/pacific-life-launches-next-level-rila/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:31:54+00:00",
+  "summary": "Pacific Life launches a new RILA with expanded features. It adds to carrier competition in the fast-growing buffer annuity segment.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "rila",
+   "pacific-life",
+   "product"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "",
+  "minutes": 6
+ },
+ {
+  "id": "9ba8c8a66eff",
+  "title": "Brighthouse Financial Announces Decision to Terminate Merger Agreement with Aquarian",
+  "url": "https://www.winkintel.com/2026/12/brighthouse-financial-announces-decision-to-terminate-merger-agreement-with-aquarian/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:30:46+00:00",
+  "summary": "Brighthouse Financial terminates its merger agreement with Aquarian. The deal's collapse leaves the large variable and index annuity writer independent.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "pe-insurers",
+   "brighthouse",
+   "m&a"
+  ],
+  "story": "brighthouse-aquarian-collapse",
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "",
+  "minutes": 6
+ },
+ {
+  "id": "c44a05481d40",
+  "title": "Annuity Illustration Team Hopes to Draft Rule Update Soon",
+  "url": "https://www.winkintel.com/2026/12/annuity-illustration-team-hopes-to-draft-rule-update-soon/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:30:02+00:00",
+  "summary": "The NAIC illustration working group hopes to draft its update soon, which would change how annuity and life products are illustrated.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "regulation",
+   "illustrations",
+   "naic"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "d9993729b241",
+  "title": "Top 12 States for Life and Annuity Benefits per Person",
+  "url": "https://www.winkintel.com/2026/12/top-12-states-for-life-and-annuity-benefits-per-person/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:28:32+00:00",
+  "summary": "Congress may revisit tax rules governing life insurance and annuities.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "tax",
+   "congress",
+   "life"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "6ad984cbb266",
+  "title": "Belief and doing something about it",
+  "url": "https://philosophybear.substack.com/p/belief-and-doing-something-about",
+  "source": "Philosophy Bear",
+  "source_id": "philosophy-bear",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-10T04:25:09+00:00",
+  "summary": "Philosophy Bear asks what it means to believe something and act on it.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "belief",
+   "ai-philosophy"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Pxbk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5d6662a8-f7e7-4be8-9970-d805a8bbc5bf_887x587.png",
+  "minutes": 0
+ },
+ {
+  "id": "1eeca6e0621d",
+  "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+  "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-10T04:24:35+00:00",
+  "summary": "A bill text proposing federal oversight of frontier AI development. It adds to the wave of US legislative proposals on frontier models.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "policy",
+   "frontier-ai",
+   "regulation"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50833479",
+  "points": 422,
+  "story": "open-weight-restrictions",
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "7c5762bbf12f",
+  "title": "DOL’s Final Rule Sets 6-Factor Test for Alts, Annuities in Retirement Plans",
+  "url": "https://www.winkintel.com/2026/12/dols-final-rule-sets-6-factor-test-for-alts-annuities-in-retirement-plans/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:24:05+00:00",
+  "summary": "The Department of Labor finalizes a rule with a six-factor test for including alternatives and annuities in retirement plans. It affects how insurers sell into 401(k)s.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "regulation",
+   "dol",
+   "retirement-plans"
+  ],
+  "story": "dol-alts-annuities-rule",
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "9a2f2556a87b",
+  "title": "John Hancock Launches New Fixed Indexed Annuity Suite Supporting Longer Lifespans and Evolving Planning Needs",
+  "url": "https://www.winkintel.com/2026/12/john-hancock-has-entered-the-indexed-annuity-market/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:09:13+00:00",
+  "summary": "John Hancock launches a new fixed indexed annuity suite built around longer lifespans.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "fia",
+   "john-hancock",
+   "product"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "",
+  "minutes": 7
+ },
+ {
+  "id": "588a4e6e3f51",
+  "title": "Brighthouse Financial Scraps $4.1 Billion Aquarian Buyout After Buyer Misses Funding Deadline",
+  "url": "https://www.winkintel.com/2026/12/brighthouse-financial-scraps-4-1-billion-aquarian-buyout-after-buyer-misses-funding-deadline/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:07:11+00:00",
+  "summary": "Wink's commentary on Brighthouse scrapping its $4.1 billion Aquarian buyout after the buyer missed funding.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "pe-insurers",
+   "brighthouse",
+   "m&a"
+  ],
+  "story": "brighthouse-aquarian-collapse",
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "09713940d3ef",
+  "title": "RILAs Could Soon Eclipse Fixed-Indexed Annuities",
+  "url": "https://www.winkintel.com/2026/12/rilas-could-soon-eclipse-fixed-indexed-annuities/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T03:41:35+00:00",
+  "summary": "Wink's CEO says RILAs could soon overtake fixed-indexed annuities in sales unless equity markets turn. It points to a shift in the product mix.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "rila",
+   "fia",
+   "sales-data"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "b2933f696088",
+  "title": "Annuities drive record industry payouts in 2025",
+  "url": "https://www.winkintel.com/2026/12/annuities-drive-record-industry-payouts-in-2025/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T03:39:27+00:00",
+  "summary": "Life insurers paid a record $206 billion in life and annuity benefits in 2025.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "income",
+   "payouts",
+   "industry"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "747dd0b362b7",
+  "title": "Brighthouse Calls Off $4.1B Sale",
+  "url": "https://www.winkintel.com/2026/12/brighthouse-calls-off-4-1b-sale/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T03:32:40+00:00",
+  "summary": "The Brighthouse board calls off its $4.1B sale.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "pe-insurers",
+   "brighthouse",
+   "m&a"
+  ],
+  "story": "brighthouse-aquarian-collapse",
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "7c02060e0c9f",
+  "title": "Issuers Steer Away From Multi-Year Guaranteed Annuity Sales",
+  "url": "https://www.winkintel.com/2026/12/issuers-steer-away-from-multi-year-guaranteed-annuity-sales/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T03:31:56+00:00",
+  "summary": "Insurers are steering away from multi-year guaranteed annuity sales after years of talking about it. It shows how carriers are managing spreads in a lower-rate environment.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "myga",
+   "sales-data",
+   "distribution"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "87d7fb614151",
+  "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+  "url": "https://newsletter.semianalysis.com/p/vlsi2026",
+  "source": "SemiAnalysis",
+  "source_id": "semianalysis",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-10T02:40:53+00:00",
+  "summary": "SemiAnalysis compares TSMC A16, Intel 18A-P and Samsung SF2P and upcoming chip-making techniques. It maps the leading-edge foundry race.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "chips",
+   "tsmc",
+   "intel"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!vJIK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F169ddf92-5ef3-4c76-bfaa-579b41302ebe_1820x1024.png",
+  "minutes": 79
+ },
+ {
+  "id": "91f90aad4eaa",
+  "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
+  "url": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
+  "source": "Data Engineering Weekly",
+  "source_id": "dew",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-12-10T02:03:46+00:00",
+  "summary": "Data Engineering Weekly looks back at 2026 as the year AI agents became demanding consumers of the data stack. It summarises how the field's priorities shifted.",
+  "category": "Data Engineering",
+  "importance": 2,
+  "tags": [
+   "agents",
+   "2026",
+   "retrospective"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!fNEJ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7df49b6f-461f-4ef8-ac57-f5858b8b87fa_967x508.heic",
+  "minutes": 13
+ },
+ {
+  "id": "31f2a7d31fab",
+  "title": "Launch and grow your business faster with Stripe in Claude Duet",
+  "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+  "source": "Stripe",
+  "source_id": "stripe",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-10T00:00:00+00:00",
+  "summary": "Stripe expands what founders can delegate to Claude Duet, from launching a business to billing.",
+  "category": "Growth & GTM",
+  "importance": 1,
+  "tags": [
+   "stripe",
+   "claude",
+   "payments"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://images.stripeassets.com/fzn2n1nzq965/1vpbhid7PxodjUE65ikRtv/ae24fd6f5a4da62af55782b86d9796aa/FINAL-social-card.jpg?q=80",
+  "minutes": 3
+ },
+ {
+  "id": "c208d19952e7",
+  "title": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
+  "url": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+  "source": "Stripe",
+  "source_id": "stripe",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-10T00:00:00+00:00",
+  "summary": "Stripe analyses its 100 fastest-growing AI companies, showing which products and business models outpace the market. It offers rare payments-level data on AI startup growth.",
+  "category": "Growth & GTM",
+  "importance": 2,
+  "tags": [
+   "ai-startups",
+   "stripe",
+   "business-models"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://images.stripeassets.com/fzn2n1nzq965/2e1cChZPsFecd8GbBGTGvV/5381bbfbcebd6d64c0676ec49e1281b9/Social_Image._Specs__2000x1000px.png?q=80",
+  "minutes": 5
+ },
+ {
+  "id": "c5605f93c9fa",
+  "title": "Seeing the World Through AI",
+  "url": "https://tomtunguz.com/seeing-the-world-through-ai/",
+  "source": "Tomasz Tunguz",
+  "source_id": "tunguz",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-10T00:00:00+00:00",
+  "summary": "Tomasz Tunguz muses on how people will see the world through AI rather than mass media.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "ai",
+   "media",
+   "perception"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/seeing-the-world-through-ai/glasses-filters-16x9-126675502fff.png",
+  "minutes": 2
+ },
+ {
   "id": "d1be8139ce3b",
   "title": "Running real-time analytics directly on Postgres storage",
   "url": "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
@@ -41,6 +1113,29 @@
   "added": "2026-12-10T01:32:43+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!Kr8i!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0d714666-3764-455e-8cd9-7f8feabe97e4_393x259.png",
   "minutes": 7
+ },
+ {
+  "id": "7f620094f3e0",
+  "title": "Anthropic announces Explore, a Claude artifacts app store",
+  "url": "https://claude.com/resources/articles/explore-artifacts",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-09T21:50:25+00:00",
+  "summary": "Anthropic announces Explore, an app store for Claude artifacts. It points to Claude becoming an application platform.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "anthropic",
+   "artifacts",
+   "platform"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50829443",
+  "points": 157,
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+  "minutes": 4
  },
  {
   "id": "d2c007683378",
@@ -387,6 +1482,27 @@
   "minutes": 7
  },
  {
+  "id": "eece913a9277",
+  "title": "Polars vs DuckDB for Apache Iceberg (and Delta Lake) Compaction",
+  "url": "https://dataengineeringcentral.substack.com/p/polars-vs-duckdb-for-apache-iceberg",
+  "source": "Data Engineering Central",
+  "source_id": "de-central",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-12-09T14:26:33+00:00",
+  "summary": "Compares Polars and DuckDB for compacting Iceberg and Delta tables. A hands-on comparison of small engines.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "iceberg",
+   "compaction",
+   "duckdb"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!X6GE!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F028873ac-2d1e-461f-a53d-cc60de100e6e_1672x941.png",
+  "minutes": 11
+ },
+ {
   "id": "d724972858ae",
   "title": "Why are we taking AI executives seriously?",
   "url": "https://news.ycombinator.com/item?id=50822944",
@@ -706,6 +1822,47 @@
   "minutes": 6
  },
  {
+  "id": "26005cd2c688",
+  "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "url": "https://huggingface.co/blog/recall-eval",
+  "source": "Hugging Face",
+  "source_id": "huggingface",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-09T00:00:00+00:00",
+  "summary": "Introduces recall-eval, a benchmark for whether agent memory systems can find the right answer.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "memory",
+   "evals"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+  "minutes": 3
+ },
+ {
+  "id": "ddded5444674",
+  "title": "Paradoxes Of Prescriptivism",
+  "url": "https://www.astralcodexten.com/p/paradoxes-of-prescriptivism",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-08T23:45:44+00:00",
+  "summary": "Scott Alexander explores paradoxes in language prescriptivism as part of a daily-posting challenge.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "language",
+   "prescriptivism"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Dh2Q!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8779f984-fee8-45d0-82c6-e3dad3ba68f9_1200x675.jpeg",
+  "minutes": 3
+ },
+ {
   "id": "44461afc3a15",
   "title": "RTFB: California Bills AB 1 and SB 27",
   "url": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb",
@@ -876,9 +2033,9 @@
    "coordination"
   ],
   "added": "2026-12-10T01:32:43+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!fFoB!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a90ab3e-685d-426b-9f51-3946528f8b2d_547x365.jpeg",
-  "minutes": 8
+  "minutes": 8,
+  "capped_from": 2
  },
  {
   "id": "1fc4baac72c3",
@@ -1064,14 +2221,13 @@
   "published": "2026-12-08T15:00:00+00:00",
   "summary": "Explains how archived web snapshots can be used to post-train models for forecasting without leaking future information. A clever data idea for evaluating predictions.",
   "category": "AI Models & Research",
-  "importance": 1,
+  "importance": 2,
   "tags": [
    "forecasting",
    "post-training",
    "data"
   ],
   "added": "2026-12-10T01:32:43+00:00",
-  "capped_from": 2,
   "image": "https://latent.space/og/card/post/time-travel/4a38e63ed6f32a4c163c1937a59ddc6b0f40bee27bb98de807842690fe47fea4.png",
   "minutes": 7
  },
@@ -1215,7 +2371,7 @@
   "published": "2026-12-08T13:56:53+00:00",
   "summary": "Interview with Cursor's first product manager on building proactive AI agents that act without a prompt. Covers how product teams should think about agents that initiate work.",
   "category": "Product Management",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "agents",
    "cursor",
@@ -1223,7 +2379,8 @@
   ],
   "added": "2026-12-09T01:33:05+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!ARpV!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fce8046c1-6827-4d57-af3d-4970cb83b433_1900x998.png",
-  "minutes": 11
+  "minutes": 11,
+  "capped_from": 2
  },
  {
   "id": "105e2c2c6267",
@@ -1265,9 +2422,9 @@
    "neuroscience"
   ],
   "added": "2026-12-10T01:32:43+00:00",
-  "capped_from": 2,
   "image": "https://images.aeonmedia.co/images/7916a720-c30c-4221-a2e9-5b09cc0fb7c0/sz-2012-10-14t120000z_1695068494_gm1e8ae0urd01_rtrmadp_3_space-shuttle.jpg?top=133&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=jpeg",
-  "minutes": 8
+  "minutes": 8,
+  "capped_from": 2
  },
  {
   "id": "c3bbbb3d1bca",
@@ -1330,9 +2487,9 @@
    "finance"
   ],
   "added": "2026-12-10T01:32:43+00:00",
-  "capped_from": 2,
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48928-9fc753971a90.jpg",
-  "minutes": 13
+  "minutes": 13,
+  "capped_from": 2
  },
  {
   "id": "239e9fd1b083",
@@ -1636,7 +2793,8 @@
   ],
   "added": "2026-12-08T07:33:18+00:00",
   "image": "https://cdn-res.keymedia.com/cms/images/us/003/0270_639322680932329805.jpg",
-  "minutes": 5
+  "minutes": 5,
+  "story": "brighthouse-aquarian-collapse"
  },
  {
   "id": "7bee32cfa5b2",
@@ -6589,6 +7747,28 @@
   "image": "https://www.themarginalian.org/wp-content/uploads/2013/07/openhouseforbutterflies00.jpg?fit=600%2C315&ssl=1",
   "minutes": 6,
   "capped_from": 2
+ },
+ {
+  "id": "d738cb38a549",
+  "title": "Distributed AI training is less scary than I thought",
+  "url": "https://www.lesswrong.com/posts/7SxFBD5jrQMsC7bk7/distributed-ai-training-is-less-scary-than-i-thought",
+  "source": "LessWrong (Curated)",
+  "source_id": "lesswrong",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-02T01:43:56+00:00",
+  "summary": "Argues that distributed AI training across existing power-grid infrastructure is less threatening to compute-governance schemes than feared. It matters for how enforceable training-compute limits are.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "compute",
+   "safety"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "capped_from": 2,
+  "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/jdipm2esxkf1thuhbeug",
+  "minutes": 17
  },
  {
   "id": "a7ba952ed867",
@@ -14619,6 +15799,27 @@
   ],
   "image": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&h=900&fit=fill",
   "minutes": 4
+ },
+ {
+  "id": "f21ee4ef23ad",
+  "title": "Reconstructing molecular structures with AI",
+  "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-11-06T00:00:00+00:00",
+  "summary": "OpenAI and Ligo Biosciences create a benchmark testing AI on reconstructing molecular structures from cryo-EM data.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "structural-biology",
+   "benchmark"
+  ],
+  "added": "2026-12-11T01:32:42+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
+  "minutes": 7
  },
  {
   "id": "77e192b7dd2a",

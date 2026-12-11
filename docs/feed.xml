@@ -5,7 +5,117 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-10T01:32:49+00:00</updated>
+  <updated>2026-12-11T01:32:53+00:00</updated>
+  <entry>
+    <title>DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO</title>
+    <link href="https://maccus.fr/en/deepseek-ipo-250-billion/"/>
+    <id>https://viveksinha.github.io/reading-list/#5aae65ec6604</id>
+    <updated>2026-12-11T01:32:42+00:00</updated>
+    <published>2026-12-10T19:11:45+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Hacker News. DeepSeek is reported to be seeking a $250B valuation in a Shanghai IPO. If true it would be one of the biggest listings of an AI lab and a marker of China's AI capital markets.</summary>
+  </entry>
+  <entry>
+    <title>Two House bills target open-weight AI with KYC checks and weight-release bans</title>
+    <link href="https://twitter.com/superalesha/status/2130956967006908910"/>
+    <id>https://viveksinha.github.io/reading-list/#19f07b3c74b5</id>
+    <updated>2026-12-11T01:32:42+00:00</updated>
+    <published>2026-12-10T18:59:11+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Industry"/>
+    <summary>Must read · AI Industry · Hacker News. Two House bills would impose KYC checks on open-weight AI use and ban some weight releases. They show US policy moving toward restricting open models.</summary>
+  </entry>
+  <entry>
+    <title>The Pulse: Anthropic &amp; Microsoft teaming up to stop capable open models?</title>
+    <link href="https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft"/>
+    <id>https://viveksinha.github.io/reading-list/#35ec53f6a662</id>
+    <updated>2026-12-11T01:32:42+00:00</updated>
+    <published>2026-12-10T17:36:16+00:00</published>
+    <author><name>The Pragmatic Engineer</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · The Pragmatic Engineer. The Pragmatic Engineer covers reports that Anthropic and Microsoft are teaming up to stop capable open models, plus other industry trends. It frames the fight over open weights as a market and policy question.</summary>
+  </entry>
+  <entry>
+    <title>Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads</title>
+    <link href="https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/"/>
+    <id>https://viveksinha.github.io/reading-list/#c23bb47c665e</id>
+    <updated>2026-12-11T01:32:42+00:00</updated>
+    <published>2026-12-10T17:00:00+00:00</published>
+    <author><name>Google Cloud Data Analytics</name></author>
+    <category term="Streaming"/>
+    <summary>Worth it · Streaming · Google Cloud Data Analytics. Google reviews Dataflow's 2026 direction: AI inference at scale, resilient streaming and open lakehouse workloads. It shows where Google's streaming platform is heading.</summary>
+  </entry>
+  <entry>
+    <title>Transform data lakes in place with Amazon Redshift and Apache Iceberg v3</title>
+    <link href="https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/"/>
+    <id>https://viveksinha.github.io/reading-list/#6a8a5d527b61</id>
+    <updated>2026-12-11T01:32:42+00:00</updated>
+    <published>2026-12-10T16:59:44+00:00</published>
+    <author><name>AWS Big Data</name></author>
+    <category term="Lakehouse"/>
+    <summary>Must read · Lakehouse · AWS Big Data. Amazon Redshift supports Apache Iceberg v3 so teams can transform data lakes in place on a single open copy. It shows a major warehouse adopting the newest table-format spec.</summary>
+  </entry>
+  <entry>
+    <title>Genie Code CLI is Generally Available: A local coding agent for data and AI</title>
+    <link href="https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai"/>
+    <id>https://viveksinha.github.io/reading-list/#707a85863df8</id>
+    <updated>2026-12-11T01:32:42+00:00</updated>
+    <published>2026-12-10T16:50:00+00:00</published>
+    <author><name>Databricks</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Databricks. Databricks makes Genie Code CLI generally available, a local coding agent for data and AI work. It extends the coding-agent race into data engineering.</summary>
+  </entry>
+  <entry>
+    <title>Genie for Financial Services brings proven AI to banks, insurers and capital markets firms, grounded in their own governed data.</title>
+    <link href="https://www.databricks.com/blog/genie-for-financial-services"/>
+    <id>https://viveksinha.github.io/reading-list/#7fe05aa9615b</id>
+    <updated>2026-12-11T01:32:42+00:00</updated>
+    <published>2026-12-10T15:00:33+00:00</published>
+    <author><name>Databricks</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Databricks. Databricks launches Genie for Financial Services, a vertical AI offering for banks, insurers and capital markets built on governed data. It shows the platform vendors packaging agents by industry.</summary>
+  </entry>
+  <entry>
+    <title>How to Measure Your AI Features, with Sumit Chauhan, EVP of Microsoft Office</title>
+    <link href="https://www.news.aakashg.com/p/excel-agent-ship-decision"/>
+    <id>https://viveksinha.github.io/reading-list/#fd18634ec4f6</id>
+    <updated>2026-12-11T01:32:42+00:00</updated>
+    <published>2026-12-10T14:04:15+00:00</published>
+    <author><name>Product Growth (Aakash Gupta)</name></author>
+    <category term="Product Management"/>
+    <summary>Worth it · Product Management · Product Growth (Aakash Gupta). A Microsoft Office executive explains how to measure AI features, from adoption signals to quality. It gives practical product-metrics guidance from a large AI rollout.</summary>
+  </entry>
+  <entry>
+    <title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
+    <link href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"/>
+    <id>https://viveksinha.github.io/reading-list/#309d0c9ecfc1</id>
+    <updated>2026-12-11T01:32:42+00:00</updated>
+    <published>2026-12-10T13:59:25+00:00</published>
+    <author><name>Google DeepMind</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Google DeepMind. DeepMind's AlphaFold Kinome uses predicted 3D structures to map the kinase signalling network of cells. It extends structure prediction into systems biology.</summary>
+  </entry>
+  <entry>
+    <title>The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026</title>
+    <link href="https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually"/>
+    <id>https://viveksinha.github.io/reading-list/#91f90aad4eaa</id>
+    <updated>2026-12-11T01:32:42+00:00</updated>
+    <published>2026-12-10T02:03:46+00:00</published>
+    <author><name>Data Engineering Weekly</name></author>
+    <category term="Data Engineering"/>
+    <summary>Worth it · Data Engineering · Data Engineering Weekly. Data Engineering Weekly looks back at 2026 as the year AI agents became demanding consumers of the data stack. It summarises how the field's priorities shifted.</summary>
+  </entry>
+  <entry>
+    <title>Inside the 100 fastest-growing AI companies on Stripe: Insights from our data</title>
+    <link href="https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data"/>
+    <id>https://viveksinha.github.io/reading-list/#c208d19952e7</id>
+    <updated>2026-12-11T01:32:42+00:00</updated>
+    <published>2026-12-10T00:00:00+00:00</published>
+    <author><name>Stripe</name></author>
+    <category term="Growth &amp; GTM"/>
+    <summary>Worth it · Growth &amp; GTM · Stripe. Stripe analyses its 100 fastest-growing AI companies, showing which products and business models outpace the market. It offers rare payments-level data on AI startup growth.</summary>
+  </entry>
   <entry>
     <title>Running real-time analytics directly on Postgres storage</title>
     <link href="https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage"/>
@@ -15,6 +125,16 @@
     <author><name>Databricks</name></author>
     <category term="Real-time Analytics"/>
     <summary>Worth it · Real-time Analytics · Databricks. Databricks says its Lakehouse//RT engine can now run analytical queries directly on Lakebase Postgres storage. It blurs the line between transactional and analytical stores and competes with dedicated OLAP systems.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic announces Explore, a Claude artifacts app store</title>
+    <link href="https://claude.com/resources/articles/explore-artifacts"/>
+    <id>https://viveksinha.github.io/reading-list/#7f620094f3e0</id>
+    <updated>2026-12-11T01:32:42+00:00</updated>
+    <published>2026-12-09T21:50:25+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Hacker News. Anthropic announces Explore, an app store for Claude artifacts. It points to Claude becoming an application platform.</summary>
   </entry>
   <entry>
     <title>🔮 What would it take for orbital data centers to compete with Earth?</title>
@@ -127,6 +247,16 @@
     <summary>Worth it · Engineering Culture · The Pragmatic Engineer. Examines what 'software factory' means as AI agents take over more of software production, and how engineering teams are reorganising around it. A useful frame for where development work is heading.</summary>
   </entry>
   <entry>
+    <title>How Web Time Travel Helps Post-Train Models in Forecasting</title>
+    <link href="https://latent.space/p/time-travel/"/>
+    <id>https://viveksinha.github.io/reading-list/#bf2cfc9bf99b</id>
+    <updated>2026-12-10T01:32:43+00:00</updated>
+    <published>2026-12-08T15:00:00+00:00</published>
+    <author><name>Latent Space</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Latent Space. Explains how archived web snapshots can be used to post-train models for forecasting without leaking future information. A clever data idea for evaluating predictions.</summary>
+  </entry>
+  <entry>
     <title>The management training you never got</title>
     <link href="https://www.lennysnewsletter.com/p/the-management-training-you-never"/>
     <id>https://viveksinha.github.io/reading-list/#e2941d25b301</id>
@@ -165,16 +295,6 @@
     <author><name>Not Boring (Packy McCormick)</name></author>
     <category term="Science &amp; Progress"/>
     <summary>Worth it · Science &amp; Progress · Not Boring (Packy McCormick). Not Boring looks at how the shape of cars may change as electrification and autonomy rewrite design constraints. An argument about where a very large industry is going.</summary>
-  </entry>
-  <entry>
-    <title>Proactive AI Agents: The Complete Guide From Cursor's First PM</title>
-    <link href="https://www.productcompass.pm/p/proactive-ai-agents"/>
-    <id>https://viveksinha.github.io/reading-list/#8b7a439aca5f</id>
-    <updated>2026-12-09T01:33:05+00:00</updated>
-    <published>2026-12-08T13:56:53+00:00</published>
-    <author><name>The Product Compass (Paweł Huryn)</name></author>
-    <category term="Product Management"/>
-    <summary>Worth it · Product Management · The Product Compass (Paweł Huryn). Interview with Cursor's first product manager on building proactive AI agents that act without a prompt. Covers how product teams should think about agents that initiate work.</summary>
   </entry>
   <entry>
     <title>When to Use Apache Flink Agents for Agentic AI on Data Streams</title>
@@ -485,125 +605,5 @@
     <author><name>Hacker News</name></author>
     <category term="AI Industry"/>
     <summary>Worth it · AI Industry · Hacker News. Anthropic's Jared Kaplan shares the company's pretraining loss curve and weighs the pros and cons of using loss to pace frontier AI development. It feeds a live debate on how labs could coordinate a slowdown.</summary>
-  </entry>
-  <entry>
-    <title>Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt</title>
-    <link href="https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"/>
-    <id>https://viveksinha.github.io/reading-list/#5bdc46f36c4a</id>
-    <updated>2026-12-05T01:33:15+00:00</updated>
-    <published>2026-12-04T18:24:42+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Latent Space. The Artificial Analysis cofounders explain how they rebuilt their widely used AI model leaderboard for version 5. Useful for understanding how model comparisons are made and what they miss.</summary>
-  </entry>
-  <entry>
-    <title>Notes on Dwarkesh’s Pacing Proposal</title>
-    <link href="https://writing.antonleicht.me/p/notes-on-dwarkeshs-pacing-proposal"/>
-    <id>https://viveksinha.github.io/reading-list/#67e2af76d915</id>
-    <updated>2026-12-05T01:33:15+00:00</updated>
-    <published>2026-12-04T18:14:01+00:00</published>
-    <author><name>Anton Leicht</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Anton Leicht. Anton Leicht comments quickly on Dwarkesh Patel's proposal for pacing frontier AI progress. Offers a policy perspective on how workable the idea is.</summary>
-  </entry>
-  <entry>
-    <title>Clouded Judgement 12.4.26 - Have US Open Weights Arrived?</title>
-    <link href="https://cloudedjudgement.substack.com/p/clouded-judgement-12426-have-us-open"/>
-    <id>https://viveksinha.github.io/reading-list/#fb18fcf98eba</id>
-    <updated>2026-12-05T01:33:15+00:00</updated>
-    <published>2026-12-04T14:03:31+00:00</published>
-    <author><name>Clouded Judgement (Jamin Ball)</name></author>
-    <category term="Strategy &amp; Markets"/>
-    <summary>Worth it · Strategy &amp; Markets · Clouded Judgement (Jamin Ball). Jamin Ball's weekly cloud software update asks whether US open-weight models have finally arrived, now that Western labs offer credible options. It looks at what that means for the competitive set.</summary>
-  </entry>
-  <entry>
-    <title>How the world wiped out smallpox for under two billion dollars</title>
-    <link href="https://www.worksinprogress.news/p/how-the-world-wiped-out-smallpox"/>
-    <id>https://viveksinha.github.io/reading-list/#3d71e6f130be</id>
-    <updated>2026-12-05T01:33:15+00:00</updated>
-    <published>2026-12-04T14:02:35+00:00</published>
-    <author><name>Works in Progress</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Works in Progress. Works in Progress recounts how smallpox was eradicated for under two billion dollars, even though few believed it possible until late in the effort. A case study in what coordinated public health programs can achieve.</summary>
-  </entry>
-  <entry>
-    <title>Fears over OpenAI missing revenue targets prompt tech sell-off</title>
-    <link href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"/>
-    <id>https://viveksinha.github.io/reading-list/#f51f5f4dfa94</id>
-    <updated>2026-12-05T01:33:15+00:00</updated>
-    <published>2026-12-04T13:52:04+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Industry"/>
-    <summary>Must read · AI Industry · Hacker News. Reports that fears OpenAI is missing revenue targets triggered a tech-stock sell-off. It shows how much market sentiment now rests on the frontier labs hitting their growth numbers.</summary>
-  </entry>
-  <entry>
-    <title>Why Did Big Pharmaceutical Companies Abandon Antibiotics?</title>
-    <link href="https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies"/>
-    <id>https://viveksinha.github.io/reading-list/#1a32ebac1fd0</id>
-    <updated>2026-12-05T01:33:15+00:00</updated>
-    <published>2026-12-04T13:02:09+00:00</published>
-    <author><name>Construction Physics (Brian Potter)</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Construction Physics (Brian Potter). Construction Physics examines why big pharmaceutical companies abandoned antibiotics, covering the economics that make new drugs hard to justify. A useful case of how incentives shape innovation.</summary>
-  </entry>
-  <entry>
-    <title>Browser Automation as a Code Optimization Problem</title>
-    <link href="https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem"/>
-    <id>https://viveksinha.github.io/reading-list/#fa19eb68830b</id>
-    <updated>2026-12-07T01:32:54+00:00</updated>
-    <published>2026-12-04T12:00:00+00:00</published>
-    <author><name>Ramp Builders</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Ramp Builders. Ramp describes making its browser agent faster and cheaper by having it write code instead of clicking, then letting other agents optimize that code. The optimizer discards lucky wins to avoid overfitting.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI trails internal targets in year-end push to increase revenue</title>
-    <link href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"/>
-    <id>https://viveksinha.github.io/reading-list/#a90ac2224173</id>
-    <updated>2026-12-07T01:32:54+00:00</updated>
-    <published>2026-12-04T11:26:34+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Hacker News. The WSJ reports OpenAI is behind its internal revenue targets going into year-end. It lands as investors weigh OpenAI's funding needs against Anthropic's IPO plans.</summary>
-  </entry>
-  <entry>
-    <title>Why the US May Never Feel Comfortable Pacing</title>
-    <link href="https://www.chinatalk.media/p/why-the-us-may-never-feel-comfortable"/>
-    <id>https://viveksinha.github.io/reading-list/#c63e75f74de2</id>
-    <updated>2026-12-05T01:33:15+00:00</updated>
-    <published>2026-12-04T11:02:29+00:00</published>
-    <author><name>ChinaTalk</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · ChinaTalk. A GovAI researcher argues that any pacing of AI development inside democracies will be limited by the lead US companies hold over China. It ties the slowdown debate to geopolitical competition.</summary>
-  </entry>
-  <entry>
-    <title>The Everything Store Now Sells Annapurna Silicon</title>
-    <link href="https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna"/>
-    <id>https://viveksinha.github.io/reading-list/#df2854059fc7</id>
-    <updated>2026-12-05T01:33:15+00:00</updated>
-    <published>2026-12-04T04:01:50+00:00</published>
-    <author><name>SemiAnalysis</name></author>
-    <category term="Strategy &amp; Markets"/>
-    <summary>Worth it · Strategy &amp; Markets · SemiAnalysis. SemiAnalysis describes Amazon's growing momentum in custom AI silicon and its move to sell Annapurna-designed chips more broadly. It positions Amazon as a rising alternative to Nvidia for AI compute.</summary>
-  </entry>
-  <entry>
-    <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
-    <link href="https://huggingface.co/blog/qwen4"/>
-    <id>https://viveksinha.github.io/reading-list/#dbb2285f26a4</id>
-    <updated>2026-12-05T01:33:15+00:00</updated>
-    <published>2026-12-04T00:00:00+00:00</published>
-    <author><name>Hugging Face</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hugging Face. Hugging Face covers the release of Qwen 4, a family of open models aimed at strong on-device performance. Another sign of open-weight models closing the gap with frontier systems.</summary>
-  </entry>
-  <entry>
-    <title>6 mistakes to avoid when searching for a job</title>
-    <link href="https://www.elenaverna.com/p/6-mistakes-to-avoid-when-searching"/>
-    <id>https://viveksinha.github.io/reading-list/#35cb52bc8533</id>
-    <updated>2026-12-04T01:32:57+00:00</updated>
-    <published>2026-12-03T21:20:37+00:00</published>
-    <author><name>Elena's Growth Scoop</name></author>
-    <category term="Engineering Culture"/>
-    <summary>Worth it · Engineering Culture · Elena's Growth Scoop. Elena Verna lists common mistakes people make when job hunting during what she calls another great reshuffle in tech. Practical framing for a tougher hiring market.</summary>
   </entry>
 </feed>
