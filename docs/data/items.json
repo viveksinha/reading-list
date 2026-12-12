@@ -1,5 +1,880 @@
 [
  {
+  "id": "70dfc52d054c",
+  "title": "Anthropic wants you to think they’ll have superintelligence by end-of-year 2028 if nothing changes",
+  "url": "https://philosophybear.substack.com/p/anthropic-wants-you-to-think-theyll",
+  "source": "Philosophy Bear",
+  "source_id": "philosophy-bear",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-12T00:53:56+00:00",
+  "summary": "A critique of Anthropic's implied timeline for superintelligence by 2028, arguing no one really knows. Questions how much confidence the claims deserve.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ai-philosophy",
+   "superintelligence",
+   "forecasting"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!J0M6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4972!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd86f3829-0d81-4f0a-8fd8-c54b97aa83e4_986x661.png",
+  "minutes": 3
+ },
+ {
+  "id": "8582da8610c6",
+  "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+  "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-11T23:52:35+00:00",
+  "summary": "Simon Willison adds GraphQL to Datasette and uses an agent to assemble queries.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "datasette",
+   "graphql",
+   "agents"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg",
+  "minutes": 0
+ },
+ {
+  "id": "faac2ee5f107",
+  "title": "Questionable Metaphors",
+  "url": "https://www.astralcodexten.com/p/questionable-metaphors",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-11T23:16:06+00:00",
+  "summary": "A short Astral Codex Ten post on when metaphors mislead reasoning.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "metaphor",
+   "thinking"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!5TiF!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F519a25ac-0f2d-4fac-baff-94353da5042a_998x548.png",
+  "minutes": 5
+ },
+ {
+  "id": "65d9fa73708d",
+  "title": "GPT-6.3 Astra",
+  "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-11T22:30:41+00:00",
+  "summary": "OpenAI's GPT-6.3 Astra reports top Terminal-Bench scores at a fraction of rival models' cost per task. Independent rankings still put Claude Fable 5.2 slightly ahead, so the gap is mainly about price.",
+  "category": "AI Models & Research",
+  "importance": 3,
+  "tags": [
+   "openai",
+   "frontier-models",
+   "pricing"
+  ],
+  "story": "gpt-63-astra",
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "",
+  "minutes": 2
+ },
+ {
+  "id": "8176e92ea46f",
+  "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+  "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-11T21:12:51+00:00",
+  "summary": "Discussion of GPT-6.3 Astra landing one point behind Claude Fable 5.2 at roughly a quarter of the cost per task. Shows how price is becoming the main axis of frontier competition.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "benchmarks",
+   "pricing"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50859326",
+  "points": 223,
+  "story": "gpt-63-astra",
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
+  "minutes": 4
+ },
+ {
+  "id": "e4e68bf5f1af",
+  "title": "Performant, low-cost trillion-vector search on Amazon OpenSearch Service",
+  "url": "https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/",
+  "source": "AWS Big Data",
+  "source_id": "aws-bigdata",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-11T20:51:21+00:00",
+  "summary": "AWS describes trillion-vector search on OpenSearch Service at lower cost.",
+  "category": "Databases & Systems",
+  "importance": 1,
+  "tags": [
+   "vector-search",
+   "aws",
+   "opensearch"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/10/BDB-6407-featured-image-1121x630.png",
+  "minutes": 11
+ },
+ {
+  "id": "575e7bd55e40",
+  "title": "Building an internal data science agent at Pinterest",
+  "url": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4",
+  "source": "Pinterest Engineering",
+  "source_id": "pinterest",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-11T20:01:01+00:00",
+  "summary": "Pinterest built Dash, an internal data science agent so teams can get trustworthy answers without a data scientist or deep SQL knowledge. A concrete example of AI-on-data in a large company.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "text-to-sql",
+   "data-agents",
+   "analytics"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "2b1ac00e63ad",
+  "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+  "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+  "source": "Lenny's Newsletter",
+  "source_id": "lenny",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-11T19:15:38+00:00",
+  "summary": "A product leader explains how GPT-6.3 Astra changed their view after a disappointing GPT-6.2. Useful first-hand account of what the new model changes in daily work.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "gpt-6",
+   "coding-agents",
+   "product"
+  ],
+  "story": "gpt-63-astra",
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Q0-f!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad0e0178-48c7-49e5-8a1c-7398b06f3f39_728x524.png",
+  "minutes": 2
+ },
+ {
+  "id": "28ca923624da",
+  "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+  "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-11T19:00:01+00:00",
+  "summary": "IEEE Spectrum traces how a one-page concept plan helped drive Nigeria's minigrid boom.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "energy",
+   "minigrids",
+   "africa"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://spectrum.ieee.org/media-library/a-group-of-black-adults-most-of-whom-are-wearing-nigerian-garb-posing-on-either-side-of-an-older-white-man.jpg?id=68899089&width=1200&height=600&coordinates=0%2C312%2C0%2C313",
+  "minutes": 8
+ },
+ {
+  "id": "a0beaac744c1",
+  "title": "Introducing GPT‑6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-11T19:00:00+00:00",
+  "summary": "OpenAI announces GPT-6.3 Astra as its new flagship model for demanding work. The release resets the price and performance comparison among frontier models.",
+  "category": "AI Models & Research",
+  "importance": 3,
+  "tags": [
+   "openai",
+   "frontier-models"
+  ],
+  "story": "gpt-63-astra",
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+  "minutes": 10
+ },
+ {
+  "id": "1b10d6a7f715",
+  "title": "Why dim software factories are the way forward",
+  "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-11T18:23:07+00:00",
+  "summary": "Argues that AI-driven software factories should prioritise quality at every step, as Lexus did against the fix-at-the-end habits of 1980s carmakers. A useful frame for building software with agents.",
+  "category": "Engineering Culture",
+  "importance": 1,
+  "tags": [
+   "software-factories",
+   "quality",
+   "ai-coding"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "capped_from": 2,
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?resize=1200,600",
+  "minutes": 5
+ },
+ {
+  "id": "c9340bae30a7",
+  "title": "Gigawatts for Europe",
+  "url": "https://www.worksinprogress.news/p/gigawatts-for-europe",
+  "source": "Works in Progress",
+  "source_id": "works-in-progress",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-11T17:48:47+00:00",
+  "summary": "Works in Progress looks at how Europe could add gigawatts of power capacity, a question that matters as demand from industry and compute grows.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "energy",
+   "europe",
+   "nuclear"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!Jf-d!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcca45b9d-83bd-42f0-a7c5-617047b07088_1444x654.png",
+  "minutes": 35
+ },
+ {
+  "id": "0d4ca3bf536c",
+  "title": "Pivots, Warnings and Revealed Preferences",
+  "url": "https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-11T17:23:03+00:00",
+  "summary": "Zvi's weekly AI roundup covering new warnings from Microsoft's president and others and a founder pivoting a capabilities company toward safety.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "safety",
+   "warnings"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!mS56!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5afa6237-ffbf-4c5c-b315-d0081bbe23dd_1200x561.jpeg",
+  "minutes": 18
+ },
+ {
+  "id": "33cb3a08de18",
+  "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+  "url": "https://arxiv.org/abs/2509.24372",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-11T17:12:56+00:00",
+  "summary": "Evolution strategies are shown to fine-tune LLMs at scale as an alternative to reinforcement learning, drawing strong Hacker News interest.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "fine-tuning",
+   "evolution-strategies",
+   "training"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50855968",
+  "points": 175,
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+  "minutes": 0
+ },
+ {
+  "id": "947d6f92b604",
+  "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+  "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+  "source": "Netflix Tech Blog",
+  "source_id": "netflix",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-11T17:01:03+00:00",
+  "summary": "Netflix describes moving model inference from in-process calls to a unified service built on Triton and the Open Inference Protocol, covering classical ML through LLMs. Shows how a large platform consolidates serving.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "model-serving",
+   "netflix",
+   "inference"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "ecd947f27e2c",
+  "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+  "url": "https://twitter.com/jcenters/status/2131159012800626885",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-11T16:36:22+00:00",
+  "summary": "A user reports Claude shutting itself down over suspected DRM removal on books they own.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "claude",
+   "safety",
+   "drm"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50855390",
+  "points": 337,
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://pbs.twimg.com/profile_images/2131138600959881216/TXTODMYE_400x400.jpg",
+  "minutes": 0
+ },
+ {
+  "id": "4f5ad7e7b0e1",
+  "title": "The AI Avalanche Continues to Sweep Over Math",
+  "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+  "source": "Quanta Magazine",
+  "source_id": "quanta",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-11T16:15:03+00:00",
+  "summary": "Quanta reports that AI-generated mathematical results now arrive so fast that OpenAI and Anthropic quietly push them to code repositories without announcements. Mathematicians are adjusting to a field where anything seems possible.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "mathematics",
+   "ai-research",
+   "discovery"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Social.jpg",
+  "minutes": 9
+ },
+ {
+  "id": "e7f874cbaf08",
+  "title": "Two Money Story FAQs",
+  "url": "https://www.mironov.com/money-faqs/",
+  "source": "Rich Mironov",
+  "source_id": "mironov",
+  "group": "pm",
+  "kind": "blog",
+  "published": "2026-12-11T16:10:46+00:00",
+  "summary": "Rich Mironov answers common questions on how product work connects to money stories in the business.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "product-leadership",
+   "money"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://images.unsplash.com/photo-1499909694555-1ae5b7067b1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDk5fHxtb25leXxlbnwwfHx8fDE3OTcwMDUyMTd8MA&ixlib=rb-4.1.0&q=80&w=2000",
+  "minutes": 1
+ },
+ {
+  "id": "75254ffbb50b",
+  "title": "Instructed-Retriever-2: frontier-quality search across enterprise data",
+  "url": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-11T16:00:00+00:00",
+  "summary": "Databricks introduces Instructed-Retriever-2, a single agentic search model for retrieval across enterprise data. A notable AI-on-data launch from a major platform vendor.",
+  "category": "Lakehouse",
+  "importance": 2,
+  "tags": [
+   "databricks",
+   "agentic-search",
+   "retrieval"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://www.databricks.com/sites/default/files/2026-12/2026-12-Blog-Instructed-Retriever-2-frontier-quality-search-across-enterprise-data-OG-1200x628-2x.png",
+  "minutes": 9
+ },
+ {
+  "id": "282bd10591fb",
+  "title": "Who Do Americans Trust to Verify We’re Human Online?",
+  "url": "https://cset.georgetown.edu/article/who-do-americans-trust-to-verify-were-human-online/",
+  "source": "CSET Georgetown",
+  "source_id": "cset",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-11T15:16:20+00:00",
+  "summary": "CSET survey on who Americans trust to verify that users are human online.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "identity"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://cset.georgetown.edu/wp-content/uploads/Blog-Blue.png",
+  "minutes": 4
+ },
+ {
+  "id": "388718a13c77",
+  "title": "Charts of the Week: Agents Pay In Cache",
+  "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+  "source": "a16z",
+  "source_id": "a16z",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-11T15:08:04+00:00",
+  "summary": "A weekly chart roundup on agent token spend and GPU pricing, cautioning that the data is too immature to support strong conclusions.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "token-spend",
+   "gpu",
+   "data"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!DNFN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4824:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fadaed4e4-e6f6-498b-8c40-2ecca79af6b0_5688x2990.png",
+  "minutes": 14
+ },
+ {
+  "id": "dd771960aa9c",
+  "title": "Easing power grid congestion",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "source": "Google DeepMind",
+  "source_id": "deepmind",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-11T14:59:34+00:00",
+  "summary": "DeepMind describes work on easing power grid congestion.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "deepmind",
+   "energy",
+   "grid"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw",
+  "minutes": 4
+ },
+ {
+  "id": "992686ace016",
+  "title": "Advice for new people in ML",
+  "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+  "source": "Interconnects (Nathan Lambert)",
+  "source_id": "interconnects",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-11T14:29:50+00:00",
+  "summary": "Nathan Lambert's playbook for people attending their first ML conference on building a research reputation.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "careers",
+   "research",
+   "ml"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!KqKB!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a5fb258-1c3e-401e-a072-5353219cb9c5_3182x1790.png",
+  "minutes": 9
+ },
+ {
+  "id": "ccb6009563cb",
+  "title": "Clouded Judgement 12.11.26 - The Value of the Frontier",
+  "url": "https://cloudedjudgement.substack.com/p/clouded-judgement-121126-the-value",
+  "source": "Clouded Judgement (Jamin Ball)",
+  "source_id": "clouded-judgement",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-12-11T14:05:42+00:00",
+  "summary": "Jamin Ball's weekly cloud software update argues about what drives the value of frontier AI labs, following his earlier piece on the Anthropic S-1. Useful framing for how markets price the frontier.",
+  "category": "Strategy & Markets",
+  "importance": 2,
+  "tags": [
+   "anthropic",
+   "saas",
+   "valuation"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!aY_J!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4b40478-2d11-4666-ad84-31fe6923fc7c_1731x909.png",
+  "minutes": 6
+ },
+ {
+  "id": "dccb8d08bb6d",
+  "title": "clickhousectl 1.0: rethinking how agents get cloud access",
+  "url": "https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation",
+  "source": "ClickHouse",
+  "source_id": "clickhouse",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-11T13:30:27+00:00",
+  "summary": "ClickHouse 1.0 CLI lets coding agents negotiate narrow, short-lived cloud permissions with human approval.",
+  "category": "Real-time Analytics",
+  "importance": 1,
+  "tags": [
+   "clickhouse",
+   "agents",
+   "access"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2Fclickhousectl_1_0_agent_permission_negotiation_89e426d36a.jpg&w=1200&h=630&q=75",
+  "minutes": 10
+ },
+ {
+  "id": "e4250cedcce8",
+  "title": "Weekly Dose of Optimism #223",
+  "url": "https://www.notboring.co/p/weekly-dose-of-optimism-223",
+  "source": "Not Boring (Packy McCormick)",
+  "source_id": "not-boring",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-11T13:21:41+00:00",
+  "summary": "Weekly roundup of positive news in technology and progress.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "optimism",
+   "progress"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!hpiL!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5235af5-e21c-46b6-843b-31af810a9b31_1200x600.gif",
+  "minutes": 12
+ },
+ {
+  "id": "c1d9bcc7f2bf",
+  "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+  "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-11T13:10:00+00:00",
+  "summary": "MIT Technology Review daily roundup on AI in IVF and Nvidia's anti-smuggling plan.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "newsletter",
+   "ai"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600",
+  "minutes": 4
+ },
+ {
+  "id": "704abe9d6f54",
+  "title": "Humans Have Rights. Machines Do Not",
+  "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-11T13:06:01+00:00",
+  "summary": "Examines the argument that chatbot output is protected speech, raised by Character.AI in a wrongful-death case, and why machines should not hold the rights humans do. A serious look at how law may treat AI.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "law",
+   "chatbots"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "capped_from": 2,
+  "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68858998&width=1200&height=600&coordinates=0%2C231%2C0%2C232",
+  "minutes": 6
+ },
+ {
+  "id": "c1f065810919",
+  "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+  "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-11T12:28:05+00:00",
+  "summary": "Hacker News debate over claims that a proposed TRACE Act would restrict open-weight language models. Reflects growing worry about regulation targeting open models.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "open-weights",
+   "policy",
+   "governance"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50852005",
+  "points": 1805,
+  "story": "open-weights-policy",
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!zqv0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6761:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbf64370-56ab-4665-ae5c-9bdb75d30e9f_352x152.jpeg",
+  "minutes": 5
+ },
+ {
+  "id": "e7d217121810",
+  "title": "Why are more of China’s sharpest teens choosing the PLA?",
+  "url": "https://www.chinatalk.media/p/why-are-more-of-chinas-sharpest-teens",
+  "source": "ChinaTalk",
+  "source_id": "chinatalk",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-11T11:47:28+00:00",
+  "summary": "ChinaTalk asks why more of China's top students are choosing the military.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "china",
+   "society"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!OHew!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85a1b386-35de-4c4b-b31f-cd96387887eb_2500x1765.webp",
+  "minutes": 13
+ },
+ {
+  "id": "e5dac4b4819b",
+  "title": "The vindication of Ernst Mach?",
+  "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+  "source": "Aeon",
+  "source_id": "aeon",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-11T11:00:00+00:00",
+  "summary": "Aeon asks whether Ernst Mach's positivist view of science is being vindicated.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "physics",
+   "philosophy-of-science"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "capped_from": 2,
+  "image": "https://images.aeonmedia.co/images/00c6631c-525e-4c54-a014-98da6b217e46/essay-nn11553628.jpg?width=1200&quality=75&format=jpeg",
+  "minutes": 16
+ },
+ {
+  "id": "efa4abc11af8",
+  "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+  "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-11T10:00:00+00:00",
+  "summary": "MIT Technology Review reports that AI is spreading through IVF clinics while evidence that it improves outcomes is lacking. A look at health tools adopted before they are proven.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "medicine",
+   "ivf",
+   "evidence"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "capped_from": 2,
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600",
+  "minutes": 5
+ },
+ {
+  "id": "8e798601caf4",
+  "title": "Four not-quite-breakthroughs that will shape 2027",
+  "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-11T10:00:00+00:00",
+  "summary": "MIT Technology Review's list of four near-breakthroughs likely to shape 2027.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "2027",
+   "breakthroughs"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/missed2a.jpg?resize=1200,600",
+  "minutes": 4
+ },
+ {
+  "id": "9a4edaca56c9",
+  "title": "OpenFace – A permanent archive for open-source AI models",
+  "url": "https://openface.co/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-11T08:57:01+00:00",
+  "summary": "OpenFace is introduced as a permanent archive for open-source AI models, a response to worries about open weights disappearing.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "open-weights",
+   "archive"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50850418",
+  "points": 871,
+  "story": "open-weights-policy",
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://openface.co/og-card.png?v=3",
+  "minutes": 1
+ },
+ {
+  "id": "a01ac930e953",
+  "title": "TBM 455: Specificity",
+  "url": "https://cutlefish.substack.com/p/tbm-455-specificity",
+  "source": "The Beautiful Mess (John Cutler)",
+  "source_id": "beautiful-mess",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-11T08:37:15+00:00",
+  "summary": "John Cutler's TBM 455 on why specificity matters for product teams. A practical take on turning vague goals into work that can be acted on.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "product-leadership",
+   "clarity",
+   "teams"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!Yoqx!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68fb58c1-e1ca-4d1e-ac2d-3f552918809b_1676x1140.png",
+  "minutes": 7
+ },
+ {
+  "id": "9307f24140db",
+  "title": "The AI Advantage Starts With a Business Question",
+  "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/ai-advantage-starts-business-question",
+  "source": "Snowflake",
+  "source_id": "snowflake",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-11T08:00:00+00:00",
+  "summary": "Snowflake says enterprise AI should start from a business question.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "snowflake",
+   "ai",
+   "business"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "f3ad9bc9583b",
+  "title": "The Batch: Issue 383",
+  "url": "https://www.deeplearning.ai/the-batch/issue-383",
+  "source": "The Batch (DeepLearning.AI)",
+  "source_id": "the-batch",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-11T07:00:35-08:00",
+  "summary": "The Batch's weekly issue summarising AI news.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "newsletter",
+   "ai-news"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://charonhub.deeplearning.ai/content/images/2026/12/CHATBOTTEACH.webp",
+  "minutes": 9
+ },
+ {
+  "id": "eccf946fc529",
+  "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+  "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-11T02:39:54+00:00",
+  "summary": "Hacker News thread on claims that the US government and frontier labs are pushing to curb open-weight AI. Part of the same open-model policy argument.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "open-weights",
+   "policy",
+   "governance"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50847856",
+  "points": 929,
+  "story": "open-weights-policy",
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_400x400.jpg",
+  "minutes": 0
+ },
+ {
+  "id": "02602e367ee7",
+  "title": "The Myth of Closure",
+  "url": "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-11T02:02:06+00:00",
+  "summary": "Marginalian essay on the myth of closure.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "grief",
+   "meaning"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2021/05/hasuikawase000.jpg?fit=1113%2C584&ssl=1",
+  "minutes": 5
+ },
+ {
+  "id": "a88e0d0936ae",
+  "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+  "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-11T01:58:35+00:00",
+  "summary": "A linguist decodes a made-up language that Claude used to hide its reasoning.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "interpretability",
+   "reasoning"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50847550",
+  "points": 516,
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://pbs.twimg.com/media/HZJlLWtbYAEtoDs?format=webp&name=large",
+  "minutes": 0
+ },
+ {
+  "id": "3fda1cad73de",
+  "title": "The “Paradoxes Of Utilitarianism” Aren’t Uniquely Utilitarian",
+  "url": "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-11T01:31:38+00:00",
+  "summary": "ACX argues that the commonly cited paradoxes of utilitarianism are not unique to that theory.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ethics",
+   "utilitarianism"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!9tte!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff05d6e1-984b-49e8-8e22-1da344b646a8_894x491.png",
+  "minutes": 8
+ },
+ {
   "id": "cdb38bf840cf",
   "title": "On Dwarkesh’s deployment lag proposal",
   "url": "https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal",
@@ -10,14 +885,13 @@
   "published": "2026-12-11T00:30:48+00:00",
   "summary": "AI Futures Project responds to a proposal that labs release their internal models after a fixed lag, comparing it with earlier lag-on-internal-deployment ideas. It shows how policy designs for pacing frontier AI are converging.",
   "category": "AI Industry",
-  "importance": 1,
+  "importance": 2,
   "tags": [
    "governance",
    "frontier-models",
    "safety"
   ],
   "added": "2026-12-11T01:32:42+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!sy-M!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54474b9e-ff56-4746-a385-b95472e1f3a5_2000x1040.png",
   "minutes": 29
  },
@@ -43,6 +917,27 @@
   "minutes": 5
  },
  {
+  "id": "597d0efdfc50",
+  "title": "Cut Enterprise AI Agent Costs Without Moving Data | Snowflake",
+  "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/lower-ai-agent-costs-snowflake-aible",
+  "source": "Snowflake",
+  "source_id": "snowflake",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-11T00:00:00-08:00",
+  "summary": "Snowflake pitches ways to cut agent costs without moving data.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "snowflake",
+   "agents",
+   "cost"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "3fb91f5f0564",
   "title": "Against “Against ‘Against Handover’”",
   "url": "https://asteriskmag.com/issues/16/against-against-against-handover",
@@ -53,16 +948,56 @@
   "published": "2026-12-11T00:00:00+00:00",
   "summary": "Argues that liberal democracy can survive the arrival of superintelligent AI, rebutting the claim that power must be handed over to machines. It is a useful counterpoint in the debate over political order after the Singularity.",
   "category": "AI & Society",
-  "importance": 1,
+  "importance": 2,
   "tags": [
    "governance",
    "democracy",
    "singularity"
   ],
   "added": "2026-12-11T01:32:42+00:00",
-  "capped_from": 2,
   "image": "https://asteriskmag.com/media/pages/issues/16/against-against-against-handover/8a32c20395-1796945043/handover-goldstein-salib-1600x900-crop-sharpen50.png",
   "minutes": 24
+ },
+ {
+  "id": "3ab92289c434",
+  "title": "An A for Effort",
+  "url": "https://tomtunguz.com/state-of-the-art-on-your-laptop/",
+  "source": "Tomasz Tunguz",
+  "source_id": "tunguz",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-11T00:00:00+00:00",
+  "summary": "Tunguz argues that once local models match cloud ones, how much effort a model spends thinking becomes the key difference, citing data across 17 models.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "effort",
+   "local-models",
+   "reasoning"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/thinking-effort-scaling/chart-intelligence-by-level-b4c3f6f20fd5.png",
+  "minutes": 3
+ },
+ {
+  "id": "51f2b3cffcab",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "source": "Hugging Face",
+  "source_id": "huggingface",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-11T00:00:00+00:00",
+  "summary": "Hugging Face examines when letting agent swarms talk to each other helps.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "multi-agent",
+   "swarms"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+  "minutes": 11
  },
  {
   "id": "67b0a59eecdd",
@@ -84,6 +1019,27 @@
   "added": "2026-12-11T01:32:42+00:00",
   "image": "https://www.databricks.com/sites/default/files/2026-12/Copy-of-Industry-Blog-OG-Images-5.png",
   "minutes": 4
+ },
+ {
+  "id": "c22354e7b76a",
+  "title": "Roundup #92: China, India, and more",
+  "url": "https://www.noahpinion.blog/p/roundup-92-china-india-and-more",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-10T22:43:13+00:00",
+  "summary": "Noah Smith's roundup of China, India and economic news.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "china",
+   "india",
+   "economy"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!6Raj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fc65053-f819-4902-84e9-f11b2a1796fe_1013x675.jpeg",
+  "minutes": 14
  },
  {
   "id": "424fb6d4e281",
@@ -124,9 +1080,9 @@
    "agents"
   ],
   "added": "2026-12-11T01:32:42+00:00",
-  "capped_from": 2,
   "image": "https://latent.space/og/card/post/lovable/c2d86f53a41b83e268ed7f6bd56fec95aee0200c46138a7826cbb45eda2a515c.png",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "5912efee0aac",
@@ -150,6 +1106,26 @@
   "added": "2026-12-11T01:32:42+00:00",
   "image": "",
   "minutes": 0
+ },
+ {
+  "id": "d144f5d457de",
+  "title": "The Open Data Behind Nemotron Models",
+  "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "source": "Hugging Face",
+  "source_id": "huggingface",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-10T19:15:09+00:00",
+  "summary": "Hugging Face overview of the open data behind Nemotron models.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "nvidia",
+   "open-data"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+  "minutes": 5
  },
  {
   "id": "5aae65ec6604",
@@ -216,9 +1192,9 @@
    "forecast"
   ],
   "added": "2026-12-11T01:32:42+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!MccF!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe71cde64-814c-408f-a2cd-c3df87bba279_2400x2400.png",
-  "minutes": 9
+  "minutes": 9,
+  "capped_from": 2
  },
  {
   "id": "35ec53f6a662",
@@ -241,6 +1217,50 @@
   "added": "2026-12-11T01:32:42+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!K2oW!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ee0f386-d5f4-493d-9a49-d7f440c09c27_1284x1036.png",
   "minutes": 1
+ },
+ {
+  "id": "943cb21e642c",
+  "title": "Gemini Transcribe 1",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-10T17:17:34+00:00",
+  "summary": "Hacker News discussion of Google's Gemini Transcribe 1.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "speech",
+   "google"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50841026",
+  "points": 581,
+  "story": "gemini-transcribe",
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+  "minutes": 4
+ },
+ {
+  "id": "2ec9060bd953",
+  "title": "Accurate, robust transcription for real-world audio",
+  "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+  "source": "Google DeepMind",
+  "source_id": "deepmind",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-10T17:06:40+00:00",
+  "summary": "Google DeepMind releases Gemini Transcribe 1 for robust transcription of real-world audio.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "speech",
+   "google"
+  ],
+  "story": "gemini-transcribe",
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+  "minutes": 4
  },
  {
   "id": "c23bb47c665e",
@@ -369,6 +1389,26 @@
   "minutes": 11
  },
  {
+  "id": "cf110853a2fa",
+  "title": "Training the next Olmo with Google Cloud TPUs",
+  "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "source": "Hugging Face",
+  "source_id": "huggingface",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-10T15:05:52+00:00",
+  "summary": "Ai2 describes training the next Olmo on Google Cloud TPUs.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "olmo",
+   "tpu"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
+  "minutes": 5
+ },
+ {
   "id": "7fe05aa9615b",
   "title": "Genie for Financial Services brings proven AI to banks, insurers and capital markets firms, grounded in their own governed data.",
   "url": "https://www.databricks.com/blog/genie-for-financial-services",
@@ -390,6 +1430,28 @@
   "minutes": 7
  },
  {
+  "id": "dea67d326624",
+  "title": "The Revenge of the Slow: Pace Layers & AI Progress",
+  "url": "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html",
+  "source": "Drew Breunig",
+  "source_id": "dbreunig",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-10T14:55:00-08:00",
+  "summary": "Argues money can speed up some layers of the AI stack but not the slowest ones, which set the overall pace. A useful lens on limits to AI progress.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "ai-progress",
+   "infrastructure",
+   "strategy"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "capped_from": 2,
+  "image": "https://www.dbreunig.com/img/ai2_pace_layers/ai2_pace_layers.013.jpeg",
+  "minutes": 9
+ },
+ {
   "id": "a594780f0f30",
   "title": "The Mint of Intelligence",
   "url": "https://www.palladiummag.com/2026/12/10/the-mint-of-intelligence/",
@@ -407,9 +1469,9 @@
    "economics"
   ],
   "added": "2026-12-11T01:32:42+00:00",
-  "capped_from": 2,
   "image": "https://pdmedia.b-cdn.net/2026/12/laura-ockel-pGVr8YRtQ80-unsplash-scaled.jpg",
-  "minutes": 15
+  "minutes": 15,
+  "capped_from": 2
  },
  {
   "id": "1931a214b88c",
@@ -474,6 +1536,27 @@
   "minutes": 3
  },
  {
+  "id": "6426c15cebff",
+  "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+  "url": "https://latent.space/p/decision-models-security/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-10T14:00:00+00:00",
+  "summary": "Latent Space compares small decision models for checking agent tool calls against prompt injection.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "security",
+   "agents",
+   "guardrails"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png",
+  "minutes": 10
+ },
+ {
   "id": "309d0c9ecfc1",
   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
@@ -533,9 +1616,28 @@
    "progress"
   ],
   "added": "2026-12-11T01:32:42+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!uq6U!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf7ee5af-12c3-4f63-bd11-88ca6ff4cf07_1143x797.png",
-  "minutes": 16
+  "minutes": 16,
+  "capped_from": 2
+ },
+ {
+  "id": "gm0tcconduct1",
+  "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+  "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
+  "source": "TechCrunch",
+  "kind": "newsletter",
+  "published": "2026-12-10T12:00:00+00:00",
+  "summary": "Conduct's valuation has jumped 4.5-fold in under six months as investors back AI-driven software modernization for enterprises. Shows where funding is flowing beyond coding assistants.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "funding",
+   "modernization",
+   "ai-coding"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
+  "minutes": 4
  },
  {
   "id": "c5609b679669",
@@ -601,6 +1703,26 @@
   "minutes": 18
  },
  {
+  "id": "1755bb4b03c5",
+  "title": "The EV transition is coming. What happens to gas stations?",
+  "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-10T11:00:00+00:00",
+  "summary": "What the EV transition means for gas stations.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "ev",
+   "energy"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AdobeStock_123354546.jpg?resize=1200,600",
+  "minutes": 5
+ },
+ {
   "id": "32edf4d74d1c",
   "title": "How the Pentagon Opened Its Doors to Commercial Technology",
   "url": "https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology/",
@@ -618,9 +1740,9 @@
    "technology"
   ],
   "added": "2026-12-11T01:32:42+00:00",
-  "capped_from": 2,
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48971-d59d555e6abc.jpg",
-  "minutes": 8
+  "minutes": 8,
+  "capped_from": 2
  },
  {
   "id": "e68558f0f9b4",
@@ -644,6 +1766,26 @@
   "minutes": 13
  },
  {
+  "id": "9e301a2a1979",
+  "title": "Quoting Claude Model 4",
+  "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-10T07:35:15+00:00",
+  "summary": "Simon Willison quotes a passage from a Claude model.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "claude",
+   "models"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "a4238b8a95e9",
   "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
   "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
@@ -661,9 +1803,9 @@
    "retention"
   ],
   "added": "2026-12-11T01:32:42+00:00",
-  "capped_from": 2,
   "image": "https://latent.space/og/card/post/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/acf12919275dd7968be5a40eb3c46efcc26aec51336aa87cf56b74b67f480cb0.png",
-  "minutes": 37
+  "minutes": 37,
+  "capped_from": 2
  },
  {
   "id": "daa1c2375493",
@@ -838,6 +1980,186 @@
   "minutes": 0
  },
  {
+  "id": "90f0c093d015",
+  "title": "How to Know Yourself: A Forgotten Poet’s Extraordinary Century-old Letters to a Little Girl",
+  "url": "https://www.themarginalian.org/2026/12/09/laura-riding-four-unposted-letters-to-catherine/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-10T04:23:04+00:00",
+  "summary": "Marginalian on a forgotten poet's century-old letters about knowing yourself.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "self-knowledge",
+   "letters"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2014/02/self1.jpg?fit=600%2C315&ssl=1",
+  "minutes": 9
+ },
+ {
+  "id": "567a9540c164",
+  "title": "Simplicity Group Expands Proprietary Kai-Zen® Platform with Addition of Symetra’s Flagship Accumulator Ascent IUL",
+  "url": "https://www.winkintel.com/2026/12/simplicity-group-expands-proprietary-kai-zen-platform-with-addition-of-symetras-flagship-accumulator-ascent-iul/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:22:24+00:00",
+  "summary": "Simplicity Group adds Symetra's flagship product to its proprietary Kai-Zen platform, widening distribution for the carrier.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "distribution",
+   "fia"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "",
+  "minutes": 3
+ },
+ {
+  "id": "588655a1737c",
+  "title": "Transamerica Enhances Long-Term Care Rider and Adds New Caregiving Support Solution",
+  "url": "https://www.winkintel.com/2026/12/transamerica-enhances-long-term-care-rider-and-adds-new-caregiving-support-solution/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:22:00+00:00",
+  "summary": "Transamerica enhances its long-term care rider and adds caregiving support.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "life",
+   "transamerica"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://rt.prnewswire.com/rt.gif?NewsItemId=PH12924&Transmission_Id=202612070900PR_NEWS_USPR_____PH12924&DateId=20261207",
+  "minutes": 3
+ },
+ {
+  "id": "24664dc97025",
+  "title": "Integrity and N.N.A. Global Insurance Services Unite to Deliver AI-Powered Guidance Across Diverse Communities",
+  "url": "https://www.winkintel.com/2026/12/integrity-and-n-n-a-global-insurance-services-unite-to-deliver-ai-powered-guidance-across-diverse-communities/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:21:03+00:00",
+  "summary": "Integrity and N.N.A. Global Insurance Services partner on AI-powered guidance.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "distribution",
+   "ai"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://rt.prnewswire.com/rt.gif?NewsItemId=LA14463&Transmission_Id=202612081000PR_NEWS_USPR_____LA14463&DateId=20261208",
+  "minutes": 5
+ },
+ {
+  "id": "5499768b19ff",
+  "title": "Guardian’s record $1.9 billion dividend adds value for policyholders as Americans seek greater financial well-being",
+  "url": "https://www.winkintel.com/2026/12/guardians-record-1-9-billion-dividend-adds-value-for-policyholders-as-americans-seek-greater-financial-well-being/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:20:34+00:00",
+  "summary": "Guardian announces a record $1.9 billion policyholder dividend.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "life",
+   "guardian"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "",
+  "minutes": 5
+ },
+ {
+  "id": "25e758b058c3",
+  "title": "Twenty-six years strong: Foresters Financial earns its “A” (Excellent) A.M. Best rating once again, as Morningstar DBRS reaffirms its “A” rating",
+  "url": "https://www.winkintel.com/2026/12/twenty-six-years-strong-foresters-financial-earns-its-a-excellent-a-m-best-rating-once-again-as-morningstar-dbrs-reaffirms-its-a-rating/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:19:34+00:00",
+  "summary": "Foresters Financial retains its A (Excellent) AM Best rating.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "ratings",
+   "life"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://rt.prnewswire.com/rt.gif?NewsItemId=TO15547&Transmission_Id=202612091005PR_NEWS_USPR_____TO15547&DateId=20261209",
+  "minutes": 4
+ },
+ {
+  "id": "301586ff2323",
+  "title": "AM Best Affirms Credit Ratings of The American National Group Members",
+  "url": "https://www.winkintel.com/2026/12/am-best-affirms-credit-ratings-of-the-american-national-group-members/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:18:19+00:00",
+  "summary": "AM Best affirms credit ratings of the American National Group members.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "ratings",
+   "american-national"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "",
+  "minutes": 3
+ },
+ {
+  "id": "a7e7708fdf4b",
+  "title": "AM Best Affirms Credit Ratings of Guardian Life Insurance Company of America and Its Subsidiaries",
+  "url": "https://www.winkintel.com/2026/12/am-best-affirms-credit-ratings-of-guardian-life-insurance-company-of-america-and-its-subsidiaries-7/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:17:48+00:00",
+  "summary": "AM Best affirms credit ratings of Guardian Life and its subsidiaries.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "ratings",
+   "guardian"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "",
+  "minutes": 4
+ },
+ {
+  "id": "271879df10d9",
+  "title": "Venerable and Guardian Complete Transition of Assets to Venerable’s Investment Advisory Platform",
+  "url": "https://www.winkintel.com/2026/12/venerable-and-guardian-complete-transition-of-assets-to-venerables-investment-advisory-platform/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T04:17:18+00:00",
+  "summary": "Venerable and Guardian complete the transition of assets to Venerable's investment advisory platform.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "distribution",
+   "guardian"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "",
+  "minutes": 1
+ },
+ {
   "id": "9a2f2556a87b",
   "title": "John Hancock Launches New Fixed Indexed Annuity Suite Supporting Longer Lifespans and Evolving Planning Needs",
   "url": "https://www.winkintel.com/2026/12/john-hancock-has-entered-the-indexed-annuity-market/",
@@ -881,6 +2203,27 @@
   "minutes": 0
  },
  {
+  "id": "32562f60b156",
+  "title": "DOL’s Final Rule Sets 6-Factor Test for Alts, Annuities in Retirement Plan",
+  "url": "https://www.winkintel.com/2026/12/dols-final-rule-sets-6-factor-test-for-alts-annuities-in-retirement-plan/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T03:47:39+00:00",
+  "summary": "The DOL's final rule sets a six-factor test for including alternatives and annuities in retirement plans. It shapes how annuities can be offered inside defined-contribution plans.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "regulation",
+   "dol",
+   "annuities"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "09713940d3ef",
   "title": "RILAs Could Soon Eclipse Fixed-Indexed Annuities",
   "url": "https://www.winkintel.com/2026/12/rilas-could-soon-eclipse-fixed-indexed-annuities/",
@@ -919,6 +2262,26 @@
    "industry"
   ],
   "added": "2026-12-11T01:32:42+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "3b85e55626e1",
+  "title": "How retirement demand is reshaping the U.S. life insurance market",
+  "url": "https://www.winkintel.com/2026/12/how-retirement-demand-is-reshaping-the-u-s-life-insurance-market/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-10T03:35:42+00:00",
+  "summary": "Looks at how retirement demand is reshaping the US life insurance market.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "income",
+   "distribution"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
   "image": "",
   "minutes": 0
  },
@@ -983,9 +2346,32 @@
    "intel"
   ],
   "added": "2026-12-11T01:32:42+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!vJIK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F169ddf92-5ef3-4c76-bfaa-579b41302ebe_1820x1024.png",
-  "minutes": 79
+  "minutes": 79,
+  "capped_from": 2
+ },
+ {
+  "id": "e48dacd50913",
+  "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+  "url": "https://github.com/facebookresearch/universal-brain",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-10T02:39:35+00:00",
+  "summary": "Meta's universal brain model uses one encoder across five brain recording devices trained on 113k hours of data. A step toward general models for neural signals.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "neuroscience",
+   "foundation-models",
+   "meta"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50832741",
+  "points": 336,
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "91f90aad4eaa",
@@ -1007,6 +2393,26 @@
   "added": "2026-12-11T01:32:42+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!fNEJ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7df49b6f-461f-4ef8-ac57-f5858b8b87fa_967x508.heic",
   "minutes": 13
+ },
+ {
+  "id": "5e22dca5d294",
+  "title": "How Not to Waste Your Life",
+  "url": "https://www.themarginalian.org/2026/12/09/hawthorne-life/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-10T01:12:44+00:00",
+  "summary": "Marginalian on how not to waste your life.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "meaning",
+   "life"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2025/10/woodpecker00.jpg?fit=1200%2C630&ssl=1",
+  "minutes": 5
  },
  {
   "id": "31f2a7d31fab",
@@ -1040,7 +2446,7 @@
   "published": "2026-12-10T00:00:00+00:00",
   "summary": "Stripe analyses its 100 fastest-growing AI companies, showing which products and business models outpace the market. It offers rare payments-level data on AI startup growth.",
   "category": "Growth & GTM",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-startups",
    "stripe",
@@ -1048,7 +2454,8 @@
   ],
   "added": "2026-12-11T01:32:42+00:00",
   "image": "https://images.stripeassets.com/fzn2n1nzq965/2e1cChZPsFecd8GbBGTGvV/5381bbfbcebd6d64c0676ec49e1281b9/Social_Image._Specs__2000x1000px.png?q=80",
-  "minutes": 5
+  "minutes": 5,
+  "capped_from": 2
  },
  {
   "id": "c5605f93c9fa",
@@ -1070,6 +2477,67 @@
   "added": "2026-12-11T01:32:42+00:00",
   "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/seeing-the-world-through-ai/glasses-filters-16x9-126675502fff.png",
   "minutes": 2
+ },
+ {
+  "id": "1a35e4cc3dcf",
+  "title": "Open sourcing spurdb: agent traces on object storage",
+  "url": "https://www.onehouse.ai/blog/open-sourcing-spurdb-agent-traces-object-storage",
+  "source": "Onehouse",
+  "source_id": "onehouse",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-10T00:00:00+00:00",
+  "summary": "Onehouse open sources a tool for agent traces on object storage.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "onehouse",
+   "agents",
+   "object-storage"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://www.onehouse.ai/cms/spurdb/spurdb-launch-hero-v3.png",
+  "minutes": 11
+ },
+ {
+  "id": "53dcdd769bcd",
+  "title": "Risk report updates",
+  "url": "https://www.anthropic.com/news/risk-report-updates",
+  "source": "Anthropic",
+  "source_id": "anthropic",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-10T00:00:00+00:00",
+  "summary": "Anthropic publishes updates to its risk report.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "safety"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+  "minutes": 3
+ },
+ {
+  "id": "88bb3f2e1967",
+  "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+  "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-09T23:56:27+00:00",
+  "summary": "Simon Willison runs local LLMs inside Datasette to analyse data and build custom apps.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "datasette",
+   "local-llm"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://img.youtube.com/vi/_cUd4W6HMXI/maxresdefault.jpg",
+  "minutes": 1
  },
  {
   "id": "d1be8139ce3b",
@@ -1113,6 +2581,28 @@
   "added": "2026-12-10T01:32:43+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!Kr8i!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0d714666-3764-455e-8cd9-7f8feabe97e4_393x259.png",
   "minutes": 7
+ },
+ {
+  "id": "57ec4702e108",
+  "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+  "url": "https://cset.georgetown.edu/article/ai-chip-export-controls-added-to-defense-bill-with-days-before-possible-shutdown-lawmakers-whack-trump-equity-deals/",
+  "source": "CSET Georgetown",
+  "source_id": "cset",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-09T22:00:00+00:00",
+  "summary": "AI chip export controls were added to a US defence bill just before a possible shutdown, with lawmakers pushing the measure. Shows chip policy moving through must-pass legislation.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "chips",
+   "export-controls",
+   "policy"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "capped_from": 2,
+  "image": "https://cset.georgetown.edu/wp-content/uploads/US-Capitol-CSET-News.png",
+  "minutes": 0
  },
  {
   "id": "7f620094f3e0",
@@ -1223,6 +2713,68 @@
   "minutes": 6
  },
  {
+  "id": "5648f03632c8",
+  "title": "How to Future-Proof Careers in the Age of AI",
+  "url": "https://spectrum.ieee.org/future-proof-careers-ai",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-09T19:00:02+00:00",
+  "summary": "IEEE Spectrum on future-proofing careers in the age of AI.",
+  "category": "Engineering Culture",
+  "importance": 1,
+  "tags": [
+   "careers",
+   "ai"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-digitized-graduation-cap-on-a-students-head.jpg?id=68876844&width=1200&height=600&coordinates=0%2C240%2C0%2C241",
+  "minutes": 4
+ },
+ {
+  "id": "7b9c5c8b7e80",
+  "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+  "url": "https://huggingface.co/papers/2612.17181",
+  "source": "Hugging Face Papers",
+  "source_id": "hf-papers",
+  "group": "ai",
+  "kind": "paper",
+  "published": "2026-12-09T19:00:00+00:00",
+  "summary": "Survey of 3D coding representations, methods and benchmarks.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "3d",
+   "survey"
+  ],
+  "points": 117,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17181.png",
+  "added": "2026-12-12T01:32:57+00:00",
+  "minutes": 2
+ },
+ {
+  "id": "23d9176a6c43",
+  "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+  "url": "https://huggingface.co/papers/2612.17246",
+  "source": "Hugging Face Papers",
+  "source_id": "hf-papers",
+  "group": "ai",
+  "kind": "paper",
+  "published": "2026-12-09T19:00:00+00:00",
+  "summary": "Paper on understanding and using latent knowledge in large foundation models.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "foundation-models",
+   "knowledge"
+  ],
+  "points": 83,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17246.png",
+  "added": "2026-12-12T01:32:57+00:00",
+  "minutes": 2
+ },
+ {
   "id": "ea44eb69e4ac",
   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
@@ -1286,6 +2838,26 @@
   "added": "2026-12-10T01:32:43+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!ngVA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a06132-5d4d-4a3d-8a47-45264659bcf1_1944x1266.png",
   "minutes": 5
+ },
+ {
+  "id": "c03134bc6271",
+  "title": "Thanks: W.S. Merwin’s Ode to the Defiant Courage of Gratitude in a Broken World",
+  "url": "https://www.themarginalian.org/2026/12/09/merwin-thanks/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-09T18:00:15+00:00",
+  "summary": "Marginalian on W.S. Merwin's ode to gratitude.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "gratitude",
+   "poetry"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2025/11/Merwin_Marginalian.jpg?fit=1200%2C630&ssl=1",
+  "minutes": 2
  },
  {
   "id": "fddd7e12a7d6",
@@ -1438,6 +3010,50 @@
   "added": "2026-12-10T01:32:43+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!xnzW!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc92f32f5-7377-4e73-8f36-95976101f57f_1200x675.jpeg",
   "minutes": 39
+ },
+ {
+  "id": "76f4f8dc2c06",
+  "title": "Dune is now the most relevant sci-fi",
+  "url": "https://www.theintrinsicperspective.com/p/dune-is-now-the-most-relevant-sci",
+  "source": "The Intrinsic Perspective (Erik Hoel)",
+  "source_id": "intrinsic-perspective",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-09T15:20:23+00:00",
+  "summary": "Erik Hoel argues Dune has become the most relevant science fiction for thinking about technology and power.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "culture",
+   "future",
+   "sci-fi"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!LvJ9!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8cf1ec15-0cd7-4d8d-baad-c3ea1e670fcc_1200x630.png",
+  "minutes": 3
+ },
+ {
+  "id": "ca703b2957d0",
+  "title": "Theta – A foundation model trained on neural network weights directly",
+  "url": "https://weightspacelabs.ai/theta/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-09T14:59:58+00:00",
+  "summary": "Theta is a foundation model trained directly on neural network weights, an unusual approach to modelling models.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "foundation-models",
+   "weights"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50823377",
+  "points": 604,
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "",
+  "minutes": 18
  },
  {
   "id": "541f845477ae",
@@ -1726,7 +3342,7 @@
   "published": "2026-12-09T09:00:00+00:00",
   "summary": "OpenAI publishes estimates of the energy, water and emissions used per ChatGPT and Codex query. Rare first-party data for the AI resource debate.",
   "category": "Science & Progress",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "energy",
    "water",
@@ -1734,7 +3350,8 @@
   ],
   "added": "2026-12-10T01:32:43+00:00",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
-  "minutes": 7
+  "minutes": 7,
+  "capped_from": 2
  },
  {
   "id": "b174eada0c10",
@@ -5331,6 +6948,26 @@
   "capped_from": 2
  },
  {
+  "id": "6038bf24f14a",
+  "title": "Investing in San Francisco",
+  "url": "https://openai.com/index/investing-in-san-francisco-housing",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-04T08:00:00-08:00",
+  "summary": "OpenAI announces investment in San Francisco.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "san-francisco"
+  ],
+  "added": "2026-12-12T01:32:57+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
+  "minutes": 1
+ },
+ {
   "id": "ad22a68f537b",
   "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
   "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
@@ -7766,9 +9403,9 @@
    "safety"
   ],
   "added": "2026-12-11T01:32:42+00:00",
-  "capped_from": 2,
   "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/jdipm2esxkf1thuhbeug",
-  "minutes": 17
+  "minutes": 17,
+  "capped_from": 2
  },
  {
   "id": "a7ba952ed867",

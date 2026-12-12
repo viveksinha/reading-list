@@ -5,7 +5,127 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-11T01:32:53+00:00</updated>
+  <updated>2026-12-12T01:33:03+00:00</updated>
+  <entry>
+    <title>GPT-6.3 Astra</title>
+    <link href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/"/>
+    <id>https://viveksinha.github.io/reading-list/#65d9fa73708d</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-11T22:30:41+00:00</published>
+    <author><name>Simon Willison</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Must read · AI Models &amp; Research · Simon Willison. OpenAI's GPT-6.3 Astra reports top Terminal-Bench scores at a fraction of rival models' cost per task. Independent rankings still put Claude Fable 5.2 slightly ahead, so the gap is mainly about price.</summary>
+  </entry>
+  <entry>
+    <title>Building an internal data science agent at Pinterest</title>
+    <link href="https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4"/>
+    <id>https://viveksinha.github.io/reading-list/#575e7bd55e40</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-11T20:01:01+00:00</published>
+    <author><name>Pinterest Engineering</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Pinterest Engineering. Pinterest built Dash, an internal data science agent so teams can get trustworthy answers without a data scientist or deep SQL knowledge. A concrete example of AI-on-data in a large company.</summary>
+  </entry>
+  <entry>
+    <title>I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.</title>
+    <link href="https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"/>
+    <id>https://viveksinha.github.io/reading-list/#2b1ac00e63ad</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-11T19:15:38+00:00</published>
+    <author><name>Lenny's Newsletter</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Lenny's Newsletter. A product leader explains how GPT-6.3 Astra changed their view after a disappointing GPT-6.2. Useful first-hand account of what the new model changes in daily work.</summary>
+  </entry>
+  <entry>
+    <title>Introducing GPT‑6.3 Astra</title>
+    <link href="https://openai.com/index/introducing-gpt-6-3-astra"/>
+    <id>https://viveksinha.github.io/reading-list/#a0beaac744c1</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-11T19:00:00+00:00</published>
+    <author><name>OpenAI</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Must read · AI Models &amp; Research · OpenAI. OpenAI announces GPT-6.3 Astra as its new flagship model for demanding work. The release resets the price and performance comparison among frontier models.</summary>
+  </entry>
+  <entry>
+    <title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
+    <link href="https://arxiv.org/abs/2509.24372"/>
+    <id>https://viveksinha.github.io/reading-list/#33cb3a08de18</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-11T17:12:56+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Hacker News. Evolution strategies are shown to fine-tune LLMs at scale as an alternative to reinforcement learning, drawing strong Hacker News interest.</summary>
+  </entry>
+  <entry>
+    <title>Inference in Netflix’s Model Serving: From Classical ML to LLMs</title>
+    <link href="https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"/>
+    <id>https://viveksinha.github.io/reading-list/#947d6f92b604</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-11T17:01:03+00:00</published>
+    <author><name>Netflix Tech Blog</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Netflix Tech Blog. Netflix describes moving model inference from in-process calls to a unified service built on Triton and the Open Inference Protocol, covering classical ML through LLMs. Shows how a large platform consolidates serving.</summary>
+  </entry>
+  <entry>
+    <title>The AI Avalanche Continues to Sweep Over Math</title>
+    <link href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"/>
+    <id>https://viveksinha.github.io/reading-list/#4f5ad7e7b0e1</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-11T16:15:03+00:00</published>
+    <author><name>Quanta Magazine</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Quanta Magazine. Quanta reports that AI-generated mathematical results now arrive so fast that OpenAI and Anthropic quietly push them to code repositories without announcements. Mathematicians are adjusting to a field where anything seems possible.</summary>
+  </entry>
+  <entry>
+    <title>Instructed-Retriever-2: frontier-quality search across enterprise data</title>
+    <link href="https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data"/>
+    <id>https://viveksinha.github.io/reading-list/#75254ffbb50b</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-11T16:00:00+00:00</published>
+    <author><name>Databricks</name></author>
+    <category term="Lakehouse"/>
+    <summary>Worth it · Lakehouse · Databricks. Databricks introduces Instructed-Retriever-2, a single agentic search model for retrieval across enterprise data. A notable AI-on-data launch from a major platform vendor.</summary>
+  </entry>
+  <entry>
+    <title>Clouded Judgement 12.11.26 - The Value of the Frontier</title>
+    <link href="https://cloudedjudgement.substack.com/p/clouded-judgement-121126-the-value"/>
+    <id>https://viveksinha.github.io/reading-list/#ccb6009563cb</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-11T14:05:42+00:00</published>
+    <author><name>Clouded Judgement (Jamin Ball)</name></author>
+    <category term="Strategy &amp; Markets"/>
+    <summary>Worth it · Strategy &amp; Markets · Clouded Judgement (Jamin Ball). Jamin Ball's weekly cloud software update argues about what drives the value of frontier AI labs, following his earlier piece on the Anthropic S-1. Useful framing for how markets price the frontier.</summary>
+  </entry>
+  <entry>
+    <title>On Dwarkesh’s deployment lag proposal</title>
+    <link href="https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal"/>
+    <id>https://viveksinha.github.io/reading-list/#cdb38bf840cf</id>
+    <updated>2026-12-11T01:32:42+00:00</updated>
+    <published>2026-12-11T00:30:48+00:00</published>
+    <author><name>AI Futures Project</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · AI Futures Project. AI Futures Project responds to a proposal that labs release their internal models after a fixed lag, comparing it with earlier lag-on-internal-deployment ideas. It shows how policy designs for pacing frontier AI are converging.</summary>
+  </entry>
+  <entry>
+    <title>Against “Against ‘Against Handover’”</title>
+    <link href="https://asteriskmag.com/issues/16/against-against-against-handover"/>
+    <id>https://viveksinha.github.io/reading-list/#3fb91f5f0564</id>
+    <updated>2026-12-11T01:32:42+00:00</updated>
+    <published>2026-12-11T00:00:00+00:00</published>
+    <author><name>Asterisk Magazine</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · Asterisk Magazine. Argues that liberal democracy can survive the arrival of superintelligent AI, rebutting the claim that power must be handed over to machines. It is a useful counterpoint in the debate over political order after the Singularity.</summary>
+  </entry>
+  <entry>
+    <title>An A for Effort</title>
+    <link href="https://tomtunguz.com/state-of-the-art-on-your-laptop/"/>
+    <id>https://viveksinha.github.io/reading-list/#3ab92289c434</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-11T00:00:00+00:00</published>
+    <author><name>Tomasz Tunguz</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Tomasz Tunguz. Tunguz argues that once local models match cloud ones, how much effort a model spends thinking becomes the key difference, citing data across 17 models.</summary>
+  </entry>
   <entry>
     <title>DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO</title>
     <link href="https://maccus.fr/en/deepseek-ipo-250-billion/"/>
@@ -97,6 +217,16 @@
     <summary>Worth it · Science &amp; Progress · Google DeepMind. DeepMind's AlphaFold Kinome uses predicted 3D structures to map the kinase signalling network of cells. It extends structure prediction into systems biology.</summary>
   </entry>
   <entry>
+    <title>Meta's Universal Brain Model: one encoder for five brain devices, 113k hours</title>
+    <link href="https://github.com/facebookresearch/universal-brain"/>
+    <id>https://viveksinha.github.io/reading-list/#e48dacd50913</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-10T02:39:35+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Hacker News. Meta's universal brain model uses one encoder across five brain recording devices trained on 113k hours of data. A step toward general models for neural signals.</summary>
+  </entry>
+  <entry>
     <title>The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026</title>
     <link href="https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually"/>
     <id>https://viveksinha.github.io/reading-list/#91f90aad4eaa</id>
@@ -105,16 +235,6 @@
     <author><name>Data Engineering Weekly</name></author>
     <category term="Data Engineering"/>
     <summary>Worth it · Data Engineering · Data Engineering Weekly. Data Engineering Weekly looks back at 2026 as the year AI agents became demanding consumers of the data stack. It summarises how the field's priorities shifted.</summary>
-  </entry>
-  <entry>
-    <title>Inside the 100 fastest-growing AI companies on Stripe: Insights from our data</title>
-    <link href="https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data"/>
-    <id>https://viveksinha.github.io/reading-list/#c208d19952e7</id>
-    <updated>2026-12-11T01:32:42+00:00</updated>
-    <published>2026-12-10T00:00:00+00:00</published>
-    <author><name>Stripe</name></author>
-    <category term="Growth &amp; GTM"/>
-    <summary>Worth it · Growth &amp; GTM · Stripe. Stripe analyses its 100 fastest-growing AI companies, showing which products and business models outpace the market. It offers rare payments-level data on AI startup growth.</summary>
   </entry>
   <entry>
     <title>Running real-time analytics directly on Postgres storage</title>
@@ -177,6 +297,16 @@
     <summary>Worth it · Engineering Culture · The Pragmatic Engineer. Railway explains how a team of 48 runs its own bare-metal cloud instead of renting from hyperscalers. Interesting as a case of where cloud infrastructure economics may be heading.</summary>
   </entry>
   <entry>
+    <title>Theta – A foundation model trained on neural network weights directly</title>
+    <link href="https://weightspacelabs.ai/theta/"/>
+    <id>https://viveksinha.github.io/reading-list/#ca703b2957d0</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-09T14:59:58+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Hacker News. Theta is a foundation model trained directly on neural network weights, an unusual approach to modelling models.</summary>
+  </entry>
+  <entry>
     <title>A landmark report forecast AI doom by 2030. We checked if it’s on track</title>
     <link href="https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"/>
     <id>https://viveksinha.github.io/reading-list/#541f845477ae</id>
@@ -205,16 +335,6 @@
     <author><name>Lenny's Newsletter</name></author>
     <category term="Engineering Culture"/>
     <summary>Worth it · Engineering Culture · Lenny's Newsletter. Metaview's CTO explains how the company reached 90% AI adoption across all staff. Practical lessons on driving AI use in an organisation.</summary>
-  </entry>
-  <entry>
-    <title>How much water and electricity does AI use?</title>
-    <link href="https://openai.com/index/how-much-water-and-electricity-does-ai-use"/>
-    <id>https://viveksinha.github.io/reading-list/#e76431827bf2</id>
-    <updated>2026-12-10T01:32:43+00:00</updated>
-    <published>2026-12-09T09:00:00+00:00</published>
-    <author><name>OpenAI</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · OpenAI. OpenAI publishes estimates of the energy, water and emissions used per ChatGPT and Codex query. Rare first-party data for the AI resource debate.</summary>
   </entry>
   <entry>
     <title>Spark is now the best engine for batch and real-time processing</title>
@@ -485,125 +605,5 @@
     <author><name>Hacker News</name></author>
     <category term="AI Engineering"/>
     <summary>Worth it · AI Engineering · Hacker News. A heavy LLM user explains why they cancelled a paid subscription: a 27B open-weight model now handles nearly every task they have. Argues local inference will only improve from here.</summary>
-  </entry>
-  <entry>
-    <title>🔮 The internet under attack; the first month above 2°C &amp; human-robot love++</title>
-    <link href="https://www.exponentialview.co/p/ev-613"/>
-    <id>https://viveksinha.github.io/reading-list/#8c8ad7bcd4cb</id>
-    <updated>2026-12-07T01:32:54+00:00</updated>
-    <published>2026-12-06T09:55:01+00:00</published>
-    <author><name>Exponential View (Azeem Azhar)</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Exponential View (Azeem Azhar). Weekly briefing covering rising cybersecurity threats to the internet, a record-warm November that pushes past 2°C, and AI's influence on culture. Includes short notes on human-robot relationships and repurposed cancer drugs.</summary>
-  </entry>
-  <entry>
-    <title>Six Experts on Reclaiming AI for the Public Good</title>
-    <link href="https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/"/>
-    <id>https://viveksinha.github.io/reading-list/#46f28dbd9349</id>
-    <updated>2026-12-08T01:33:02+00:00</updated>
-    <published>2026-12-06T02:04:16+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · Hacker News. Six experts give their views on steering AI toward the public good rather than private interests. A broad sample of policy and institutional ideas.</summary>
-  </entry>
-  <entry>
-    <title>The bitter lesson for agent memory</title>
-    <link href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"/>
-    <id>https://viveksinha.github.io/reading-list/#25ccf90f4c6e</id>
-    <updated>2026-12-06T01:32:56+00:00</updated>
-    <published>2026-12-06T00:06:28+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Hacker News. Argues that letting an agent query its own event logs beats purpose-built memory systems, reporting state-of-the-art results on major memory benchmarks. The approach improves as the underlying model gets stronger.</summary>
-  </entry>
-  <entry>
-    <title>Mathematics Has Been Conquered</title>
-    <link href="https://www.palladiummag.com/2026/12/05/mathematics-has-been-conquered/"/>
-    <id>https://viveksinha.github.io/reading-list/#30b55c7e0dcc</id>
-    <updated>2026-12-06T01:32:56+00:00</updated>
-    <published>2026-12-05T23:41:15+00:00</published>
-    <author><name>Palladium</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Palladium. Essay on AI-assisted proofs, including a claimed proof of the generalized Riemann hypothesis, arguing that mathematics has been changed for good. It asks what remains for human mathematicians once machines lead on proofs.</summary>
-  </entry>
-  <entry>
-    <title>TBM 454: A Different Kind of High Agency</title>
-    <link href="https://cutlefish.substack.com/p/tbm-454-a-different-kind-of-high"/>
-    <id>https://viveksinha.github.io/reading-list/#0a04d064ed1b</id>
-    <updated>2026-12-06T01:32:56+00:00</updated>
-    <published>2026-12-05T17:27:03+00:00</published>
-    <author><name>The Beautiful Mess (John Cutler)</name></author>
-    <category term="Product Management"/>
-    <summary>Must read · Product Management · The Beautiful Mess (John Cutler). John Cutler offers a different conception of high agency, one that opens a wider set of possible actions for teams. It reframes a common product-culture buzzword.</summary>
-  </entry>
-  <entry>
-    <title>[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.</title>
-    <link href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"/>
-    <id>https://viveksinha.github.io/reading-list/#a44dfd924a6c</id>
-    <updated>2026-12-06T01:32:56+00:00</updated>
-    <published>2026-12-05T02:53:58+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Latent Space. Anthropic's Jared Kaplan published the company's pretraining-loss curve from Claude 1 through three unreleased models, following similar disclosures elsewhere. It offers a rare public look at how scaling is progressing.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</title>
-    <link href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"/>
-    <id>https://viveksinha.github.io/reading-list/#adf0b0fa9efb</id>
-    <updated>2026-12-06T01:32:56+00:00</updated>
-    <published>2026-12-05T01:56:13+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. OpenAI preprints report a disproof of the smooth four-dimensional Poincaré conjecture via exotic four-spheres. If it holds, it is a notable result produced with AI assistance.</summary>
-  </entry>
-  <entry>
-    <title>The Woman Who "Debunked" the Claude-Alpöge Riemann Proof</title>
-    <link href="https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman"/>
-    <id>https://viveksinha.github.io/reading-list/#12c0107f271e</id>
-    <updated>2026-12-07T01:32:54+00:00</updated>
-    <published>2026-12-05T01:54:12+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. Examines the dispute over a claimed debunking of a Claude-assisted Riemann hypothesis proof, and the people involved. Shows how hard it is to judge AI-produced mathematics in public.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false</title>
-    <link href="https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"/>
-    <id>https://viveksinha.github.io/reading-list/#4087016f96fa</id>
-    <updated>2026-12-07T01:32:54+00:00</updated>
-    <published>2026-12-05T01:08:51+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Must read · AI Models &amp; Research · Hacker News. OpenAI posts preprints claiming exotic four-spheres detected via Khovanov homology, which would make the smooth Poincaré conjecture false in four dimensions. If it holds up, it is a landmark AI-assisted result in pure mathematics.</summary>
-  </entry>
-  <entry>
-    <title>No Red Flags: Jensen Is Back, But Things Have Changed</title>
-    <link href="https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things"/>
-    <id>https://viveksinha.github.io/reading-list/#956bebdadf09</id>
-    <updated>2026-12-05T01:33:15+00:00</updated>
-    <published>2026-12-04T22:19:30+00:00</published>
-    <author><name>SemiAnalysis</name></author>
-    <category term="Strategy &amp; Markets"/>
-    <summary>Must read · Strategy &amp; Markets · SemiAnalysis. SemiAnalysis argues AI has reached the stage of a technology revolution where government starts paying close attention, pulling Silicon Valley and Washington closer. It frames how Nvidia and the chip industry must adapt to that new relationship.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI's matrix multiplication paper solved a harder problem in computer science</title>
-    <link href="https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"/>
-    <id>https://viveksinha.github.io/reading-list/#6359d7780e5a</id>
-    <updated>2026-12-06T01:32:56+00:00</updated>
-    <published>2026-12-04T22:01:24+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. New Scientist reports that an OpenAI paper on matrix multiplication solved a harder computer science problem than first thought. It adds to a run of AI-assisted theoretical results.</summary>
-  </entry>
-  <entry>
-    <title>Measuring model capabilities for pacing the frontier</title>
-    <link href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"/>
-    <id>https://viveksinha.github.io/reading-list/#3267369d6539</id>
-    <updated>2026-12-05T01:33:15+00:00</updated>
-    <published>2026-12-04T19:32:35+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Hacker News. Anthropic's Jared Kaplan shares the company's pretraining loss curve and weighs the pros and cons of using loss to pace frontier AI development. It feeds a live debate on how labs could coordinate a slowdown.</summary>
   </entry>
 </feed>
