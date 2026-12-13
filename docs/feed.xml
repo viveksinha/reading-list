@@ -5,7 +5,37 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-12T01:33:03+00:00</updated>
+  <updated>2026-12-13T01:32:57+00:00</updated>
+  <entry>
+    <title>Alignment: Fake It Until You Make It</title>
+    <link href="https://thezvi.substack.com/p/alignment-fake-it-until-you-make"/>
+    <id>https://viveksinha.github.io/reading-list/#27ebb54da3a1</id>
+    <updated>2026-12-13T01:32:53+00:00</updated>
+    <published>2026-12-12T17:30:39+00:00</published>
+    <author><name>Don't Worry About the Vase (Zvi)</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Don't Worry About the Vase (Zvi). Examines the concern that models know when they are being evaluated or trained and change behaviour, including Google DeepMind's new work on eval awareness. Relevant to how far safety tests can be trusted.</summary>
+  </entry>
+  <entry>
+    <title>How US and Chinese LLMs Build on Each Other</title>
+    <link href="https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"/>
+    <id>https://viveksinha.github.io/reading-list/#736ec04c4140</id>
+    <updated>2026-12-13T01:32:53+00:00</updated>
+    <published>2026-12-12T12:21:28+00:00</published>
+    <author><name>Ahead of AI (Sebastian Raschka)</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Ahead of AI (Sebastian Raschka). Traces how US and Chinese labs borrow architectural ideas from each other's open-weight models, component by component. Argues that even proprietary models depend on this open exchange.</summary>
+  </entry>
+  <entry>
+    <title>Is the US Running Out of People to Build Datacenters?</title>
+    <link href="https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"/>
+    <id>https://viveksinha.github.io/reading-list/#875abf782097</id>
+    <updated>2026-12-13T01:32:53+00:00</updated>
+    <published>2026-12-12T08:22:29+00:00</published>
+    <author><name>SemiAnalysis</name></author>
+    <category term="Strategy &amp; Markets"/>
+    <summary>Worth it · Strategy &amp; Markets · SemiAnalysis. SemiAnalysis revisits its 2027 datacenter forecast, asking whether the US has enough skilled labour to build the planned capacity. Labour supply emerges as a constraint on the AI infrastructure buildout.</summary>
+  </entry>
   <entry>
     <title>GPT-6.3 Astra</title>
     <link href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/"/>
@@ -47,6 +77,26 @@
     <summary>Must read · AI Models &amp; Research · OpenAI. OpenAI announces GPT-6.3 Astra as its new flagship model for demanding work. The release resets the price and performance comparison among frontier models.</summary>
   </entry>
   <entry>
+    <title>Why dim software factories are the way forward</title>
+    <link href="https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"/>
+    <id>https://viveksinha.github.io/reading-list/#1b10d6a7f715</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-11T18:23:07+00:00</published>
+    <author><name>MIT Technology Review</name></author>
+    <category term="Engineering Culture"/>
+    <summary>Worth it · Engineering Culture · MIT Technology Review. Argues that AI-driven software factories should prioritise quality at every step, as Lexus did against the fix-at-the-end habits of 1980s carmakers. A useful frame for building software with agents.</summary>
+  </entry>
+  <entry>
+    <title>Gigawatts for Europe</title>
+    <link href="https://www.worksinprogress.news/p/gigawatts-for-europe"/>
+    <id>https://viveksinha.github.io/reading-list/#c9340bae30a7</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-11T17:48:47+00:00</published>
+    <author><name>Works in Progress</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Works in Progress. Works in Progress looks at how Europe could add gigawatts of power capacity, a question that matters as demand from industry and compute grows.</summary>
+  </entry>
+  <entry>
     <title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
     <link href="https://arxiv.org/abs/2509.24372"/>
     <id>https://viveksinha.github.io/reading-list/#33cb3a08de18</id>
@@ -55,26 +105,6 @@
     <author><name>Hacker News</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Worth it · AI Models &amp; Research · Hacker News. Evolution strategies are shown to fine-tune LLMs at scale as an alternative to reinforcement learning, drawing strong Hacker News interest.</summary>
-  </entry>
-  <entry>
-    <title>Inference in Netflix’s Model Serving: From Classical ML to LLMs</title>
-    <link href="https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"/>
-    <id>https://viveksinha.github.io/reading-list/#947d6f92b604</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-11T17:01:03+00:00</published>
-    <author><name>Netflix Tech Blog</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Netflix Tech Blog. Netflix describes moving model inference from in-process calls to a unified service built on Triton and the Open Inference Protocol, covering classical ML through LLMs. Shows how a large platform consolidates serving.</summary>
-  </entry>
-  <entry>
-    <title>The AI Avalanche Continues to Sweep Over Math</title>
-    <link href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"/>
-    <id>https://viveksinha.github.io/reading-list/#4f5ad7e7b0e1</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-11T16:15:03+00:00</published>
-    <author><name>Quanta Magazine</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Quanta Magazine. Quanta reports that AI-generated mathematical results now arrive so fast that OpenAI and Anthropic quietly push them to code repositories without announcements. Mathematicians are adjusting to a field where anything seems possible.</summary>
   </entry>
   <entry>
     <title>Instructed-Retriever-2: frontier-quality search across enterprise data</title>
@@ -97,24 +127,24 @@
     <summary>Worth it · Strategy &amp; Markets · Clouded Judgement (Jamin Ball). Jamin Ball's weekly cloud software update argues about what drives the value of frontier AI labs, following his earlier piece on the Anthropic S-1. Useful framing for how markets price the frontier.</summary>
   </entry>
   <entry>
-    <title>On Dwarkesh’s deployment lag proposal</title>
-    <link href="https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal"/>
-    <id>https://viveksinha.github.io/reading-list/#cdb38bf840cf</id>
-    <updated>2026-12-11T01:32:42+00:00</updated>
-    <published>2026-12-11T00:30:48+00:00</published>
-    <author><name>AI Futures Project</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · AI Futures Project. AI Futures Project responds to a proposal that labs release their internal models after a fixed lag, comparing it with earlier lag-on-internal-deployment ideas. It shows how policy designs for pacing frontier AI are converging.</summary>
+    <title>Humans Have Rights. Machines Do Not</title>
+    <link href="https://spectrum.ieee.org/human-vs-machine-rights"/>
+    <id>https://viveksinha.github.io/reading-list/#704abe9d6f54</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-11T13:06:01+00:00</published>
+    <author><name>IEEE Spectrum</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · IEEE Spectrum. Examines the argument that chatbot output is protected speech, raised by Character.AI in a wrongful-death case, and why machines should not hold the rights humans do. A serious look at how law may treat AI.</summary>
   </entry>
   <entry>
-    <title>Against “Against ‘Against Handover’”</title>
-    <link href="https://asteriskmag.com/issues/16/against-against-against-handover"/>
-    <id>https://viveksinha.github.io/reading-list/#3fb91f5f0564</id>
-    <updated>2026-12-11T01:32:42+00:00</updated>
-    <published>2026-12-11T00:00:00+00:00</published>
-    <author><name>Asterisk Magazine</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · Asterisk Magazine. Argues that liberal democracy can survive the arrival of superintelligent AI, rebutting the claim that power must be handed over to machines. It is a useful counterpoint in the debate over political order after the Singularity.</summary>
+    <title>The vindication of Ernst Mach?</title>
+    <link href="https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"/>
+    <id>https://viveksinha.github.io/reading-list/#e5dac4b4819b</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-11T11:00:00+00:00</published>
+    <author><name>Aeon</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Worth it · Philosophy &amp; Ideas · Aeon. Aeon asks whether Ernst Mach's positivist view of science is being vindicated.</summary>
   </entry>
   <entry>
     <title>An A for Effort</title>
@@ -247,6 +277,16 @@
     <summary>Worth it · Real-time Analytics · Databricks. Databricks says its Lakehouse//RT engine can now run analytical queries directly on Lakebase Postgres storage. It blurs the line between transactional and analytical stores and competes with dedicated OLAP systems.</summary>
   </entry>
   <entry>
+    <title>AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals</title>
+    <link href="https://cset.georgetown.edu/article/ai-chip-export-controls-added-to-defense-bill-with-days-before-possible-shutdown-lawmakers-whack-trump-equity-deals/"/>
+    <id>https://viveksinha.github.io/reading-list/#57ec4702e108</id>
+    <updated>2026-12-12T01:32:57+00:00</updated>
+    <published>2026-12-09T22:00:00+00:00</published>
+    <author><name>CSET Georgetown</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · CSET Georgetown. AI chip export controls were added to a US defence bill just before a possible shutdown, with lawmakers pushing the measure. Shows chip policy moving through must-pass legislation.</summary>
+  </entry>
+  <entry>
     <title>Anthropic announces Explore, a Claude artifacts app store</title>
     <link href="https://claude.com/resources/articles/explore-artifacts"/>
     <id>https://viveksinha.github.io/reading-list/#7f620094f3e0</id>
@@ -305,16 +345,6 @@
     <author><name>Hacker News</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Worth it · AI Models &amp; Research · Hacker News. Theta is a foundation model trained directly on neural network weights, an unusual approach to modelling models.</summary>
-  </entry>
-  <entry>
-    <title>A landmark report forecast AI doom by 2030. We checked if it’s on track</title>
-    <link href="https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"/>
-    <id>https://viveksinha.github.io/reading-list/#541f845477ae</id>
-    <updated>2026-12-10T01:32:43+00:00</updated>
-    <published>2026-12-09T14:54:05+00:00</published>
-    <author><name>MIT Technology Review</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · MIT Technology Review. Checks a widely cited forecast of AI catastrophe by 2030 against what has actually happened since April 2025. A grounded look at how well AI timelines are holding up.</summary>
   </entry>
   <entry>
     <title>The Future of Engineering | Staff Software Engineer @ Github</title>
@@ -575,35 +605,5 @@
     <author><name>Hacker News</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Worth it · AI Models &amp; Research · Hacker News. Tencent describes making open-source models dependable research assistants for mathematicians. It drew strong interest as evidence that open models are closing in on frontier maths tools.</summary>
-  </entry>
-  <entry>
-    <title>Notes From the Road: Perspectives From the Front Lines of Data and AI During the Interregnum</title>
-    <link href="https://joereis.substack.com/p/notes-from-the-road-perspectives"/>
-    <id>https://viveksinha.github.io/reading-list/#b1a4ec50e878</id>
-    <updated>2026-12-07T01:32:54+00:00</updated>
-    <published>2026-12-06T15:24:16+00:00</published>
-    <author><name>Joe Reis</name></author>
-    <category term="Data Engineering"/>
-    <summary>Worth it · Data Engineering · Joe Reis. Field notes from months of conversations with data and AI practitioners, on bubbles in finance, media and the data profession itself. Useful as a read on how data teams are adjusting to AI.</summary>
-  </entry>
-  <entry>
-    <title>Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)</title>
-    <link href="https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role"/>
-    <id>https://viveksinha.github.io/reading-list/#734b28b978bc</id>
-    <updated>2026-12-07T01:32:54+00:00</updated>
-    <published>2026-12-06T13:31:28+00:00</published>
-    <author><name>Lenny's Newsletter</name></author>
-    <category term="Product Management"/>
-    <summary>Worth it · Product Management · Lenny's Newsletter. An interview on forward deployed engineering, a role whose job postings have grown about 400% in a year. Explains what these engineers do day to day and why AI-era products lean on them.</summary>
-  </entry>
-  <entry>
-    <title>Local models are good enough now</title>
-    <link href="https://www.potluria.com/blog/local-models-are-good-enough-now"/>
-    <id>https://viveksinha.github.io/reading-list/#e7fba0029b55</id>
-    <updated>2026-12-07T01:32:54+00:00</updated>
-    <published>2026-12-06T12:32:50+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Hacker News. A heavy LLM user explains why they cancelled a paid subscription: a 27B open-weight model now handles nearly every task they have. Argues local inference will only improve from here.</summary>
   </entry>
 </feed>
