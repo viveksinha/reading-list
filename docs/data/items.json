@@ -1,5 +1,282 @@
 [
  {
+  "id": "ee9a46c1cdca",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-13T22:16:51+00:00",
+  "summary": "Reports that OpenAI's GPT-6.3 Astra, generally available for about two days, is unusually strong at video creation and 3D modeling. Shows where multimodal generation capability is moving.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "video",
+   "multimodal"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+  "minutes": 6
+ },
+ {
+  "id": "fca28a214c1b",
+  "title": "AI is writing the equivalent of the public internet every 15 days",
+  "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-13T19:06:06+00:00",
+  "summary": "Estimates that LLMs will by December 2026 have produced about 1.7 times as many output tokens as humans have written across all digital sources. Puts the scale of machine-generated text in perspective, though the figures rest on assumptions.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "llm",
+   "tokens",
+   "scale"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50879862",
+  "points": 338,
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://www.sid.ai/share.png",
+  "minutes": 21
+ },
+ {
+  "id": "5056468236a7",
+  "title": "TBM 456: Making Sense of Our Differences at Work (Post + Free Community Event)",
+  "url": "https://cutlefish.substack.com/p/tbm-456-making-sense-of-our-differences",
+  "source": "The Beautiful Mess (John Cutler)",
+  "source_id": "beautiful-mess",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-13T18:40:00+00:00",
+  "summary": "John Cutler reflects on why people at work interpret the same situation differently and how to make sense of those differences. Paired with a community session, it speaks to cross-functional product teams.",
+  "category": "Product Management",
+  "importance": 2,
+  "tags": [
+   "teams",
+   "collaboration",
+   "org-design"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!TfG5!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd7b5d014-1fc0-4dfd-b6e5-30e6a7749d66_1593x1240.png",
+  "minutes": 5
+ },
+ {
+  "id": "e0799bb08ee0",
+  "title": "The Coming Orphanware Epidemic",
+  "url": "https://joereis.substack.com/p/the-coming-orphanware-epidemic",
+  "source": "Joe Reis",
+  "source_id": "joe-reis",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-12-13T15:41:32+00:00",
+  "summary": "Argues that AI makes it so cheap to build tools and automations that many will be left running with no owner, creating an 'orphanware' problem. A useful lens on governance and maintenance for data teams.",
+  "category": "Data Engineering",
+  "importance": 2,
+  "tags": [
+   "ai",
+   "governance",
+   "data-teams"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!X2VI!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8fc786fe-ae79-438a-b7bf-4a76570509a6_250x339.webp",
+  "minutes": 9
+ },
+ {
+  "id": "a07ea152a087",
+  "title": "Ridicule is a Feature",
+  "url": "https://www.notboring.co/p/ridicule-is-a-feature",
+  "source": "Not Boring (Packy McCormick)",
+  "source_id": "not-boring",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-13T14:03:18+00:00",
+  "summary": "A short, half-formed riff on why ridicule often accompanies new ideas and the people behind them. Light commentary with limited evidence.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "culture",
+   "tech",
+   "commentary"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!33FG!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33cfc85c-4c12-4ba5-9106-6ff7f9a0f588_1774x887.png",
+  "minutes": 3
+ },
+ {
+  "id": "665f118c448d",
+  "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+  "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+  "source": "Lenny's Newsletter",
+  "source_id": "lenny",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-13T13:31:59+00:00",
+  "summary": "Jeff Patton, author of User Story Mapping, talks about which product fundamentals stay the same despite AI. Offers grounded guidance on discovery and shared understanding.",
+  "category": "Product Management",
+  "importance": 2,
+  "tags": [
+   "product-management",
+   "ai",
+   "discovery"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Xcle!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4a3ebbb1-6d19-4d0b-8c51-e5263b1ba73d_3000x3000.png",
+  "minutes": 2
+ },
+ {
+  "id": "82b54953c28c",
+  "title": "Risk Rises For Anthropic’s Model 7",
+  "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-13T13:31:37+00:00",
+  "summary": "Zvi covers Anthropic's internal Model 7, which the lab says could pose a new level of misalignment or automated AI R&D risk. Important for how frontier labs handle such thresholds.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "safety",
+   "anthropic",
+   "alignment"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!IamG!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d0473b8-d01f-49b0-9843-6a4870d45a10_988x688.png",
+  "minutes": 37
+ },
+ {
+  "id": "3cbf93cf1e61",
+  "title": "The Maginot Trap of Nuclear AI",
+  "url": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai",
+  "source": "ChinaTalk",
+  "source_id": "chinatalk",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-13T11:48:28+00:00",
+  "summary": "A contest-winning essay argues that putting AI into nuclear command and control risks repeating the Maginot Line mistake of preparing for the last war. Raises questions about strategic stability and human control.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "defence",
+   "nuclear",
+   "governance"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!OLbU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.3087!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe53d467e-c865-4cad-8257-e94c39c758a2_1489x2048.png",
+  "minutes": 18
+ },
+ {
+  "id": "3c57da42f9a3",
+  "title": "Why correlational analysis is worst when we need it most",
+  "url": "https://philosophybear.substack.com/p/why-correlational-analysis-is-worst",
+  "source": "Philosophy Bear",
+  "source_id": "philosophy-bear",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-13T10:47:25+00:00",
+  "summary": "Argues that correlational analysis fails most in social settings, where people constantly optimise and select, making endogeneity pervasive. A methodological caution for data-driven claims.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "causation",
+   "statistics",
+   "social-science"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!8p5b!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77aaf3cb-945c-4eaa-87ad-2f8b00fce449_587x582.png",
+  "minutes": 0
+ },
+ {
+  "id": "cb7a61df775f",
+  "title": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+  "url": "https://www.exponentialview.co/p/ev-614",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-13T08:30:59+00:00",
+  "summary": "Azeem Azhar's Sunday edition lays out six scenarios for how the AI boom could unfold, alongside notes on the cost of computing in space. A framework for thinking about outcomes rather than a single forecast.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "scenarios",
+   "compute",
+   "forecasting"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!ebok!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd48afe43-ac39-4a12-bf16-b29afedbcd5b_1600x960.png",
+  "minutes": 2
+ },
+ {
+  "id": "4b854ffa72be",
+  "title": "What’s the purpose of banning Chinese cars?",
+  "url": "https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-13T07:05:00+00:00",
+  "summary": "Noah Smith questions what the US achieves by banning Chinese cars, even as he backs export controls on chips. A trade policy opinion piece.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "trade",
+   "china",
+   "autos"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!S11s!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff6d94052-1a7f-44bc-b6f3-f126eadc2a37_960x640.jpeg",
+  "minutes": 13
+ },
+ {
+  "id": "1195a2b09fa1",
+  "title": "OpenAI reportedly sees major revenue slowdown",
+  "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-12T21:00:02+00:00",
+  "summary": "The Wall Street Journal reports OpenAI's financials show a revenue slowdown and how much rides on new model launches. Matters for how sustainable frontier-lab economics are.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "openai",
+   "revenue",
+   "finance"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50869544",
+  "points": 205,
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "12985f728aa3",
+  "title": "The Six Steps to Cosmic Consciousness: A Pioneering Theory of Transcendence by the 19th-Century Psychiatrist and Adventurer Maurice Bucke",
+  "url": "https://www.themarginalian.org/2026/12/12/cosmic-consciousness-maurice-bucke/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-12T17:55:13+00:00",
+  "summary": "Revisits a nineteenth-century theory of cosmic consciousness, in which humans are specks of relative death in an ocean of life. A historical look at ideas about transcendence.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "consciousness",
+   "history-of-ideas"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2016/07/blake_paradiselost.jpg?fit=600%2C315&ssl=1",
+  "minutes": 9
+ },
+ {
   "id": "27ebb54da3a1",
   "title": "Alignment: Fake It Until You Make It",
   "url": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
@@ -19,6 +296,27 @@
   "added": "2026-12-13T01:32:53+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!HnYb!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa61409ce-ba2b-49f6-a37d-24406135dc14_2048x1593.png",
   "minutes": 55
+ },
+ {
+  "id": "0b354e67f475",
+  "title": "Reading List 12/12/26",
+  "url": "https://www.construction-physics.com/p/reading-list-121226",
+  "source": "Construction Physics (Brian Potter)",
+  "source_id": "construction-physics",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-12T13:02:22+00:00",
+  "summary": "Weekly roundup of news and links on buildings, infrastructure and construction. Useful for following the sector, though mostly short items.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "construction",
+   "infrastructure",
+   "weekly"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!0G5S!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F477799d4-41a3-496d-8490-55b9ca6bd613_1160x1336.png",
+  "minutes": 2
  },
  {
   "id": "736ec04c4140",
@@ -42,6 +340,27 @@
   "minutes": 3
  },
  {
+  "id": "c85e3da73063",
+  "title": "The Ultimate Guide to Cutting Your AI Bill",
+  "url": "https://www.news.aakashg.com/p/how-to-cut-your-ai-bill",
+  "source": "Product Growth (Aakash Gupta)",
+  "source_id": "product-growth",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-12T09:14:01+00:00",
+  "summary": "A guide to cutting AI spend for product teams, covering model choice and usage habits. Practical but largely familiar advice.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "cost",
+   "llm",
+   "product"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!k04N!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5dbfeb9-c9d1-47cd-ba3d-a2e407e6df10_1456x971.png",
+  "minutes": 12
+ },
+ {
   "id": "875abf782097",
   "title": "Is the US Running Out of People to Build Datacenters?",
   "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
@@ -61,6 +380,29 @@
   "added": "2026-12-13T01:32:53+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!tN-P!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95a7016e-684d-4afb-85e5-4be70d96d29c_1456x819.jpeg",
   "minutes": 29
+ },
+ {
+  "id": "e1872195c96c",
+  "title": "Search smuggling: AI rigs its research to prove its point",
+  "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-12T06:09:21+00:00",
+  "summary": "Dan Shapiro describes 'search smuggling', where AI research tools shape their search to prove a point already decided. Highlights a reliability risk when agents are used for research.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "research-agents",
+   "evals",
+   "reliability"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50863065",
+  "points": 766,
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "f127058d0da0",
@@ -102,9 +444,9 @@
   ],
   "story": "gpt-6-3-astra",
   "added": "2026-12-13T01:32:53+00:00",
-  "capped_from": 2,
   "image": "https://latent.space/og/card/post/ainews-template-substack-style-c0d3c3f9f64c1b07/5ef603a7cb5e7243b36be3e2a10139fab8d8978be15c287d8287093d29fb2b49.png",
-  "minutes": 45
+  "minutes": 45,
+  "capped_from": 2
  },
  {
   "id": "e29aa092fe75",
@@ -210,6 +552,27 @@
   "added": "2026-12-13T01:32:53+00:00",
   "image": "https://www.themarginalian.org/wp-content/uploads/2015/01/kierkegaard4.jpg?fit=600%2C344&ssl=1",
   "minutes": 9
+ },
+ {
+  "id": "75f4c14e1a54",
+  "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+  "url": "https://eugeneyan.com/speaking/neurips-2026",
+  "source": "Eugene Yan",
+  "source_id": "eugene-yan",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-12T00:00:00+00:00",
+  "summary": "Eugene Yan's NeurIPS keynote looks at the nuance behind an aggregate eval score and where evaluation goes next. A leading practitioner's view on how to trust model measurements.",
+  "category": "AI Engineering",
+  "importance": 3,
+  "tags": [
+   "evals",
+   "benchmarks",
+   "research"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://eugeneyan.com/assets/og_image/judge-2026.jpg",
+  "minutes": 17
  },
  {
   "id": "8582da8610c6",
@@ -850,6 +1213,27 @@
   "minutes": 16
  },
  {
+  "id": "375e212187cd",
+  "title": "The ride of his life",
+  "url": "https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride",
+  "source": "Psyche",
+  "source_id": "psyche",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-11T11:00:00+00:00",
+  "summary": "A big-wave surfer reflects on getting one good ride and then paddling back out. A personal essay on peak experience and impermanence.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "meaning",
+   "risk",
+   "essay"
+  ],
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://images.aeonmedia.co/images/c74235f9-f64f-446b-8b3d-30bb730712ed/main-cotty_psych-1-2.jpg?top=128&left=0&cropWidth=2448&cropHeight=1377&width=1200&quality=75&format=jpeg",
+  "minutes": 21
+ },
+ {
   "id": "efa4abc11af8",
   "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
   "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
@@ -976,6 +1360,29 @@
   "added": "2026-12-12T01:32:57+00:00",
   "image": "https://charonhub.deeplearning.ai/content/images/2026/12/CHATBOTTEACH.webp",
   "minutes": 9
+ },
+ {
+  "id": "f41254cd83eb",
+  "title": "Is your son an open source AI hacker?",
+  "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-11T05:00:21+00:00",
+  "summary": "A widely discussed piece on the open-source AI hacker culture and whether it shows up at home. More commentary than analysis.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "open-source",
+   "security",
+   "satire"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50848787",
+  "points": 1161,
+  "added": "2026-12-14T01:32:43+00:00",
+  "image": "https://trustmebrocertificateauthority.com/doc/cs/security/is-your-son-an-open-source-ai-hacker-reginald.png",
+  "minutes": 10
  },
  {
   "id": "eccf946fc529",

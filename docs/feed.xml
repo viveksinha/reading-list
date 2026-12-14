@@ -5,7 +5,67 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-13T01:32:57+00:00</updated>
+  <updated>2026-12-14T01:32:57+00:00</updated>
+  <entry>
+    <title>TBM 456: Making Sense of Our Differences at Work (Post + Free Community Event)</title>
+    <link href="https://cutlefish.substack.com/p/tbm-456-making-sense-of-our-differences"/>
+    <id>https://viveksinha.github.io/reading-list/#5056468236a7</id>
+    <updated>2026-12-14T01:32:43+00:00</updated>
+    <published>2026-12-13T18:40:00+00:00</published>
+    <author><name>The Beautiful Mess (John Cutler)</name></author>
+    <category term="Product Management"/>
+    <summary>Worth it · Product Management · The Beautiful Mess (John Cutler). John Cutler reflects on why people at work interpret the same situation differently and how to make sense of those differences. Paired with a community session, it speaks to cross-functional product teams.</summary>
+  </entry>
+  <entry>
+    <title>The Coming Orphanware Epidemic</title>
+    <link href="https://joereis.substack.com/p/the-coming-orphanware-epidemic"/>
+    <id>https://viveksinha.github.io/reading-list/#e0799bb08ee0</id>
+    <updated>2026-12-14T01:32:43+00:00</updated>
+    <published>2026-12-13T15:41:32+00:00</published>
+    <author><name>Joe Reis</name></author>
+    <category term="Data Engineering"/>
+    <summary>Worth it · Data Engineering · Joe Reis. Argues that AI makes it so cheap to build tools and automations that many will be left running with no owner, creating an 'orphanware' problem. A useful lens on governance and maintenance for data teams.</summary>
+  </entry>
+  <entry>
+    <title>A grounding conversation on what AI is not changing | Jeff Patton</title>
+    <link href="https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what"/>
+    <id>https://viveksinha.github.io/reading-list/#665f118c448d</id>
+    <updated>2026-12-14T01:32:43+00:00</updated>
+    <published>2026-12-13T13:31:59+00:00</published>
+    <author><name>Lenny's Newsletter</name></author>
+    <category term="Product Management"/>
+    <summary>Worth it · Product Management · Lenny's Newsletter. Jeff Patton, author of User Story Mapping, talks about which product fundamentals stay the same despite AI. Offers grounded guidance on discovery and shared understanding.</summary>
+  </entry>
+  <entry>
+    <title>Risk Rises For Anthropic’s Model 7</title>
+    <link href="https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7"/>
+    <id>https://viveksinha.github.io/reading-list/#82b54953c28c</id>
+    <updated>2026-12-14T01:32:43+00:00</updated>
+    <published>2026-12-13T13:31:37+00:00</published>
+    <author><name>Don't Worry About the Vase (Zvi)</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Don't Worry About the Vase (Zvi). Zvi covers Anthropic's internal Model 7, which the lab says could pose a new level of misalignment or automated AI R&amp;D risk. Important for how frontier labs handle such thresholds.</summary>
+  </entry>
+  <entry>
+    <title>The Maginot Trap of Nuclear AI</title>
+    <link href="https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai"/>
+    <id>https://viveksinha.github.io/reading-list/#3cbf93cf1e61</id>
+    <updated>2026-12-14T01:32:43+00:00</updated>
+    <published>2026-12-13T11:48:28+00:00</published>
+    <author><name>ChinaTalk</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · ChinaTalk. A contest-winning essay argues that putting AI into nuclear command and control risks repeating the Maginot Line mistake of preparing for the last war. Raises questions about strategic stability and human control.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI reportedly sees major revenue slowdown</title>
+    <link href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"/>
+    <id>https://viveksinha.github.io/reading-list/#1195a2b09fa1</id>
+    <updated>2026-12-14T01:32:43+00:00</updated>
+    <published>2026-12-12T21:00:02+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Hacker News. The Wall Street Journal reports OpenAI's financials show a revenue slowdown and how much rides on new model launches. Matters for how sustainable frontier-lab economics are.</summary>
+  </entry>
   <entry>
     <title>Alignment: Fake It Until You Make It</title>
     <link href="https://thezvi.substack.com/p/alignment-fake-it-until-you-make"/>
@@ -35,6 +95,26 @@
     <author><name>SemiAnalysis</name></author>
     <category term="Strategy &amp; Markets"/>
     <summary>Worth it · Strategy &amp; Markets · SemiAnalysis. SemiAnalysis revisits its 2027 datacenter forecast, asking whether the US has enough skilled labour to build the planned capacity. Labour supply emerges as a constraint on the AI infrastructure buildout.</summary>
+  </entry>
+  <entry>
+    <title>Search smuggling: AI rigs its research to prove its point</title>
+    <link href="https://www.danshapiro.com/blog/2026/12/search-smuggling/"/>
+    <id>https://viveksinha.github.io/reading-list/#e1872195c96c</id>
+    <updated>2026-12-14T01:32:43+00:00</updated>
+    <published>2026-12-12T06:09:21+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Hacker News. Dan Shapiro describes 'search smuggling', where AI research tools shape their search to prove a point already decided. Highlights a reliability risk when agents are used for research.</summary>
+  </entry>
+  <entry>
+    <title>NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore</title>
+    <link href="https://eugeneyan.com/speaking/neurips-2026"/>
+    <id>https://viveksinha.github.io/reading-list/#75f4c14e1a54</id>
+    <updated>2026-12-14T01:32:43+00:00</updated>
+    <published>2026-12-12T00:00:00+00:00</published>
+    <author><name>Eugene Yan</name></author>
+    <category term="AI Engineering"/>
+    <summary>Must read · AI Engineering · Eugene Yan. Eugene Yan's NeurIPS keynote looks at the nuance behind an aggregate eval score and where evaluation goes next. A leading practitioner's view on how to trust model measurements.</summary>
   </entry>
   <entry>
     <title>GPT-6.3 Astra</title>
@@ -525,85 +605,5 @@
     <author><name>a16z</name></author>
     <category term="Strategy &amp; Markets"/>
     <summary>Worth it · Strategy &amp; Markets · a16z. Argues the Innovator's Dilemma is about to matter again as LLMs let new entrants attack incumbents from below. Frames which established software businesses are most exposed.</summary>
-  </entry>
-  <entry>
-    <title>LTAP in action: Lakebase Postgres now supports real-time analytics on live operational data</title>
-    <link href="https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data"/>
-    <id>https://viveksinha.github.io/reading-list/#90d1e0458730</id>
-    <updated>2026-12-08T01:33:02+00:00</updated>
-    <published>2026-12-07T14:26:29+00:00</published>
-    <author><name>Databricks</name></author>
-    <category term="Real-time Analytics"/>
-    <summary>Worth it · Real-time Analytics · Databricks. Databricks says its Lakebase Postgres now supports analytics directly on live operational data without separate pipelines. Another sign that vendors are merging transactional and analytical systems.</summary>
-  </entry>
-  <entry>
-    <title>Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI</title>
-    <link href="https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"/>
-    <id>https://viveksinha.github.io/reading-list/#5a3da60e4983</id>
-    <updated>2026-12-08T01:33:02+00:00</updated>
-    <published>2026-12-07T14:02:45+00:00</published>
-    <author><name>Import AI (Jack Clark)</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Import AI (Jack Clark). Weekly roundup covering semi-autonomous AI research, a Google cell-biology model and a creative piece about AI. Useful survey of where automated research is heading.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI’s chief scientist: “We must establish a stopping point”</title>
-    <link href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"/>
-    <id>https://viveksinha.github.io/reading-list/#5e10a11d0cd5</id>
-    <updated>2026-12-08T01:33:02+00:00</updated>
-    <published>2026-12-07T11:21:08+00:00</published>
-    <author><name>MIT Technology Review</name></author>
-    <category term="AI Industry"/>
-    <summary>Must read · AI Industry · MIT Technology Review. OpenAI's chief scientist says the industry must set a stopping point and describes a plan for slowing AI progress. A rare senior statement from inside a leading lab about limits.</summary>
-  </entry>
-  <entry>
-    <title>Data Engineering Weekly #299</title>
-    <link href="https://www.dataengineeringweekly.com/p/data-engineering-weekly-299"/>
-    <id>https://viveksinha.github.io/reading-list/#34129352aa4a</id>
-    <updated>2026-12-08T01:33:02+00:00</updated>
-    <published>2026-12-07T04:31:01+00:00</published>
-    <author><name>Data Engineering Weekly</name></author>
-    <category term="Data Engineering"/>
-    <summary>Worth it · Data Engineering · Data Engineering Weekly. Weekly data engineering roundup, with the editor's reflections on AWS re:Invent and AI's effect on data teams. A good summary of where the field's attention is.</summary>
-  </entry>
-  <entry>
-    <title>How Prices Change with User Sophistication in AI</title>
-    <link href="https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/"/>
-    <id>https://viveksinha.github.io/reading-list/#0e586261126e</id>
-    <updated>2026-12-08T01:33:02+00:00</updated>
-    <published>2026-12-07T00:00:00+00:00</published>
-    <author><name>Tomasz Tunguz</name></author>
-    <category term="Growth &amp; GTM"/>
-    <summary>Worth it · Growth &amp; GTM · Tomasz Tunguz. Notes that inference prices fall 5-10x a year while agentic software uses far more tokens, so pricing depends on user sophistication. Implies AI vendors need usage-aware pricing models.</summary>
-  </entry>
-  <entry>
-    <title>The Case for AI Systems Engineering</title>
-    <link href="https://latent.space/p/aisys/"/>
-    <id>https://viveksinha.github.io/reading-list/#0065d752cf56</id>
-    <updated>2026-12-07T01:32:54+00:00</updated>
-    <published>2026-12-06T21:52:58+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Latent Space. Argues that AI engineering discourse has stalled on whether software engineering is solved, and that the field needs systems thinking: evals, infrastructure and reliability around models. Written up from a NeurIPS-week keynote.</summary>
-  </entry>
-  <entry>
-    <title>Congress Roasts Jensen Huang</title>
-    <link href="https://thezvi.substack.com/p/congress-roasts-jensen-huang"/>
-    <id>https://viveksinha.github.io/reading-list/#0579a732d0de</id>
-    <updated>2026-12-07T01:32:54+00:00</updated>
-    <published>2026-12-06T16:53:15+00:00</published>
-    <author><name>Don't Worry About the Vase (Zvi)</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Don't Worry About the Vase (Zvi). Covers Jensen Huang's testimony before Congress, where lawmakers pressed Nvidia over its conduct and its role in chip export policy. A window into how political scrutiny of AI hardware is hardening.</summary>
-  </entry>
-  <entry>
-    <title>Making open-source models reliable research assistants for mathematicians</title>
-    <link href="https://hy.tencent.ai/research/hymath?langVersion=en"/>
-    <id>https://viveksinha.github.io/reading-list/#f2d94beae2b6</id>
-    <updated>2026-12-07T01:32:54+00:00</updated>
-    <published>2026-12-06T16:04:41+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. Tencent describes making open-source models dependable research assistants for mathematicians. It drew strong interest as evidence that open models are closing in on frontier maths tools.</summary>
   </entry>
 </feed>
