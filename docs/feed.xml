@@ -5,7 +5,77 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-14T01:32:57+00:00</updated>
+  <updated>2026-12-15T01:33:13+00:00</updated>
+  <entry>
+    <title>Is Insurance the Answer?</title>
+    <link href="https://www.hyperdimensional.co/p/is-insurance-the-answer"/>
+    <id>https://viveksinha.github.io/reading-list/#aaacb36b5324</id>
+    <updated>2026-12-15T01:33:08+00:00</updated>
+    <published>2026-12-14T21:30:44+00:00</published>
+    <author><name>Hyperdimensional (Dean Ball)</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Hyperdimensional (Dean Ball). Dean Ball argues that insurers could price the risk of losing control of frontier AI agents using independent technical assessments. It frames third-party evaluation as a market mechanism rather than only a regulatory one.</summary>
+  </entry>
+  <entry>
+    <title>Real-time speed, real-world results: What’s new in Lakehouse//RT</title>
+    <link href="https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert"/>
+    <id>https://viveksinha.github.io/reading-list/#fea43643463f</id>
+    <updated>2026-12-15T01:33:08+00:00</updated>
+    <published>2026-12-14T19:56:20+00:00</published>
+    <author><name>Databricks</name></author>
+    <category term="Lakehouse"/>
+    <summary>Worth it · Lakehouse · Databricks. Databricks reports that over 1,000 organizations have adopted Lakehouse//RT since its launch at Data + AI Summit 2026 and lists new capabilities. It shows how quickly the lakehouse vendor is pushing into real-time workloads.</summary>
+  </entry>
+  <entry>
+    <title>Gemini Agent</title>
+    <link href="https://gemini.google/overview/agent/"/>
+    <id>https://viveksinha.github.io/reading-list/#7887a50cfe26</id>
+    <updated>2026-12-15T01:33:08+00:00</updated>
+    <published>2026-12-14T17:12:31+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Hacker News. Google introduces a new Gemini agent that holds one continuous conversation, accepts camera and screen input and finishes background tasks after the user hangs up. It is Google's answer to proactive personal agents.</summary>
+  </entry>
+  <entry>
+    <title>Tell Congress: No ID Checks for Open Models</title>
+    <link href="https://osaidefense.org/campaigns/stop-the-trace-act/"/>
+    <id>https://viveksinha.github.io/reading-list/#9015ec7dbb21</id>
+    <updated>2026-12-15T01:33:08+00:00</updated>
+    <published>2026-12-14T16:32:17+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Hacker News. An advocacy campaign opposes the TRACE Act, which would require identity checks around downloads of open-weight models. Part of a wider wave of proposed regulation that could constrain the open model ecosystem.</summary>
+  </entry>
+  <entry>
+    <title>A Protein-Folding Expert Would Like a Word With Mathematicians</title>
+    <link href="https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"/>
+    <id>https://viveksinha.github.io/reading-list/#5556a66f5e0e</id>
+    <updated>2026-12-15T01:33:08+00:00</updated>
+    <published>2026-12-14T14:50:19+00:00</published>
+    <author><name>Quanta Magazine</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Quanta Magazine. A leading protein-folding researcher explains what structural biology's incremental progress and AI breakthroughs mean for mathematicians. A look at how machine-driven science changes the way experts work.</summary>
+  </entry>
+  <entry>
+    <title>Chromatography for Rare Earths</title>
+    <link href="https://www.chinatalk.media/p/manhattan-project-tech-for-rare-earths"/>
+    <id>https://viveksinha.github.io/reading-list/#8e28ec125ef9</id>
+    <updated>2026-12-15T01:33:08+00:00</updated>
+    <published>2026-12-14T10:58:27+00:00</published>
+    <author><name>ChinaTalk</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · ChinaTalk. Tells how Manhattan Project chemists at Iowa State developed chromatography for separating rare earths and what that implies for today's supply-chain race with China.</summary>
+  </entry>
+  <entry>
+    <title>ClickHouse raises $500 million series E led by Goldman Sachs to unify the enterprise data stack for the agentic AI era</title>
+    <link href="https://clickhouse.com/blog/clickhouse-raises-500-million-series-e"/>
+    <id>https://viveksinha.github.io/reading-list/#1fb6862d6253</id>
+    <updated>2026-12-15T01:33:08+00:00</updated>
+    <published>2026-12-14T00:45:00+00:00</published>
+    <author><name>ClickHouse</name></author>
+    <category term="Real-time Analytics"/>
+    <summary>Must read · Real-time Analytics · ClickHouse. ClickHouse raises $500 million in a Series E led by Goldman Sachs at a $25 billion valuation, and adds Palo Alto Networks' CEO to its board. Signals strong demand to consolidate analytics, observability and AI workloads on one engine.</summary>
+  </entry>
   <entry>
     <title>TBM 456: Making Sense of Our Differences at Work (Post + Free Community Event)</title>
     <link href="https://cutlefish.substack.com/p/tbm-456-making-sense-of-our-differences"/>
@@ -57,14 +127,14 @@
     <summary>Worth it · AI &amp; Society · ChinaTalk. A contest-winning essay argues that putting AI into nuclear command and control risks repeating the Maginot Line mistake of preparing for the last war. Raises questions about strategic stability and human control.</summary>
   </entry>
   <entry>
-    <title>OpenAI reportedly sees major revenue slowdown</title>
-    <link href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"/>
-    <id>https://viveksinha.github.io/reading-list/#1195a2b09fa1</id>
-    <updated>2026-12-14T01:32:43+00:00</updated>
-    <published>2026-12-12T21:00:02+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Hacker News. The Wall Street Journal reports OpenAI's financials show a revenue slowdown and how much rides on new model launches. Matters for how sustainable frontier-lab economics are.</summary>
+    <title>Is it over for generic observability UIs?</title>
+    <link href="https://clickhouse.com/blog/is-it-over-for-generic-observability-uis"/>
+    <id>https://viveksinha.github.io/reading-list/#bee15fcf5443</id>
+    <updated>2026-12-15T01:33:08+00:00</updated>
+    <published>2026-12-13T00:15:00+00:00</published>
+    <author><name>ClickHouse</name></author>
+    <category term="Real-time Analytics"/>
+    <summary>Worth it · Real-time Analytics · ClickHouse. Argues coding agents make bespoke observability interfaces practical, so teams can build their own workflows while reusing proven tools for logs, traces and charts. A view on where observability UIs are heading.</summary>
   </entry>
   <entry>
     <title>Alignment: Fake It Until You Make It</title>
@@ -535,75 +605,5 @@
     <author><name>Kai Waehner</name></author>
     <category term="Streaming"/>
     <summary>Worth it · Streaming · Kai Waehner. Explains when Flink-based agents make sense for agentic AI that reacts to data streams rather than user prompts. Frames event-driven agents as a streaming workload.</summary>
-  </entry>
-  <entry>
-    <title>AI circular financing, mapped: is there an AI bubble?</title>
-    <link href="https://ai-circular-economy.com/"/>
-    <id>https://viveksinha.github.io/reading-list/#52192d6e5921</id>
-    <updated>2026-12-08T01:33:02+00:00</updated>
-    <published>2026-12-08T00:08:07+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Hacker News. Maps the web of investments, chip purchases and cloud commitments flowing among AI labs, hyperscalers and chipmakers. Makes it easier to judge how much AI demand is real and how much circular.</summary>
-  </entry>
-  <entry>
-    <title>The Neapolitan AI Harness : Three Flavors for Optimum Performance</title>
-    <link href="https://tomtunguz.com/the-three-models-every-ai-harness-needs/"/>
-    <id>https://viveksinha.github.io/reading-list/#a9b9cc09ff91</id>
-    <updated>2026-12-10T01:32:43+00:00</updated>
-    <published>2026-12-08T00:00:00+00:00</published>
-    <author><name>Tomasz Tunguz</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Tomasz Tunguz. Argues an agent harness needs a top model, a decent worker model and a deciding layer to balance cost and quality. A compact framework for building agent systems.</summary>
-  </entry>
-  <entry>
-    <title>🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs</title>
-    <link href="https://latent.space/p/multiply/"/>
-    <id>https://viveksinha.github.io/reading-list/#4292ab1b15c5</id>
-    <updated>2026-12-08T01:33:02+00:00</updated>
-    <published>2026-12-07T22:44:03+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Latent Space. Interview with the founder of Multiply Labs on using robotics to make personalised cell therapies one batch at a time. Argues manufacturing cost, not science, is what keeps these treatments rare.</summary>
-  </entry>
-  <entry>
-    <title>RSI's human factors</title>
-    <link href="https://www.interconnects.ai/p/rsis-human-factors"/>
-    <id>https://viveksinha.github.io/reading-list/#a8432a9cc1f1</id>
-    <updated>2026-12-08T01:33:02+00:00</updated>
-    <published>2026-12-07T22:01:39+00:00</published>
-    <author><name>Interconnects (Nathan Lambert)</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Must read · AI Models &amp; Research · Interconnects (Nathan Lambert). Considers how recursive self-improvement would play out given human bottlenecks such as compute allocation, taste and organisational friction. Argues the human factors will shape the pace more than the models alone.</summary>
-  </entry>
-  <entry>
-    <title>Meta Is Contributing Velox to the Linux Foundation</title>
-    <link href="https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/"/>
-    <id>https://viveksinha.github.io/reading-list/#6db8a6417ca0</id>
-    <updated>2026-12-08T01:33:02+00:00</updated>
-    <published>2026-12-07T17:06:43+00:00</published>
-    <author><name>Meta Engineering</name></author>
-    <category term="Databases &amp; Systems"/>
-    <summary>Worth it · Databases &amp; Systems · Meta Engineering. Meta is donating its Velox unified execution engine to the Linux Foundation. Moves a widely used query-engine component to neutral governance, which could speed adoption across data systems.</summary>
-  </entry>
-  <entry>
-    <title>The Cryptography Flaws Two AI Labs Won't Explain</title>
-    <link href="https://newsletter.aicollective.com/p/cryptography-flaws-ai-labs-wont-explain"/>
-    <id>https://viveksinha.github.io/reading-list/#c505fd370963</id>
-    <updated>2026-12-09T01:33:05+00:00</updated>
-    <published>2026-12-07T16:02:06+00:00</published>
-    <author><name>The AI Collective</name></author>
-    <category term="AI Industry"/>
-    <summary>Must read · AI Industry · The AI Collective. OpenAI and Anthropic jointly said unreleased models exposed weaknesses in some internet cryptography, while withholding methods and moving to post-quantum cryptography by mid-2027. Chrome and NIST are tightening timelines, so certificate and encryption plans may need updating.</summary>
-  </entry>
-  <entry>
-    <title>The Innovator’s DiLLMa</title>
-    <link href="https://www.a16z.news/p/the-innovators-dillma"/>
-    <id>https://viveksinha.github.io/reading-list/#17ec4e85d9e4</id>
-    <updated>2026-12-08T01:33:02+00:00</updated>
-    <published>2026-12-07T15:02:19+00:00</published>
-    <author><name>a16z</name></author>
-    <category term="Strategy &amp; Markets"/>
-    <summary>Worth it · Strategy &amp; Markets · a16z. Argues the Innovator's Dilemma is about to matter again as LLMs let new entrants attack incumbents from below. Frames which established software businesses are most exposed.</summary>
   </entry>
 </feed>
