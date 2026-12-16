@@ -1,5 +1,729 @@
 [
  {
+  "id": "c9427c0f9120",
+  "title": "Snowflake and Core42 Explore Sovereign Data Solutions in the UAE",
+  "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-core42-sovereign-ai-uae",
+  "source": "Snowflake",
+  "source_id": "snowflake",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-16T08:00:00+00:00",
+  "summary": "Snowflake and Core42 explore sovereign AI and analytics for UAE government and regulated industries, where control over model location, operator and law matters. A partnership announcement.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "snowflake",
+   "sovereignty",
+   "uae"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "e04ac360ed23",
+  "title": "Gemini Decision 2",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-15T22:07:20+00:00",
+  "summary": "Hacker News discussion of Google's Gemini Decision 2 launch, a faster and more accurate decision model at an unchanged low token price.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "gemini",
+   "models"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50911482",
+  "points": 166,
+  "story": "gemini-decision-2",
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+  "minutes": 3
+ },
+ {
+  "id": "54640eda3720",
+  "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+  "url": "https://latent.space/p/harbor/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-15T21:51:03+00:00",
+  "summary": "Latent Space interviews the Terminal-Bench and Harbor team on how Harbor became a standard for agent evals, used by university and frontier labs alike. Covers how evals are shaping agent development.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "evals",
+   "agents",
+   "benchmarks"
+  ],
+  "story": "harbor-evals-manifest",
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://latent.space/og/card/post/harbor/6602bd3f984ab9f864bf1c0c4c5e9a77fe3d443f014d41e483b9afbcbc9a50c7.png",
+  "minutes": 4
+ },
+ {
+  "id": "64258435a6b8",
+  "title": "Agentic observability with Amazon OpenSearch Service optimized engine",
+  "url": "https://aws.amazon.com/blogs/big-data/agentic-observability-with-amazon-opensearch-service-optimized-engine/",
+  "source": "AWS Big Data",
+  "source_id": "aws-bigdata",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-15T21:39:42+00:00",
+  "summary": "AWS describes agentic observability on its OpenSearch optimized engine, tying an AI agent's actions and reasoning to the logs and traces of the services it touches. Aimed at teams running agents in production.",
+  "category": "Real-time Analytics",
+  "importance": 1,
+  "tags": [
+   "observability",
+   "agents",
+   "opensearch"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/14/BDB-6410-featured-image-1121x630.png",
+  "minutes": 9
+ },
+ {
+  "id": "2713422f0823",
+  "title": "The final exam theory of history",
+  "url": "https://philosophybear.substack.com/p/the-final-exam-theory-of-history",
+  "source": "Philosophy Bear",
+  "source_id": "philosophy-bear",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-15T21:27:56+00:00",
+  "summary": "Philosophy Bear critiques the 'final exam' theory of history, the belief that progress needs exactly the right action under exactly the right theory. A short conceptual essay.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "history",
+   "theory",
+   "ai-philosophy"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!q9IB!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51f7c016-59ae-41f4-8f1d-fa489879cf73_1729x955.png",
+  "minutes": 6
+ },
+ {
+  "id": "3fedd149ed37",
+  "title": "TPC-H workloads run 3.4 times faster on Amazon EMR 8.2 than Apache Spark",
+  "url": "https://aws.amazon.com/blogs/big-data/tpc-h-workloads-run-3-4-times-faster-on-amazon-emr-8-2-than-apache-spark/",
+  "source": "AWS Big Data",
+  "source_id": "aws-bigdata",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-15T20:20:48+00:00",
+  "summary": "AWS claims EMR 8.2.0 runs Spark 4.1.3 workloads 3.4x faster than open-source Spark on a 3 TB TPC-H-derived benchmark at one-fifth the cost. A vendor benchmark, so treat it as marketing.",
+  "category": "Data Engineering",
+  "importance": 1,
+  "tags": [
+   "spark",
+   "emr",
+   "benchmark"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/11/BDB-6377-featured-image-1121x630.png",
+  "minutes": 6
+ },
+ {
+  "id": "51fc846f3063",
+  "title": "The machines are here. Can we be more human at work now?",
+  "url": "https://www.elenaverna.com/p/the-machines-are-here-can-we-be-more",
+  "source": "Elena's Growth Scoop",
+  "source_id": "elena-verna",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-15T19:58:52+00:00",
+  "summary": "Elena Verna argues companies want founder-like ownership from staff but not the emotion that comes with it. Asks how to be more human at work as AI arrives.",
+  "category": "Engineering Culture",
+  "importance": 1,
+  "tags": [
+   "work",
+   "ai",
+   "culture"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!3lME!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2fe6053-752a-42e4-8ea5-12cf2e1ab99e_630x565.jpeg",
+  "minutes": 7
+ },
+ {
+  "id": "bd229a4ee06a",
+  "title": "Isolating, observing and controlling AI agents",
+  "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+  "source": "Netflix Tech Blog",
+  "source_id": "netflix",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-15T18:05:53+00:00",
+  "summary": "Netflix explains how it sandboxes AI agents so they cannot inherit the broad trust given to developers, without slowing engineers down. A useful look at isolation and control as agents move into production.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "agents",
+   "security",
+   "sandboxing"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "4810c2a10816",
+  "title": "How Netflix Sees Inside GenAI Requests",
+  "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+  "source": "Netflix Tech Blog",
+  "source_id": "netflix",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-15T18:05:43+00:00",
+  "summary": "Netflix describes using centralized gateways to inspect what applications send to models and tools and what comes back. Shows why GenAI debugging needs more than latency and status codes.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "observability",
+   "llm-gateway",
+   "netflix"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "0eed3d618a97",
+  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "source": "Hugging Face",
+  "source_id": "huggingface",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-15T18:00:53+00:00",
+  "summary": "NVIDIA and Kumo introduce a tabular language prediction model that brings in-context learning on tabular data to LLMs. Relevant to AI on enterprise data.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "tabular",
+   "foundation-models",
+   "nvidia"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
+  "minutes": 6
+ },
+ {
+  "id": "175c6ba53705",
+  "title": "How Gemini 4 is accelerating scientific discovery",
+  "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+  "source": "Google DeepMind",
+  "source_id": "deepmind",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-15T17:53:30+00:00",
+  "summary": "DeepMind shares case studies of scientists using Gemini 4 and Antigravity for a verified quantum proof, faster simulators and enzyme design. Mostly illustrative examples.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "gemini",
+   "science",
+   "agents"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
+  "minutes": 7
+ },
+ {
+  "id": "a42adb78bd76",
+  "title": "Investing in Manifest",
+  "url": "https://www.a16z.news/p/investing-in-manifest",
+  "source": "a16z",
+  "source_id": "a16z",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-15T17:50:28+00:00",
+  "summary": "a16z explains its investment in Manifest, arguing that reliable evaluation of whether models did useful work is the bottleneck for reinforcement learning and agents. Evals become the reward signal that guides training.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "evals",
+   "funding",
+   "rl"
+  ],
+  "story": "harbor-evals-manifest",
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!D0xk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd850f32f-e83b-4e84-9cc8-585247f8362f_1200x630.png",
+  "minutes": 3
+ },
+ {
+  "id": "2ec4fe86c1d0",
+  "title": "One dev, a new language, three months: the story of Exact",
+  "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+  "source": "The Pragmatic Engineer",
+  "source_id": "pragmatic-engineer",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-15T17:37:25+00:00",
+  "summary": "Pragmatic Engineer tells how one developer built a new programming language for AI agents in three months. A case of agent-assisted development.",
+  "category": "Engineering Culture",
+  "importance": 1,
+  "tags": [
+   "programming-languages",
+   "agents",
+   "ai-coding"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!UyNH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b58eb99-2787-4881-b293-e8859d03985a_885x852.png",
+  "minutes": 14
+ },
+ {
+  "id": "011f002384f9",
+  "title": "Your Customer Data Platform Should Be Infrastructure as Code",
+  "url": "https://dataengineeringcentral.substack.com/p/your-customer-data-platform-should",
+  "source": "Data Engineering Central",
+  "source_id": "de-central",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-12-15T17:23:25+00:00",
+  "summary": "Argues customer data platforms should be managed as infrastructure as code rather than click-ops. A practical take on data-team engineering hygiene.",
+  "category": "Data Engineering",
+  "importance": 1,
+  "tags": [
+   "cdp",
+   "infrastructure-as-code",
+   "data-teams"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!9tFF!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff245aded-e3ce-4ff4-8c1e-5a0a1eb6b301_1671x941.png",
+  "minutes": 14
+ },
+ {
+  "id": "f98d52ba889e",
+  "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills",
+  "url": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/",
+  "source": "Google Cloud Data Analytics",
+  "source_id": "gcp-data",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-15T17:00:00+00:00",
+  "summary": "Google adds Maps Platform Geospatial Analytics datasets to BigQuery so LLM agents can query places and road data. Product announcement.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "bigquery",
+   "geospatial",
+   "agents"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-2500x2500.jpg",
+  "minutes": 7
+ },
+ {
+  "id": "e90e0a8250cc",
+  "title": "From Personal Agents to Community Infrastructure",
+  "url": "https://blog.cosmos-institute.org/p/from-personal-agents-to-community",
+  "source": "Cosmos Institute",
+  "source_id": "cosmos",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-15T16:18:04+00:00",
+  "summary": "Argues that millions of AI agents entering society within 18 months call for community-level infrastructure, drawing on E. M. Forster's The Machine Stops. A speculative, early-stage piece.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "agents",
+   "community"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!dKMO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0d60f25c-1b95-4dcd-98f0-ef5117b4a6b3_1500x1000.jpeg",
+  "minutes": 22
+ },
+ {
+  "id": "b73281ba0695",
+  "title": "2026 Retro: AI Experiments - All Things Product Podcast with Teresa Torres & Petra Wille",
+  "url": "https://www.producttalk.org/2026-retro-ai-experiments-all-things-product-podcast-with-teresa-torres-petra-wille/",
+  "source": "Product Talk (Teresa Torres)",
+  "source_id": "product-talk",
+  "group": "pm",
+  "kind": "blog",
+  "published": "2026-12-15T14:00:00+00:00",
+  "summary": "Teresa Torres and Petra Wille review their own AI experiments of 2026 in a year-end podcast. Readers' top interest for 2027 was AI.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "ai",
+   "pm",
+   "podcast"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/12/2026-retro-ai-experiments-atp.webp",
+  "minutes": 1
+ },
+ {
+  "id": "c1af4f30e6e2",
+  "title": "Almost Everybody Likes Astra 6.3",
+  "url": "https://thezvi.substack.com/p/almost-everybody-likes-astra-63",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-15T13:54:39+00:00",
+  "summary": "Zvi surveys reactions to OpenAI's Astra 6.3, which users praise for intelligence, writing and math, with some persistence issues. A roundup of early verdicts.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "models",
+   "reviews"
+  ],
+  "story": "gpt-6-3-astra",
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!MPA7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70ff447b-f509-4498-a009-ebcf3a19aeb8_1672x941.png",
+  "minutes": 25
+ },
+ {
+  "id": "d7e6ae093241",
+  "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+  "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+  "source": "Lenny's Newsletter",
+  "source_id": "lenny",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-15T13:31:52+00:00",
+  "summary": "Lenny's podcast talks to Google DeepMind's head of Gemini post-training about how Google rebounded in the frontier race. Offers insight into post-training and the team's pace.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "google",
+   "deepmind",
+   "gemini"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!7KTz!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7ca3d5d1-a082-408b-829e-030f9895cf69_3000x3000.png",
+  "minutes": 2
+ },
+ {
+  "id": "82e8b15bd5f5",
+  "title": "The Download: Teaching robots to move and the AI clone economy",
+  "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-15T13:10:00+00:00",
+  "summary": "MIT Technology Review's daily newsletter, covering robot learning and the AI clone economy.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "newsletter",
+   "robotics",
+   "ai"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
+  "minutes": 5
+ },
+ {
+  "id": "9eb4aea842cd",
+  "title": "China’s New Age Conspiracy Theories and AI",
+  "url": "https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories",
+  "source": "ChinaTalk",
+  "source_id": "chinatalk",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-15T12:14:48+00:00",
+  "summary": "A ChinaTalk essay prize winner examines Chinese New Age conspiracy theories and the governance problems AI-generated content creates around them. Brings a close-up view of information risk in China.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "china",
+   "conspiracy"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!16-5!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c0a8077-209c-49dd-a86b-396fbbabd866_1206x1309.jpeg",
+  "minutes": 16
+ },
+ {
+  "id": "cb4355d7a4e3",
+  "title": "Can you trust Hugging Face downloads as a metric of success?",
+  "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+  "source": "Interconnects (Nathan Lambert)",
+  "source_id": "interconnects",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-15T12:02:51+00:00",
+  "summary": "Interconnects examines whether Hugging Face download counts are a trustworthy measure of open-model adoption. Part of a data-driven series on the open model economy.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "open-models",
+   "hugging-face",
+   "metrics"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!JuP8!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62d27714-28aa-4685-899e-65a5daf8e439_3240x1634.png",
+  "minutes": 3
+ },
+ {
+  "id": "718115f10db8",
+  "title": "Scale Your Intelligence Layer with a Governed Context Layer, Managed Apache Iceberg, and GPU-Accelerated SQL",
+  "url": "https://www.starburst.io/blog/intelligence-layer-context-layer-apache-iceberg-gpu-accelerated-sql/",
+  "source": "Starburst",
+  "source_id": "starburst",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-15T12:00:00+00:00",
+  "summary": "Starburst Enterprise 2026.6.1 LTS adds a governed context layer, managed Iceberg and GPU-accelerated SQL. A vendor release announcement.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "starburst",
+   "iceberg",
+   "release"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://live-starburst.pantheonsite.io/wp-content/uploads/2026/12/Scale-Your-Intelligence-Layer-with-a-Governed-Context-Layer-Managed-Apache-Iceberg-and-GPU-Accelerated-SQL-.png",
+  "minutes": 5
+ },
+ {
+  "id": "7a1639c52606",
+  "title": "Structural limits",
+  "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+  "source": "Aeon",
+  "source_id": "aeon",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-15T11:00:00+00:00",
+  "summary": "Aeon argues AlphaFold predicts protein shapes without explaining why proteins fold. A reminder of the gap between prediction and scientific understanding.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "ai-for-science",
+   "biology",
+   "alphafold"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://images.aeonmedia.co/images/9cc3d019-dc01-4329-9bc8-1da0389ad176/essay-f0304434-protein_illustration.jpg?width=1200&quality=75&format=jpeg",
+  "minutes": 15
+ },
+ {
+  "id": "547eb3e54a83",
+  "title": "Gemini Decision 2: A frontier decision model",
+  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "source": "Google DeepMind",
+  "source_id": "deepmind",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-15T09:55:26+00:00",
+  "summary": "Google DeepMind releases Gemini Decision 2, a decision model that tops the Artificial Analysis Decision Index by 13 points while holding the price at $0.10 per million input tokens. It is natively multimodal and faster than its predecessor.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "gemini",
+   "models",
+   "decision-models"
+  ],
+  "story": "gemini-decision-2",
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+  "minutes": 3
+ },
+ {
+  "id": "8d47848fd503",
+  "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+  "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-15T09:00:02+00:00",
+  "summary": "IEEE Spectrum looks at TARSBOT moving embodied AI from demonstrations to factory floors.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "robotics",
+   "embodied-ai",
+   "factories"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://spectrum.ieee.org/media-library/humanoid-robots-with-multi-jointed-arms-assembling-components-in-a-high-tech-factory.png?id=68721547&width=1200&height=600&coordinates=0%2C106%2C0%2C107",
+  "minutes": 5
+ },
+ {
+  "id": "1a4019df5835",
+  "title": "AI taught robots to think. Now they need to learn to move.",
+  "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-15T08:24:23+00:00",
+  "summary": "MIT's Pulkit Agrawal argues robots now plan well but cannot execute fast or reliably, and that each job must be practiced on the robot's own body. Data from videos or humans will not close the gap.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "robotics",
+   "embodied-ai",
+   "mit"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
+  "minutes": 5
+ },
+ {
+  "id": "27223cb455dd",
+  "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+  "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-15T07:03:53+00:00",
+  "summary": "A newsletter recap of OpenAI's Skydive, which streams the desktop to the model for 10x-26x faster computer use than the old screenshot loop. Notes strong early reception.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "computer-use",
+   "openai",
+   "agents"
+  ],
+  "story": "openai-skydive",
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://latent.space/og/card/post/ainews-template-substack-style-6ccd999f58f86e89/11881c3d9ce1a3fe8d1413daa3d11c39b3861f589a37af9472d3c80180f95590.png",
+  "minutes": 40
+ },
+ {
+  "id": "4576ffe1f994",
+  "title": "Edge AI Fleet Management: Why Hardware and Software Converge",
+  "url": "https://www.kai-waehner.de/blog/2026/12/15/edge-ai-fleet-management-hardware-software/",
+  "source": "Kai Waehner",
+  "source_id": "kai-waehner",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-15T06:59:31+00:00",
+  "summary": "Kai Waehner argues the hard part of industrial edge AI is running workloads reliably across a growing device fleet over years. Hardware and software must converge.",
+  "category": "Streaming",
+  "importance": 1,
+  "tags": [
+   "edge-ai",
+   "fleet-management",
+   "iot"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://www.kai-waehner.de/wp-content/uploads/2026/12/edge-ai-fleet-management-thumbnail.png",
+  "minutes": 11
+ },
+ {
+  "id": "6276ecf02783",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-15T06:00:00+00:00",
+  "summary": "OpenAI reports that enterprise AI use more than doubled in 2026 and agents spread across industries, while the gap between leading and lagging firms widens. Company-sourced data.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "enterprise",
+   "agents",
+   "adoption"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
+  "minutes": 6
+ },
+ {
+  "id": "996996be6750",
+  "title": "Snowflake Storage for Iceberg Tables: Open and Always Yours",
+  "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/iceberg-tables-snowflake-storage",
+  "source": "Snowflake",
+  "source_id": "snowflake",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-15T00:00:00-08:00",
+  "summary": "Snowflake details its storage for Iceberg tables, reachable by Spark, Trino, Flink, DuckDB and others through the Horizon Catalog and the open Iceberg REST spec. It positions Snowflake as an open Iceberg host rather than a lock-in.",
+  "category": "Lakehouse",
+  "importance": 2,
+  "tags": [
+   "iceberg",
+   "snowflake",
+   "storage"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "a8710bda1c0d",
+  "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+  "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+  "source": "Anthropic",
+  "source_id": "anthropic",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-15T00:00:00+00:00",
+  "summary": "Anthropic proposes policy principles for embedding independent evaluators like METR inside frontier AI companies, focused on a defined set of catastrophic risks. It argues the public should not rely on developers' word about safety.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "policy",
+   "safety",
+   "evaluation"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "capped_from": 2,
+  "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg",
+  "minutes": 11
+ },
+ {
+  "id": "3c1ab42e2e54",
+  "title": "Disrupting a deceptive recruitment operation",
+  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "source": "Anthropic",
+  "source_id": "anthropic",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-15T00:00:00+00:00",
+  "summary": "Anthropic, OpenAI and Meta jointly describe a network that deceptively recruited foreign nationals for Russia's war in Ukraine. They share details to help platforms and governments spot similar operations.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "security",
+   "influence-operations"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+  "minutes": 22
+ },
+ {
+  "id": "26dc2e014ec5",
+  "title": "State of AI 2026 : Office Hours with Peter Walker",
+  "url": "https://tomtunguz.com/state-of-ai-2026-office-hours/",
+  "source": "Tomasz Tunguz",
+  "source_id": "tunguz",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-15T00:00:00+00:00",
+  "summary": "Event notice for a talk with OpenRouter's head of insights on AI usage, noting agents send about four in five tokens on the platform.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "openrouter",
+   "tokens",
+   "agents"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/uploads/imports-state-of-ai-2026-oh-hero-f3fafe40ec0a.png",
+  "minutes": 1
+ },
+ {
   "id": "f5e99fdaa713",
   "title": "How Should You Live Your Life",
   "url": "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
@@ -75,7 +799,7 @@
   "published": "2026-12-14T21:30:44+00:00",
   "summary": "Dean Ball argues that insurers could price the risk of losing control of frontier AI agents using independent technical assessments. It frames third-party evaluation as a market mechanism rather than only a regulatory one.",
   "category": "AI Industry",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "insurance",
    "governance",
@@ -84,7 +808,8 @@
   "story": "ai-insurance-assessment",
   "added": "2026-12-15T01:33:08+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!kZjN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.5303!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f70956b-24b6-432b-81c4-dcfa4095ead7_1024x1024.png",
-  "minutes": 11
+  "minutes": 11,
+  "capped_from": 2
  },
  {
   "id": "97a7eb785784",
@@ -182,7 +907,7 @@
   "published": "2026-12-14T17:39:31+00:00",
   "summary": "Reviews OpenAI's Astra 6.3 system card, focusing on what changed since Astra 6.2 and concluding the model looks excellent. Useful read on the safety-relevant details behind the release.",
   "category": "AI Models & Research",
-  "importance": 1,
+  "importance": 2,
   "tags": [
    "openai",
    "safety",
@@ -190,7 +915,6 @@
   ],
   "story": "gpt-6-3-astra",
   "added": "2026-12-15T01:33:08+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!Vlin!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fedd474da-2152-416e-b6b5-08c5b58ea004_1672x941.png",
   "minutes": 12
  },
@@ -235,9 +959,9 @@
    "risk"
   ],
   "added": "2026-12-15T01:33:08+00:00",
-  "capped_from": 2,
   "image": "https://noemamag.imgix.net/2026/12/Feature_Color_V1-1-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=a605397d2c1c2b3d81bd1d7da78d95fe",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "05d8df10861d",
@@ -349,6 +1073,29 @@
   "minutes": 11
  },
  {
+  "id": "b0864f3f4110",
+  "title": "Ask HN: How do you deal with AI anxiety?",
+  "url": "https://news.ycombinator.com/item?id=50890747",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-14T14:50:12+00:00",
+  "summary": "Hacker News thread on how people cope with AI anxiety, with 669 points. Anecdotal reactions rather than evidence.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "humanity",
+   "anxiety",
+   "community"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50890747",
+  "points": 669,
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "d9cb35069360",
   "title": "Erin Donnelly joins Guardian as Head of Annuities, focused on helping more Americans turn savings into lasting retirement income",
   "url": "https://www.prnewswire.com/news-releases/erin-donnelly-joins-guardian-as-head-of-annuities-focused-on-helping-more-americans-turn-savings-into-lasting-retirement-income-302964871.html",
@@ -409,9 +1156,9 @@
    "economics"
   ],
   "added": "2026-12-15T01:33:08+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!-T77!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3244d1c8-6a99-44ff-a006-d91f6c1e41c5_1600x889.png",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "80b765afe408",
@@ -477,6 +1224,27 @@
   "minutes": 2
  },
  {
+  "id": "9951a89c8c18",
+  "title": "Starburst Galaxy Powers Enterprise Intelligence with Managed Iceberg and Governed Data Products",
+  "url": "https://www.starburst.io/blog/starburst-galaxy-managed-iceberg-governed-data-products/",
+  "source": "Starburst",
+  "source_id": "starburst",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-14T12:00:00+00:00",
+  "summary": "Starburst's quarterly Galaxy release adds managed Iceberg and governed data products. Vendor roundup of new features.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "starburst",
+   "iceberg",
+   "data-products"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://live-starburst.pantheonsite.io/wp-content/uploads/2026/12/Starburst-Galaxy-Powers-Enterprise-Intelligence-with-Managed-Iceberg-and-Governed-Data-Products.png",
+  "minutes": 5
+ },
+ {
   "id": "7708b7b53e7f",
   "title": "Liberal absolutism",
   "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
@@ -515,9 +1283,9 @@
    "kevin-kelly"
   ],
   "added": "2026-12-15T01:33:08+00:00",
-  "capped_from": 2,
   "image": "https://kk.org/wp-content/themes/kkdotorg/inc/images/og_default_1200.png",
-  "minutes": 5
+  "minutes": 5,
+  "capped_from": 2
  },
  {
   "id": "8e28ec125ef9",
@@ -551,7 +1319,7 @@
   "published": "2026-12-14T10:00:00+00:00",
   "summary": "Startups are paying doctors about $500 an hour to build AI clones that pharma companies interview for market research instead of the real physicians. It points to a new market for professional likenesses and raises questions about consent and data quality.",
   "category": "AI & Society",
-  "importance": 1,
+  "importance": 2,
   "tags": [
    "medicine",
    "ai-clones",
@@ -559,7 +1327,6 @@
   ],
   "story": "ai-doctor-clones",
   "added": "2026-12-15T01:33:08+00:00",
-  "capped_from": 2,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
   "minutes": 6
  },
@@ -602,9 +1369,9 @@
    "security"
   ],
   "added": "2026-12-15T01:33:08+00:00",
-  "capped_from": 2,
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-49014-198577bdf1ae.jpg",
-  "minutes": 14
+  "minutes": 14,
+  "capped_from": 2
  },
  {
   "id": "17f5ce3ab385",
@@ -1214,7 +1981,7 @@
   "published": "2026-12-12T04:30:34+00:00",
   "summary": "OpenAI's GPT-6.3 Astra is reported as smarter and about three times cheaper per task, after mixed reviews of the previous release. Still described as short of fully closing the gap with Gemini and Claude.",
   "category": "AI Industry",
-  "importance": 1,
+  "importance": 2,
   "tags": [
    "openai",
    "models",
@@ -1223,8 +1990,7 @@
   "story": "gpt-6-3-astra",
   "added": "2026-12-13T01:32:53+00:00",
   "image": "https://latent.space/og/card/post/ainews-template-substack-style-c0d3c3f9f64c1b07/5ef603a7cb5e7243b36be3e2a10139fab8d8978be15c287d8287093d29fb2b49.png",
-  "minutes": 45,
-  "capped_from": 2
+  "minutes": 45
  },
  {
   "id": "e29aa092fe75",
@@ -18095,6 +18861,27 @@
   "capped_from": 2
  },
  {
+  "id": "3234257a61f6",
+  "title": "The judgement bubble",
+  "url": "https://openai.com/index/the-judgement-bubble",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-11-18T10:00:00+00:00",
+  "summary": "OpenAI authors argue that the cost of taking advice leaves room for human judgement even with superintelligent AI. A short economic framing.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "economics",
+   "judgement",
+   "superintelligence"
+  ],
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
+  "minutes": 11
+ },
+ {
   "id": "6b47347d51fb",
   "title": "Is insurance the answer?",
   "url": "https://openai.com/index/is-insurance-the-answer",
@@ -19399,9 +20186,31 @@
    "self-improvement"
   ],
   "added": "2026-12-15T01:33:08+00:00",
-  "capped_from": 2,
   "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
-  "minutes": 7
+  "minutes": 7,
+  "capped_from": 2
+ },
+ {
+  "id": "250fe17bbcbb",
+  "title": "Meet Skydive",
+  "url": "https://openai.com/index/meet-skydive",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-09-03T11:00:00+00:00",
+  "summary": "OpenAI's Skydive lets ChatGPT see and operate a Mac in real time from typed or spoken instructions. It signals a shift of agents from slow screenshot loops to live desktop control.",
+  "category": "AI Engineering",
+  "importance": 3,
+  "tags": [
+   "computer-use",
+   "agents",
+   "openai"
+  ],
+  "story": "openai-skydive",
+  "added": "2026-12-16T01:32:48+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+  "minutes": 6
  },
  {
   "id": "20b744e598ba",

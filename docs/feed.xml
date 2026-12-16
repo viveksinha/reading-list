@@ -5,16 +5,96 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-15T01:33:13+00:00</updated>
+  <updated>2026-12-16T01:32:51+00:00</updated>
   <entry>
-    <title>Is Insurance the Answer?</title>
-    <link href="https://www.hyperdimensional.co/p/is-insurance-the-answer"/>
-    <id>https://viveksinha.github.io/reading-list/#aaacb36b5324</id>
-    <updated>2026-12-15T01:33:08+00:00</updated>
-    <published>2026-12-14T21:30:44+00:00</published>
-    <author><name>Hyperdimensional (Dean Ball)</name></author>
+    <title>How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest</title>
+    <link href="https://latent.space/p/harbor/"/>
+    <id>https://viveksinha.github.io/reading-list/#54640eda3720</id>
+    <updated>2026-12-16T01:32:48+00:00</updated>
+    <published>2026-12-15T21:51:03+00:00</published>
+    <author><name>Latent Space</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Latent Space. Latent Space interviews the Terminal-Bench and Harbor team on how Harbor became a standard for agent evals, used by university and frontier labs alike. Covers how evals are shaping agent development.</summary>
+  </entry>
+  <entry>
+    <title>Isolating, observing and controlling AI agents</title>
+    <link href="https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"/>
+    <id>https://viveksinha.github.io/reading-list/#bd229a4ee06a</id>
+    <updated>2026-12-16T01:32:48+00:00</updated>
+    <published>2026-12-15T18:05:53+00:00</published>
+    <author><name>Netflix Tech Blog</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Netflix Tech Blog. Netflix explains how it sandboxes AI agents so they cannot inherit the broad trust given to developers, without slowing engineers down. A useful look at isolation and control as agents move into production.</summary>
+  </entry>
+  <entry>
+    <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
+    <link href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"/>
+    <id>https://viveksinha.github.io/reading-list/#0eed3d618a97</id>
+    <updated>2026-12-16T01:32:48+00:00</updated>
+    <published>2026-12-15T18:00:53+00:00</published>
+    <author><name>Hugging Face</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Hugging Face. NVIDIA and Kumo introduce a tabular language prediction model that brings in-context learning on tabular data to LLMs. Relevant to AI on enterprise data.</summary>
+  </entry>
+  <entry>
+    <title>Investing in Manifest</title>
+    <link href="https://www.a16z.news/p/investing-in-manifest"/>
+    <id>https://viveksinha.github.io/reading-list/#a42adb78bd76</id>
+    <updated>2026-12-16T01:32:48+00:00</updated>
+    <published>2026-12-15T17:50:28+00:00</published>
+    <author><name>a16z</name></author>
     <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Hyperdimensional (Dean Ball). Dean Ball argues that insurers could price the risk of losing control of frontier AI agents using independent technical assessments. It frames third-party evaluation as a market mechanism rather than only a regulatory one.</summary>
+    <summary>Worth it · AI Industry · a16z. a16z explains its investment in Manifest, arguing that reliable evaluation of whether models did useful work is the bottleneck for reinforcement learning and agents. Evals become the reward signal that guides training.</summary>
+  </entry>
+  <entry>
+    <title>Can you trust Hugging Face downloads as a metric of success?</title>
+    <link href="https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"/>
+    <id>https://viveksinha.github.io/reading-list/#cb4355d7a4e3</id>
+    <updated>2026-12-16T01:32:48+00:00</updated>
+    <published>2026-12-15T12:02:51+00:00</published>
+    <author><name>Interconnects (Nathan Lambert)</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Interconnects (Nathan Lambert). Interconnects examines whether Hugging Face download counts are a trustworthy measure of open-model adoption. Part of a data-driven series on the open model economy.</summary>
+  </entry>
+  <entry>
+    <title>Structural limits</title>
+    <link href="https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"/>
+    <id>https://viveksinha.github.io/reading-list/#7a1639c52606</id>
+    <updated>2026-12-16T01:32:48+00:00</updated>
+    <published>2026-12-15T11:00:00+00:00</published>
+    <author><name>Aeon</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Aeon. Aeon argues AlphaFold predicts protein shapes without explaining why proteins fold. A reminder of the gap between prediction and scientific understanding.</summary>
+  </entry>
+  <entry>
+    <title>Gemini Decision 2: A frontier decision model</title>
+    <link href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"/>
+    <id>https://viveksinha.github.io/reading-list/#547eb3e54a83</id>
+    <updated>2026-12-16T01:32:48+00:00</updated>
+    <published>2026-12-15T09:55:26+00:00</published>
+    <author><name>Google DeepMind</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Google DeepMind. Google DeepMind releases Gemini Decision 2, a decision model that tops the Artificial Analysis Decision Index by 13 points while holding the price at $0.10 per million input tokens. It is natively multimodal and faster than its predecessor.</summary>
+  </entry>
+  <entry>
+    <title>AI taught robots to think. Now they need to learn to move.</title>
+    <link href="https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"/>
+    <id>https://viveksinha.github.io/reading-list/#1a4019df5835</id>
+    <updated>2026-12-16T01:32:48+00:00</updated>
+    <published>2026-12-15T08:24:23+00:00</published>
+    <author><name>MIT Technology Review</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · MIT Technology Review. MIT's Pulkit Agrawal argues robots now plan well but cannot execute fast or reliably, and that each job must be practiced on the robot's own body. Data from videos or humans will not close the gap.</summary>
+  </entry>
+  <entry>
+    <title>Snowflake Storage for Iceberg Tables: Open and Always Yours</title>
+    <link href="https://www.snowflake.com/content/snowflake-site/global/en/blog/iceberg-tables-snowflake-storage"/>
+    <id>https://viveksinha.github.io/reading-list/#996996be6750</id>
+    <updated>2026-12-16T01:32:48+00:00</updated>
+    <published>2026-12-15T00:00:00-08:00</published>
+    <author><name>Snowflake</name></author>
+    <category term="Lakehouse"/>
+    <summary>Worth it · Lakehouse · Snowflake. Snowflake details its storage for Iceberg tables, reachable by Spark, Trino, Flink, DuckDB and others through the Horizon Catalog and the open Iceberg REST spec. It positions Snowflake as an open Iceberg host rather than a lock-in.</summary>
   </entry>
   <entry>
     <title>Real-time speed, real-world results: What’s new in Lakehouse//RT</title>
@@ -25,6 +105,16 @@
     <author><name>Databricks</name></author>
     <category term="Lakehouse"/>
     <summary>Worth it · Lakehouse · Databricks. Databricks reports that over 1,000 organizations have adopted Lakehouse//RT since its launch at Data + AI Summit 2026 and lists new capabilities. It shows how quickly the lakehouse vendor is pushing into real-time workloads.</summary>
+  </entry>
+  <entry>
+    <title>Astra 6.3: The System Card</title>
+    <link href="https://thezvi.substack.com/p/astra-63-the-system-card"/>
+    <id>https://viveksinha.github.io/reading-list/#ae111b8fce08</id>
+    <updated>2026-12-15T01:33:08+00:00</updated>
+    <published>2026-12-14T17:39:31+00:00</published>
+    <author><name>Don't Worry About the Vase (Zvi)</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Don't Worry About the Vase (Zvi). Reviews OpenAI's Astra 6.3 system card, focusing on what changed since Astra 6.2 and concluding the model looks excellent. Useful read on the safety-relevant details behind the release.</summary>
   </entry>
   <entry>
     <title>Gemini Agent</title>
@@ -65,6 +155,16 @@
     <author><name>ChinaTalk</name></author>
     <category term="Science &amp; Progress"/>
     <summary>Worth it · Science &amp; Progress · ChinaTalk. Tells how Manhattan Project chemists at Iowa State developed chromatography for separating rare earths and what that implies for today's supply-chain race with China.</summary>
+  </entry>
+  <entry>
+    <title>Doctors are getting paid $500 an hour to create AI clones of themselves</title>
+    <link href="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"/>
+    <id>https://viveksinha.github.io/reading-list/#7efd36d351eb</id>
+    <updated>2026-12-15T01:33:08+00:00</updated>
+    <published>2026-12-14T10:00:00+00:00</published>
+    <author><name>MIT Technology Review</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · MIT Technology Review. Startups are paying doctors about $500 an hour to build AI clones that pharma companies interview for market research instead of the real physicians. It points to a new market for professional likenesses and raises questions about consent and data quality.</summary>
   </entry>
   <entry>
     <title>ClickHouse raises $500 million series E led by Goldman Sachs to unify the enterprise data stack for the agentic AI era</title>
@@ -175,6 +275,16 @@
     <author><name>Hacker News</name></author>
     <category term="AI Engineering"/>
     <summary>Worth it · AI Engineering · Hacker News. Dan Shapiro describes 'search smuggling', where AI research tools shape their search to prove a point already decided. Highlights a reliability risk when agents are used for research.</summary>
+  </entry>
+  <entry>
+    <title>[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode</title>
+    <link href="https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"/>
+    <id>https://viveksinha.github.io/reading-list/#b4ac807f8d77</id>
+    <updated>2026-12-13T01:32:53+00:00</updated>
+    <published>2026-12-12T04:30:34+00:00</published>
+    <author><name>Latent Space</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Latent Space. OpenAI's GPT-6.3 Astra is reported as smarter and about three times cheaper per task, after mixed reviews of the previous release. Still described as short of fully closing the gap with Gemini and Claude.</summary>
   </entry>
   <entry>
     <title>NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore</title>
@@ -495,115 +605,5 @@
     <author><name>Hacker News</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Worth it · AI Models &amp; Research · Hacker News. Theta is a foundation model trained directly on neural network weights, an unusual approach to modelling models.</summary>
-  </entry>
-  <entry>
-    <title>The Future of Engineering | Staff Software Engineer @ Github</title>
-    <link href="https://dataengineeringcentral.substack.com/p/the-future-of-engineering-staff-software"/>
-    <id>https://viveksinha.github.io/reading-list/#87412bbd4286</id>
-    <updated>2026-12-10T01:32:43+00:00</updated>
-    <published>2026-12-09T14:22:30+00:00</published>
-    <author><name>Data Engineering Central</name></author>
-    <category term="Engineering Culture"/>
-    <summary>Worth it · Engineering Culture · Data Engineering Central. A staff engineer at GitHub considers what makes a good software engineer when AI writes most code, and what happens to junior roles. A grounded view of how the profession is shifting.</summary>
-  </entry>
-  <entry>
-    <title>How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)</title>
-    <link href="https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company"/>
-    <id>https://viveksinha.github.io/reading-list/#8e85223d587e</id>
-    <updated>2026-12-10T01:32:43+00:00</updated>
-    <published>2026-12-09T13:02:44+00:00</published>
-    <author><name>Lenny's Newsletter</name></author>
-    <category term="Engineering Culture"/>
-    <summary>Worth it · Engineering Culture · Lenny's Newsletter. Metaview's CTO explains how the company reached 90% AI adoption across all staff. Practical lessons on driving AI use in an organisation.</summary>
-  </entry>
-  <entry>
-    <title>Spark is now the best engine for batch and real-time processing</title>
-    <link href="https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing"/>
-    <id>https://viveksinha.github.io/reading-list/#710d9799c265</id>
-    <updated>2026-12-09T01:33:05+00:00</updated>
-    <published>2026-12-09T00:00:00+00:00</published>
-    <author><name>Databricks</name></author>
-    <category term="Data Engineering"/>
-    <summary>Worth it · Data Engineering · Databricks. Databricks says Spark can now serve both batch and millisecond-latency real-time workloads in one engine. If it holds up, teams could drop separate streaming engines for low-latency pipelines.</summary>
-  </entry>
-  <entry>
-    <title>RTFB: California Bills AB 1 and SB 27</title>
-    <link href="https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb"/>
-    <id>https://viveksinha.github.io/reading-list/#44461afc3a15</id>
-    <updated>2026-12-09T01:33:05+00:00</updated>
-    <published>2026-12-08T23:12:37+00:00</published>
-    <author><name>Don't Worry About the Vase (Zvi)</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · Don't Worry About the Vase (Zvi). A close reading of two California AI bills introduced on December 7, with what each would require and where the drafting is weak. Useful detail on how state-level AI regulation is taking shape.</summary>
-  </entry>
-  <entry>
-    <title>What’s a “software factory” anyway?</title>
-    <link href="https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory"/>
-    <id>https://viveksinha.github.io/reading-list/#889eea407518</id>
-    <updated>2026-12-09T01:33:05+00:00</updated>
-    <published>2026-12-08T16:59:28+00:00</published>
-    <author><name>The Pragmatic Engineer</name></author>
-    <category term="Engineering Culture"/>
-    <summary>Worth it · Engineering Culture · The Pragmatic Engineer. Examines what 'software factory' means as AI agents take over more of software production, and how engineering teams are reorganising around it. A useful frame for where development work is heading.</summary>
-  </entry>
-  <entry>
-    <title>How Web Time Travel Helps Post-Train Models in Forecasting</title>
-    <link href="https://latent.space/p/time-travel/"/>
-    <id>https://viveksinha.github.io/reading-list/#bf2cfc9bf99b</id>
-    <updated>2026-12-10T01:32:43+00:00</updated>
-    <published>2026-12-08T15:00:00+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Latent Space. Explains how archived web snapshots can be used to post-train models for forecasting without leaking future information. A clever data idea for evaluating predictions.</summary>
-  </entry>
-  <entry>
-    <title>The management training you never got</title>
-    <link href="https://www.lennysnewsletter.com/p/the-management-training-you-never"/>
-    <id>https://viveksinha.github.io/reading-list/#e2941d25b301</id>
-    <updated>2026-12-09T01:33:05+00:00</updated>
-    <published>2026-12-08T14:31:17+00:00</published>
-    <author><name>Lenny's Newsletter</name></author>
-    <category term="Engineering Culture"/>
-    <summary>Worth it · Engineering Culture · Lenny's Newsletter. Lenny's Newsletter on the management skills most people are never taught and how to build them. Practical advice for new and growing managers.</summary>
-  </entry>
-  <entry>
-    <title>Nano Banana 3 brings precise creative control to your images</title>
-    <link href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"/>
-    <id>https://viveksinha.github.io/reading-list/#dae8af6d8553</id>
-    <updated>2026-12-10T01:32:43+00:00</updated>
-    <published>2026-12-08T14:20:38+00:00</published>
-    <author><name>Google DeepMind</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Google DeepMind. Google DeepMind releases Nano Banana 3, adding precise creative control when editing images. A notable step for image models moving into professional workflows.</summary>
-  </entry>
-  <entry>
-    <title>Solution-First Discovery - All Things Product Podcast with Teresa Torres &amp; Petra Wille</title>
-    <link href="https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/"/>
-    <id>https://viveksinha.github.io/reading-list/#fd5f0fae60b1</id>
-    <updated>2026-12-09T01:33:05+00:00</updated>
-    <published>2026-12-08T14:00:00+00:00</published>
-    <author><name>Product Talk (Teresa Torres)</name></author>
-    <category term="Product Management"/>
-    <summary>Worth it · Product Management · Product Talk (Teresa Torres). Teresa Torres and Petra Wille discuss whether continuous discovery should start from solutions rather than problems. A useful challenge to a common product-discovery orthodoxy.</summary>
-  </entry>
-  <entry>
-    <title>The Shape of Cars to Come</title>
-    <link href="https://www.notboring.co/p/the-shape-of-cars-to-come"/>
-    <id>https://viveksinha.github.io/reading-list/#de0e92f79ea9</id>
-    <updated>2026-12-09T01:33:05+00:00</updated>
-    <published>2026-12-08T13:57:07+00:00</published>
-    <author><name>Not Boring (Packy McCormick)</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Not Boring (Packy McCormick). Not Boring looks at how the shape of cars may change as electrification and autonomy rewrite design constraints. An argument about where a very large industry is going.</summary>
-  </entry>
-  <entry>
-    <title>When to Use Apache Flink Agents for Agentic AI on Data Streams</title>
-    <link href="https://www.kai-waehner.de/blog/2026/12/08/apache-flink-agents-ai-agents-data-streams/"/>
-    <id>https://viveksinha.github.io/reading-list/#55463db7875f</id>
-    <updated>2026-12-09T01:33:05+00:00</updated>
-    <published>2026-12-08T09:00:57+00:00</published>
-    <author><name>Kai Waehner</name></author>
-    <category term="Streaming"/>
-    <summary>Worth it · Streaming · Kai Waehner. Explains when Flink-based agents make sense for agentic AI that reacts to data streams rather than user prompts. Frames event-driven agents as a streaming workload.</summary>
   </entry>
 </feed>
