@@ -5,7 +5,107 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-16T01:32:51+00:00</updated>
+  <updated>2026-12-17T01:32:49+00:00</updated>
+  <entry>
+    <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
+    <link href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"/>
+    <id>https://viveksinha.github.io/reading-list/#057414f2b5dc</id>
+    <updated>2026-12-17T01:32:44+00:00</updated>
+    <published>2026-12-16T20:03:38+00:00</published>
+    <author><name>Google DeepMind</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Google DeepMind. Google DeepMind introduces Gemini Live 1 and Gemini Live Duplex 1, voice models built for more natural conversation. Duplex handling lets the model listen and speak at once, a step toward fluid spoken interfaces.</summary>
+  </entry>
+  <entry>
+    <title>The Rise of the Full-Stack Builder</title>
+    <link href="https://www.news.aakashg.com/p/product-builder-keynote"/>
+    <id>https://viveksinha.github.io/reading-list/#702093c12c1f</id>
+    <updated>2026-12-17T01:32:44+00:00</updated>
+    <published>2026-12-16T18:37:28+00:00</published>
+    <author><name>Product Growth (Aakash Gupta)</name></author>
+    <category term="Product Management"/>
+    <summary>Worth it · Product Management · Product Growth (Aakash Gupta). A Product Growth episode on the rise of the full-stack builder, as AI lets PMs draft PRDs and prototypes themselves. It argues the hard part is deciding what to build.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Economic Index report: Undercurrents</title>
+    <link href="https://www.anthropic.com/research/economic-index-december-2026-report"/>
+    <id>https://viveksinha.github.io/reading-list/#c71cee1a244d</id>
+    <updated>2026-12-17T01:32:44+00:00</updated>
+    <published>2026-12-16T18:13:35+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Must read · AI &amp; Society · Hacker News. Anthropic's latest Economic Index finds labour productivity growing faster in US industries more exposed to AI, though AI is likely not the only cause. Unemployment and wages show no visible effect yet, but career plans and job tasks are shifting.</summary>
+  </entry>
+  <entry>
+    <title>Big Ideas 2027: Part 2</title>
+    <link href="https://www.a16z.news/p/big-ideas-2027-part-2"/>
+    <id>https://viveksinha.github.io/reading-list/#2add85df63e4</id>
+    <updated>2026-12-17T01:32:44+00:00</updated>
+    <published>2026-12-16T17:02:04+00:00</published>
+    <author><name>a16z</name></author>
+    <category term="Strategy &amp; Markets"/>
+    <summary>Worth it · Strategy &amp; Markets · a16z. Part 2 of a16z's Big Ideas 2027 collects partner predictions on security, the new founder class and consumer trends. A snapshot of where a major investor sees the market heading.</summary>
+  </entry>
+  <entry>
+    <title>Big Ideas 2027: Part 1</title>
+    <link href="https://www.a16z.news/p/big-ideas-2027-part-1"/>
+    <id>https://viveksinha.github.io/reading-list/#b8d81f1c7599</id>
+    <updated>2026-12-17T01:32:44+00:00</updated>
+    <published>2026-12-16T15:01:27+00:00</published>
+    <author><name>a16z</name></author>
+    <category term="Strategy &amp; Markets"/>
+    <summary>Worth it · Strategy &amp; Markets · a16z. Part 1 of a16z's Big Ideas 2027, in which partners across the firm each name the idea they expect to matter next year. Useful as a read on venture consensus.</summary>
+  </entry>
+  <entry>
+    <title>Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)</title>
+    <link href="https://www.producttalk.org/where-discovery-starts/"/>
+    <id>https://viveksinha.github.io/reading-list/#0785f34b46d0</id>
+    <updated>2026-12-17T01:32:44+00:00</updated>
+    <published>2026-12-16T14:00:00+00:00</published>
+    <author><name>Product Talk (Teresa Torres)</name></author>
+    <category term="Product Management"/>
+    <summary>Worth it · Product Management · Product Talk (Teresa Torres). Teresa Torres explains that product discovery can start from a solution, a need or an outcome, and how to proceed from each. Practical craft for teams told what to build by stakeholders.</summary>
+  </entry>
+  <entry>
+    <title>Introducing Unity Ontology: the open, governed context layer for enterprise AI</title>
+    <link href="https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"/>
+    <id>https://viveksinha.github.io/reading-list/#4a9bf72a7e5e</id>
+    <updated>2026-12-17T01:32:44+00:00</updated>
+    <published>2026-12-16T13:30:12+00:00</published>
+    <author><name>Databricks</name></author>
+    <category term="Lakehouse"/>
+    <summary>Must read · Lakehouse · Databricks. Databricks introduces Unity Ontology, an open, governed layer of business context for enterprise AI agents. It argues the gap in agent accuracy is shared business meaning, not model intelligence, and extends Unity Catalog toward that role.</summary>
+  </entry>
+  <entry>
+    <title>Introducing Ontology Manager: The control plane for your enterprise ontology</title>
+    <link href="https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology"/>
+    <id>https://viveksinha.github.io/reading-list/#8518f7e06240</id>
+    <updated>2026-12-17T01:32:44+00:00</updated>
+    <published>2026-12-16T13:30:07+00:00</published>
+    <author><name>Databricks</name></author>
+    <category term="Lakehouse"/>
+    <summary>Worth it · Lakehouse · Databricks. Ontology Manager is the control plane for defining and governing a company's ontology on Databricks. It ties agent answer quality to how well the business's concepts are modelled.</summary>
+  </entry>
+  <entry>
+    <title>Our buildings really have grown uglier</title>
+    <link href="https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture"/>
+    <id>https://viveksinha.github.io/reading-list/#4c563ae7a2b8</id>
+    <updated>2026-12-17T01:32:44+00:00</updated>
+    <published>2026-12-16T11:13:52+00:00</published>
+    <author><name>Works in Progress</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Works in Progress. Works in Progress examines whether buildings really have grown uglier, reading historical criticism against the present. A history-grounded argument about taste and building rules.</summary>
+  </entry>
+  <entry>
+    <title>Multimodal Data Belongs in Your Open Lakehouse</title>
+    <link href="https://www.snowflake.com/content/snowflake-site/global/en/blog/multimodal-data-open-lakehouse"/>
+    <id>https://viveksinha.github.io/reading-list/#f649e69e38c5</id>
+    <updated>2026-12-17T01:32:44+00:00</updated>
+    <published>2026-12-16T00:00:00-08:00</published>
+    <author><name>Snowflake</name></author>
+    <category term="Lakehouse"/>
+    <summary>Worth it · Lakehouse · Snowflake. Snowflake is opening an Iceberg design-partner programme for multimodal tables in the open lakehouse. It signals the major platforms extending open table formats beyond structured data to images, video and documents.</summary>
+  </entry>
   <entry>
     <title>How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest</title>
     <link href="https://latent.space/p/harbor/"/>
@@ -47,6 +147,26 @@
     <summary>Worth it · AI Industry · a16z. a16z explains its investment in Manifest, arguing that reliable evaluation of whether models did useful work is the bottleneck for reinforcement learning and agents. Evals become the reward signal that guides training.</summary>
   </entry>
   <entry>
+    <title>Google is cooking: Inside DeepMind’s non-stop push to win the frontier</title>
+    <link href="https://www.lennysnewsletter.com/p/google-is-cooking"/>
+    <id>https://viveksinha.github.io/reading-list/#d7e6ae093241</id>
+    <updated>2026-12-16T01:32:48+00:00</updated>
+    <published>2026-12-15T13:31:52+00:00</published>
+    <author><name>Lenny's Newsletter</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Lenny's Newsletter. Lenny's podcast talks to Google DeepMind's head of Gemini post-training about how Google rebounded in the frontier race. Offers insight into post-training and the team's pace.</summary>
+  </entry>
+  <entry>
+    <title>China’s New Age Conspiracy Theories and AI</title>
+    <link href="https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories"/>
+    <id>https://viveksinha.github.io/reading-list/#9eb4aea842cd</id>
+    <updated>2026-12-16T01:32:48+00:00</updated>
+    <published>2026-12-15T12:14:48+00:00</published>
+    <author><name>ChinaTalk</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · ChinaTalk. A ChinaTalk essay prize winner examines Chinese New Age conspiracy theories and the governance problems AI-generated content creates around them. Brings a close-up view of information risk in China.</summary>
+  </entry>
+  <entry>
     <title>Can you trust Hugging Face downloads as a metric of success?</title>
     <link href="https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"/>
     <id>https://viveksinha.github.io/reading-list/#cb4355d7a4e3</id>
@@ -77,14 +197,14 @@
     <summary>Worth it · AI Models &amp; Research · Google DeepMind. Google DeepMind releases Gemini Decision 2, a decision model that tops the Artificial Analysis Decision Index by 13 points while holding the price at $0.10 per million input tokens. It is natively multimodal and faster than its predecessor.</summary>
   </entry>
   <entry>
-    <title>AI taught robots to think. Now they need to learn to move.</title>
-    <link href="https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"/>
-    <id>https://viveksinha.github.io/reading-list/#1a4019df5835</id>
-    <updated>2026-12-16T01:32:48+00:00</updated>
-    <published>2026-12-15T08:24:23+00:00</published>
-    <author><name>MIT Technology Review</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · MIT Technology Review. MIT's Pulkit Agrawal argues robots now plan well but cannot execute fast or reliably, and that each job must be practiced on the robot's own body. Data from videos or humans will not close the gap.</summary>
+    <title>Verification of the Alpöge–Anonymous–Claude Lean Proofs</title>
+    <link href="https://math.mit.edu/~drew/alpoge-anon-claude/index.html"/>
+    <id>https://viveksinha.github.io/reading-list/#1135b00329c4</id>
+    <updated>2026-12-17T01:32:44+00:00</updated>
+    <published>2026-12-15T00:05:28+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Hacker News. MIT's Drew Sutherland publishes verification of Lean proofs produced by a joint effort including Claude. It is a notable test of machine-checked AI mathematics.</summary>
   </entry>
   <entry>
     <title>Snowflake Storage for Iceberg Tables: Open and Always Yours</title>
@@ -485,125 +605,5 @@
     <author><name>Databricks</name></author>
     <category term="AI Engineering"/>
     <summary>Worth it · AI Engineering · Databricks. Databricks launches Genie for Financial Services, a vertical AI offering for banks, insurers and capital markets built on governed data. It shows the platform vendors packaging agents by industry.</summary>
-  </entry>
-  <entry>
-    <title>How to Measure Your AI Features, with Sumit Chauhan, EVP of Microsoft Office</title>
-    <link href="https://www.news.aakashg.com/p/excel-agent-ship-decision"/>
-    <id>https://viveksinha.github.io/reading-list/#fd18634ec4f6</id>
-    <updated>2026-12-11T01:32:42+00:00</updated>
-    <published>2026-12-10T14:04:15+00:00</published>
-    <author><name>Product Growth (Aakash Gupta)</name></author>
-    <category term="Product Management"/>
-    <summary>Worth it · Product Management · Product Growth (Aakash Gupta). A Microsoft Office executive explains how to measure AI features, from adoption signals to quality. It gives practical product-metrics guidance from a large AI rollout.</summary>
-  </entry>
-  <entry>
-    <title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
-    <link href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"/>
-    <id>https://viveksinha.github.io/reading-list/#309d0c9ecfc1</id>
-    <updated>2026-12-11T01:32:42+00:00</updated>
-    <published>2026-12-10T13:59:25+00:00</published>
-    <author><name>Google DeepMind</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Google DeepMind. DeepMind's AlphaFold Kinome uses predicted 3D structures to map the kinase signalling network of cells. It extends structure prediction into systems biology.</summary>
-  </entry>
-  <entry>
-    <title>Meta's Universal Brain Model: one encoder for five brain devices, 113k hours</title>
-    <link href="https://github.com/facebookresearch/universal-brain"/>
-    <id>https://viveksinha.github.io/reading-list/#e48dacd50913</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-10T02:39:35+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. Meta's universal brain model uses one encoder across five brain recording devices trained on 113k hours of data. A step toward general models for neural signals.</summary>
-  </entry>
-  <entry>
-    <title>The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026</title>
-    <link href="https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually"/>
-    <id>https://viveksinha.github.io/reading-list/#91f90aad4eaa</id>
-    <updated>2026-12-11T01:32:42+00:00</updated>
-    <published>2026-12-10T02:03:46+00:00</published>
-    <author><name>Data Engineering Weekly</name></author>
-    <category term="Data Engineering"/>
-    <summary>Worth it · Data Engineering · Data Engineering Weekly. Data Engineering Weekly looks back at 2026 as the year AI agents became demanding consumers of the data stack. It summarises how the field's priorities shifted.</summary>
-  </entry>
-  <entry>
-    <title>Running real-time analytics directly on Postgres storage</title>
-    <link href="https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage"/>
-    <id>https://viveksinha.github.io/reading-list/#d1be8139ce3b</id>
-    <updated>2026-12-10T01:32:43+00:00</updated>
-    <published>2026-12-09T23:17:23+00:00</published>
-    <author><name>Databricks</name></author>
-    <category term="Real-time Analytics"/>
-    <summary>Worth it · Real-time Analytics · Databricks. Databricks says its Lakehouse//RT engine can now run analytical queries directly on Lakebase Postgres storage. It blurs the line between transactional and analytical stores and competes with dedicated OLAP systems.</summary>
-  </entry>
-  <entry>
-    <title>AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals</title>
-    <link href="https://cset.georgetown.edu/article/ai-chip-export-controls-added-to-defense-bill-with-days-before-possible-shutdown-lawmakers-whack-trump-equity-deals/"/>
-    <id>https://viveksinha.github.io/reading-list/#57ec4702e108</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-09T22:00:00+00:00</published>
-    <author><name>CSET Georgetown</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · CSET Georgetown. AI chip export controls were added to a US defence bill just before a possible shutdown, with lawmakers pushing the measure. Shows chip policy moving through must-pass legislation.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic announces Explore, a Claude artifacts app store</title>
-    <link href="https://claude.com/resources/articles/explore-artifacts"/>
-    <id>https://viveksinha.github.io/reading-list/#7f620094f3e0</id>
-    <updated>2026-12-11T01:32:42+00:00</updated>
-    <published>2026-12-09T21:50:25+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Hacker News. Anthropic announces Explore, an app store for Claude artifacts. It points to Claude becoming an application platform.</summary>
-  </entry>
-  <entry>
-    <title>🔮 What would it take for orbital data centers to compete with Earth?</title>
-    <link href="https://www.exponentialview.co/p/orbital-data-centers-deep-dive"/>
-    <id>https://viveksinha.github.io/reading-list/#e9918c0a1672</id>
-    <updated>2026-12-10T01:32:43+00:00</updated>
-    <published>2026-12-09T18:14:51+00:00</published>
-    <author><name>Exponential View (Azeem Azhar)</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Exponential View (Azeem Azhar). Asks what it would take for orbital data centers to compete with ground-based ones, weighing power, cooling and launch costs. A useful reality check on a popular AI infrastructure idea.</summary>
-  </entry>
-  <entry>
-    <title>Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI</title>
-    <link href="https://www.a16z.news/p/whose-revenue-is-it-tokens-credits"/>
-    <id>https://viveksinha.github.io/reading-list/#fddd7e12a7d6</id>
-    <updated>2026-12-10T01:32:43+00:00</updated>
-    <published>2026-12-09T17:35:51+00:00</published>
-    <author><name>a16z</name></author>
-    <category term="Growth &amp; GTM"/>
-    <summary>Worth it · Growth &amp; GTM · a16z. Looks at how token and credit-based AI pricing should be recognised as revenue. Useful for finance and pricing teams selling usage-based AI products.</summary>
-  </entry>
-  <entry>
-    <title>AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem</title>
-    <link href="https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"/>
-    <id>https://viveksinha.github.io/reading-list/#5b66d635f548</id>
-    <updated>2026-12-10T01:32:43+00:00</updated>
-    <published>2026-12-09T17:05:25+00:00</published>
-    <author><name>Quanta Magazine</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Quanta Magazine. Reports that AI systems have partially solved a core piece of the Yang-Mills millennium problem in quantum field theory. It is another sign of AI reaching into frontier mathematics and physics.</summary>
-  </entry>
-  <entry>
-    <title>Building a bare-metal cloud provider with 48 people: Railway</title>
-    <link href="https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider"/>
-    <id>https://viveksinha.github.io/reading-list/#0dde7744e969</id>
-    <updated>2026-12-10T01:32:43+00:00</updated>
-    <published>2026-12-09T16:27:02+00:00</published>
-    <author><name>The Pragmatic Engineer</name></author>
-    <category term="Engineering Culture"/>
-    <summary>Worth it · Engineering Culture · The Pragmatic Engineer. Railway explains how a team of 48 runs its own bare-metal cloud instead of renting from hyperscalers. Interesting as a case of where cloud infrastructure economics may be heading.</summary>
-  </entry>
-  <entry>
-    <title>Theta – A foundation model trained on neural network weights directly</title>
-    <link href="https://weightspacelabs.ai/theta/"/>
-    <id>https://viveksinha.github.io/reading-list/#ca703b2957d0</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-09T14:59:58+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. Theta is a foundation model trained directly on neural network weights, an unusual approach to modelling models.</summary>
   </entry>
 </feed>
