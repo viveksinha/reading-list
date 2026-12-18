@@ -5,7 +5,107 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-17T01:32:49+00:00</updated>
+  <updated>2026-12-18T01:34:15+00:00</updated>
+  <entry>
+    <title>My predictions for B2B in 2027</title>
+    <link href="https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027"/>
+    <id>https://viveksinha.github.io/reading-list/#947b3f8e7082</id>
+    <updated>2026-12-18T01:34:05+00:00</updated>
+    <published>2026-12-17T19:31:36+00:00</published>
+    <author><name>Elena's Growth Scoop</name></author>
+    <category term="Growth &amp; GTM"/>
+    <summary>Must read · Growth &amp; GTM · Elena's Growth Scoop. Elena Verna sets out her bets for B2B software in 2027, covering how AI is changing growth models, product-led motions and go-to-market. She frames them as testable hypotheses rather than certainties.</summary>
+  </entry>
+  <entry>
+    <title>Claude Conjectures</title>
+    <link href="https://www.anthropic.com/conjectures"/>
+    <id>https://viveksinha.github.io/reading-list/#50a40c75ee0d</id>
+    <updated>2026-12-18T01:34:05+00:00</updated>
+    <published>2026-12-17T17:05:34+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Must read · Science &amp; Progress · Hacker News. Anthropic publishes an open catalog of promising biology ideas that scientists found by having Claude mine public data, plus up to $100 million in grants to pursue them. It is a large bet on AI as a discovery engine.</summary>
+  </entry>
+  <entry>
+    <title>Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy</title>
+    <link href="https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards"/>
+    <id>https://viveksinha.github.io/reading-list/#e8f113140782</id>
+    <updated>2026-12-18T01:34:05+00:00</updated>
+    <published>2026-12-17T15:05:16+00:00</published>
+    <author><name>SemiAnalysis</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · SemiAnalysis. SemiAnalysis examines Musk's moves to build US solar manufacturing, tracing factory permits and tool orders as early signals. It shows how supply-chain data reveals industrial intent.</summary>
+  </entry>
+  <entry>
+    <title>Stripe &amp; the APIs of the Future</title>
+    <link href="https://www.a16z.news/p/stripe-and-the-apis-of-the-future"/>
+    <id>https://viveksinha.github.io/reading-list/#1fec81a741ec</id>
+    <updated>2026-12-18T01:34:05+00:00</updated>
+    <published>2026-12-17T15:02:24+00:00</published>
+    <author><name>a16z</name></author>
+    <category term="Strategy &amp; Markets"/>
+    <summary>Worth it · Strategy &amp; Markets · a16z. A look at how Stripe repeatedly caught new technology waves and what its founders think comes next for payment and commerce APIs, including agents. It is a useful view of how a platform company plans ahead.</summary>
+  </entry>
+  <entry>
+    <title>Top 5 AI Software Development Trends of 2026</title>
+    <link href="https://latent.space/p/top-5-ai-dev-trends-2026/"/>
+    <id>https://viveksinha.github.io/reading-list/#606349267fad</id>
+    <updated>2026-12-18T01:34:05+00:00</updated>
+    <published>2026-12-17T15:00:00+00:00</published>
+    <author><name>Latent Space</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Latent Space. Latent Space lays out five trends in AI software development in 2026, tracing the move from prompting to coding tools to agents. It is a useful overview of where engineering practice is heading.</summary>
+  </entry>
+  <entry>
+    <title>Why I changed my mind about tutoring</title>
+    <link href="https://www.theintrinsicperspective.com/p/why-i-changed-my-mind-about-tutoring"/>
+    <id>https://viveksinha.github.io/reading-list/#ef2f3d2faad5</id>
+    <updated>2026-12-18T01:34:05+00:00</updated>
+    <published>2026-12-17T14:43:31+00:00</published>
+    <author><name>The Intrinsic Perspective (Erik Hoel)</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · The Intrinsic Perspective (Erik Hoel). The author revisits his earlier case for tutoring and explains why he has changed his mind, weighing AI tutors and schools built on them. The piece asks what evidence supports scaled tutoring.</summary>
+  </entry>
+  <entry>
+    <title>The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain</title>
+    <link href="https://latent.space/p/langchain-agents/"/>
+    <id>https://viveksinha.github.io/reading-list/#e5a779891157</id>
+    <updated>2026-12-18T01:34:05+00:00</updated>
+    <published>2026-12-17T14:07:52+00:00</published>
+    <author><name>Latent Space</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Latent Space. LangChain leaders discuss the state of agent engineering, including how agents satisfy goals literally and miss intent. It covers the practical challenges of evaluating and steering them.</summary>
+  </entry>
+  <entry>
+    <title>Mistral 5. Nano and Flash</title>
+    <link href="https://mistral.ai/news/mistral-5/"/>
+    <id>https://viveksinha.github.io/reading-list/#329aa057841b</id>
+    <updated>2026-12-18T01:34:05+00:00</updated>
+    <published>2026-12-17T12:00:06+00:00</published>
+    <author><name>Mistral AI</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Mistral AI. Mistral releases Mistral 5 in Nano and Flash sizes, extending its model line toward small and fast deployments. It adds another competitive option outside the big US labs.</summary>
+  </entry>
+  <entry>
+    <title>These 10 charts show what changed in AI in 2026</title>
+    <link href="https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"/>
+    <id>https://viveksinha.github.io/reading-list/#1f9beb9e47a2</id>
+    <updated>2026-12-18T01:34:05+00:00</updated>
+    <published>2026-12-17T09:40:09+00:00</published>
+    <author><name>MIT Technology Review</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · MIT Technology Review. MIT Technology Review charts the biggest AI shifts of 2026, from cyberattacks and maths breakthroughs to self-improving systems. It also notes the boom is concentrating power in a few companies.</summary>
+  </entry>
+  <entry>
+    <title>The 10-year Stripe Atlas census: How AI is reshaping startups</title>
+    <link href="https://stripe.com/blog/atlas-10-year-census"/>
+    <id>https://viveksinha.github.io/reading-list/#ca5b7bd8262a</id>
+    <updated>2026-12-18T01:34:05+00:00</updated>
+    <published>2026-12-17T00:00:00+00:00</published>
+    <author><name>Stripe</name></author>
+    <category term="Strategy &amp; Markets"/>
+    <summary>Worth it · Strategy &amp; Markets · Stripe. Stripe surveyed over 1,000 Atlas founders about a decade of company building and how AI has changed hiring, fundraising and spending. The data shows smaller teams and shifting costs.</summary>
+  </entry>
   <entry>
     <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
     <link href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"/>
@@ -15,6 +115,16 @@
     <author><name>Google DeepMind</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Worth it · AI Models &amp; Research · Google DeepMind. Google DeepMind introduces Gemini Live 1 and Gemini Live Duplex 1, voice models built for more natural conversation. Duplex handling lets the model listen and speak at once, a step toward fluid spoken interfaces.</summary>
+  </entry>
+  <entry>
+    <title>Further theorems beyond the 41 dropped by Alpöge–Anon–Claude</title>
+    <link href="https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"/>
+    <id>https://viveksinha.github.io/reading-list/#c2d84007833d</id>
+    <updated>2026-12-18T01:34:05+00:00</updated>
+    <published>2026-12-16T19:15:05+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Hacker News. A mathematician extends the set of theorems produced by the Alpöge–Anonymous–Claude work, adding results beyond the original 41. It keeps testing how far AI-generated proofs can go.</summary>
   </entry>
   <entry>
     <title>The Rise of the Full-Stack Builder</title>
@@ -147,6 +257,16 @@
     <summary>Worth it · AI Industry · a16z. a16z explains its investment in Manifest, arguing that reliable evaluation of whether models did useful work is the bottleneck for reinforcement learning and agents. Evals become the reward signal that guides training.</summary>
   </entry>
   <entry>
+    <title>Go Contributions in the LLM Era</title>
+    <link href="https://go.dev/blog/llm-era"/>
+    <id>https://viveksinha.github.io/reading-list/#ee80c8b267d0</id>
+    <updated>2026-12-18T01:34:05+00:00</updated>
+    <published>2026-12-15T14:53:47+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="Engineering Culture"/>
+    <summary>Worth it · Engineering Culture · Hacker News. The Go project sets its expectations and policy for LLM-generated contributions. It is a clear example of how a major open-source project handles AI-written code.</summary>
+  </entry>
+  <entry>
     <title>Google is cooking: Inside DeepMind’s non-stop push to win the frontier</title>
     <link href="https://www.lennysnewsletter.com/p/google-is-cooking"/>
     <id>https://viveksinha.github.io/reading-list/#d7e6ae093241</id>
@@ -175,16 +295,6 @@
     <author><name>Interconnects (Nathan Lambert)</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Worth it · AI Models &amp; Research · Interconnects (Nathan Lambert). Interconnects examines whether Hugging Face download counts are a trustworthy measure of open-model adoption. Part of a data-driven series on the open model economy.</summary>
-  </entry>
-  <entry>
-    <title>Structural limits</title>
-    <link href="https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"/>
-    <id>https://viveksinha.github.io/reading-list/#7a1639c52606</id>
-    <updated>2026-12-16T01:32:48+00:00</updated>
-    <published>2026-12-15T11:00:00+00:00</published>
-    <author><name>Aeon</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Aeon. Aeon argues AlphaFold predicts protein shapes without explaining why proteins fold. A reminder of the gap between prediction and scientific understanding.</summary>
   </entry>
   <entry>
     <title>Gemini Decision 2: A frontier decision model</title>
@@ -495,115 +605,5 @@
     <author><name>Databricks</name></author>
     <category term="Lakehouse"/>
     <summary>Worth it · Lakehouse · Databricks. Databricks introduces Instructed-Retriever-2, a single agentic search model for retrieval across enterprise data. A notable AI-on-data launch from a major platform vendor.</summary>
-  </entry>
-  <entry>
-    <title>Clouded Judgement 12.11.26 - The Value of the Frontier</title>
-    <link href="https://cloudedjudgement.substack.com/p/clouded-judgement-121126-the-value"/>
-    <id>https://viveksinha.github.io/reading-list/#ccb6009563cb</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-11T14:05:42+00:00</published>
-    <author><name>Clouded Judgement (Jamin Ball)</name></author>
-    <category term="Strategy &amp; Markets"/>
-    <summary>Worth it · Strategy &amp; Markets · Clouded Judgement (Jamin Ball). Jamin Ball's weekly cloud software update argues about what drives the value of frontier AI labs, following his earlier piece on the Anthropic S-1. Useful framing for how markets price the frontier.</summary>
-  </entry>
-  <entry>
-    <title>Humans Have Rights. Machines Do Not</title>
-    <link href="https://spectrum.ieee.org/human-vs-machine-rights"/>
-    <id>https://viveksinha.github.io/reading-list/#704abe9d6f54</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-11T13:06:01+00:00</published>
-    <author><name>IEEE Spectrum</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · IEEE Spectrum. Examines the argument that chatbot output is protected speech, raised by Character.AI in a wrongful-death case, and why machines should not hold the rights humans do. A serious look at how law may treat AI.</summary>
-  </entry>
-  <entry>
-    <title>The vindication of Ernst Mach?</title>
-    <link href="https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"/>
-    <id>https://viveksinha.github.io/reading-list/#e5dac4b4819b</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-11T11:00:00+00:00</published>
-    <author><name>Aeon</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Aeon. Aeon asks whether Ernst Mach's positivist view of science is being vindicated.</summary>
-  </entry>
-  <entry>
-    <title>An A for Effort</title>
-    <link href="https://tomtunguz.com/state-of-the-art-on-your-laptop/"/>
-    <id>https://viveksinha.github.io/reading-list/#3ab92289c434</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-11T00:00:00+00:00</published>
-    <author><name>Tomasz Tunguz</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Tomasz Tunguz. Tunguz argues that once local models match cloud ones, how much effort a model spends thinking becomes the key difference, citing data across 17 models.</summary>
-  </entry>
-  <entry>
-    <title>DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO</title>
-    <link href="https://maccus.fr/en/deepseek-ipo-250-billion/"/>
-    <id>https://viveksinha.github.io/reading-list/#5aae65ec6604</id>
-    <updated>2026-12-11T01:32:42+00:00</updated>
-    <published>2026-12-10T19:11:45+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Hacker News. DeepSeek is reported to be seeking a $250B valuation in a Shanghai IPO. If true it would be one of the biggest listings of an AI lab and a marker of China's AI capital markets.</summary>
-  </entry>
-  <entry>
-    <title>Two House bills target open-weight AI with KYC checks and weight-release bans</title>
-    <link href="https://twitter.com/superalesha/status/2130956967006908910"/>
-    <id>https://viveksinha.github.io/reading-list/#19f07b3c74b5</id>
-    <updated>2026-12-11T01:32:42+00:00</updated>
-    <published>2026-12-10T18:59:11+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Industry"/>
-    <summary>Must read · AI Industry · Hacker News. Two House bills would impose KYC checks on open-weight AI use and ban some weight releases. They show US policy moving toward restricting open models.</summary>
-  </entry>
-  <entry>
-    <title>The Pulse: Anthropic &amp; Microsoft teaming up to stop capable open models?</title>
-    <link href="https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft"/>
-    <id>https://viveksinha.github.io/reading-list/#35ec53f6a662</id>
-    <updated>2026-12-11T01:32:42+00:00</updated>
-    <published>2026-12-10T17:36:16+00:00</published>
-    <author><name>The Pragmatic Engineer</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · The Pragmatic Engineer. The Pragmatic Engineer covers reports that Anthropic and Microsoft are teaming up to stop capable open models, plus other industry trends. It frames the fight over open weights as a market and policy question.</summary>
-  </entry>
-  <entry>
-    <title>Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads</title>
-    <link href="https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/"/>
-    <id>https://viveksinha.github.io/reading-list/#c23bb47c665e</id>
-    <updated>2026-12-11T01:32:42+00:00</updated>
-    <published>2026-12-10T17:00:00+00:00</published>
-    <author><name>Google Cloud Data Analytics</name></author>
-    <category term="Streaming"/>
-    <summary>Worth it · Streaming · Google Cloud Data Analytics. Google reviews Dataflow's 2026 direction: AI inference at scale, resilient streaming and open lakehouse workloads. It shows where Google's streaming platform is heading.</summary>
-  </entry>
-  <entry>
-    <title>Transform data lakes in place with Amazon Redshift and Apache Iceberg v3</title>
-    <link href="https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/"/>
-    <id>https://viveksinha.github.io/reading-list/#6a8a5d527b61</id>
-    <updated>2026-12-11T01:32:42+00:00</updated>
-    <published>2026-12-10T16:59:44+00:00</published>
-    <author><name>AWS Big Data</name></author>
-    <category term="Lakehouse"/>
-    <summary>Must read · Lakehouse · AWS Big Data. Amazon Redshift supports Apache Iceberg v3 so teams can transform data lakes in place on a single open copy. It shows a major warehouse adopting the newest table-format spec.</summary>
-  </entry>
-  <entry>
-    <title>Genie Code CLI is Generally Available: A local coding agent for data and AI</title>
-    <link href="https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai"/>
-    <id>https://viveksinha.github.io/reading-list/#707a85863df8</id>
-    <updated>2026-12-11T01:32:42+00:00</updated>
-    <published>2026-12-10T16:50:00+00:00</published>
-    <author><name>Databricks</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Databricks. Databricks makes Genie Code CLI generally available, a local coding agent for data and AI work. It extends the coding-agent race into data engineering.</summary>
-  </entry>
-  <entry>
-    <title>Genie for Financial Services brings proven AI to banks, insurers and capital markets firms, grounded in their own governed data.</title>
-    <link href="https://www.databricks.com/blog/genie-for-financial-services"/>
-    <id>https://viveksinha.github.io/reading-list/#7fe05aa9615b</id>
-    <updated>2026-12-11T01:32:42+00:00</updated>
-    <published>2026-12-10T15:00:33+00:00</published>
-    <author><name>Databricks</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Databricks. Databricks launches Genie for Financial Services, a vertical AI offering for banks, insurers and capital markets built on governed data. It shows the platform vendors packaging agents by industry.</summary>
   </entry>
 </feed>

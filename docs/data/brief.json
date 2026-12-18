@@ -1,1 +1,12 @@
-{"date": "2026-12-17", "headline": "Databricks and Snowflake push open context and multimodal data", "text": "Databricks introduced Unity Ontology as a governed context layer for enterprise AI agents, while Snowflake opened an Iceberg design-partner programme for multimodal tables. ClickHouse's $500 million Series E, led by Goldman Sachs, was published on 14 December. Anthropic's Economic Index finds faster productivity growth in AI-exposed US industries, with no visible effect yet on unemployment or wages.", "picks": ["4a9bf72a7e5e", "f649e69e38c5", "1fb6862d6253", "c71cee1a244d", "b8d81f1c7599"]}
+{
+ "date": "2026-12-18",
+ "headline": "Anthropic's Claude Conjectures, Elena Verna's 2027 B2B bets, AI engineering trends",
+ "text": "Anthropic published Claude Conjectures, an open catalog of biology ideas found with Claude plus up to $100 million in grants. Elena Verna set out her predictions for B2B software in 2027, and Latent Space listed five AI software development trends for 2026. Stripe's survey of Atlas founders shows how AI has changed hiring, fundraising and spending.",
+ "picks": [
+  "50a40c75ee0d",
+  "947b3f8e7082",
+  "606349267fad",
+  "ca5b7bd8262a",
+  "e5a779891157"
+ ]
+}

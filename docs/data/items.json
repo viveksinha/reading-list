@@ -1,5 +1,1031 @@
 [
  {
+  "id": "947b3f8e7082",
+  "title": "My predictions for B2B in 2027",
+  "url": "https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027",
+  "source": "Elena's Growth Scoop",
+  "source_id": "elena-verna",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-17T19:31:36+00:00",
+  "summary": "Elena Verna sets out her bets for B2B software in 2027, covering how AI is changing growth models, product-led motions and go-to-market. She frames them as testable hypotheses rather than certainties.",
+  "category": "Growth & GTM",
+  "importance": 3,
+  "tags": [
+   "b2b",
+   "predictions",
+   "pricing"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!SBiR!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F079c4f06-73da-4ae9-9346-15632c885a51_576x321.gif",
+  "minutes": 8
+ },
+ {
+  "id": "096ecb152058",
+  "title": "Context is an enterprise-wide project, not a departmental one",
+  "url": "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-17T19:00:00+00:00",
+  "summary": "Databricks argues enterprise context for AI agents must be built across the company, not by single departments, tying it to the next Genie generation. It is largely product positioning.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "databricks",
+   "genie",
+   "context"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://www.databricks.com/sites/default/files/2026-12/Blog-Speaker-card-executive.png",
+  "minutes": 8
+ },
+ {
+  "id": "bcdd30af95c7",
+  "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+  "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-17T18:30:17+00:00",
+  "summary": "A profile of a couple trying to improve the image of the longevity movement. It looks at how the field's public image shapes its progress.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "longevity",
+   "biotech",
+   "culture"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_LongevityHollywood.jpg?resize=1200,600",
+  "minutes": 7
+ },
+ {
+  "id": "1b8c8c50ded8",
+  "title": "The Most Underestimated Dataset In Your Data Estate",
+  "url": "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-17T18:00:00+00:00",
+  "summary": "Databricks argues agent trace data is a big, underused dataset, with a support agent producing around 1 TB monthly. It pitches treating traces as analytics inputs.",
+  "category": "Data Engineering",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "traces",
+   "observability"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://www.databricks.com/sites/default/files/2026-12/og-image.png",
+  "minutes": 8
+ },
+ {
+  "id": "50a40c75ee0d",
+  "title": "Claude Conjectures",
+  "url": "https://www.anthropic.com/conjectures",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-17T17:05:34+00:00",
+  "summary": "Anthropic publishes an open catalog of promising biology ideas that scientists found by having Claude mine public data, plus up to $100 million in grants to pursue them. It is a large bet on AI as a discovery engine.",
+  "category": "Science & Progress",
+  "importance": 3,
+  "tags": [
+   "anthropic",
+   "biology",
+   "ai-for-science"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50938868",
+  "points": 484,
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+  "minutes": 10
+ },
+ {
+  "id": "4968c0bde5d9",
+  "title": "The End Of Empathy",
+  "url": "https://www.noemamag.com/the-end-of-empathy",
+  "source": "Noema",
+  "source_id": "noema",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-17T15:40:01+00:00",
+  "summary": "Using a refugee's detention as a starting point, the essay argues empathy is eroding in public life and asks what replaces it. A reflective piece on moral attention.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ethics",
+   "empathy",
+   "politics"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "capped_from": 2,
+  "image": "https://noemamag.imgix.net/2026/12/dagou-final-file.jpeg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=2ac0c707c5667670af718ab2c6b11b8b",
+  "minutes": 32
+ },
+ {
+  "id": "e8f113140782",
+  "title": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
+  "url": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
+  "source": "SemiAnalysis",
+  "source_id": "semianalysis",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-17T15:05:16+00:00",
+  "summary": "SemiAnalysis examines Musk's moves to build US solar manufacturing, tracing factory permits and tool orders as early signals. It shows how supply-chain data reveals industrial intent.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "solar",
+   "manufacturing",
+   "energy"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!KBvG!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98d9d92d-add2-494e-b094-a81304ce6fa7_1536x1024.png",
+  "minutes": 29
+ },
+ {
+  "id": "1fec81a741ec",
+  "title": "Stripe & the APIs of the Future",
+  "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+  "source": "a16z",
+  "source_id": "a16z",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-17T15:02:24+00:00",
+  "summary": "A look at how Stripe repeatedly caught new technology waves and what its founders think comes next for payment and commerce APIs, including agents. It is a useful view of how a platform company plans ahead.",
+  "category": "Strategy & Markets",
+  "importance": 2,
+  "tags": [
+   "stripe",
+   "payments",
+   "apis"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!eSTX!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.471:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4ad9a16-3eb1-4fb0-a6e5-d412dde54ec0_2842x1600.png",
+  "minutes": 26
+ },
+ {
+  "id": "606349267fad",
+  "title": "Top 5 AI Software Development Trends of 2026",
+  "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-17T15:00:00+00:00",
+  "summary": "Latent Space lays out five trends in AI software development in 2026, tracing the move from prompting to coding tools to agents. It is a useful overview of where engineering practice is heading.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "ai-engineering",
+   "coding-agents",
+   "trends"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://latent.space/og/card/post/top-5-ai-dev-trends-2026/f16c17b8be9667b5d6624c54ff69b8ac3c2a62cf956a755756cf3aab78a031a6.png",
+  "minutes": 10
+ },
+ {
+  "id": "ef2f3d2faad5",
+  "title": "Why I changed my mind about tutoring",
+  "url": "https://www.theintrinsicperspective.com/p/why-i-changed-my-mind-about-tutoring",
+  "source": "The Intrinsic Perspective (Erik Hoel)",
+  "source_id": "intrinsic-perspective",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-17T14:43:31+00:00",
+  "summary": "The author revisits his earlier case for tutoring and explains why he has changed his mind, weighing AI tutors and schools built on them. The piece asks what evidence supports scaled tutoring.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "education",
+   "tutoring",
+   "ai"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!MLv6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6cd9958b-2529-4897-aa50-e40ca97fc96a_1200x630.png",
+  "minutes": 4
+ },
+ {
+  "id": "e5a779891157",
+  "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+  "url": "https://latent.space/p/langchain-agents/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-17T14:07:52+00:00",
+  "summary": "LangChain leaders discuss the state of agent engineering, including how agents satisfy goals literally and miss intent. It covers the practical challenges of evaluating and steering them.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "agents",
+   "langchain",
+   "evals"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://latent.space/og/card/post/langchain-agents/9e55b686256e9205d5cc8e9e1c601cad592eddee79d685c353e3035e03e9b1b1.png",
+  "minutes": 4
+ },
+ {
+  "id": "b822200e45fc",
+  "title": "AI #199: Lighting a Fire",
+  "url": "https://thezvi.substack.com/p/ai-199-lighting-a-fire",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-17T13:57:00+00:00",
+  "summary": "Zvi's weekly roundup of AI news and discussion. A dense digest rather than a single argument.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "ai-news",
+   "weekly",
+   "zvi"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Kn-T!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21a841e4-ec05-4227-af41-f57fe22a99b4_1199x665.jpeg",
+  "minutes": 70
+ },
+ {
+  "id": "329aa057841b",
+  "title": "Mistral 5. Nano and Flash",
+  "url": "https://mistral.ai/news/mistral-5/",
+  "source": "Mistral AI",
+  "source_id": "mistral",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-17T12:00:06+00:00",
+  "summary": "Mistral releases Mistral 5 in Nano and Flash sizes, extending its model line toward small and fast deployments. It adds another competitive option outside the big US labs.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "mistral",
+   "models",
+   "open-weights"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+  "minutes": 8
+ },
+ {
+  "id": "e25d6ee30c23",
+  "title": "Why enterprises need a context layer",
+  "url": "https://www.starburst.io/blog/enterprise-context-layer-why/",
+  "source": "Starburst",
+  "source_id": "starburst",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-17T12:00:00+00:00",
+  "summary": "Starburst makes the case for an enterprise context layer to ground AI in business data. It is vendor positioning with limited detail.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "context-layer",
+   "starburst",
+   "ai"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://live-starburst.pantheonsite.io/wp-content/uploads/2026/12/Why-Enterprise-AI-Relies-on-an-Enterprise-Context-Layer.png",
+  "minutes": 4
+ },
+ {
+  "id": "41788c88ff05",
+  "title": "Matt Darden to lead Globe Life alone after Frank Svoboda's retirement in April 2027",
+  "url": "https://www.insurancebusinessmag.com/us/news/life-insurance/matt-darden-to-lead-globe-life-alone-after-frank-svobodas-retirement-in-april-2027-601474.aspx",
+  "source": "Insurance Business (US)",
+  "source_id": "insurance-business-us",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T11:19:22+00:00",
+  "summary": "Matt Darden will lead Globe Life as sole CEO after Frank Svoboda retires in April. He helped steer it through the 2024 short-seller crisis.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "life",
+   "globe-life",
+   "leadership"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://cdn-res.keymedia.com/cms/images/us/003/0343_639331199948315931.png",
+  "minutes": 3
+ },
+ {
+  "id": "2a44c2e8c04d",
+  "title": "The afterlife of certainty",
+  "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+  "source": "Aeon",
+  "source_id": "aeon",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-17T11:00:00+00:00",
+  "summary": "Two former Heaven's Gate members still believe the group's suicides carried them to a spacecraft. The essay asks why certainty survives such an outcome.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "belief",
+   "cults",
+   "psychology"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=1200&quality=75&format=jpeg",
+  "minutes": 19
+ },
+ {
+  "id": "4b0a757eb48e",
+  "title": "The LARP Gap",
+  "url": "https://www.chinatalk.media/p/the-larp-gap",
+  "source": "ChinaTalk",
+  "source_id": "chinatalk",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-17T10:58:27+00:00",
+  "summary": "ChinaTalk argues policy work is dominated by manipulation and posturing, using a former adviser's view as a lens. It is a short opinion on gaps between political theatre and real capability.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "geopolitics",
+   "policy",
+   "china"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!_Ler!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c347604-b85d-447a-937c-fe05a41b7581_770x513.jpeg",
+  "minutes": 5
+ },
+ {
+  "id": "1f9beb9e47a2",
+  "title": "These 10 charts show what changed in AI in 2026",
+  "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-17T09:40:09+00:00",
+  "summary": "MIT Technology Review charts the biggest AI shifts of 2026, from cyberattacks and maths breakthroughs to self-improving systems. It also notes the boom is concentrating power in a few companies.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "ai-year-review",
+   "charts",
+   "power"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+  "minutes": 8
+ },
+ {
+  "id": "5305cc29dec7",
+  "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+  "url": "https://news.ycombinator.com/item?id=50933107",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-17T09:18:12+00:00",
+  "summary": "A Hacker News thread reports Claude's safeguards triggering on questions about Huawei GPUs and local models. It highlights friction from model safety filters.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "safeguards",
+   "anthropic",
+   "export-controls"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50933107",
+  "points": 711,
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "dc5b507735c8",
+  "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+  "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-17T08:45:17+00:00",
+  "summary": "A newsletter roundup centres on Google's Gemini Titanium launch, a frontier model for cyber defence, alongside other recent releases. It adds commentary on why the launch stands out commercially.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "google",
+   "cybersecurity",
+   "news"
+  ],
+  "story": "gemini-titanium",
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://latent.space/og/card/post/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/332a3a7d5a29666ed0f7111e4669bb11280f7d3abfb2d290bb51108d4feb9ba6.png",
+  "minutes": 45
+ },
+ {
+  "id": "5f414330cffa",
+  "title": "Wink, Inc. Releases Third Quarter, 2026 Life Sales Results",
+  "url": "https://www.winkintel.com/2026/12/90314/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T05:28:52+00:00",
+  "summary": "Wink reports third-quarter 2026 life insurance sales, with the industry on track for a record year. It is a key marker of product and distribution demand.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "sales-data",
+   "life",
+   "wink"
+  ],
+  "story": "life-sales-q3-2026",
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://www.winkintel.com/wp-content/uploads/2024/06/WINK_Logo_6c-300x90.jpg",
+  "minutes": 6
+ },
+ {
+  "id": "b83809ddaddf",
+  "title": "Pacific Life Combines the Strongest Features of Its IULs Into a Single, Modern Product",
+  "url": "https://www.winkintel.com/2026/12/pacific-life-combines-the-strongest-features-of-its-iuls-into-a-single-modern-product/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T05:22:26+00:00",
+  "summary": "Pacific Life launches Pacific Horizon IUL 3, merging the strongest features of its indexed universal life products. It is a routine product refresh.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "life",
+   "iul",
+   "pacific-life"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 4
+ },
+ {
+  "id": "c0c6a7683368",
+  "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+  "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-17T04:20:49+00:00",
+  "summary": "A mathematics professor calls on colleagues to condemn how credit and conduct were handled around the AI-assisted proof effort. It reflects a growing dispute over norms for AI-assisted research.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "science",
+   "ai-credit"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50930674",
+  "points": 313,
+  "story": "alpoge-claude-proofs",
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "917284d63418",
+  "title": "Strong Annuity Sales Strain Annuity Issuer’s Capital",
+  "url": "https://www.winkintel.com/2026/12/strong-annuity-sales-strain-annuity-issuers-capital/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T03:31:17+00:00",
+  "summary": "Ceres Life, a new annuity issuer, is selling quickly but strains its capital as a result. It shows growth risks for fast-scaling newcomers.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "capital",
+   "annuities",
+   "ceres"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "566aba38f5f2",
+  "title": "7 Hot Annuity Risk Questions",
+  "url": "https://www.winkintel.com/2026/12/7-hot-annuity-risk-questions/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T03:29:27+00:00",
+  "summary": "Regulators and rating analysts now take seriously questions about risk building inside life and annuity insurers. The piece lists seven questions on that risk.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "risk",
+   "regulation",
+   "private-credit"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "af1b4379776f",
+  "title": "Athene Joins List of Companies Reporting Cyber Incidents",
+  "url": "https://www.winkintel.com/2026/12/athene-joins-list-of-companies-reporting-cyber-incidents/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T03:28:52+00:00",
+  "summary": "Athene reported exposure to a cyber incident, joining other financial firms to do so. The filing suggests the hit was not material to investors.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "athene",
+   "cyber",
+   "life"
+  ],
+  "story": "allstate-cyber",
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "c403634dcd2f",
+  "title": "DOJ Drops Delaware Life and Siblings From Investigation Target List",
+  "url": "https://www.winkintel.com/2026/12/doj-drops-delaware-life-and-siblings-from-investigation-target-list/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T03:28:24+00:00",
+  "summary": "The US Justice Department dropped Delaware Life and two sibling annuity issuers from its list of investigation targets. It lifts a cloud over carriers in the group.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "doj",
+   "delaware-life",
+   "regulation"
+  ],
+  "story": "doj-delaware-life",
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "6ff3e2b2d222",
+  "title": "Brighthouse Financial Announces CFO Transition and Provides Update on Ongoing Sale Process",
+  "url": "https://www.winkintel.com/2026/12/brighthouse-financial-announces-cfo-transition-and-provides-update-on-ongoing-sale-process/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T03:16:03+00:00",
+  "summary": "Brighthouse announces its CFO's departure and gives an update on its ongoing sale process. It adds to leadership change at the carrier.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "brighthouse",
+   "cfo",
+   "leadership"
+  ],
+  "story": "brighthouse-cfo-exit",
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 6
+ },
+ {
+  "id": "7cb6048f314b",
+  "title": "Department of Justice Issues Declination Letter to Delaware Life, Clear Spring Life and Gainbridge Life",
+  "url": "https://www.winkintel.com/2026/12/department-of-justice-issues-declination-letter-to-delaware-life-clear-spring-life-and-gainbridge-life/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T03:14:40+00:00",
+  "summary": "Delaware Life, Clear Spring Life and Gainbridge say the DOJ sent them a declination letter. The companies announce they are cleared of investigation.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "doj",
+   "delaware-life",
+   "gainbridge"
+  ],
+  "story": "doj-delaware-life",
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 1
+ },
+ {
+  "id": "09aa34aab97b",
+  "title": "Japanese Insurer Commits 231 Million Dollars to New Allianz Reinsurance Sidecar in Bermuda",
+  "url": "https://www.winkintel.com/2026/12/japanese-insurer-commits-231-million-dollars-to-new-allianz-reinsurance-sidecar-in-bermuda/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T02:54:45+00:00",
+  "summary": "Japanese insurer T&D Holdings commits $231 million to a new Allianz reinsurance sidecar. It shows continued capital flows into annuity reinsurance.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "reinsurance",
+   "allianz",
+   "sidecar"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "db18e26f687e",
+  "title": "Don’t expect record MYGA sales this year: Wink",
+  "url": "https://www.winkintel.com/2026/12/dont-expect-record-myga-sales-this-year-wink/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T02:40:38+00:00",
+  "summary": "Fed tightening kept multi-year guaranteed annuities dominant through Q3 2026, with $109B in sales, but Wink does not expect a record year. It frames the rate-driven annuity cycle.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "myga",
+   "sales-data",
+   "wink"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "a7eece2f4006",
+  "title": "Nassau defends role in PHL Variable saga, seeks dismissal of RICO lawsuit",
+  "url": "https://www.winkintel.com/2026/12/nassau-defends-role-in-phl-variable-saga-seeks-dismissal-of-rico-lawsuit/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T02:38:58+00:00",
+  "summary": "Nassau Financial seeks to dismiss a RICO suit alleging former owners drained assets from PHL Variable. It adds to an ongoing legacy-block saga.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "litigation",
+   "nassau",
+   "phl-variable"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "93ed3c0ffaca",
+  "title": "NAIC adopts revised Annuity Buyer’s Guide and credit rating framework",
+  "url": "https://www.winkintel.com/2026/12/naic-adopts-revised-annuity-buyers-guide-and-credit-rating-framework/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T02:38:52+00:00",
+  "summary": "The NAIC adopted a revised Annuity Buyer's Guide and a credit rating framework. Both could change how annuities are disclosed and how insurers' assets are assessed.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "regulation",
+   "naic",
+   "annuities"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "7bae5207e575",
+  "title": "Fed raises interest rates again: Will annuity owners trade up?",
+  "url": "https://www.winkintel.com/2026/12/fed-raises-interest-rates-again-will-annuity-owners-trade-up/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T02:36:07+00:00",
+  "summary": "The Fed's latest rate rise could lift annuity sales again, but it may take more than a quarter-point to spark another wave of exchanges. The piece weighs owner behaviour.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "rates",
+   "fed",
+   "annuities"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "ccf91b789373",
+  "title": "Life insurance sales roll toward record year with strong Q3, Wink reports",
+  "url": "https://www.winkintel.com/2026/12/life-insurance-sales-roll-toward-record-year-with-strong-q3-wink-reports/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T02:32:57+00:00",
+  "summary": "Life insurance sales are rolling toward a record year on a strong third quarter, according to Wink. The report covers the 117th edition of its sales survey.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "sales-data",
+   "life",
+   "wink"
+  ],
+  "story": "life-sales-q3-2026",
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "ecc23405a429",
+  "title": "Brighthouse Financial terminates $4.1 billion Aquarian merger deal",
+  "url": "https://www.winkintel.com/2026/12/brighthouse-financial-terminates-4-1-billion-aquarian-merger-deal/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T02:32:10+00:00",
+  "summary": "Brighthouse terminated its $4.1 billion merger with an Aquarian affiliate, citing no clear path to closing. The news was already covered when announced.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "brighthouse",
+   "m&a",
+   "aquarian"
+  ],
+  "story": "brighthouse-aquarian-collapse",
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "c1c03863bb7e",
+  "title": "It’s Athene vs. New York Life in the Tour de MYGA",
+  "url": "https://www.winkintel.com/2026/12/its-athene-vs-new-york-life-in-the-tour-de-myga/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T02:27:10+00:00",
+  "summary": "Payout rates and strength ratings drive MYGA sales as Fed tightening revives the product. The piece compares Athene and New York Life as top contenders.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "myga",
+   "athene",
+   "new-york-life"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "eb17e396c005",
+  "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+  "url": "https://latent.space/p/dyno/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-17T02:22:56+00:00",
+  "summary": "A podcast with Dyno Therapeutics' founders on building AI models that save biologists experiments. It explores what a GPU-like tool for biology could mean.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "biology",
+   "drug-discovery",
+   "podcast"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://latent.space/og/card/post/dyno/672602d61662c79c6c8e67cdb2dcc9dacc36dd6dfec947db891be43a639412f6.png",
+  "minutes": 4
+ },
+ {
+  "id": "a88b8fe34483",
+  "title": "Best’s Special Report: U.S. Life/Annuity Industry’s Net Income Jumps Nearly 50% in Nine-Month 2026 Period",
+  "url": "https://www.winkintel.com/2026/12/bests-special-report-u-s-life-annuity-industrys-net-income-jumps-nearly-50-in-nine-month-2026-period/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T02:15:59+00:00",
+  "summary": "AM Best says US life and annuity industry net income rose 49% in the first nine months of 2026. It gives a profitability read on the sector.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "earnings",
+   "industry",
+   "am-best"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 1
+ },
+ {
+  "id": "d16f61a74ed2",
+  "title": "Insurer capital is plentiful but of lower quality: AM Best",
+  "url": "https://www.winkintel.com/2026/12/insurer-capital-is-plentiful-but-of-lower-quality-am-best/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T01:40:39+00:00",
+  "summary": "AM Best finds US life and annuity capital plentiful but of lower quality. Premiums are up over 40% in five years to above $1 trillion.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "capital",
+   "am-best",
+   "ratings"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "c8a5f53b34b9",
+  "title": "How retirement demand is reshaping the U.S. life insurance market",
+  "url": "https://www.winkintel.com/2026/12/how-retirement-demand-is-reshaping-the-u-s-life-insurance-market-2/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T01:33:59+00:00",
+  "summary": "Swiss Re expects life premiums to rebound as an ageing population drives demand for retirement products like annuities. It ties life growth to retirement income.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "income",
+   "demand",
+   "swiss-re"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "43813fdeb855",
+  "title": "Apollo CEO sees Collapse of a “Whole Wave” of insurers",
+  "url": "https://www.winkintel.com/2026/12/apollo-ceo-sees-collapse-of-a-whole-wave-of-insurers/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T01:17:34+00:00",
+  "summary": "Apollo's CEO says a whole wave of insurer collapses could come next year as regulatory scrutiny grows. He notes insolvency may not be the only cause.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "pe-insurers",
+   "apollo",
+   "risk"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "3feff488fe11",
+  "title": "America, the adaptable nation",
+  "url": "https://www.noahpinion.blog/p/america-the-adaptable-nation",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-17T00:50:04+00:00",
+  "summary": "Noah Smith argues the US stands out for admitting mistakes and trying new ideas, and ties that to his optimism. A general opinion piece on national adaptability.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "economy",
+   "optimism",
+   "us"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!3mPR!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F618ab01f-4279-4c67-bf86-5a8a1b28f88a_887x631.jpeg",
+  "minutes": 3
+ },
+ {
+  "id": "5a24afdabc98",
+  "title": "A Framework for Anonymizing Unstructured Data",
+  "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+  "source": "Meta Engineering",
+  "source_id": "meta-eng",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-17T00:30:37+00:00",
+  "summary": "Meta describes techniques to reduce re-identification risk in unstructured text used for AI training. It shows how large platforms approach privacy in data pipelines.",
+  "category": "Data Engineering",
+  "importance": 1,
+  "tags": [
+   "privacy",
+   "anonymization",
+   "meta"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://engineering.fb.com/wp-content/uploads/2026/12/A-Framework-For-Anonymizing-Unstructured-Data-1.png",
+  "minutes": 20
+ },
+ {
+  "id": "dee184cfe34e",
+  "title": "Brighthouse Financial Inc. Downgraded To ‘BBB-‘ From ‘BBB’ On Weaker Financial Risk; Outlook Stable",
+  "url": "https://www.winkintel.com/2026/12/brighthouse-financial-inc-downgraded-to-bbb-from-bbb-on-weaker-financial-risk-outlook-stable/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T00:08:28+00:00",
+  "summary": "S&P cut Brighthouse Financial's core operating entities to BBB- from BBB on weaker financial risk. It follows the collapse of the Aquarian sale.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "ratings",
+   "brighthouse",
+   "sp"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 8
+ },
+ {
+  "id": "ca5b7bd8262a",
+  "title": "The 10-year Stripe Atlas census: How AI is reshaping startups",
+  "url": "https://stripe.com/blog/atlas-10-year-census",
+  "source": "Stripe",
+  "source_id": "stripe",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-17T00:00:00+00:00",
+  "summary": "Stripe surveyed over 1,000 Atlas founders about a decade of company building and how AI has changed hiring, fundraising and spending. The data shows smaller teams and shifting costs.",
+  "category": "Strategy & Markets",
+  "importance": 2,
+  "tags": [
+   "startups",
+   "ai",
+   "hiring"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://images.stripeassets.com/fzn2n1nzq965/3TJenSe9BFueMcM4hZdV71/4ab12803c543355ddfc19ac4938a6efb/Social_image_2000x1000-1.png?q=80",
+  "minutes": 6
+ },
+ {
+  "id": "640c4f80f302",
+  "title": "From Chat to Agents to Exploration",
+  "url": "https://tomtunguz.com/from-chat-to-agents-to-exploration/",
+  "source": "Tomasz Tunguz",
+  "source_id": "tunguz",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-17T00:00:00+00:00",
+  "summary": "Tomasz Tunguz notes that about a quarter of Anthropic's research is run by open-ended agents, adding a third stage after chat and agents. He argues exploration is the next mode of AI use.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "research",
+   "anthropic"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/robot-evolution/imports-robot-evolution-dcdc7108675a.png",
+  "minutes": 1
+ },
+ {
+  "id": "ae943c8f3d36",
+  "title": "I don't want your Claude output",
+  "url": "https://news.ycombinator.com/item?id=50927814",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-16T23:28:40+00:00",
+  "summary": "A highly upvoted discussion pushes back on colleagues pasting raw model output into work conversations. It reflects rising friction over AI-generated text in teams.",
+  "category": "Engineering Culture",
+  "importance": 1,
+  "tags": [
+   "ai-slop",
+   "code-review",
+   "culture"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50927814",
+  "points": 1802,
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "46a107ca0988",
   "title": "Gemini Live 1 and Gemini Live Duplex 1",
   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
@@ -88,6 +1114,30 @@
   "minutes": 4
  },
  {
+  "id": "c2d84007833d",
+  "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+  "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-16T19:15:05+00:00",
+  "summary": "A mathematician extends the set of theorems produced by the Alpöge–Anonymous–Claude work, adding results beyond the original 41. It keeps testing how far AI-generated proofs can go.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "math",
+   "claude",
+   "proofs"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50924467",
+  "points": 173,
+  "story": "alpoge-claude-proofs",
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 15
+ },
+ {
   "id": "de6bed1978de",
   "title": "Allstate blames AI for its outage as MetLife and Athene report breaches",
   "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/allstate-blames-ai-for-its-outage-as-metlife-and-athene-report-breaches-601369.aspx",
@@ -106,7 +1156,8 @@
   ],
   "added": "2026-12-17T01:32:44+00:00",
   "image": "https://cdn-res.keymedia.com/cms/images/us/003/0343_639330433447188104.png",
-  "minutes": 5
+  "minutes": 5,
+  "story": "allstate-cyber"
  },
  {
   "id": "702093c12c1f",
@@ -174,6 +1225,27 @@
   "minutes": 39
  },
  {
+  "id": "64d05812493d",
+  "title": "Announcing Observability Apps in beta: build around the way your team works",
+  "url": "https://clickhouse.com/blog/announcing-observability-apps-in-beta",
+  "source": "ClickHouse",
+  "source_id": "clickhouse",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-16T17:37:29+00:00",
+  "summary": "ClickHouse puts Observability Apps in beta, letting teams build custom investigations over live telemetry and business data and manage them as code. It extends ClickHouse further into observability.",
+  "category": "Real-time Analytics",
+  "importance": 1,
+  "tags": [
+   "clickhouse",
+   "observability",
+   "product"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2Fobservability_apps_dec2026_banner_1aec47c1ca.png&w=1200&h=630&q=75",
+  "minutes": 2
+ },
+ {
   "id": "bc62917a90e7",
   "title": "Don’t Draft Me Into The War On Cancer",
   "url": "https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer",
@@ -193,6 +1265,50 @@
   "added": "2026-12-17T01:32:44+00:00",
   "image": "https://noemamag.imgix.net/2026/12/Colourway-2-Low-Res.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=9cd576b6fe4c76d5d6b69916fa2bc391",
   "minutes": 16
+ },
+ {
+  "id": "175c9f6fbaf8",
+  "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+  "url": "https://news.ycombinator.com/item?id=50922488",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-16T17:10:35+00:00",
+  "summary": "An Ask HN thread asks why some people welcome AI replacing humanity. Replies reveal a range of attitudes toward AI and human meaning.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "humanity",
+   "ai",
+   "discussion"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50922488",
+  "points": 166,
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "536cad475041",
+  "title": "Building AI agents with Angie Jones",
+  "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+  "source": "The Pragmatic Engineer",
+  "source_id": "pragmatic-engineer",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-16T17:06:32+00:00",
+  "summary": "A podcast conversation about building AI agents in practice. It offers practitioner perspective but little new data.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "podcast",
+   "pragmatic-engineer"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://substackcdn.com/image/youtube/w_728,c_limit/ASQOSHacnS8",
+  "minutes": 7
  },
  {
   "id": "2add85df63e4",
@@ -217,6 +1333,72 @@
   "minutes": 30
  },
  {
+  "id": "db32ce5658d4",
+  "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+  "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
+  "source": "Google Cloud Data Analytics",
+  "source_id": "gcp-data",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-16T17:00:00+00:00",
+  "summary": "Google adds schedule-based autoscaling and latency tiers to Dataflow Streaming to handle predictable traffic peaks. It targets over-provisioning and scaling lag.",
+  "category": "Streaming",
+  "importance": 1,
+  "tags": [
+   "dataflow",
+   "autoscaling",
+   "google-cloud"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-2500x2500.jpg",
+  "minutes": 5
+ },
+ {
+  "id": "161021f55146",
+  "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+  "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-16T16:53:55+00:00",
+  "summary": "A benchmark write-up claims DeepSeek's new Flash model beats leading rivals on a coding test suite. Results come from one vendor's tests, so treat them with caution.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "deepseek",
+   "coding",
+   "benchmarks"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50922254",
+  "points": 233,
+  "story": "deepseek-flash",
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://www.requesty.ai/opengraph-image.png",
+  "minutes": 4
+ },
+ {
+  "id": "c3d8915b4885",
+  "title": "Politicizing science is a dynamic process",
+  "url": "https://www.programmablemutter.com/p/politicizing-science-is-a-dynamic",
+  "source": "Programmable Mutter (Henry Farrell)",
+  "source_id": "programmable-mutter",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-16T16:52:06+00:00",
+  "summary": "The post argues politicization of science is a dynamic process rather than a fixed state. It is opinion with limited new evidence.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "science",
+   "politics",
+   "policy"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!IHIK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69449750-af80-41a4-a23c-6e8330ed1026_6000x4000.jpeg",
+  "minutes": 9
+ },
+ {
   "id": "80bbb0937fe6",
   "title": "AI undermines decades of research on effective problem solving",
   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
@@ -238,6 +1420,30 @@
   "added": "2026-12-17T01:32:44+00:00",
   "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
   "minutes": 7
+ },
+ {
+  "id": "5e50b562eab3",
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "url": "https://www.allstate.com/serviceupdate",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-16T16:22:03+00:00",
+  "summary": "Allstate's service notice describes near-continuous attacks by AI tools on its systems. It shows insurers beginning to cite AI-driven cyber pressure for outages.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "security",
+   "insurance",
+   "ai-attacks"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50921788",
+  "points": 549,
+  "story": "allstate-cyber",
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 2
  },
  {
   "id": "6d1aade10c4e",
@@ -282,9 +1488,9 @@
   ],
   "story": "gemini-titanium",
   "added": "2026-12-17T01:32:44+00:00",
-  "capped_from": 2,
   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
-  "minutes": 6
+  "minutes": 6,
+  "capped_from": 2
  },
  {
   "id": "9416cef38355",
@@ -306,9 +1512,9 @@
   "discussion_url": "https://news.ycombinator.com/item?id=50921426",
   "points": 557,
   "added": "2026-12-17T01:32:44+00:00",
-  "capped_from": 2,
   "image": "",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "b8d81f1c7599",
@@ -397,6 +1603,48 @@
   "minutes": 5
  },
  {
+  "id": "db202483611d",
+  "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+  "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+  "source": "Product Talk (Teresa Torres)",
+  "source_id": "product-talk",
+  "group": "pm",
+  "kind": "blog",
+  "published": "2026-12-16T14:05:00+00:00",
+  "summary": "A discussion guide on starting product discovery from a solution, a need or an opportunity. It gives teams a framework for discussing discovery approaches.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "discovery",
+   "product-talk",
+   "guide"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/12/discussion-guide-from-reading-to-action.webp",
+  "minutes": 1
+ },
+ {
+  "id": "39c03e185582",
+  "title": "System Breakdown",
+  "url": "https://thepointmag.com/criticism/system-breakdown/",
+  "source": "The Point",
+  "source_id": "the-point",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-16T14:00:30+00:00",
+  "summary": "An essay marks twenty-five years of Jonathan Franzen's career and mourns the decline of the systems novel. It is literary criticism with limited broader reach.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "literature",
+   "franzen",
+   "novel"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://thepointmag.com/wp-content/uploads/2026/12/6629690461_db2a55f0a0_o_crop.jpg",
+  "minutes": 19
+ },
+ {
   "id": "c4a0bb46488b",
   "title": "Bots have taken over the internet. The data confirms it",
   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
@@ -415,9 +1663,9 @@
   ],
   "story": "bot-internet",
   "added": "2026-12-17T01:32:44+00:00",
-  "capped_from": 2,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
  },
  {
   "id": "0785f34b46d0",
@@ -502,9 +1750,30 @@
    "security"
   ],
   "added": "2026-12-17T01:32:44+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!RjWl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2eb61a78-4b8c-4995-bdca-a6928f5b4e21_3462x1880.jpeg",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
+ },
+ {
+  "id": "389cb696687b",
+  "title": "AI Jargon",
+  "url": "https://www.aipolicyperspectives.com/p/ai-jargon",
+  "source": "AI Policy Perspectives",
+  "source_id": "ai-policy-perspectives",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-16T12:48:34+00:00",
+  "summary": "A glossary-style essay maps the jargon of different AI communities and what it reveals about them. It is light but sharp cultural commentary.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "ai-jargon",
+   "culture",
+   "language"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!HDzI!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e681895-38eb-4f56-96d2-977619980ca7_1344x756.png",
+  "minutes": 10
  },
  {
   "id": "7c05d30b0a19",
@@ -524,9 +1793,9 @@
    "interviews"
   ],
   "added": "2026-12-17T01:32:44+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!k9pA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a9f50b4-c10a-4ad9-a338-0038208afd2c_480x638.jpeg",
-  "minutes": 28
+  "minutes": 28,
+  "capped_from": 2
  },
  {
   "id": "328f9f98f2f1",
@@ -546,9 +1815,9 @@
    "ai"
   ],
   "added": "2026-12-17T01:32:44+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!r8xG!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7849df1f-3ac7-400c-babc-5e9f1623c948_1536x1024.png",
-  "minutes": 39
+  "minutes": 39,
+  "capped_from": 2
  },
  {
   "id": "9fd01ec7b4df",
@@ -612,9 +1881,54 @@
   "discussion_url": "https://news.ycombinator.com/item?id=50917761",
   "points": 559,
   "added": "2026-12-17T01:32:44+00:00",
-  "capped_from": 2,
   "image": "https://radaibench.org/og-card.png",
-  "minutes": 5
+  "minutes": 5,
+  "capped_from": 2
+ },
+ {
+  "id": "27e3df1fc801",
+  "title": "Plato’s ship of state",
+  "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+  "source": "Aeon",
+  "source_id": "aeon",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-16T11:01:00+00:00",
+  "summary": "A short video explains Plato's image of the state as a ship steered by persuasion rather than navigational skill. It draws links to modern politics.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "politics",
+   "plato",
+   "persuasion"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://images.aeonmedia.co/images/616e35fa-bb7d-4a22-8e27-e7254899a16d/platos-ship-of-state-landscape-1.jpg?width=1200&quality=75&format=jpeg",
+  "minutes": 2
+ },
+ {
+  "id": "8bdfbfb95bdb",
+  "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+  "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-16T09:15:56+00:00",
+  "summary": "A leaderboard post reports DeepSeek Flash gaining 12 points on an agentic coding index. It adds a second data point on the model's coding strength.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "deepseek",
+   "benchmarks",
+   "coding"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50916885",
+  "points": 115,
+  "story": "deepseek-flash",
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://pbs.twimg.com/media/HZn2lC8aAAA00Cj?format=webp&name=large",
+  "minutes": 0
  },
  {
   "id": "d2d9832ac9c9",
@@ -655,9 +1969,9 @@
    "acquisition"
   ],
   "added": "2026-12-17T01:32:44+00:00",
-  "capped_from": 2,
   "image": "https://cognition.com/images/zellic-joining-cognition/cover.jpg",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
  },
  {
   "id": "c9427c0f9120",
@@ -702,6 +2016,28 @@
   "minutes": 32
  },
  {
+  "id": "9dda274bb78c",
+  "title": "LIMRA: Life insurance policy sales up 5% in Q3, led by whole life and term",
+  "url": "https://www.winkintel.com/2026/12/limra-life-insurance-policy-sales-up-5-in-q3-led-by-whole-life-and-term/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-16T04:30:44+00:00",
+  "summary": "LIMRA says individual life sales rose 5% in Q3, led by whole life and term, with premium up 2% to $4.6 billion. It supplies a second view of the same quarter.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "sales-data",
+   "life",
+   "limra"
+  ],
+  "story": "life-sales-q3-2026",
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "69aa693c4a92",
   "title": "AI attack tools are making margin calls on tech debt",
   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
@@ -723,6 +2059,28 @@
   "added": "2026-12-17T01:32:44+00:00",
   "image": "",
   "minutes": 17
+ },
+ {
+  "id": "5fda7732f9ac",
+  "title": "Why Catholic Conversions In Tech?",
+  "url": "https://www.astralcodexten.com/p/why-catholic-conversions-in-tech",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-16T02:03:33+00:00",
+  "summary": "Scott Alexander asks why Catholic conversions seem common among people in tech. He weighs explanations around meaning, tradition and rationalist culture.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "religion",
+   "tech",
+   "culture"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!aMjl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80f68390-b432-4dfe-84c0-342ad69ce847_666x444.jpeg",
+  "minutes": 0
  },
  {
   "id": "f649e69e38c5",
@@ -847,9 +2205,9 @@
    "organizations"
   ],
   "added": "2026-12-17T01:32:44+00:00",
-  "capped_from": 2,
   "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/robot-slack/imports-robot-slack-36ef99146f56.png",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
  },
  {
   "id": "e04ac360ed23",
@@ -1046,6 +2404,27 @@
   "minutes": 0
  },
  {
+  "id": "ae32fbd774cb",
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+  "source": "Google DeepMind",
+  "source_id": "deepmind",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-15T18:01:30+00:00",
+  "summary": "Google DeepMind releases Lyria 4, positioning music generation as co-production with artists. It is a model release in a creative domain.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "music",
+   "google-deepmind",
+   "generative"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+  "minutes": 6
+ },
+ {
   "id": "0eed3d618a97",
   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -1065,6 +2444,27 @@
   "added": "2026-12-16T01:32:48+00:00",
   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
   "minutes": 6
+ },
+ {
+  "id": "364c0beb2d35",
+  "title": "The Roadmap to Becoming a Product Builder (PB)",
+  "url": "https://www.news.aakashg.com/p/product-builder-roadmap-2027",
+  "source": "Product Growth (Aakash Gupta)",
+  "source_id": "product-growth",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-15T17:56:41+00:00",
+  "summary": "A roadmap for becoming a product builder, blending product, design and engineering skills. It is career guidance with a practical bent.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "product-builder",
+   "careers",
+   "roadmap"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!dK_I!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2273c0f3-0e09-4e78-a03c-72613ffce423_1456x835.png",
+  "minutes": 15
  },
  {
   "id": "175c6ba53705",
@@ -1192,6 +2592,29 @@
   "added": "2026-12-16T01:32:48+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!dKMO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0d60f25c-1b95-4dcd-98f0-ef5117b4a6b3_1500x1000.jpeg",
   "minutes": 22
+ },
+ {
+  "id": "ee80c8b267d0",
+  "title": "Go Contributions in the LLM Era",
+  "url": "https://go.dev/blog/llm-era",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-15T14:53:47+00:00",
+  "summary": "The Go project sets its expectations and policy for LLM-generated contributions. It is a clear example of how a major open-source project handles AI-written code.",
+  "category": "Engineering Culture",
+  "importance": 2,
+  "tags": [
+   "open-source",
+   "llm",
+   "policy"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50905666",
+  "points": 527,
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
+  "minutes": 6
  },
  {
   "id": "b73281ba0695",
@@ -1352,7 +2775,7 @@
   "published": "2026-12-15T11:00:00+00:00",
   "summary": "Aeon argues AlphaFold predicts protein shapes without explaining why proteins fold. A reminder of the gap between prediction and scientific understanding.",
   "category": "Science & Progress",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-for-science",
    "biology",
@@ -1360,7 +2783,8 @@
   ],
   "added": "2026-12-16T01:32:48+00:00",
   "image": "https://images.aeonmedia.co/images/9cc3d019-dc01-4329-9bc8-1da0389ad176/essay-f0304434-protein_illustration.jpg?width=1200&quality=75&format=jpeg",
-  "minutes": 15
+  "minutes": 15,
+  "capped_from": 2
  },
  {
   "id": "479c08f1a714",
@@ -1533,7 +2957,8 @@
   "points": 152,
   "added": "2026-12-17T01:32:44+00:00",
   "image": "",
-  "minutes": 1
+  "minutes": 1,
+  "story": "alpoge-claude-proofs"
  },
  {
   "id": "996996be6750",
@@ -2118,7 +3543,8 @@
   ],
   "added": "2026-12-15T01:33:08+00:00",
   "image": "https://cdn-res.keymedia.com/cms/images/us/003/0343_639328634569285006.png",
-  "minutes": 2
+  "minutes": 2,
+  "story": "brighthouse-cfo-exit"
  },
  {
   "id": "9951a89c8c18",
@@ -4552,6 +5978,27 @@
   "added": "2026-12-11T01:32:42+00:00",
   "image": "https://www.databricks.com/sites/default/files/2026-12/2026-12-Genie-FinServ-Blog-PR-OG-1200x628-1.png",
   "minutes": 7
+ },
+ {
+  "id": "7379159793ef",
+  "title": "Global post-election report",
+  "url": "https://openai.com/index/global-post-election-report",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-10T15:00:00+00:00",
+  "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026 and how it curbed misuse. It is a self-reported account of election-integrity work.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "elections",
+   "openai"
+  ],
+  "added": "2026-12-18T01:34:05+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+  "minutes": 13
  },
  {
   "id": "dea67d326624",
