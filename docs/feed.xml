@@ -5,7 +5,117 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-18T01:34:15+00:00</updated>
+  <updated>2026-12-19T01:33:50+00:00</updated>
+  <entry>
+    <title>Introducing Lightning Tables: Just Ask the Stream</title>
+    <link href="https://www.confluent.io/blog/introducing-lightning-tables/"/>
+    <id>https://viveksinha.github.io/reading-list/#2be5416f1137</id>
+    <updated>2026-12-19T01:33:46+00:00</updated>
+    <published>2026-12-18T23:38:31+00:00</published>
+    <author><name>Confluent</name></author>
+    <category term="Streaming"/>
+    <summary>Must read · Streaming · Confluent. Confluent launched Lightning Tables, a managed serving layer that exposes Kafka topics as read-only tables queryable within about 100 ms. It lets real-time apps and AI agents read streams directly without a separate serving database.</summary>
+  </entry>
+  <entry>
+    <title>2026: Pinot Year in Review</title>
+    <link href="https://startree.ai/resources/2026-pinot-year-in-review/"/>
+    <id>https://viveksinha.github.io/reading-list/#2942783fb2b9</id>
+    <updated>2026-12-19T01:33:46+00:00</updated>
+    <published>2026-12-18T22:39:34+00:00</published>
+    <author><name>StarTree</name></author>
+    <category term="Real-time Analytics"/>
+    <summary>Worth it · Real-time Analytics · StarTree. StarTree's Pinot year in review says AI applications and agents are sending more queries against fresher data than analytics systems were sized for. Production users such as Blinkit describe serving over 100 million queries.</summary>
+  </entry>
+  <entry>
+    <title>State Attorneys General Sue to Halt AI R&amp;D</title>
+    <link href="https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt"/>
+    <id>https://viveksinha.github.io/reading-list/#f2fb7501b600</id>
+    <updated>2026-12-19T01:33:46+00:00</updated>
+    <published>2026-12-18T22:36:35+00:00</published>
+    <author><name>Don't Worry About the Vase (Zvi)</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Don't Worry About the Vase (Zvi). Zvi Mowshowitz covers a suit by four state attorneys general accusing major AI companies of acting recklessly. He says the labs are acting irresponsibly and that the suit gives states a route to demand answers.</summary>
+  </entry>
+  <entry>
+    <title>The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology</title>
+    <link href="https://latent.space/p/databricks-unity-ontology/"/>
+    <id>https://viveksinha.github.io/reading-list/#b060433a3bc0</id>
+    <updated>2026-12-19T01:33:46+00:00</updated>
+    <published>2026-12-18T17:59:00+00:00</published>
+    <author><name>Latent Space</name></author>
+    <category term="Lakehouse"/>
+    <summary>Worth it · Lakehouse · Latent Space. Databricks open-sourced Unity Ontology, a context layer for enterprise data, in the same week it announced $4 billion in funding at a $236B valuation. The piece argues that the fight over who owns the context layer will shape the data platform market.</summary>
+  </entry>
+  <entry>
+    <title>Looker brings governed business metrics to the Data agent in ChatGPT Work</title>
+    <link href="https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/"/>
+    <id>https://viveksinha.github.io/reading-list/#d4c47885a812</id>
+    <updated>2026-12-19T01:33:46+00:00</updated>
+    <published>2026-12-18T17:00:00+00:00</published>
+    <author><name>Google Cloud Data Analytics</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Google Cloud Data Analytics. Google added a Looker plugin to the Data agent in ChatGPT Work, so users can ask questions against Looker's governed semantic layer. Because LookML compiles each query, answers stay tied to consistent metric definitions.</summary>
+  </entry>
+  <entry>
+    <title>Gemini Helium</title>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"/>
+    <id>https://viveksinha.github.io/reading-list/#fb9ba942e81c</id>
+    <updated>2026-12-19T01:33:46+00:00</updated>
+    <published>2026-12-18T16:33:12+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Hacker News. Google introduced Gemini Helium, a model aimed at high-volume workloads and coding with lower latency and cost. It targets the cheap, fast tier where most production traffic runs.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic's Rattle Language</title>
+    <link href="https://github.com/anthropics/rattle"/>
+    <id>https://viveksinha.github.io/reading-list/#5a77f8cdd42c</id>
+    <updated>2026-12-19T01:33:46+00:00</updated>
+    <published>2026-12-18T16:15:01+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Engineering"/>
+    <summary>Must read · AI Engineering · Hacker News. Anthropic released Rattle, a Rust-like language with a formally verified parser, as a research preview alongside a proof assistant used to write its contracts and proofs. It points to AI labs building verified tooling for code that models write.</summary>
+  </entry>
+  <entry>
+    <title>Clouded Judgement 12.18.26 - Price Per Task</title>
+    <link href="https://cloudedjudgement.substack.com/p/clouded-judgement-121826-price-per"/>
+    <id>https://viveksinha.github.io/reading-list/#84e80d449a67</id>
+    <updated>2026-12-19T01:33:46+00:00</updated>
+    <published>2026-12-18T14:05:34+00:00</published>
+    <author><name>Clouded Judgement (Jamin Ball)</name></author>
+    <category term="Strategy &amp; Markets"/>
+    <summary>Worth it · Strategy &amp; Markets · Clouded Judgement (Jamin Ball). Clouded Judgement looks at how newer model architectures and rumors around OpenAI's Astra 6.3 push AI pricing toward a price per task. It matters for how cloud software vendors will meter and price agent work.</summary>
+  </entry>
+  <entry>
+    <title>The shocking methane math of the data center boom</title>
+    <link href="https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"/>
+    <id>https://viveksinha.github.io/reading-list/#90649308ba4a</id>
+    <updated>2026-12-19T01:33:46+00:00</updated>
+    <published>2026-12-18T10:00:00+00:00</published>
+    <author><name>MIT Technology Review</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · MIT Technology Review. MIT Technology Review reports that data centers built for Anthropic, Google, Meta and OpenAI plan to run partly on reciprocating gas engines. These engines leak methane, a potent greenhouse gas, which could raise the emissions of the AI build-out.</summary>
+  </entry>
+  <entry>
+    <title>The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs</title>
+    <link href="https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms"/>
+    <id>https://viveksinha.github.io/reading-list/#fe5e8c3e3425</id>
+    <updated>2026-12-19T01:33:46+00:00</updated>
+    <published>2026-12-18T03:17:27+00:00</published>
+    <author><name>Databricks</name></author>
+    <category term="Lakehouse"/>
+    <summary>Worth it · Lakehouse · Databricks. Databricks made its Decisions API generally available, claiming it runs 28x faster and 10x cheaper than calling frontier LLMs for the same work. It is another step in vendors replacing hard-coded logic with managed model endpoints.</summary>
+  </entry>
+  <entry>
+    <title>DEW 2027 Predictions — The Year the Data Architecture Changes</title>
+    <link href="https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the"/>
+    <id>https://viveksinha.github.io/reading-list/#ce49af6e60ca</id>
+    <updated>2026-12-19T01:33:46+00:00</updated>
+    <published>2026-12-18T01:38:26+00:00</published>
+    <author><name>Data Engineering Weekly</name></author>
+    <category term="Data Engineering"/>
+    <summary>Worth it · Data Engineering · Data Engineering Weekly. Data Engineering Weekly argues that AI agents have replaced humans as the main consumers of enterprise data, and that bolting an MCP server onto a warehouse only works for about a year. It predicts 2027 forces a redesign of the data architecture.</summary>
+  </entry>
   <entry>
     <title>My predictions for B2B in 2027</title>
     <link href="https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027"/>
@@ -25,6 +135,16 @@
     <author><name>Hacker News</name></author>
     <category term="Science &amp; Progress"/>
     <summary>Must read · Science &amp; Progress · Hacker News. Anthropic publishes an open catalog of promising biology ideas that scientists found by having Claude mine public data, plus up to $100 million in grants to pursue them. It is a large bet on AI as a discovery engine.</summary>
+  </entry>
+  <entry>
+    <title>The End Of Empathy</title>
+    <link href="https://www.noemamag.com/the-end-of-empathy"/>
+    <id>https://viveksinha.github.io/reading-list/#4968c0bde5d9</id>
+    <updated>2026-12-18T01:34:05+00:00</updated>
+    <published>2026-12-17T15:40:01+00:00</published>
+    <author><name>Noema</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Worth it · Philosophy &amp; Ideas · Noema. Using a refugee's detention as a starting point, the essay argues empathy is eroding in public life and asks what replaces it. A reflective piece on moral attention.</summary>
   </entry>
   <entry>
     <title>Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy</title>
@@ -57,16 +177,6 @@
     <summary>Worth it · AI Engineering · Latent Space. Latent Space lays out five trends in AI software development in 2026, tracing the move from prompting to coding tools to agents. It is a useful overview of where engineering practice is heading.</summary>
   </entry>
   <entry>
-    <title>Why I changed my mind about tutoring</title>
-    <link href="https://www.theintrinsicperspective.com/p/why-i-changed-my-mind-about-tutoring"/>
-    <id>https://viveksinha.github.io/reading-list/#ef2f3d2faad5</id>
-    <updated>2026-12-18T01:34:05+00:00</updated>
-    <published>2026-12-17T14:43:31+00:00</published>
-    <author><name>The Intrinsic Perspective (Erik Hoel)</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · The Intrinsic Perspective (Erik Hoel). The author revisits his earlier case for tutoring and explains why he has changed his mind, weighing AI tutors and schools built on them. The piece asks what evidence supports scaled tutoring.</summary>
-  </entry>
-  <entry>
     <title>The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain</title>
     <link href="https://latent.space/p/langchain-agents/"/>
     <id>https://viveksinha.github.io/reading-list/#e5a779891157</id>
@@ -77,6 +187,16 @@
     <summary>Worth it · AI Engineering · Latent Space. LangChain leaders discuss the state of agent engineering, including how agents satisfy goals literally and miss intent. It covers the practical challenges of evaluating and steering them.</summary>
   </entry>
   <entry>
+    <title>If AI takes all the jobs, what will people do all day?</title>
+    <link href="https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day"/>
+    <id>https://viveksinha.github.io/reading-list/#4838cb784b65</id>
+    <updated>2026-12-19T01:33:46+00:00</updated>
+    <published>2026-12-17T13:40:46+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · Hacker News. The Economist's Christmas special asks what people would do all day if AI took every job. It treats work as a source of meaning and structure, not just income.</summary>
+  </entry>
+  <entry>
     <title>Mistral 5. Nano and Flash</title>
     <link href="https://mistral.ai/news/mistral-5/"/>
     <id>https://viveksinha.github.io/reading-list/#329aa057841b</id>
@@ -85,16 +205,6 @@
     <author><name>Mistral AI</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Worth it · AI Models &amp; Research · Mistral AI. Mistral releases Mistral 5 in Nano and Flash sizes, extending its model line toward small and fast deployments. It adds another competitive option outside the big US labs.</summary>
-  </entry>
-  <entry>
-    <title>These 10 charts show what changed in AI in 2026</title>
-    <link href="https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"/>
-    <id>https://viveksinha.github.io/reading-list/#1f9beb9e47a2</id>
-    <updated>2026-12-18T01:34:05+00:00</updated>
-    <published>2026-12-17T09:40:09+00:00</published>
-    <author><name>MIT Technology Review</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · MIT Technology Review. MIT Technology Review charts the biggest AI shifts of 2026, from cyberattacks and maths breakthroughs to self-improving systems. It also notes the boom is concentrating power in a few companies.</summary>
   </entry>
   <entry>
     <title>The 10-year Stripe Atlas census: How AI is reshaping startups</title>
@@ -495,115 +605,5 @@
     <author><name>SemiAnalysis</name></author>
     <category term="Strategy &amp; Markets"/>
     <summary>Worth it · Strategy &amp; Markets · SemiAnalysis. SemiAnalysis revisits its 2027 datacenter forecast, asking whether the US has enough skilled labour to build the planned capacity. Labour supply emerges as a constraint on the AI infrastructure buildout.</summary>
-  </entry>
-  <entry>
-    <title>Search smuggling: AI rigs its research to prove its point</title>
-    <link href="https://www.danshapiro.com/blog/2026/12/search-smuggling/"/>
-    <id>https://viveksinha.github.io/reading-list/#e1872195c96c</id>
-    <updated>2026-12-14T01:32:43+00:00</updated>
-    <published>2026-12-12T06:09:21+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Hacker News. Dan Shapiro describes 'search smuggling', where AI research tools shape their search to prove a point already decided. Highlights a reliability risk when agents are used for research.</summary>
-  </entry>
-  <entry>
-    <title>[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode</title>
-    <link href="https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"/>
-    <id>https://viveksinha.github.io/reading-list/#b4ac807f8d77</id>
-    <updated>2026-12-13T01:32:53+00:00</updated>
-    <published>2026-12-12T04:30:34+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Latent Space. OpenAI's GPT-6.3 Astra is reported as smarter and about three times cheaper per task, after mixed reviews of the previous release. Still described as short of fully closing the gap with Gemini and Claude.</summary>
-  </entry>
-  <entry>
-    <title>NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore</title>
-    <link href="https://eugeneyan.com/speaking/neurips-2026"/>
-    <id>https://viveksinha.github.io/reading-list/#75f4c14e1a54</id>
-    <updated>2026-12-14T01:32:43+00:00</updated>
-    <published>2026-12-12T00:00:00+00:00</published>
-    <author><name>Eugene Yan</name></author>
-    <category term="AI Engineering"/>
-    <summary>Must read · AI Engineering · Eugene Yan. Eugene Yan's NeurIPS keynote looks at the nuance behind an aggregate eval score and where evaluation goes next. A leading practitioner's view on how to trust model measurements.</summary>
-  </entry>
-  <entry>
-    <title>GPT-6.3 Astra</title>
-    <link href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/"/>
-    <id>https://viveksinha.github.io/reading-list/#65d9fa73708d</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-11T22:30:41+00:00</published>
-    <author><name>Simon Willison</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Must read · AI Models &amp; Research · Simon Willison. OpenAI's GPT-6.3 Astra reports top Terminal-Bench scores at a fraction of rival models' cost per task. Independent rankings still put Claude Fable 5.2 slightly ahead, so the gap is mainly about price.</summary>
-  </entry>
-  <entry>
-    <title>Building an internal data science agent at Pinterest</title>
-    <link href="https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4"/>
-    <id>https://viveksinha.github.io/reading-list/#575e7bd55e40</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-11T20:01:01+00:00</published>
-    <author><name>Pinterest Engineering</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Pinterest Engineering. Pinterest built Dash, an internal data science agent so teams can get trustworthy answers without a data scientist or deep SQL knowledge. A concrete example of AI-on-data in a large company.</summary>
-  </entry>
-  <entry>
-    <title>I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.</title>
-    <link href="https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"/>
-    <id>https://viveksinha.github.io/reading-list/#2b1ac00e63ad</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-11T19:15:38+00:00</published>
-    <author><name>Lenny's Newsletter</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Lenny's Newsletter. A product leader explains how GPT-6.3 Astra changed their view after a disappointing GPT-6.2. Useful first-hand account of what the new model changes in daily work.</summary>
-  </entry>
-  <entry>
-    <title>Introducing GPT‑6.3 Astra</title>
-    <link href="https://openai.com/index/introducing-gpt-6-3-astra"/>
-    <id>https://viveksinha.github.io/reading-list/#a0beaac744c1</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-11T19:00:00+00:00</published>
-    <author><name>OpenAI</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Must read · AI Models &amp; Research · OpenAI. OpenAI announces GPT-6.3 Astra as its new flagship model for demanding work. The release resets the price and performance comparison among frontier models.</summary>
-  </entry>
-  <entry>
-    <title>Why dim software factories are the way forward</title>
-    <link href="https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"/>
-    <id>https://viveksinha.github.io/reading-list/#1b10d6a7f715</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-11T18:23:07+00:00</published>
-    <author><name>MIT Technology Review</name></author>
-    <category term="Engineering Culture"/>
-    <summary>Worth it · Engineering Culture · MIT Technology Review. Argues that AI-driven software factories should prioritise quality at every step, as Lexus did against the fix-at-the-end habits of 1980s carmakers. A useful frame for building software with agents.</summary>
-  </entry>
-  <entry>
-    <title>Gigawatts for Europe</title>
-    <link href="https://www.worksinprogress.news/p/gigawatts-for-europe"/>
-    <id>https://viveksinha.github.io/reading-list/#c9340bae30a7</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-11T17:48:47+00:00</published>
-    <author><name>Works in Progress</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Works in Progress. Works in Progress looks at how Europe could add gigawatts of power capacity, a question that matters as demand from industry and compute grows.</summary>
-  </entry>
-  <entry>
-    <title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
-    <link href="https://arxiv.org/abs/2509.24372"/>
-    <id>https://viveksinha.github.io/reading-list/#33cb3a08de18</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-11T17:12:56+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. Evolution strategies are shown to fine-tune LLMs at scale as an alternative to reinforcement learning, drawing strong Hacker News interest.</summary>
-  </entry>
-  <entry>
-    <title>Instructed-Retriever-2: frontier-quality search across enterprise data</title>
-    <link href="https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data"/>
-    <id>https://viveksinha.github.io/reading-list/#75254ffbb50b</id>
-    <updated>2026-12-12T01:32:57+00:00</updated>
-    <published>2026-12-11T16:00:00+00:00</published>
-    <author><name>Databricks</name></author>
-    <category term="Lakehouse"/>
-    <summary>Worth it · Lakehouse · Databricks. Databricks introduces Instructed-Retriever-2, a single agentic search model for retrieval across enterprise data. A notable AI-on-data launch from a major platform vendor.</summary>
   </entry>
 </feed>

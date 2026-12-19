@@ -1,12 +1,6 @@
 {
- "date": "2026-12-18",
- "headline": "Anthropic's Claude Conjectures, Elena Verna's 2027 B2B bets, AI engineering trends",
- "text": "Anthropic published Claude Conjectures, an open catalog of biology ideas found with Claude plus up to $100 million in grants. Elena Verna set out her predictions for B2B software in 2027, and Latent Space listed five AI software development trends for 2026. Stripe's survey of Atlas founders shows how AI has changed hiring, fundraising and spending.",
- "picks": [
-  "50a40c75ee0d",
-  "947b3f8e7082",
-  "606349267fad",
-  "ca5b7bd8262a",
-  "e5a779891157"
- ]
+ "date": "2026-12-19",
+ "headline": "Confluent turns Kafka topics into tables; Anthropic previews Rattle",
+ "text": "Confluent launched Lightning Tables, which serve Kafka topics as read-only tables queryable in about 100 ms. Databricks open-sourced Unity Ontology as a context layer for enterprise data, and Anthropic released Rattle, a language with a formally verified parser, as a research preview. StarTree's Pinot year in review says agents are driving more queries against fresher data.",
+ "picks": ["2be5416f1137","b060433a3bc0","5a77f8cdd42c","2942783fb2b9"]
 }
