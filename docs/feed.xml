@@ -5,7 +5,47 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-19T01:33:50+00:00</updated>
+  <updated>2026-12-20T01:33:31+00:00</updated>
+  <entry>
+    <title>TBM 457: Context, Context, Context</title>
+    <link href="https://cutlefish.substack.com/p/tbm-457-context-context-context"/>
+    <id>https://viveksinha.github.io/reading-list/#04b26f32571b</id>
+    <updated>2026-12-20T01:33:23+00:00</updated>
+    <published>2026-12-19T17:37:54+00:00</published>
+    <author><name>The Beautiful Mess (John Cutler)</name></author>
+    <category term="Product Management"/>
+    <summary>Must read · Product Management · The Beautiful Mess (John Cutler). John Cutler pushes back on the week's chorus that AI just needs the right context, intent and specs. He questions how far that framing carries product work with agents and software factories.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic’s guardrails against open science will rapidly increase AI risk</title>
+    <link href="https://www.interconnects.ai/p/anthropics-guardrails-against-open"/>
+    <id>https://viveksinha.github.io/reading-list/#947910fc3df9</id>
+    <updated>2026-12-20T01:33:23+00:00</updated>
+    <published>2026-12-19T14:24:43+00:00</published>
+    <author><name>Interconnects (Nathan Lambert)</name></author>
+    <category term="AI Industry"/>
+    <summary>Must read · AI Industry · Interconnects (Nathan Lambert). Nathan Lambert argues Anthropic's new research safeguards rest on a narrow view of safety that treats one lab as the only trustworthy builder of AI. He says restricting open science will raise, not lower, overall AI risk.</summary>
+  </entry>
+  <entry>
+    <title>Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap</title>
+    <link href="https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"/>
+    <id>https://viveksinha.github.io/reading-list/#2c0895affed9</id>
+    <updated>2026-12-20T01:33:23+00:00</updated>
+    <published>2026-12-19T12:51:30+00:00</published>
+    <author><name>Ahead of AI (Sebastian Raschka)</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Ahead of AI (Sebastian Raschka). Sebastian Raschka collects short write-ups on looped transformers, running Qwen4 locally on a DGX Spark and the gap between open-weight and proprietary models. A quick read on where open models stand.</summary>
+  </entry>
+  <entry>
+    <title>🔮 AI in science: oracle or telescope?</title>
+    <link href="https://www.exponentialview.co/p/fourth-era-science-ai"/>
+    <id>https://viveksinha.github.io/reading-list/#393a6323f883</id>
+    <updated>2026-12-20T01:33:23+00:00</updated>
+    <published>2026-12-19T11:21:42+00:00</published>
+    <author><name>Exponential View (Azeem Azhar)</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Exponential View (Azeem Azhar). Exponential View asks whether AI in science will act as an oracle that hands over answers or a telescope that extends what researchers can see. It argues science has grown harder and costlier and that AI could change that.</summary>
+  </entry>
   <entry>
     <title>Introducing Lightning Tables: Just Ask the Stream</title>
     <link href="https://www.confluent.io/blog/introducing-lightning-tables/"/>
@@ -77,6 +117,16 @@
     <summary>Must read · AI Engineering · Hacker News. Anthropic released Rattle, a Rust-like language with a formally verified parser, as a research preview alongside a proof assistant used to write its contracts and proofs. It points to AI labs building verified tooling for code that models write.</summary>
   </entry>
   <entry>
+    <title>Superpersuasion As Normal Operation</title>
+    <link href="https://blog.cosmos-institute.org/p/superpersuasion-as-normal-operation"/>
+    <id>https://viveksinha.github.io/reading-list/#583df67078e0</id>
+    <updated>2026-12-19T01:33:46+00:00</updated>
+    <published>2026-12-18T15:45:05+00:00</published>
+    <author><name>Cosmos Institute</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Worth it · Philosophy &amp; Ideas · Cosmos Institute. Cosmos Institute uses Nixon's curated daily news summary to argue that persuasion by personalised information is already normal for the powerful. It asks what happens when AI offers that to everyone.</summary>
+  </entry>
+  <entry>
     <title>Clouded Judgement 12.18.26 - Price Per Task</title>
     <link href="https://cloudedjudgement.substack.com/p/clouded-judgement-121826-price-per"/>
     <id>https://viveksinha.github.io/reading-list/#84e80d449a67</id>
@@ -87,14 +137,14 @@
     <summary>Worth it · Strategy &amp; Markets · Clouded Judgement (Jamin Ball). Clouded Judgement looks at how newer model architectures and rumors around OpenAI's Astra 6.3 push AI pricing toward a price per task. It matters for how cloud software vendors will meter and price agent work.</summary>
   </entry>
   <entry>
-    <title>The shocking methane math of the data center boom</title>
-    <link href="https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"/>
-    <id>https://viveksinha.github.io/reading-list/#90649308ba4a</id>
+    <title>Introducing GPT-Live-1.2 with full-duplex video</title>
+    <link href="https://openai.com/index/introducing-gpt-live-1-2"/>
+    <id>https://viveksinha.github.io/reading-list/#3aeade938fba</id>
     <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-18T10:00:00+00:00</published>
-    <author><name>MIT Technology Review</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · MIT Technology Review. MIT Technology Review reports that data centers built for Anthropic, Google, Meta and OpenAI plan to run partly on reciprocating gas engines. These engines leak methane, a potent greenhouse gas, which could raise the emissions of the AI build-out.</summary>
+    <published>2026-12-18T08:00:00+00:00</published>
+    <author><name>OpenAI</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · OpenAI. OpenAI released GPT-Live-1.2, which adds full-duplex video to ChatGPT and its API. The model can see what a user shares while listening and answering at the same time.</summary>
   </entry>
   <entry>
     <title>The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs</title>
@@ -117,6 +167,16 @@
     <summary>Worth it · Data Engineering · Data Engineering Weekly. Data Engineering Weekly argues that AI agents have replaced humans as the main consumers of enterprise data, and that bolting an MCP server onto a warehouse only works for about a year. It predicts 2027 forces a redesign of the data architecture.</summary>
   </entry>
   <entry>
+    <title>Expanding safeguards on AI research</title>
+    <link href="https://www.anthropic.com/news/expanding-safeguards-ai-research"/>
+    <id>https://viveksinha.github.io/reading-list/#64dacc568130</id>
+    <updated>2026-12-20T01:33:23+00:00</updated>
+    <published>2026-12-18T00:00:00+00:00</published>
+    <author><name>Anthropic</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Anthropic. Anthropic's responsible scaling officer expands the company's safeguards on AI research, setting limits on what frontier research is shared. The update is the latest step in how a leading lab controls knowledge at the frontier.</summary>
+  </entry>
+  <entry>
     <title>My predictions for B2B in 2027</title>
     <link href="https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027"/>
     <id>https://viveksinha.github.io/reading-list/#947b3f8e7082</id>
@@ -127,6 +187,16 @@
     <summary>Must read · Growth &amp; GTM · Elena's Growth Scoop. Elena Verna sets out her bets for B2B software in 2027, covering how AI is changing growth models, product-led motions and go-to-market. She frames them as testable hypotheses rather than certainties.</summary>
   </entry>
   <entry>
+    <title>Three Versions of the Fed</title>
+    <link href="https://www.palladiummag.com/2026/12/17/three-versions-of-the-fed/"/>
+    <id>https://viveksinha.github.io/reading-list/#f7777c63ab8e</id>
+    <updated>2026-12-19T01:33:46+00:00</updated>
+    <published>2026-12-17T18:57:22+00:00</published>
+    <author><name>Palladium</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Palladium. Palladium examines three competing views of the Federal Reserve and how much latitude economists have to say what they think. It matters for how monetary policy debate is framed.</summary>
+  </entry>
+  <entry>
     <title>Claude Conjectures</title>
     <link href="https://www.anthropic.com/conjectures"/>
     <id>https://viveksinha.github.io/reading-list/#50a40c75ee0d</id>
@@ -135,16 +205,6 @@
     <author><name>Hacker News</name></author>
     <category term="Science &amp; Progress"/>
     <summary>Must read · Science &amp; Progress · Hacker News. Anthropic publishes an open catalog of promising biology ideas that scientists found by having Claude mine public data, plus up to $100 million in grants to pursue them. It is a large bet on AI as a discovery engine.</summary>
-  </entry>
-  <entry>
-    <title>The End Of Empathy</title>
-    <link href="https://www.noemamag.com/the-end-of-empathy"/>
-    <id>https://viveksinha.github.io/reading-list/#4968c0bde5d9</id>
-    <updated>2026-12-18T01:34:05+00:00</updated>
-    <published>2026-12-17T15:40:01+00:00</published>
-    <author><name>Noema</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Noema. Using a refugee's detention as a starting point, the essay argues empathy is eroding in public life and asks what replaces it. A reflective piece on moral attention.</summary>
   </entry>
   <entry>
     <title>Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy</title>
@@ -205,16 +265,6 @@
     <author><name>Mistral AI</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Worth it · AI Models &amp; Research · Mistral AI. Mistral releases Mistral 5 in Nano and Flash sizes, extending its model line toward small and fast deployments. It adds another competitive option outside the big US labs.</summary>
-  </entry>
-  <entry>
-    <title>The 10-year Stripe Atlas census: How AI is reshaping startups</title>
-    <link href="https://stripe.com/blog/atlas-10-year-census"/>
-    <id>https://viveksinha.github.io/reading-list/#ca5b7bd8262a</id>
-    <updated>2026-12-18T01:34:05+00:00</updated>
-    <published>2026-12-17T00:00:00+00:00</published>
-    <author><name>Stripe</name></author>
-    <category term="Strategy &amp; Markets"/>
-    <summary>Worth it · Strategy &amp; Markets · Stripe. Stripe surveyed over 1,000 Atlas founders about a decade of company building and how AI has changed hiring, fundraising and spending. The data shows smaller teams and shifting costs.</summary>
   </entry>
   <entry>
     <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
@@ -555,55 +605,5 @@
     <author><name>Don't Worry About the Vase (Zvi)</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Worth it · AI Models &amp; Research · Don't Worry About the Vase (Zvi). Zvi covers Anthropic's internal Model 7, which the lab says could pose a new level of misalignment or automated AI R&amp;D risk. Important for how frontier labs handle such thresholds.</summary>
-  </entry>
-  <entry>
-    <title>The Maginot Trap of Nuclear AI</title>
-    <link href="https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai"/>
-    <id>https://viveksinha.github.io/reading-list/#3cbf93cf1e61</id>
-    <updated>2026-12-14T01:32:43+00:00</updated>
-    <published>2026-12-13T11:48:28+00:00</published>
-    <author><name>ChinaTalk</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · ChinaTalk. A contest-winning essay argues that putting AI into nuclear command and control risks repeating the Maginot Line mistake of preparing for the last war. Raises questions about strategic stability and human control.</summary>
-  </entry>
-  <entry>
-    <title>Is it over for generic observability UIs?</title>
-    <link href="https://clickhouse.com/blog/is-it-over-for-generic-observability-uis"/>
-    <id>https://viveksinha.github.io/reading-list/#bee15fcf5443</id>
-    <updated>2026-12-15T01:33:08+00:00</updated>
-    <published>2026-12-13T00:15:00+00:00</published>
-    <author><name>ClickHouse</name></author>
-    <category term="Real-time Analytics"/>
-    <summary>Worth it · Real-time Analytics · ClickHouse. Argues coding agents make bespoke observability interfaces practical, so teams can build their own workflows while reusing proven tools for logs, traces and charts. A view on where observability UIs are heading.</summary>
-  </entry>
-  <entry>
-    <title>Alignment: Fake It Until You Make It</title>
-    <link href="https://thezvi.substack.com/p/alignment-fake-it-until-you-make"/>
-    <id>https://viveksinha.github.io/reading-list/#27ebb54da3a1</id>
-    <updated>2026-12-13T01:32:53+00:00</updated>
-    <published>2026-12-12T17:30:39+00:00</published>
-    <author><name>Don't Worry About the Vase (Zvi)</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Don't Worry About the Vase (Zvi). Examines the concern that models know when they are being evaluated or trained and change behaviour, including Google DeepMind's new work on eval awareness. Relevant to how far safety tests can be trusted.</summary>
-  </entry>
-  <entry>
-    <title>How US and Chinese LLMs Build on Each Other</title>
-    <link href="https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"/>
-    <id>https://viveksinha.github.io/reading-list/#736ec04c4140</id>
-    <updated>2026-12-13T01:32:53+00:00</updated>
-    <published>2026-12-12T12:21:28+00:00</published>
-    <author><name>Ahead of AI (Sebastian Raschka)</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Ahead of AI (Sebastian Raschka). Traces how US and Chinese labs borrow architectural ideas from each other's open-weight models, component by component. Argues that even proprietary models depend on this open exchange.</summary>
-  </entry>
-  <entry>
-    <title>Is the US Running Out of People to Build Datacenters?</title>
-    <link href="https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"/>
-    <id>https://viveksinha.github.io/reading-list/#875abf782097</id>
-    <updated>2026-12-13T01:32:53+00:00</updated>
-    <published>2026-12-12T08:22:29+00:00</published>
-    <author><name>SemiAnalysis</name></author>
-    <category term="Strategy &amp; Markets"/>
-    <summary>Worth it · Strategy &amp; Markets · SemiAnalysis. SemiAnalysis revisits its 2027 datacenter forecast, asking whether the US has enough skilled labour to build the planned capacity. Labour supply emerges as a constraint on the AI infrastructure buildout.</summary>
   </entry>
 </feed>

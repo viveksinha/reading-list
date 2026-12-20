@@ -1,5 +1,331 @@
 [
  {
+  "id": "23904829fbf7",
+  "title": "Cancel Claude and Keep AI Research Open",
+  "url": "https://dumpclaude.com/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-19T21:29:21+00:00",
+  "summary": "A Hacker News thread argues for keeping AI research open in response to Anthropic's safeguards on research. It reflects the debate over how much frontier work should be shared.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "open-research",
+   "policy"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50970379",
+  "points": 219,
+  "story": "anthropic-ai-safeguards",
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://dumpclaude.com/assets/share.png",
+  "minutes": 1
+ },
+ {
+  "id": "04b26f32571b",
+  "title": "TBM 457: Context, Context, Context",
+  "url": "https://cutlefish.substack.com/p/tbm-457-context-context-context",
+  "source": "The Beautiful Mess (John Cutler)",
+  "source_id": "beautiful-mess",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-19T17:37:54+00:00",
+  "summary": "John Cutler pushes back on the week's chorus that AI just needs the right context, intent and specs. He questions how far that framing carries product work with agents and software factories.",
+  "category": "Product Management",
+  "importance": 3,
+  "tags": [
+   "ai",
+   "context",
+   "product-craft"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!9frL!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7f4273f-ea60-4d11-8d96-3a561857e1e9_2600x1900.png",
+  "minutes": 14
+ },
+ {
+  "id": "3da340162b45",
+  "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+  "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+  "source": "Lenny's Newsletter",
+  "source_id": "lenny",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-19T16:10:03+00:00",
+  "summary": "A weekly roundup of product community advice on taming AI-generated sprawl, AI career anxiety and related topics. It is a subscriber-only digest.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "community",
+   "ai",
+   "careers"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!KxHU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ca8352-9571-4b81-b041-52374176f4fc_2912x1456.png",
+  "minutes": 0
+ },
+ {
+  "id": "0e1e1ea9a340",
+  "title": "No Economy Has a Size",
+  "url": "https://www.palladiummag.com/2026/12/19/no-economy-has-a-size/",
+  "source": "Palladium",
+  "source_id": "palladium",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-19T16:04:23+00:00",
+  "summary": "Argues that headline claims about the 'size' of economies, such as China versus the US, depend on contested methods and have no single meaning. Useful as a caution on comparing national economies.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "economics",
+   "gdp",
+   "china"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://pdmedia.b-cdn.net/2026/12/neues-museum-3x2-1-scaled.jpg",
+  "minutes": 12
+ },
+ {
+  "id": "6a16d88ca434",
+  "title": "Trying to Avoid RSI and Misalignment",
+  "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-19T15:49:08+00:00",
+  "summary": "Zvi covers OpenAI's statement that it is not pursuing full recursive self-improvement and doubts that such statements can actually prevent it. The post also rounds up the week's misalignment and acceleration news.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "recursive-self-improvement",
+   "alignment",
+   "openai"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!ovQP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22faf688-b1d9-43f0-ab1f-d30f28b895ae_884x671.png",
+  "minutes": 34
+ },
+ {
+  "id": "947910fc3df9",
+  "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+  "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+  "source": "Interconnects (Nathan Lambert)",
+  "source_id": "interconnects",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-19T14:24:43+00:00",
+  "summary": "Nathan Lambert argues Anthropic's new research safeguards rest on a narrow view of safety that treats one lab as the only trustworthy builder of AI. He says restricting open science will raise, not lower, overall AI risk.",
+  "category": "AI Industry",
+  "importance": 3,
+  "tags": [
+   "anthropic",
+   "open-science",
+   "ai-risk"
+  ],
+  "story": "anthropic-ai-safeguards",
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!v59Q!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png",
+  "minutes": 12
+ },
+ {
+  "id": "c8674f293dc3",
+  "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+  "url": "https://twitter.com/mark_k/status/2134189805395120497",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-19T14:06:24+00:00",
+  "summary": "A widely upvoted post criticises Anthropic's research restrictions as a threat to scientific freedom. It is the community reaction to the lab's safeguards update.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "open-science",
+   "policy"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50965083",
+  "points": 1999,
+  "story": "anthropic-ai-safeguards",
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "1f38fae9d1a0",
+  "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+  "url": "https://spectrum.ieee.org/california-deepfake-law",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-19T14:00:01+00:00",
+  "summary": "California is requiring large technology platforms to label media so that deepfakes can be identified. The piece outlines the law against a backdrop of fast-growing deepfake fraud.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "deepfakes",
+   "law"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://spectrum.ieee.org/media-library/image.png?id=68899479&width=1200&height=600&coordinates=0%2C143%2C0%2C144",
+  "minutes": 4
+ },
+ {
+  "id": "92c3c7709d0a",
+  "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+  "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-19T13:39:22+00:00",
+  "summary": "A discussion of reports in which former employees say OpenAI and Anthropic put winning the race ahead of safety. It adds to debate over how the leading labs balance speed and caution.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "anthropic",
+   "safety"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50964854",
+  "points": 322,
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
+  "minutes": 6
+ },
+ {
+  "id": "0117f3431270",
+  "title": "Reading List 12/19/26",
+  "url": "https://www.construction-physics.com/p/reading-list-121926",
+  "source": "Construction Physics (Brian Potter)",
+  "source_id": "construction-physics",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-19T13:02:24+00:00",
+  "summary": "Brian Potter's weekly roundup of news and links on construction, infrastructure and building technology.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "infrastructure",
+   "construction",
+   "weekly"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!sguG!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcdf99451-b4b1-4782-9bd1-93c2891aa099_866x573.png",
+  "minutes": 3
+ },
+ {
+  "id": "2c0895affed9",
+  "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+  "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+  "source": "Ahead of AI (Sebastian Raschka)",
+  "source_id": "ahead-of-ai",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-19T12:51:30+00:00",
+  "summary": "Sebastian Raschka collects short write-ups on looped transformers, running Qwen4 locally on a DGX Spark and the gap between open-weight and proprietary models. A quick read on where open models stand.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "llm",
+   "open-weight",
+   "architecture"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!lb_1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1050617f-6dc3-46d0-8dec-0d3981fd9605_2912x1632.png",
+  "minutes": 25
+ },
+ {
+  "id": "393a6323f883",
+  "title": "🔮 AI in science: oracle or telescope?",
+  "url": "https://www.exponentialview.co/p/fourth-era-science-ai",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-19T11:21:42+00:00",
+  "summary": "Exponential View asks whether AI in science will act as an oracle that hands over answers or a telescope that extends what researchers can see. It argues science has grown harder and costlier and that AI could change that.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "ai",
+   "science",
+   "research"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://substackcdn.com/image/youtube/w_728,c_limit/wBEnCmxOqOw",
+  "minutes": 6
+ },
+ {
+  "id": "9ba928d6201d",
+  "title": "How to Build a Software Factory as a PM",
+  "url": "https://www.news.aakashg.com/p/sentry-software-factory",
+  "source": "Product Growth (Aakash Gupta)",
+  "source_id": "product-growth",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-19T06:30:09+00:00",
+  "summary": "Argues that product managers now asked to build need their own point of view on AI software-factory approaches. A practical take on the PM role shifting toward building.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "ai",
+   "pm",
+   "builders"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Entz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2da92e7e-a213-4341-8914-e311fe0116f6_1456x971.png",
+  "minutes": 11
+ },
+ {
+  "id": "6ec7d4fe5998",
+  "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+  "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-19T06:17:33+00:00",
+  "summary": "AINews roundup of live, full-duplex AI from OpenAI, Google and Thinking Machines, plus other news of the week.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "duplex",
+   "voice",
+   "openai",
+   "google"
+  ],
+  "story": "gemini-live",
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://latent.space/og/card/post/ainews-gpt-live-1-2/b6828099751af8362e907b9db563d8493a38eb2c339b7099910d29fe4caede3b.png",
+  "minutes": 40
+ },
+ {
+  "id": "2761f3df44f7",
+  "title": "The internet failed as a social technology",
+  "url": "https://www.noahpinion.blog/p/the-internet-failed-as-a-social-technology",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-19T01:32:00+00:00",
+  "summary": "Noah Smith argues the internet failed as a social technology, taking up the debate over online friendship. He links it to how people lost places where everybody knows their name.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "internet",
+   "society",
+   "friendship"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!pjOe!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F52e79e10-0827-43c1-94bf-dc016e9232c8_934x699.jpeg",
+  "minutes": 10
+ },
+ {
   "id": "e254d5fb86b5",
   "title": "What the acid taught me",
   "url": "https://philosophybear.substack.com/p/what-the-acid-taught-me",
@@ -108,6 +434,50 @@
   "minutes": 47
  },
  {
+  "id": "dee40dade2b0",
+  "title": "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups",
+  "url": "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-18T21:01:12+00:00",
+  "summary": "Maria Popova draws on a young Oliver Sacks's medical research to reflect on heartbreak and its roots in evolutionary history.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "emotion",
+   "heartbreak",
+   "science"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2026/02/lyrebird_TheMarginalian_cr.jpg?fit=1200%2C630&ssl=1",
+  "minutes": 4
+ },
+ {
+  "id": "a112d738e686",
+  "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+  "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-18T20:30:37+00:00",
+  "summary": "A leader of Google's AI interpretability team says in a widely shared post that they have resigned after three years. It adds to the stream of departures from frontier labs.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "interpretability",
+   "google",
+   "safety"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50956920",
+  "points": 156,
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "053ba836eda7",
   "title": "Evidence of distillation in AI models’ outputs",
   "url": "https://epochai.substack.com/p/evidence-of-distillation-in-ai-models",
@@ -126,9 +496,9 @@
    "anthropic"
   ],
   "added": "2026-12-19T01:33:46+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!gtzy!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe58035c8-2d45-435e-9492-a57970f15df5_1230x693.png",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
  },
  {
   "id": "81969014cfb0",
@@ -176,6 +546,27 @@
   "minutes": 8
  },
  {
+  "id": "9254923d3d64",
+  "title": "Bertrand Russell on the Two Ingredients of Sanity in a Crazy World",
+  "url": "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-18T17:27:28+00:00",
+  "summary": "The Marginalian revisits Bertrand Russell on the two ingredients of sanity in a chaotic world, set against Baldwin's point that every age feels hard.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "sanity",
+   "bertrand-russell",
+   "meaning"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2016/05/bertrandrussell3-1.jpg?fit=872%2C458&ssl=1",
+  "minutes": 3
+ },
+ {
   "id": "d4c47885a812",
   "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
   "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
@@ -216,9 +607,9 @@
    "progress"
   ],
   "added": "2026-12-19T01:33:46+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!b-OS!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.5747!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe722f968-f00a-47e7-90a4-d57e73e858fb_1702x1334.png",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "fb9ba942e81c",
@@ -279,14 +670,13 @@
   "published": "2026-12-18T15:45:05+00:00",
   "summary": "Cosmos Institute uses Nixon's curated daily news summary to argue that persuasion by personalised information is already normal for the powerful. It asks what happens when AI offers that to everyone.",
   "category": "Philosophy & Ideas",
-  "importance": 1,
+  "importance": 2,
   "tags": [
    "ai-philosophy",
    "persuasion",
    "power"
   ],
   "added": "2026-12-19T01:33:46+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!YQOl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68d9f5ed-6073-4440-992b-2125874da765_2048x1120.png",
   "minutes": 12
  },
@@ -330,9 +720,52 @@
    "podcast"
   ],
   "added": "2026-12-19T01:33:46+00:00",
-  "capped_from": 2,
   "image": "https://latent.space/og/card/post/atlassian/8bf039c6f46dd90f8f9000e7376bb87510575a4f580d82a1d1b620f33e76bcec.png",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 2
+ },
+ {
+  "id": "6558275aa417",
+  "title": "Why Does Nature Rhyme?",
+  "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+  "source": "Quanta Magazine",
+  "source_id": "quanta",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-18T14:37:27+00:00",
+  "summary": "Quanta explores why equations from unrelated areas of physics keep taking the same form. It looks at what such recurring patterns say about the universe.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "physics",
+   "mathematics",
+   "patterns"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Social.jpg",
+  "minutes": 8
+ },
+ {
+  "id": "c3271bb2f083",
+  "title": "Why won’t California burn?",
+  "url": "https://www.worksinprogress.news/p/why-wont-california-burn",
+  "source": "Works in Progress",
+  "source_id": "works-in-progress",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-18T14:09:53+00:00",
+  "summary": "A Works in Progress column on California's wildfires and why some forests do not burn. It blends personal experience with forest management history.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "wildfire",
+   "forests",
+   "california"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!ZDUY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f2a1141-c611-412f-8807-d5d27d973838_2640x1760.jpeg",
+  "minutes": 7
  },
  {
   "id": "84e80d449a67",
@@ -357,6 +790,90 @@
   "minutes": 8
  },
  {
+  "id": "5e8123047fa4",
+  "title": "Why Tonga Is Betting on Underwater Volcano Power",
+  "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-18T14:00:01+00:00",
+  "summary": "Tonga wants to replace imported diesel for electricity with power from an underwater volcano. The piece looks at the engineering and economics of the bet.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "energy",
+   "geothermal",
+   "islands"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68899187&width=1200&height=600&coordinates=0%2C312%2C0%2C313",
+  "minutes": 4
+ },
+ {
+  "id": "20cbd02f85e3",
+  "title": "Weekly Dose of Optimism #224",
+  "url": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+  "source": "Not Boring (Packy McCormick)",
+  "source_id": "not-boring",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-18T13:55:05+00:00",
+  "summary": "Not Boring's weekly roundup of good news in technology and science.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "optimism",
+   "progress",
+   "weekly"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!DhVp!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe746e215-407e-4c83-9aa8-9ae96f00ff03_1200x600.gif",
+  "minutes": 13
+ },
+ {
+  "id": "d79dabce70f4",
+  "title": "The happiest people in the world?",
+  "url": "https://psyche.co/videos/is-finland-the-worlds-happiest-country-it-depends-on-what-you-ask",
+  "source": "Psyche",
+  "source_id": "psyche",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-18T11:01:00+00:00",
+  "summary": "Shows that the famous happiest-country ranking rests on a single survey question and that asking another puts a very different country on top.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "happiness",
+   "surveys",
+   "measurement"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://images.aeonmedia.co/images/b240f0c0-49d9-4442-9ade-297193ba50cb/the-happiest-people-in-the-world-landscape-2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=jpeg",
+  "minutes": 1
+ },
+ {
+  "id": "7512e547e796",
+  "title": "Notes on lucidity",
+  "url": "https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap",
+  "source": "Psyche",
+  "source_id": "psyche",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-18T11:00:00+00:00",
+  "summary": "A writer describes how learning to lucid dream let consciousness stretch into sleep. A personal essay on mind and awareness.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "consciousness",
+   "dreaming",
+   "mind"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://images.aeonmedia.co/images/345b01b7-de4c-4c4e-9538-e3cea1c25d49/sz-rafael-de-nadai-a-uyhn_zt9o-unsplash.jpg?top=0&left=0&cropWidth=2576&cropHeight=1449&width=1200&quality=75&format=jpeg",
+  "minutes": 9
+ },
+ {
   "id": "90649308ba4a",
   "title": "The shocking methane math of the data center boom",
   "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
@@ -367,7 +884,7 @@
   "published": "2026-12-18T10:00:00+00:00",
   "summary": "MIT Technology Review reports that data centers built for Anthropic, Google, Meta and OpenAI plan to run partly on reciprocating gas engines. These engines leak methane, a potent greenhouse gas, which could raise the emissions of the AI build-out.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "climate",
    "energy",
@@ -376,7 +893,29 @@
   ],
   "added": "2026-12-19T01:33:46+00:00",
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
-  "minutes": 8
+  "minutes": 8,
+  "capped_from": 2
+ },
+ {
+  "id": "36bca671ffcc",
+  "title": "Why people aren’t always on board with longevity research",
+  "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-18T10:00:00+00:00",
+  "summary": "Looks at why many people are not on board with longevity research. It traces the ethical and social objections.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "longevity",
+   "biotech",
+   "ageing"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_CheckUp.jpg?resize=1200,600",
+  "minutes": 3
  },
  {
   "id": "1ac17e5a29e6",
@@ -398,9 +937,9 @@
   "discussion_url": "https://news.ycombinator.com/item?id=50948647",
   "points": 482,
   "added": "2026-12-19T01:33:46+00:00",
-  "capped_from": 2,
   "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
-  "minutes": 14
+  "minutes": 14,
+  "capped_from": 2
  },
  {
   "id": "06b031cf0cb4",
@@ -455,7 +994,7 @@
   "published": "2026-12-18T08:00:00+00:00",
   "summary": "OpenAI released GPT-Live-1.2, which adds full-duplex video to ChatGPT and its API. The model can see what a user shares while listening and answering at the same time.",
   "category": "AI Models & Research",
-  "importance": 1,
+  "importance": 2,
   "tags": [
    "openai",
    "voice",
@@ -463,9 +1002,9 @@
    "realtime"
   ],
   "added": "2026-12-19T01:33:46+00:00",
-  "capped_from": 2,
   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
-  "minutes": 7
+  "minutes": 7,
+  "story": "gemini-live"
  },
  {
   "id": "ed620659a207",
@@ -486,7 +1025,8 @@
   ],
   "added": "2026-12-19T01:33:46+00:00",
   "image": "https://charonhub.deeplearning.ai/content/images/2026/12/Andrews-Letter-2026.12.18.webp",
-  "minutes": 10
+  "minutes": 10,
+  "story": "gemini-live"
  },
  {
   "id": "fc62c9ed4460",
@@ -642,6 +1182,69 @@
   "minutes": 1
  },
  {
+  "id": "64dacc568130",
+  "title": "Expanding safeguards on AI research",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "source": "Anthropic",
+  "source_id": "anthropic",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-18T00:00:00+00:00",
+  "summary": "Anthropic's responsible scaling officer expands the company's safeguards on AI research, setting limits on what frontier research is shared. The update is the latest step in how a leading lab controls knowledge at the frontier.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "anthropic",
+   "safety",
+   "open-research"
+  ],
+  "story": "anthropic-ai-safeguards",
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+  "minutes": 6
+ },
+ {
+  "id": "d2629a22ee7c",
+  "title": "Top of the Charts: our most popular work in 2026",
+  "url": "https://ourworldindata.org/top-of-the-charts-2026",
+  "source": "Our World in Data",
+  "source_id": "owid",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-18T00:00:00+00:00",
+  "summary": "Our World in Data looks back at its most popular charts, articles and data insights of 2026.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "data",
+   "charts",
+   "year-in-review"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/c5bf0f3c-f8e0-41a9-2c49-835e9ebe9100/public",
+  "minutes": 14
+ },
+ {
+  "id": "02e4450132be",
+  "title": "Load-Bearing",
+  "url": "https://www.astralcodexten.com/p/load-bearing",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-17T22:42:33+00:00",
+  "summary": "An Astral Codex Ten essay on what is load-bearing in belief and society.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "rationality",
+   "society"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!jpTr!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa54f9d82-b324-44ea-a320-a5d6591a9ad4_697x465.png",
+  "minutes": 0
+ },
+ {
   "id": "947b3f8e7082",
   "title": "My predictions for B2B in 2027",
   "url": "https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027",
@@ -694,14 +1297,13 @@
   "published": "2026-12-17T18:57:22+00:00",
   "summary": "Palladium examines three competing views of the Federal Reserve and how much latitude economists have to say what they think. It matters for how monetary policy debate is framed.",
   "category": "Science & Progress",
-  "importance": 1,
+  "importance": 2,
   "tags": [
    "economics",
    "federal-reserve",
    "policy"
   ],
   "added": "2026-12-19T01:33:46+00:00",
-  "capped_from": 2,
   "image": "https://pdmedia.b-cdn.net/2026/12/Eagle_statue_-_Eccles_Building.jpg",
   "minutes": 29
  },
@@ -793,6 +1395,48 @@
   "story": "claude-conjectures"
  },
  {
+  "id": "067189f9d6ae",
+  "title": "How Databricks runs 700+ software factories on Omnigent",
+  "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-17T17:00:00+00:00",
+  "summary": "Databricks describes running more than 700 agent-driven software factories on an internal platform called Omnigent. The pitch is automations that repeat a task every time an event fires.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "automation",
+   "databricks"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://www.databricks.com/sites/default/files/blog_images/how-databricks-runs-700-software-factories-on-blog-img-og.png",
+  "minutes": 8
+ },
+ {
+  "id": "16e7da337587",
+  "title": "Inside the Amazon OpenSearch Service optimized engine",
+  "url": "https://aws.amazon.com/blogs/big-data/inside-the-amazon-opensearch-service-optimized-engine/",
+  "source": "AWS Big Data",
+  "source_id": "aws-bigdata",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-17T16:09:17+00:00",
+  "summary": "AWS describes the Amazon OpenSearch Service optimized engine, which runs filters and aggregations over log data in a columnar format. It lets one query combine full-text search and analytics.",
+  "category": "Real-time Analytics",
+  "importance": 1,
+  "tags": [
+   "opensearch",
+   "logs",
+   "columnar"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/14/BDB-6413-featured-image-1121x630.png",
+  "minutes": 16
+ },
+ {
   "id": "4968c0bde5d9",
   "title": "The End Of Empathy",
   "url": "https://www.noemamag.com/the-end-of-empathy",
@@ -803,7 +1447,7 @@
   "published": "2026-12-17T15:40:01+00:00",
   "summary": "Using a refugee's detention as a starting point, the essay argues empathy is eroding in public life and asks what replaces it. A reflective piece on moral attention.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ethics",
    "empathy",
@@ -811,7 +1455,8 @@
   ],
   "added": "2026-12-18T01:34:05+00:00",
   "image": "https://noemamag.imgix.net/2026/12/dagou-final-file.jpeg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=2ac0c707c5667670af718ab2c6b11b8b",
-  "minutes": 32
+  "minutes": 32,
+  "capped_from": 2
  },
  {
   "id": "e8f113140782",
@@ -1050,6 +1695,28 @@
   "minutes": 7
  },
  {
+  "id": "f312c33febee",
+  "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+  "url": "https://huggingface.co/papers/2612.29132",
+  "source": "Hugging Face Papers",
+  "source_id": "hf-papers",
+  "group": "ai",
+  "kind": "paper",
+  "published": "2026-12-17T11:56:37+00:00",
+  "summary": "A paper proposes explicit recursive self-improvement through nested loops, in which AI systems improve their own methods as well as task results.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "recursive-self-improvement",
+   "research",
+   "agents"
+  ],
+  "points": 50,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29132.png",
+  "added": "2026-12-20T01:33:23+00:00",
+  "minutes": 7
+ },
+ {
   "id": "41788c88ff05",
   "title": "Matt Darden to lead Globe Life alone after Frank Svoboda's retirement in April 2027",
   "url": "https://www.insurancebusinessmag.com/us/news/life-insurance/matt-darden-to-lead-globe-life-alone-after-frank-svobodas-retirement-in-april-2027-601474.aspx",
@@ -1071,6 +1738,27 @@
   "minutes": 3
  },
  {
+  "id": "24fb6edf8f78",
+  "title": "The search for dark matter",
+  "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
+  "source": "Aeon",
+  "source_id": "aeon",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-17T11:01:00+00:00",
+  "summary": "Explains that something holds galaxies together and that we know a lot about it, yet we still do not know what it is. A primer on the dark matter search.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "physics",
+   "dark-matter",
+   "cosmology"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://images.aeonmedia.co/images/450cde4a-6981-4990-90e4-75438a0a19aa/the-search-for-dark-matter-landscape-1.jpg?width=1200&quality=75&format=jpeg",
+  "minutes": 1
+ },
+ {
   "id": "2a44c2e8c04d",
   "title": "The afterlife of certainty",
   "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
@@ -1090,6 +1778,27 @@
   "added": "2026-12-18T01:34:05+00:00",
   "image": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=1200&quality=75&format=jpeg",
   "minutes": 19
+ },
+ {
+  "id": "44fd3a0e109e",
+  "title": "Why is the world so worried about China’s control of rare earths?",
+  "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-17T11:00:00+00:00",
+  "summary": "Explains why G20 leaders are worried about China's control of rare earths. Covers the supply-chain stakes for technology and industry.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "rare-earths",
+   "china",
+   "supply-chain"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rare-earth-china.jpg?resize=1200,600",
+  "minutes": 3
  },
  {
   "id": "4b0a757eb48e",
@@ -1177,7 +1886,29 @@
   "points": 711,
   "added": "2026-12-18T01:34:05+00:00",
   "image": "",
-  "minutes": 0
+  "minutes": 0,
+  "story": "anthropic-ai-safeguards"
+ },
+ {
+  "id": "80753d550c14",
+  "title": "Military Readiness in an Age of Contractor-Managed Infrastructure",
+  "url": "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/",
+  "source": "War on the Rocks",
+  "source_id": "war-on-the-rocks",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-17T09:00:12+00:00",
+  "summary": "After a run of outages at major firms and a national flight-system failure, the author asks what contractor-managed digital infrastructure means for military readiness. Officials found no sign of hostile action.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "infrastructure",
+   "resilience"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-49104-f1b0f14f5272.jpg",
+  "minutes": 13
  },
  {
   "id": "dc5b507735c8",
@@ -1395,6 +2126,27 @@
   ],
   "story": "doj-delaware-life",
   "added": "2026-12-18T01:34:05+00:00",
+  "image": "",
+  "minutes": 1
+ },
+ {
+  "id": "fe03052298ea",
+  "title": "A Newcomer’s Plan for Stocking America’s Annuity Shelves",
+  "url": "https://www.winkintel.com/2026/12/a-newcomers-plan-for-stocking-americas-annuity-shelves/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T02:57:12+00:00",
+  "summary": "Wink's Moore responds to a newcomer's plan for stocking annuity shelves, arguing the market now holds mispriced product as carriers chase share. A read on pricing and distribution pressure.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "distribution",
+   "fia",
+   "pricing"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
   "image": "",
   "minutes": 1
  },
@@ -1675,6 +2427,27 @@
   "minutes": 0
  },
  {
+  "id": "843885388913",
+  "title": "A Larger Language Model for Framing Lifetime Income",
+  "url": "https://www.winkintel.com/2026/12/a-larger-language-model-for-framing-lifetime-income/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-17T01:43:09+00:00",
+  "summary": "Argues that the words used to describe retirement income materially influence what clients choose. Looks at framing as a low-cost lever for lifetime income sales.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "income",
+   "distribution",
+   "messaging"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "53559b38cb37",
   "title": "Retirement Shorts: RIJ",
   "url": "https://www.winkintel.com/2026/12/retirement-shorts/",
@@ -1873,7 +2646,7 @@
   "published": "2026-12-17T00:00:00+00:00",
   "summary": "Stripe surveyed over 1,000 Atlas founders about a decade of company building and how AI has changed hiring, fundraising and spending. The data shows smaller teams and shifting costs.",
   "category": "Strategy & Markets",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "startups",
    "ai",
@@ -1881,7 +2654,8 @@
   ],
   "added": "2026-12-18T01:34:05+00:00",
   "image": "https://images.stripeassets.com/fzn2n1nzq965/3TJenSe9BFueMcM4hZdV71/4ab12803c543355ddfc19ac4938a6efb/Social_image_2000x1000-1.png?q=80",
-  "minutes": 6
+  "minutes": 6,
+  "capped_from": 2
  },
  {
   "id": "640c4f80f302",
@@ -6714,6 +7488,28 @@
   "added": "2026-12-13T01:32:53+00:00",
   "image": "https://engineering.fb.com/wp-content/uploads/2026/12/OHTTP-at-Meta.png",
   "minutes": 4
+ },
+ {
+  "id": "8c49d94fbe4e",
+  "title": "Are Alibaba's B300s in China?",
+  "url": "https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china",
+  "source": "LessWrong (Curated)",
+  "source_id": "lesswrong",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-10T18:00:01+00:00",
+  "summary": "An analyst spots Chinese code repositories referencing a GPU called the L20D and asks whether it is a disguised, more powerful part. The detective work bears on how well chip export controls hold.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "chips",
+   "export-controls",
+   "china"
+  ],
+  "added": "2026-12-20T01:33:23+00:00",
+  "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/HEDCE4bbWJymkg4yv/wr2s9kgerybdtwpbrmms",
+  "minutes": 9
  },
  {
   "id": "35ec53f6a662",

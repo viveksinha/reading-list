@@ -1,6 +1,6 @@
 {
- "date": "2026-12-19",
- "headline": "Confluent turns Kafka topics into tables; Anthropic previews Rattle",
- "text": "Confluent launched Lightning Tables, which serve Kafka topics as read-only tables queryable in about 100 ms. Databricks open-sourced Unity Ontology as a context layer for enterprise data, and Anthropic released Rattle, a language with a formally verified parser, as a research preview. StarTree's Pinot year in review says agents are driving more queries against fresher data.",
- "picks": ["2be5416f1137","b060433a3bc0","5a77f8cdd42c","2942783fb2b9"]
+ "date": "2026-12-20",
+ "headline": "Nathan Lambert says Anthropic's research safeguards raise AI risk",
+ "text": "Nathan Lambert argues that Anthropic's expanded safeguards on AI research reflect a narrow view of safety and will increase AI risk. John Cutler questions the push to solve everything with AI context, Sebastian Raschka covers looped transformers and the open-weight gap, and Exponential View asks whether AI in science is an oracle or a telescope. A B2B growth outlook for 2027 rounds out the picks.",
+ "picks": ["947910fc3df9","04b26f32571b","2c0895affed9","393a6323f883","947b3f8e7082"]
 }
