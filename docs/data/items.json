@@ -1,5 +1,228 @@
 [
  {
+  "id": "dc955f0de454",
+  "title": "3FS: High Performance Distributed Filesystem",
+  "url": "https://github.com/deepseek-ai/3fs",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-20T18:22:56+00:00",
+  "summary": "DeepSeek's 3FS is a high-performance distributed filesystem aimed at AI training and data workloads. It resurfaced on Hacker News with wide interest.",
+  "category": "Databases & Systems",
+  "importance": 1,
+  "tags": [
+   "filesystem",
+   "deepseek",
+   "storage"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50979897",
+  "points": 252,
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "ee019a4af338",
+  "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+  "url": "https://luxir.org/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-20T17:54:24+00:00",
+  "summary": "Luxir is a new open-source engine from Solr's original author that combines full-text, vector and faceted search with analytics. It claims to be built for speed on native code.",
+  "category": "Real-time Analytics",
+  "importance": 1,
+  "tags": [
+   "search",
+   "vector",
+   "open-source"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50979538",
+  "points": 109,
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "",
+  "minutes": 2
+ },
+ {
+  "id": "de014c18a075",
+  "title": "NY Gov. vetoes balcony solar and surveillance pricing bills",
+  "url": "https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-20T15:35:01+00:00",
+  "summary": "New York's governor vetoed bills on balcony solar and on surveillance pricing, where algorithms set prices from personal data. Shows where state law on algorithmic pricing stands.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "economics",
+   "pricing"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50977977",
+  "points": 22,
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "https://api-prod.gothamist.com/images/348783/fill-1200x650|format-webp|webpquality-85/",
+  "minutes": 4
+ },
+ {
+  "id": "3233eecf97d7",
+  "title": "The Senior Engineer Supply Chain is Breaking",
+  "url": "https://joereis.substack.com/p/the-senior-engineer-supply-chain",
+  "source": "Joe Reis",
+  "source_id": "joe-reis",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-12-20T14:30:43+00:00",
+  "summary": "Argues the pipeline that turns juniors into senior data engineers is breaking as AI automates entry-level work. Without a new way to build experience, the industry may run short of experienced engineers.",
+  "category": "Data Engineering",
+  "importance": 2,
+  "tags": [
+   "careers",
+   "data-teams",
+   "ai"
+  ],
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!pxzb!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00010b8a-a5f0-4920-ae99-c149e4a8f698_600x400.jpeg",
+  "minutes": 3
+ },
+ {
+  "id": "78cec3bed694",
+  "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+  "url": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-20T13:49:43+00:00",
+  "summary": "Responds to the claim that today's AI is already superintelligent and has caused no harm, so past warnings were wrong. Argues that the absence of damage now says little about risk from far more capable future systems.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "alignment",
+   "risk"
+  ],
+  "added": "2026-12-21T01:32:34+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!lBQc!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F833cda3e-a5f0-4d1b-8ad7-17ba5e53b179_1672x941.png",
+  "minutes": 26
+ },
+ {
+  "id": "293a93e68933",
+  "title": "Block Anthropic traffic from your websites",
+  "url": "https://github.com/LEXUGE/robotic",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-20T12:37:23+00:00",
+  "summary": "A project lets site owners block Anthropic's traffic from their websites. It reflects a wave of backlash over the company's expanded safeguards.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "crawlers",
+   "policy"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50976255",
+  "points": 1388,
+  "story": "anthropic-ai-safeguards",
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "cdabdfca5054",
+  "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
+  "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+  "source": "SemiAnalysis",
+  "source_id": "semianalysis",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-20T05:34:35+00:00",
+  "summary": "A field report from China's two largest datacenter hubs in Inner Mongolia finds capacity far above earlier estimates, with a 34GW market. It sizes how fast China is building AI compute outside the US.",
+  "category": "Strategy & Markets",
+  "importance": 2,
+  "tags": [
+   "datacenters",
+   "china",
+   "compute"
+  ],
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png",
+  "minutes": 13
+ },
+ {
+  "id": "61049ff99ea9",
+  "title": "🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++",
+  "url": "https://www.exponentialview.co/p/ev-615",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-20T05:05:58+00:00",
+  "summary": "Sunday briefing argues science has entered a fourth era and asks whether AI will be its telescope or its oracle. Also covers a restricted top model, tokens and GPU-hours trading like commodities, and the shrinking US.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "science",
+   "models",
+   "compute"
+  ],
+  "added": "2026-12-21T01:32:34+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!KnD4!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb1473ca-e5cd-4d1f-8faf-d14260cf8cc9_1440x810.webp",
+  "minutes": 3
+ },
+ {
+  "id": "7bbd39d1de25",
+  "title": "Don't pay Claude API rates",
+  "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-19T22:47:07+00:00",
+  "summary": "A developer argues Claude's API rates are poor value and describes cheaper ways to access the models. Reflects growing pushback on frontier model pricing.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "pricing",
+   "anthropic",
+   "api"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50971112",
+  "points": 958,
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "",
+  "minutes": 5
+ },
+ {
+  "id": "4f6bc478807e",
+  "title": "Quoting Maciej Cegłowski",
+  "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-19T21:53:24+00:00",
+  "summary": "Cegłowski notes a divide among workshop participants: those who used AI for code or data were convinced it is transformative, while many in the humanities dismissed it. A short observation on how experience shapes views of AI.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "education",
+   "adoption",
+   "quote"
+  ],
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "23904829fbf7",
   "title": "Cancel Claude and Keep AI Research Open",
   "url": "https://dumpclaude.com/",
@@ -24,6 +247,30 @@
   "minutes": 1
  },
  {
+  "id": "a2d178f96f64",
+  "title": "It's Time to Declaude",
+  "url": "https://twitter.com/ylecun/status/2134295429923676256",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-19T18:51:14+00:00",
+  "summary": "A post from Yann LeCun urging developers to move away from Claude. Part of the reaction to Anthropic's research safeguards.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "open-research",
+   "policy"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50968602",
+  "points": 190,
+  "story": "anthropic-ai-safeguards",
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "04b26f32571b",
   "title": "TBM 457: Context, Context, Context",
   "url": "https://cutlefish.substack.com/p/tbm-457-context-context-context",
@@ -43,6 +290,30 @@
   "added": "2026-12-20T01:33:23+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!9frL!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7f4273f-ea60-4d11-8d96-3a561857e1e9_2600x1900.png",
   "minutes": 14
+ },
+ {
+  "id": "d608a5b0482f",
+  "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+  "url": "https://github.com/the-shop/mitnc",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-19T16:14:51+00:00",
+  "summary": "A new software licence variant of MIT bars use by Claude. It draws wide attention as a protest over Anthropic's research safeguards.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "licensing",
+   "anthropic",
+   "open-source"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50966598",
+  "points": 2081,
+  "story": "anthropic-ai-safeguards",
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "3da340162b45",
@@ -240,6 +511,27 @@
   "minutes": 25
  },
  {
+  "id": "9f5cbd98b9a0",
+  "title": "Roots and the Meaning of Life",
+  "url": "https://www.themarginalian.org/2026/12/19/roots/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-19T12:43:27+00:00",
+  "summary": "A short essay on roots and what they suggest about the meaning of life. A reflective, literary piece rather than an argument.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "meaning",
+   "nature",
+   "essay"
+  ],
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2026/03/roots0.jpg?fit=1200%2C630&ssl=1",
+  "minutes": 3
+ },
+ {
   "id": "393a6323f883",
   "title": "🔮 AI in science: oracle or telescope?",
   "url": "https://www.exponentialview.co/p/fourth-era-science-ai",
@@ -259,6 +551,48 @@
   "added": "2026-12-20T01:33:23+00:00",
   "image": "https://substackcdn.com/image/youtube/w_728,c_limit/wBEnCmxOqOw",
   "minutes": 6
+ },
+ {
+  "id": "553b4a6b4031",
+  "title": "Generative Recommendation at Netflix with Semantic IDs",
+  "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+  "source": "Netflix Tech Blog",
+  "source_id": "netflix",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-19T11:16:31+00:00",
+  "summary": "Netflix describes using semantic IDs to build generative recommenders that can place a new show before it has viewing history. The approach targets the cold-start problem in recommendation.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "recommendation",
+   "netflix",
+   "embeddings"
+  ],
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "b6ed58620462",
+  "title": "Finding Sanity in Sprezzatura: The Lost 16th-century Italian Art of Living with Fluency, Serenity, and Openness to Wonder",
+  "url": "https://www.themarginalian.org/2026/12/19/sprezzatura/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-19T09:00:25+00:00",
+  "summary": "Revisits sprezzatura, the Renaissance Italian ideal of living with ease and openness to wonder. Argues it offers a model for handling pressure with grace.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "history-of-ideas",
+   "serenity",
+   "essay"
+  ],
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2021/06/margaretcook_leavesofgrass00.jpg?fit=1200%2C630&ssl=1",
+  "minutes": 4
  },
  {
   "id": "9ba928d6201d",
@@ -303,6 +637,29 @@
   "added": "2026-12-20T01:33:23+00:00",
   "image": "https://latent.space/og/card/post/ainews-gpt-live-1-2/b6828099751af8362e907b9db563d8493a38eb2c339b7099910d29fe4caede3b.png",
   "minutes": 40
+ },
+ {
+  "id": "550f5b152a1e",
+  "title": "Ask HN: How can one help improve open models?",
+  "url": "https://news.ycombinator.com/item?id=50960937",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-19T03:07:18+00:00",
+  "summary": "An Ask HN thread on how individuals can help improve open-weight models. Replies cover data, evaluation, compute and fine-tuning contributions.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "open-models",
+   "community",
+   "research"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=50960937",
+  "points": 442,
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "2761f3df44f7",
@@ -432,6 +789,27 @@
   "added": "2026-12-19T01:33:46+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!4l2j!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64170e17-80f0-48e8-8ffb-18f23ed281db_1672x941.png",
   "minutes": 47
+ },
+ {
+  "id": "8eb64aafb078",
+  "title": "ACX Survey Results 2026",
+  "url": "https://www.astralcodexten.com/p/acx-survey-results-2026",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-18T22:13:43+00:00",
+  "summary": "Results of the 2026 Astral Codex Ten reader survey, with 4,579 respondents. The raw answers are available for others to analyse.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "survey",
+   "community",
+   "data"
+  ],
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!gAcj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37ae944d-891b-4812-896a-e6537145c76c_2250x1500.jpeg",
+  "minutes": 4
  },
  {
   "id": "dee40dade2b0",
@@ -746,6 +1124,27 @@
   "minutes": 8
  },
  {
+  "id": "36e872f468bb",
+  "title": "Using Lakebase to make Lakebase more reliable",
+  "url": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-18T14:21:30+00:00",
+  "summary": "Databricks says it uses its own Lakebase database to run the infrastructure behind it, as autonomous agent factories write more code. Mostly a product dogfooding story.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "databricks",
+   "lakebase",
+   "agents"
+  ],
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "https://www.databricks.com/sites/default/files/2026-12/reliability-factory.png",
+  "minutes": 10
+ },
+ {
   "id": "c3271bb2f083",
   "title": "Why won’t California burn?",
   "url": "https://www.worksinprogress.news/p/why-wont-california-burn",
@@ -763,9 +1162,9 @@
    "california"
   ],
   "added": "2026-12-20T01:33:23+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!ZDUY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f2a1141-c611-412f-8807-d5d27d973838_2640x1760.jpeg",
-  "minutes": 7
+  "minutes": 7,
+  "capped_from": 2
  },
  {
   "id": "84e80d449a67",
@@ -872,6 +1271,27 @@
   "added": "2026-12-20T01:33:23+00:00",
   "image": "https://images.aeonmedia.co/images/345b01b7-de4c-4c4e-9538-e3cea1c25d49/sz-rafael-de-nadai-a-uyhn_zt9o-unsplash.jpg?top=0&left=0&cropWidth=2576&cropHeight=1449&width=1200&quality=75&format=jpeg",
   "minutes": 9
+ },
+ {
+  "id": "d0bc4df52a92",
+  "title": "Doulas at the threshold",
+  "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+  "source": "Aeon",
+  "source_id": "aeon",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-18T11:00:00+00:00",
+  "summary": "A doula argues that the fight over childbirth sets safety against autonomy and that each side sees only half the risk. A personal essay on care and who decides.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ethics",
+   "birth",
+   "essay"
+  ],
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&quality=75&format=jpeg",
+  "minutes": 24
  },
  {
   "id": "90649308ba4a",
@@ -1159,6 +1579,27 @@
   "added": "2026-12-19T01:33:46+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!Zio-!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8d2c0dfd-02b6-4f2e-9a77-152bc78625c3_2688x1512.heic",
   "minutes": 7
+ },
+ {
+  "id": "c1be6263a684",
+  "title": "AI Data Security: Prevention and Recovery Controls",
+  "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/ai-data-security-prevention-recovery-controls",
+  "source": "Snowflake",
+  "source_id": "snowflake",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-18T00:00:00-08:00",
+  "summary": "Snowflake argues AI agents are being wired to production data faster than access controls can keep up. It outlines prevention and recovery controls for AI data security.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "snowflake",
+   "security",
+   "agents"
+  ],
+  "added": "2026-12-21T01:32:34+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "03b433de05a0",

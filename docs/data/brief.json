@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "headline": "Nathan Lambert says Anthropic's research safeguards raise AI risk",
- "text": "Nathan Lambert argues that Anthropic's expanded safeguards on AI research reflect a narrow view of safety and will increase AI risk. John Cutler questions the push to solve everything with AI context, Sebastian Raschka covers looped transformers and the open-weight gap, and Exponential View asks whether AI in science is an oracle or a telescope. A B2B growth outlook for 2027 rounds out the picks.",
- "picks": ["947910fc3df9","04b26f32571b","2c0895affed9","393a6323f883","947b3f8e7082"]
+  "date": "2026-12-21",
+  "headline": "Pinot's year in review, Lightning Tables and a 34GW China datacenter market",
+  "text": "Apache Pinot's 2026 year in review and the Lightning Tables streaming launch lead the data infrastructure picks, alongside Databricks open-sourcing Unity Ontology as a fight over the context layer. SemiAnalysis sizes China's Inner Mongolia datacenter market at 34GW, and Nathan Lambert argues that Anthropic's research safeguards raise AI risk.",
+  "picks": ["2942783fb2b9","2be5416f1137","b060433a3bc0","cdabdfca5054","947910fc3df9"]
 }

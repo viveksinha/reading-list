@@ -5,7 +5,27 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-20T01:33:31+00:00</updated>
+  <updated>2026-12-21T01:32:35+00:00</updated>
+  <entry>
+    <title>The Senior Engineer Supply Chain is Breaking</title>
+    <link href="https://joereis.substack.com/p/the-senior-engineer-supply-chain"/>
+    <id>https://viveksinha.github.io/reading-list/#3233eecf97d7</id>
+    <updated>2026-12-21T01:32:34+00:00</updated>
+    <published>2026-12-20T14:30:43+00:00</published>
+    <author><name>Joe Reis</name></author>
+    <category term="Data Engineering"/>
+    <summary>Worth it · Data Engineering · Joe Reis. Argues the pipeline that turns juniors into senior data engineers is breaking as AI automates entry-level work. Without a new way to build experience, the industry may run short of experienced engineers.</summary>
+  </entry>
+  <entry>
+    <title>China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market</title>
+    <link href="https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias"/>
+    <id>https://viveksinha.github.io/reading-list/#cdabdfca5054</id>
+    <updated>2026-12-21T01:32:34+00:00</updated>
+    <published>2026-12-20T05:34:35+00:00</published>
+    <author><name>SemiAnalysis</name></author>
+    <category term="Strategy &amp; Markets"/>
+    <summary>Worth it · Strategy &amp; Markets · SemiAnalysis. A field report from China's two largest datacenter hubs in Inner Mongolia finds capacity far above earlier estimates, with a 34GW market. It sizes how fast China is building AI compute outside the US.</summary>
+  </entry>
   <entry>
     <title>TBM 457: Context, Context, Context</title>
     <link href="https://cutlefish.substack.com/p/tbm-457-context-context-context"/>
@@ -585,25 +605,5 @@
     <author><name>Joe Reis</name></author>
     <category term="Data Engineering"/>
     <summary>Worth it · Data Engineering · Joe Reis. Argues that AI makes it so cheap to build tools and automations that many will be left running with no owner, creating an 'orphanware' problem. A useful lens on governance and maintenance for data teams.</summary>
-  </entry>
-  <entry>
-    <title>A grounding conversation on what AI is not changing | Jeff Patton</title>
-    <link href="https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what"/>
-    <id>https://viveksinha.github.io/reading-list/#665f118c448d</id>
-    <updated>2026-12-14T01:32:43+00:00</updated>
-    <published>2026-12-13T13:31:59+00:00</published>
-    <author><name>Lenny's Newsletter</name></author>
-    <category term="Product Management"/>
-    <summary>Worth it · Product Management · Lenny's Newsletter. Jeff Patton, author of User Story Mapping, talks about which product fundamentals stay the same despite AI. Offers grounded guidance on discovery and shared understanding.</summary>
-  </entry>
-  <entry>
-    <title>Risk Rises For Anthropic’s Model 7</title>
-    <link href="https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7"/>
-    <id>https://viveksinha.github.io/reading-list/#82b54953c28c</id>
-    <updated>2026-12-14T01:32:43+00:00</updated>
-    <published>2026-12-13T13:31:37+00:00</published>
-    <author><name>Don't Worry About the Vase (Zvi)</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Don't Worry About the Vase (Zvi). Zvi covers Anthropic's internal Model 7, which the lab says could pose a new level of misalignment or automated AI R&amp;D risk. Important for how frontier labs handle such thresholds.</summary>
   </entry>
 </feed>
