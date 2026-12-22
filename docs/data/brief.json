@@ -1,6 +1,1 @@
-{
-  "date": "2026-12-21",
-  "headline": "Pinot's year in review, Lightning Tables and a 34GW China datacenter market",
-  "text": "Apache Pinot's 2026 year in review and the Lightning Tables streaming launch lead the data infrastructure picks, alongside Databricks open-sourcing Unity Ontology as a fight over the context layer. SemiAnalysis sizes China's Inner Mongolia datacenter market at 34GW, and Nathan Lambert argues that Anthropic's research safeguards raise AI risk.",
-  "picks": ["2942783fb2b9","2be5416f1137","b060433a3bc0","cdabdfca5054","947910fc3df9"]
-}
+{"date": "2026-12-22", "headline": "Claude 5.6 ships as Anthropic pilots a speed limit on AI self-improvement", "text": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 while sharing results of its 14-day waiting period before new models can be used for capabilities research. Elsewhere, China's memory-chip makers are expected to compete globally in 2027, and a YC partner describes startups hitting $2 million in revenue within a three-month batch.", "picks": ["54e59e78cd45","7f261ffd7950","45510f929302","4d6465fcf69d","3233eecf97d7"]}
