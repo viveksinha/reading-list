@@ -5,7 +5,77 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-22T01:32:50+00:00</updated>
+  <updated>2026-12-23T01:33:23+00:00</updated>
+  <entry>
+    <title>Claude Opus 5.6 and Sonnet 5.6: The System Card</title>
+    <link href="https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the"/>
+    <id>https://viveksinha.github.io/reading-list/#1ae8a02ed7aa</id>
+    <updated>2026-12-23T01:33:19+00:00</updated>
+    <published>2026-12-22T21:29:01+00:00</published>
+    <author><name>Don't Worry About the Vase (Zvi)</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Don't Worry About the Vase (Zvi). Zvi walks through the Opus 5.6 and Sonnet 5.6 system card: Opus matches or beats the previous frontier on many evaluations, and Sonnet roughly equals the prior Opus. He focuses on the cyber risk assessment and what the safeguards imply.</summary>
+  </entry>
+  <entry>
+    <title>dbt Charts: Analytics built for AI agents</title>
+    <link href="https://www.getdbt.com/blog/dbt-charts-analytics-built-for-ai-agents"/>
+    <id>https://viveksinha.github.io/reading-list/#71c041beb2f4</id>
+    <updated>2026-12-23T01:33:19+00:00</updated>
+    <published>2026-12-22T19:17:00+00:00</published>
+    <author><name>dbt Labs</name></author>
+    <category term="Data Engineering"/>
+    <summary>Worth it · Data Engineering · dbt Labs. dbt Charts turns AI-generated dashboards into reviewed, tested, versioned code. It aims to give agent-driven self-service analytics the same controls as the rest of the pipeline.</summary>
+  </entry>
+  <entry>
+    <title>Sergey Levine – Will we unlock general-purpose robotics in 2027?</title>
+    <link href="https://www.dwarkesh.com/p/sergey-levine-2"/>
+    <id>https://viveksinha.github.io/reading-list/#0d7c130a2109</id>
+    <updated>2026-12-23T01:33:19+00:00</updated>
+    <published>2026-12-22T17:17:06+00:00</published>
+    <author><name>Dwarkesh Patel</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Must read · AI Models &amp; Research · Dwarkesh Patel. Dwarkesh Patel interviews Sergey Levine of Physical Intelligence on whether general-purpose robots arrive in 2027 and whether the big labs will absorb robotics. A long conversation with a leading RL researcher on where physical AI is heading.</summary>
+  </entry>
+  <entry>
+    <title>Bring back the boarding house</title>
+    <link href="https://www.worksinprogress.news/p/the-fall-and-rise-of-the-american"/>
+    <id>https://viveksinha.github.io/reading-list/#2a5439854f8f</id>
+    <updated>2026-12-23T01:33:19+00:00</updated>
+    <published>2026-12-22T11:16:08+00:00</published>
+    <author><name>Works in Progress</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Works in Progress. Works in Progress argues for reviving the boarding house as a cheap, flexible form of urban housing, drawing on its early-20th-century history. It frames the housing shortage as partly a lost building type.</summary>
+  </entry>
+  <entry>
+    <title>AI in science: 5 existential questions, answered</title>
+    <link href="https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"/>
+    <id>https://viveksinha.github.io/reading-list/#936530825d2e</id>
+    <updated>2026-12-23T01:33:19+00:00</updated>
+    <published>2026-12-22T10:00:00+00:00</published>
+    <author><name>MIT Technology Review</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · MIT Technology Review. MIT Technology Review answers five big questions about AI doing science, from the early robot scientist Adam to today's systems. A clear overview of what automated research can and cannot yet do.</summary>
+  </entry>
+  <entry>
+    <title>In Praise of Inefficiency</title>
+    <link href="https://kk.org/thetechnium/in-praise-of-inefficiency/"/>
+    <id>https://viveksinha.github.io/reading-list/#d968026b62a2</id>
+    <updated>2026-12-22T01:32:49+00:00</updated>
+    <published>2026-12-22T00:16:15+00:00</published>
+    <author><name>The Technium (Kevin Kelly)</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Worth it · Philosophy &amp; Ideas · The Technium (Kevin Kelly). Kevin Kelly argues that creativity requires inefficiency, because solutions must be found beyond what is easy to reach. The pursuit of optimization can crowd out the exploration that produces new things.</summary>
+  </entry>
+  <entry>
+    <title>What Comes After Quadrillion?</title>
+    <link href="https://tomtunguz.com/state-of-ai-2026-office-hours-recap/"/>
+    <id>https://viveksinha.github.io/reading-list/#09d30abf4aa2</id>
+    <updated>2026-12-23T01:33:19+00:00</updated>
+    <published>2026-12-22T00:00:00+00:00</published>
+    <author><name>Tomasz Tunguz</name></author>
+    <category term="Strategy &amp; Markets"/>
+    <summary>Worth it · Strategy &amp; Markets · Tomasz Tunguz. Tomasz Tunguz explains why token volume grew 25x while spend rose only 9x: agents run many turns, and cached context is far cheaper than fresh input. The shift shows how agent workloads change AI unit economics.</summary>
+  </entry>
   <entry>
     <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
     <link href="https://simonwillison.net/2026/Dec/21/claude-5-6/"/>
@@ -15,6 +85,16 @@
     <author><name>Simon Willison</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Worth it · AI Models &amp; Research · Simon Willison. Anthropic released Claude Sonnet 5.6 and Opus 5.6 at unchanged prices, with large capability gains and doubled holiday usage limits. The launch is overshadowed by backlash over the company's new restrictions on AI research use.</summary>
+  </entry>
+  <entry>
+    <title>Is It Still Worth Learning to Code in the Age of AI?</title>
+    <link href="https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"/>
+    <id>https://viveksinha.github.io/reading-list/#2bc4f3e01458</id>
+    <updated>2026-12-23T01:33:19+00:00</updated>
+    <published>2026-12-21T23:10:40+00:00</published>
+    <author><name>Ahead of AI (Sebastian Raschka)</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Ahead of AI (Sebastian Raschka). Sebastian Raschka answers whether learning to code is still worth it with AI writing code. He draws on his own path and argues understanding fundamentals remains valuable.</summary>
   </entry>
   <entry>
     <title>My honest Opus 5.6 and Sonnet 5.6 review</title>
@@ -67,14 +147,14 @@
     <summary>Worth it · Science &amp; Progress · IEEE Spectrum. Chinese memory makers such as CXMT are moving from irrelevance before 2016 to shipping advanced LPDDR6 in consumer phones. The piece argues they will compete globally in 2027, with consequences for memory pricing and supply.</summary>
   </entry>
   <entry>
-    <title>Introducing OpenAI Voyager</title>
-    <link href="https://openai.com/index/voyager"/>
-    <id>https://viveksinha.github.io/reading-list/#6c6bf9729b70</id>
+    <title>Security Saves SaaS?</title>
+    <link href="https://tomtunguz.com/security-saves-saas/"/>
+    <id>https://viveksinha.github.io/reading-list/#90bfa2ebe2c5</id>
     <updated>2026-12-22T01:32:49+00:00</updated>
-    <published>2026-12-21T14:00:00+00:00</published>
-    <author><name>OpenAI</name></author>
+    <published>2026-12-21T00:00:00+00:00</published>
+    <author><name>Tomasz Tunguz</name></author>
     <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · OpenAI. OpenAI launched Voyager, a program giving companies and researchers early access to its next frontier model, GPT-Ada, for hard problems. It signals a tiered release model for the most capable systems.</summary>
+    <summary>Worth it · AI Industry · Tomasz Tunguz. The author argues that labs shipping models able to expose new vulnerabilities should be required to supply defenders with cyber tools priced at compute cost. It links frontier-model security policy to the future of SaaS.</summary>
   </entry>
   <entry>
     <title>Piloting a speed limit on AI self-improvement</title>
@@ -525,85 +605,5 @@
     <author><name>Hacker News</name></author>
     <category term="Engineering Culture"/>
     <summary>Worth it · Engineering Culture · Hacker News. The Go project sets its expectations and policy for LLM-generated contributions. It is a clear example of how a major open-source project handles AI-written code.</summary>
-  </entry>
-  <entry>
-    <title>Google is cooking: Inside DeepMind’s non-stop push to win the frontier</title>
-    <link href="https://www.lennysnewsletter.com/p/google-is-cooking"/>
-    <id>https://viveksinha.github.io/reading-list/#d7e6ae093241</id>
-    <updated>2026-12-16T01:32:48+00:00</updated>
-    <published>2026-12-15T13:31:52+00:00</published>
-    <author><name>Lenny's Newsletter</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Lenny's Newsletter. Lenny's podcast talks to Google DeepMind's head of Gemini post-training about how Google rebounded in the frontier race. Offers insight into post-training and the team's pace.</summary>
-  </entry>
-  <entry>
-    <title>China’s New Age Conspiracy Theories and AI</title>
-    <link href="https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories"/>
-    <id>https://viveksinha.github.io/reading-list/#9eb4aea842cd</id>
-    <updated>2026-12-16T01:32:48+00:00</updated>
-    <published>2026-12-15T12:14:48+00:00</published>
-    <author><name>ChinaTalk</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · ChinaTalk. A ChinaTalk essay prize winner examines Chinese New Age conspiracy theories and the governance problems AI-generated content creates around them. Brings a close-up view of information risk in China.</summary>
-  </entry>
-  <entry>
-    <title>Can you trust Hugging Face downloads as a metric of success?</title>
-    <link href="https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"/>
-    <id>https://viveksinha.github.io/reading-list/#cb4355d7a4e3</id>
-    <updated>2026-12-16T01:32:48+00:00</updated>
-    <published>2026-12-15T12:02:51+00:00</published>
-    <author><name>Interconnects (Nathan Lambert)</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Interconnects (Nathan Lambert). Interconnects examines whether Hugging Face download counts are a trustworthy measure of open-model adoption. Part of a data-driven series on the open model economy.</summary>
-  </entry>
-  <entry>
-    <title>Gemini Decision 2: A frontier decision model</title>
-    <link href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"/>
-    <id>https://viveksinha.github.io/reading-list/#547eb3e54a83</id>
-    <updated>2026-12-16T01:32:48+00:00</updated>
-    <published>2026-12-15T09:55:26+00:00</published>
-    <author><name>Google DeepMind</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Google DeepMind. Google DeepMind releases Gemini Decision 2, a decision model that tops the Artificial Analysis Decision Index by 13 points while holding the price at $0.10 per million input tokens. It is natively multimodal and faster than its predecessor.</summary>
-  </entry>
-  <entry>
-    <title>Verification of the Alpöge–Anonymous–Claude Lean Proofs</title>
-    <link href="https://math.mit.edu/~drew/alpoge-anon-claude/index.html"/>
-    <id>https://viveksinha.github.io/reading-list/#1135b00329c4</id>
-    <updated>2026-12-17T01:32:44+00:00</updated>
-    <published>2026-12-15T00:05:28+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. MIT's Drew Sutherland publishes verification of Lean proofs produced by a joint effort including Claude. It is a notable test of machine-checked AI mathematics.</summary>
-  </entry>
-  <entry>
-    <title>Snowflake Storage for Iceberg Tables: Open and Always Yours</title>
-    <link href="https://www.snowflake.com/content/snowflake-site/global/en/blog/iceberg-tables-snowflake-storage"/>
-    <id>https://viveksinha.github.io/reading-list/#996996be6750</id>
-    <updated>2026-12-16T01:32:48+00:00</updated>
-    <published>2026-12-15T00:00:00-08:00</published>
-    <author><name>Snowflake</name></author>
-    <category term="Lakehouse"/>
-    <summary>Worth it · Lakehouse · Snowflake. Snowflake details its storage for Iceberg tables, reachable by Spark, Trino, Flink, DuckDB and others through the Horizon Catalog and the open Iceberg REST spec. It positions Snowflake as an open Iceberg host rather than a lock-in.</summary>
-  </entry>
-  <entry>
-    <title>Real-time speed, real-world results: What’s new in Lakehouse//RT</title>
-    <link href="https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert"/>
-    <id>https://viveksinha.github.io/reading-list/#fea43643463f</id>
-    <updated>2026-12-15T01:33:08+00:00</updated>
-    <published>2026-12-14T19:56:20+00:00</published>
-    <author><name>Databricks</name></author>
-    <category term="Lakehouse"/>
-    <summary>Worth it · Lakehouse · Databricks. Databricks reports that over 1,000 organizations have adopted Lakehouse//RT since its launch at Data + AI Summit 2026 and lists new capabilities. It shows how quickly the lakehouse vendor is pushing into real-time workloads.</summary>
-  </entry>
-  <entry>
-    <title>Astra 6.3: The System Card</title>
-    <link href="https://thezvi.substack.com/p/astra-63-the-system-card"/>
-    <id>https://viveksinha.github.io/reading-list/#ae111b8fce08</id>
-    <updated>2026-12-15T01:33:08+00:00</updated>
-    <published>2026-12-14T17:39:31+00:00</published>
-    <author><name>Don't Worry About the Vase (Zvi)</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Don't Worry About the Vase (Zvi). Reviews OpenAI's Astra 6.3 system card, focusing on what changed since Astra 6.2 and concluding the model looks excellent. Useful read on the safety-relevant details behind the release.</summary>
   </entry>
 </feed>
