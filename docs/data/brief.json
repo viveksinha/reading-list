@@ -1,1 +1,12 @@
-{"date": "2026-12-23", "headline": "Opus 5.6 system card, agent token economics and dbt Charts lead the news", "text": "Zvi's reading of the Opus 5.6 and Sonnet 5.6 system card covers the new models' capabilities and cyber risk assessment. Tomasz Tunguz explains why token volume grew 25x while spend rose 9x as agents run many turns on cached context. dbt Charts turns AI-generated dashboards into reviewed, versioned code, and Dwarkesh Patel interviews Sergey Levine on robotics.", "picks": ["0d7c130a2109", "1ae8a02ed7aa", "09d30abf4aa2", "71c041beb2f4", "2bc4f3e01458"]}
+{
+ "date": "2026-12-24",
+ "headline": "AWS adds agent metadata and lineage to Glue as Opus 5.6 system card lands",
+ "text": "Amazon Redshift now publishes metadata to the Glue Data Catalog so AI agents query the right tables, and Glue also gains data lineage. dbt Charts turns AI-generated dashboards into versioned code. Zvi reads the Opus 5.6 and Sonnet 5.6 system card, and Microsoft's Copilot head argues workplace context beats smarter models.",
+ "picks": [
+  "852cc1ae11e5",
+  "10d6d291364a",
+  "71c041beb2f4",
+  "1ae8a02ed7aa",
+  "3c5629849084"
+ ]
+}

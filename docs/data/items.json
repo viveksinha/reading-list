@@ -1,5 +1,598 @@
 [
  {
+  "id": "02bde27d2fb9",
+  "title": "The Eternal City Leaves Behind Memes but Not Genes",
+  "url": "https://www.palladiummag.com/2026/12/23/the-eternal-city-leaves-behind-memes-but-not-genes/",
+  "source": "Palladium",
+  "source_id": "palladium",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-24T00:20:49+00:00",
+  "summary": "Palladium looks at Rome through the split between genetic and cultural inheritance, asking what an empire leaves behind. It argues ideas outlast bloodlines.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "history",
+   "genes",
+   "culture",
+   "rome"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://pdmedia.b-cdn.net/2026/12/wojciech-wyszkowski-t6PjlKQvwFE-unsplash-scaled.jpg",
+  "minutes": 15
+ },
+ {
+  "id": "852cc1ae11e5",
+  "title": "Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context",
+  "url": "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
+  "source": "AWS Big Data",
+  "source_id": "aws-bigdata",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-23T23:02:13+00:00",
+  "summary": "Amazon Redshift can now publish table and column metadata to the AWS Glue Data Catalog so AI agents pick the right tables and read columns correctly. It shows warehouse vendors treating business context as the key to accurate agent queries.",
+  "category": "Lakehouse",
+  "importance": 2,
+  "tags": [
+   "redshift",
+   "glue",
+   "agents",
+   "metadata"
+  ],
+  "story": "agents-data-context",
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/23/BDB-6304-featured-image-1121x630.png",
+  "minutes": 10
+ },
+ {
+  "id": "3616a57a4c2a",
+  "title": "Brake before reaching the cliff",
+  "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+  "source": "AI Futures Project",
+  "source_id": "ai-futures",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-23T22:32:56+00:00",
+  "summary": "AI Futures argues that leading labs are racing toward AI that can do the whole AI research process, and that the world should slow down before that point. It sets out why self-improving systems make oversight harder.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "recursive-self-improvement",
+   "safety"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Kllx!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0760964c-b2da-4b81-8b21-4f410a5384c2_1920x1080.png",
+  "minutes": 11,
+  "capped_from": 2
+ },
+ {
+  "id": "ee8b9f9fa6c3",
+  "title": "🔮 The exponential gap in 2027",
+  "url": "https://www.exponentialview.co/p/the-exponential-gap-in-2027",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-23T22:18:38+00:00",
+  "summary": "Azeem Azhar's talk on 2027 frames a gap between the pace of AI technology and the markets and politics around it. He covers cyberattacks, sovereignty, the midterms and the AI economy.",
+  "category": "Strategy & Markets",
+  "importance": 2,
+  "tags": [
+   "ai-economy",
+   "markets",
+   "2027",
+   "outlook"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://substackcdn.com/image/youtube/w_728,c_limit/mhOQkrMKkvw",
+  "minutes": 3
+ },
+ {
+  "id": "626fed2e93d7",
+  "title": "How Not To Torture Minds",
+  "url": "https://thezvi.substack.com/p/how-not-to-torture-minds",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-23T22:02:59+00:00",
+  "summary": "Zvi collects the week's debate on alignment, including the case for treating AI models well and what that implies for how they are trained. It links several arguments from Anthropic staff and outside writers.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ai-philosophy",
+   "alignment",
+   "model-welfare"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!jo1W!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ea76985-f8c0-4983-b838-317902659efd_1672x941.png",
+  "minutes": 28
+ },
+ {
+  "id": "d41dd45c0047",
+  "title": "TBM 458: The Slop Machinery Has Gotten a Major Upgrade",
+  "url": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
+  "source": "The Beautiful Mess (John Cutler)",
+  "source_id": "beautiful-mess",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-23T21:31:13+00:00",
+  "summary": "John Cutler argues that low-quality, jargon-heavy work has always existed in product organisations, and that AI tools now produce it faster and at larger scale. The skill that matters is telling real substance from polished filler.",
+  "category": "Product Management",
+  "importance": 2,
+  "tags": [
+   "ai-slop",
+   "product-craft",
+   "strategy"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!i3aP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdbaaabf1-ac68-4435-af8c-236cfab994af_1394x850.png",
+  "minutes": 11
+ },
+ {
+  "id": "83275fca08ab",
+  "title": "The Hard Problem Of Consciousness Doesn’t Correlate With Anything",
+  "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-23T21:17:16+00:00",
+  "summary": "Scott Alexander argues that views on the hard problem of consciousness do not predict people's other beliefs, such as their stance on AI or ethics. The essay tests why such a central question seems to sort people so little.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "consciousness",
+   "mind",
+   "ai-philosophy"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+  "minutes": 4,
+  "capped_from": 2
+ },
+ {
+  "id": "84f3bef446cd",
+  "title": "Keep business context and reference links in sync across the AWS Glue Data Catalog and Atlan",
+  "url": "https://aws.amazon.com/blogs/big-data/keep-business-context-and-reference-links-in-sync-across-the-aws-glue-data-catalog-and-atlan/",
+  "source": "AWS Big Data",
+  "source_id": "aws-bigdata",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-23T19:19:18+00:00",
+  "summary": "AWS describes keeping business definitions and reference links synchronised across the Glue Data Catalog, so automated systems know which column means revenue or which data is confidential. It is a catalog feature aimed at agent accuracy.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "glue",
+   "catalog",
+   "metadata",
+   "agents"
+  ],
+  "story": "agents-data-context",
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/21/BDB-6397-featured-image-1121x630.png",
+  "minutes": 4
+ },
+ {
+  "id": "077a1f90baac",
+  "title": "The problem with crop-based jet fuel",
+  "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-23T17:00:00+00:00",
+  "summary": "MIT Technology Review explains why crop-based sustainable aviation fuel may not deliver the climate benefit it promises. With jet fuel prices doubled, it examines the trade-offs of growing fuel.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "energy",
+   "aviation",
+   "biofuels",
+   "climate"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-618853990.jpg?resize=1200,600",
+  "minutes": 4
+ },
+ {
+  "id": "10d6d291364a",
+  "title": "Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context",
+  "url": "https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/",
+  "source": "AWS Big Data",
+  "source_id": "aws-bigdata",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-23T16:30:13+00:00",
+  "summary": "AWS adds data lineage to the Glue Data Catalog, tracing how data moves from source tables through jobs to trained models. It lets teams see the impact of schema changes before something breaks downstream.",
+  "category": "Lakehouse",
+  "importance": 2,
+  "tags": [
+   "glue",
+   "lineage",
+   "catalog",
+   "governance"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/21/BDB-6393-featured-image-1121x630.png",
+  "minutes": 13
+ },
+ {
+  "id": "daf82a73771f",
+  "title": "The Year Mathematics Changed Forever",
+  "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+  "source": "Quanta Magazine",
+  "source_id": "quanta",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-23T15:18:59+00:00",
+  "summary": "Quanta reviews a year in which long-standing problems such as the Kakeya conjecture fell, and AI began helping mathematicians with proofs. It frames the year as a turning point for how mathematics is done.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "mathematics",
+   "proofs",
+   "ai-math"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Social-1.jpg",
+  "minutes": 3
+ },
+ {
+  "id": "b41a1faf5cde",
+  "title": "Vibe Coding Virtue",
+  "url": "https://blog.cosmos-institute.org/p/vibe-coding-virtue",
+  "source": "Cosmos Institute",
+  "source_id": "cosmos",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-23T15:06:07+00:00",
+  "summary": "The Cosmos Institute essay asks whether vibe coding can make self-improvement easier, and what that means for building virtue when machines remove effort. It weighs convenience against the character that struggle builds.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ai-philosophy",
+   "virtue",
+   "coding",
+   "self-improvement"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!khBA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F20b6f307-bce4-4486-b0e2-a444a29381ca_1300x674.png",
+  "minutes": 10,
+  "capped_from": 2
+ },
+ {
+  "id": "0421ea39a5d6",
+  "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+  "url": "https://latent.space/p/openai-agentic-modes/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-23T15:00:00+00:00",
+  "summary": "Latent Space summarises OpenAI's recent developer-facing products, including persistent mode for long-running agents and a voice-oriented computer-use tool. It collects the vendor's guidance for building on them.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "agents",
+   "persistent-mode"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://latent.space/og/card/post/openai-agentic-modes/89214c5c21f542f867b49b14921229de3e995861ba63cefb50f56e522741a4c4.png",
+  "minutes": 9
+ },
+ {
+  "id": "e7a3690d3a3f",
+  "title": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
+  "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+  "source": "Construction Physics (Brian Potter)",
+  "source_id": "construction-physics",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-23T14:03:49+00:00",
+  "summary": "Construction Physics tests the common claim that building technology has stagnated and explains the sector's weak productivity record. It looks at whether tools and methods really stood still, or whether other forces held productivity back.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "construction",
+   "productivity",
+   "technology"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!kfWY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4076!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21a2eac9-e807-4e75-9589-34d2481b6ce7_2048x1675.png",
+  "minutes": 14
+ },
+ {
+  "id": "48e6b438add4",
+  "title": "Congress Is Sleepwalking Into War With China",
+  "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+  "source": "SemiAnalysis",
+  "source_id": "semianalysis",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-23T14:03:11+00:00",
+  "summary": "SemiAnalysis walks through recent US export-control moves, including limits on remote access to chips, and argues that Congress is not keeping up. It warns that the policy gap raises the risk of conflict with China.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "chips",
+   "export-controls",
+   "china",
+   "policy"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!XqR7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d051ffc-c1c9-4195-98d5-792cd0c771db_1672x941.png",
+  "minutes": 26,
+  "capped_from": 2
+ },
+ {
+  "id": "3c5629849084",
+  "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+  "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+  "source": "Lenny's Newsletter",
+  "source_id": "lenny",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-23T13:02:43+00:00",
+  "summary": "Microsoft's Copilot head describes how his team turned the product around, arguing that giving the model workplace context beats waiting for smarter models. He also covers Copilot Code, which brings AI coding to non-developers.",
+  "category": "Product Management",
+  "importance": 2,
+  "tags": [
+   "copilot",
+   "microsoft",
+   "context",
+   "ai-products"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!40S3!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feab1e386-3a02-47bf-a060-966f467c14bd_1456x1048.png",
+  "minutes": 1
+ },
+ {
+  "id": "f825cde9755c",
+  "title": "The Pragmatic Engineer in 2026",
+  "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+  "source": "The Pragmatic Engineer",
+  "source_id": "pragmatic-engineer",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-23T13:02:41+00:00",
+  "summary": "Gergely Orosz reviews his year, starting from an early-January dinner where he saw a personal AI agent connected to many services. It frames how coding agents reshaped the work of software engineers during 2026.",
+  "category": "Engineering Culture",
+  "importance": 1,
+  "tags": [
+   "ai-coding",
+   "careers",
+   "year-in-review"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!b1hb!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa009ad4-5689-4953-a31d-0ad3621bfeb4_2048x1152.png",
+  "minutes": 13
+ },
+ {
+  "id": "b98f270bbebe",
+  "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+  "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-23T12:17:45+00:00",
+  "summary": "IEEE Spectrum looks at microfluidic cooling as a way to handle rising chip heat in AI data centers, where cooling can take up to 40 percent of energy. The piece is sponsored content.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "data-centers",
+   "cooling",
+   "hardware",
+   "energy"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://spectrum.ieee.org/media-library/row-of-illuminated-server-racks-in-a-modern-blue-lit-data-center.jpg?id=68941052&width=1200&height=600&coordinates=0%2C6%2C0%2C7",
+  "minutes": 8
+ },
+ {
+  "id": "159039f440af",
+  "title": "Quoting Boris Cherny",
+  "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-23T10:29:47+00:00",
+  "summary": "Boris Cherny says Claude wrote under a few percent of merged code at Anthropic when Claude Code launched and nearly all of it now. He notes how this changed planning, with long roadmaps giving way to short cycles.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "claude-code",
+   "coding-agents",
+   "anthropic"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "faf7c5727240",
+  "title": "Why does England have green belts?",
+  "url": "https://www.worksinprogress.news/p/why-does-england-have-green-belts",
+  "source": "Works in Progress",
+  "source_id": "works-in-progress",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-23T10:17:35+00:00",
+  "summary": "Works in Progress explains the history of England's green belts, the protected land around sixteen major cities. It is a lighter column on how the policy came about.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "housing",
+   "planning",
+   "england"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Xmzh!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b4e10d1-16ca-4437-b5ea-b6974eafeda5_2048x1365.jpeg",
+  "minutes": 6
+ },
+ {
+  "id": "5d835dee7afc",
+  "title": "Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming",
+  "url": "https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/",
+  "source": "War on the Rocks",
+  "source_id": "war-on-the-rocks",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-23T09:00:31+00:00",
+  "summary": "War on the Rocks argues the US Air Force should prepare crews for working with autonomous aircraft before the machines arrive. It looks at modular crewing for human-machine teams.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "human-machine-teaming",
+   "air-force"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-49143-a2c3233cc71f.jpg",
+  "minutes": 11
+ },
+ {
+  "id": "1dbe473a8056",
+  "title": "Tell HN: Claude is stopping my everything",
+  "url": "https://news.ycombinator.com/item?id=51019938",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-23T08:07:08+00:00",
+  "summary": "A Hacker News thread collects complaints that Claude's new restrictions are blocking ordinary developer work. It reflects wider user frustration with the 5.6 safeguards.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "claude",
+   "safeguards",
+   "developers"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51019938",
+  "points": 1581,
+  "story": "claude-5-6-backlash",
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "12b229bd6784",
+  "title": "[AINews] The $100M market for your company's data",
+  "url": "https://latent.space/p/ainews-openhands-micro1/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-23T07:44:11+00:00",
+  "summary": "The AINews issue looks at the emerging market for selling company data to AI labs, alongside open-source coding agent OpenHands and its go-to-market struggles. It is a news roundup rather than a deep analysis.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "coding-agents",
+   "data-market",
+   "openhands"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://latent.space/og/card/post/ainews-openhands-micro1/b2f0d39f8784de158d7937b27d70dbb71444c08d07d83526aec5b266a185a858.png",
+  "minutes": 41
+ },
+ {
+  "id": "f73cadd1f18e",
+  "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-23T06:40:37+00:00",
+  "summary": "METR reports on an independent assessment of Anthropic's agent control and monitoring systems, based on researchers embedded at the company. It examines whether internal agents could cause serious harm undetected.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "governance",
+   "safety",
+   "anthropic",
+   "oversight"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51019266",
+  "points": 204,
+  "story": "metr-anthropic",
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png",
+  "minutes": 0
+ },
+ {
+  "id": "5dbcb5b3a4af",
+  "title": "The Meaning and End of Religious Studies",
+  "url": "https://www.palladiummag.com/2026/12/22/the-meaning-and-end-of-religious-studies/",
+  "source": "Palladium",
+  "source_id": "palladium",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-23T01:49:02+00:00",
+  "summary": "Palladium traces the origins of religious studies from Mircea Eliade's 1950 Eranos lecture and asks what the field means today. It is an intellectual history of how scholars study religion.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "religion",
+   "history-of-ideas",
+   "academia"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://pdmedia.b-cdn.net/2026/12/josh-applegate-g0WjhnQRTa8-unsplash-scaled.jpg",
+  "minutes": 19
+ },
+ {
+  "id": "6b447b3ccd9d",
+  "title": "Evalmaxxing: Get the Right Answer for Less",
+  "url": "https://motherduck.com/blog/evalmaxxing-get-the-right-answer-for-less",
+  "source": "MotherDuck",
+  "source_id": "motherduck",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-23T00:00:00+00:00",
+  "summary": "MotherDuck argues that benchmarks for data agents focus only on accuracy, and that cost per correct answer should matter too. It outlines ways to cut spend as models improve.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "data-agents",
+   "evals",
+   "cost",
+   "motherduck"
+  ],
+  "story": "agents-data-context",
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://motherduck-com-web-prod.s3.us-east-1.amazonaws.com/assets/img/cover_duck_receipts_2_dc9fed1aa1.png",
+  "minutes": 6
+ },
+ {
+  "id": "05325bf5bd73",
+  "title": "The Terrible Two",
+  "url": "https://www.astralcodexten.com/p/the-terrible-two",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-22T21:45:26+00:00",
+  "summary": "Scott Alexander writes a personal update about his twins turning three. It is a family essay with little connection to technology.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "parenting",
+   "essay",
+   "family"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Kwye!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c2d9afb-8257-4f5b-a7d4-bc41dd131882_630x481.png",
+  "minutes": 11
+ },
+ {
   "id": "1ae8a02ed7aa",
   "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
   "url": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
@@ -155,6 +748,31 @@
   "added": "2026-12-23T01:33:19+00:00",
   "image": "https://www.garygitton.com/assets/card_rattle_audit_og.png",
   "minutes": 38
+ },
+ {
+  "id": "817f3317d116",
+  "title": "Claude Opus 5.6 requires data retention by default",
+  "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-22T17:21:32+00:00",
+  "summary": "Anthropic's changelog says Opus 5.6 requires data retention by default. The change drew a long Hacker News discussion about privacy and enterprise use.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "data-retention",
+   "privacy",
+   "claude"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51009951",
+  "points": 662,
+  "story": "claude-5-6-backlash",
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
+  "minutes": 2
  },
  {
   "id": "0d7c130a2109",
@@ -496,6 +1114,31 @@
   "minutes": 12
  },
  {
+  "id": "b441cd3bb972",
+  "title": "I'm canceling my Anthropic Max subscription",
+  "url": "https://news.ycombinator.com/item?id=51002983",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-22T07:34:38+00:00",
+  "summary": "A user explains why they are cancelling their Anthropic Max subscription, one of many such posts after the 5.6 release. The thread shows developers weighing alternatives to Claude Code.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "pricing",
+   "claude",
+   "developers"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51002983",
+  "points": 1302,
+  "story": "claude-5-6-backlash",
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "819840ba4eab",
   "title": "Allied Trust and Corebridge deals clear final approvals",
   "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/allied-trust-and-corebridge-deals-clear-final-approvals-601787.aspx",
@@ -536,6 +1179,31 @@
   "added": "2026-12-23T01:33:19+00:00",
   "image": "https://images.ctfassets.net/8vofjvai1hpv/622B4GypR3IlI6Ak4kYlzx/a18fdb7bfe38ffc2fec18bbf8467ab63/Kiran_blog_1.png",
   "minutes": 9
+ },
+ {
+  "id": "6a204b9f7d4e",
+  "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+  "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-22T06:05:14+00:00",
+  "summary": "A site owner reports that Claude refused to finish a security audit of their own website without a special 'Defense Access' status. It illustrates how cyber safeguards on the new models hit legitimate use.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "claude",
+   "cyber",
+   "safeguards"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51002442",
+  "points": 1742,
+  "story": "claude-5-6-backlash",
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
+  "minutes": 1
  },
  {
   "id": "dabee13d6878",
@@ -815,7 +1483,7 @@
    "y-combinator",
    "coding-agents"
   ],
-  "story": "yc-ai",
+  "story": "yc-ai-reinvention",
   "added": "2026-12-22T01:32:49+00:00",
   "image": "https://latent.space/og/card/post/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/be02f778918c1aaeb6104245fa3fe6f5d5072a550091acfb0e964b18df8ee90f.png",
   "minutes": 75
@@ -931,6 +1599,28 @@
   "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-49180-1c054a11493f.jpg",
   "minutes": 0,
   "capped_from": 2
+ },
+ {
+  "id": "27987d8078b7",
+  "title": "Building a Real-Time Ads Entity Graph",
+  "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+  "source": "Netflix Tech Blog",
+  "source_id": "netflix",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-21T18:20:37+00:00",
+  "summary": "Netflix Ads describes an entity graph of about 100 million relationships across 245 entity types that underpins its ad business. The post explains how the graph is kept current in real time.",
+  "category": "Streaming",
+  "importance": 1,
+  "tags": [
+   "netflix",
+   "graph",
+   "ads",
+   "real-time"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "df7a7a964563",
@@ -1101,6 +1791,28 @@
   "minutes": 21
  },
  {
+  "id": "9705c15bfffb",
+  "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+  "url": "https://latent.space/p/yc-ai/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-21T16:00:00+00:00",
+  "summary": "A YC partner describes how AI coding changed Y Combinator itself and what it means for the next generation of founders. The interview covers the accelerator's AI-native reinvention.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "y-combinator",
+   "startups",
+   "ai-coding"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://latent.space/og/card/post/yc-ai/d0d6ba213959f76ab3513db28f3d3e9cffea045636c5ada3e7ed6e86ff321598.png",
+  "minutes": 3,
+  "story": "yc-ai-reinvention"
+ },
+ {
   "id": "f6b8ecf2d7aa",
   "title": "Philosopher-Builder Winter Reads 2026",
   "url": "https://blog.cosmos-institute.org/p/philosopher-builder-winter-reads-e9d",
@@ -1206,6 +1918,27 @@
   "added": "2026-12-23T01:33:19+00:00",
   "image": "https://rmoff.net/images/2026/12/h_IMG_9760.webp",
   "minutes": 11
+ },
+ {
+  "id": "0767e6255fac",
+  "title": "📈 How long would last year take today?",
+  "url": "https://www.exponentialview.co/p/monday-data-exponential-quiz",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-21T12:06:04+00:00",
+  "summary": "Exponential View's year-end quiz asks readers to estimate how fast technology is moving, such as how long last year's progress would take now. It is a light exercise rather than analysis.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "ai-pace",
+   "quiz",
+   "data"
+  ],
+  "added": "2026-12-24T01:33:09+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!r02e!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d728ad9-26d4-472a-8203-0549779bf6ab_1374x914.jpeg",
+  "minutes": 1
  },
  {
   "id": "23a9f9bd0157",
@@ -1622,9 +2355,9 @@
   "points": 584,
   "story": "openai-goal-drift",
   "added": "2026-12-23T01:33:19+00:00",
-  "capped_from": 2,
   "image": "https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png",
-  "minutes": 2
+  "minutes": 2,
+  "capped_from": 2
  },
  {
   "id": "87b9db5b84a0",

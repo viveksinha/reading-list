@@ -5,7 +5,87 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-23T01:33:23+00:00</updated>
+  <updated>2026-12-24T01:33:22+00:00</updated>
+  <entry>
+    <title>Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context</title>
+    <link href="https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/"/>
+    <id>https://viveksinha.github.io/reading-list/#852cc1ae11e5</id>
+    <updated>2026-12-24T01:33:09+00:00</updated>
+    <published>2026-12-23T23:02:13+00:00</published>
+    <author><name>AWS Big Data</name></author>
+    <category term="Lakehouse"/>
+    <summary>Worth it · Lakehouse · AWS Big Data. Amazon Redshift can now publish table and column metadata to the AWS Glue Data Catalog so AI agents pick the right tables and read columns correctly. It shows warehouse vendors treating business context as the key to accurate agent queries.</summary>
+  </entry>
+  <entry>
+    <title>🔮 The exponential gap in 2027</title>
+    <link href="https://www.exponentialview.co/p/the-exponential-gap-in-2027"/>
+    <id>https://viveksinha.github.io/reading-list/#ee8b9f9fa6c3</id>
+    <updated>2026-12-24T01:33:09+00:00</updated>
+    <published>2026-12-23T22:18:38+00:00</published>
+    <author><name>Exponential View (Azeem Azhar)</name></author>
+    <category term="Strategy &amp; Markets"/>
+    <summary>Worth it · Strategy &amp; Markets · Exponential View (Azeem Azhar). Azeem Azhar's talk on 2027 frames a gap between the pace of AI technology and the markets and politics around it. He covers cyberattacks, sovereignty, the midterms and the AI economy.</summary>
+  </entry>
+  <entry>
+    <title>TBM 458: The Slop Machinery Has Gotten a Major Upgrade</title>
+    <link href="https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten"/>
+    <id>https://viveksinha.github.io/reading-list/#d41dd45c0047</id>
+    <updated>2026-12-24T01:33:09+00:00</updated>
+    <published>2026-12-23T21:31:13+00:00</published>
+    <author><name>The Beautiful Mess (John Cutler)</name></author>
+    <category term="Product Management"/>
+    <summary>Worth it · Product Management · The Beautiful Mess (John Cutler). John Cutler argues that low-quality, jargon-heavy work has always existed in product organisations, and that AI tools now produce it faster and at larger scale. The skill that matters is telling real substance from polished filler.</summary>
+  </entry>
+  <entry>
+    <title>Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context</title>
+    <link href="https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/"/>
+    <id>https://viveksinha.github.io/reading-list/#10d6d291364a</id>
+    <updated>2026-12-24T01:33:09+00:00</updated>
+    <published>2026-12-23T16:30:13+00:00</published>
+    <author><name>AWS Big Data</name></author>
+    <category term="Lakehouse"/>
+    <summary>Worth it · Lakehouse · AWS Big Data. AWS adds data lineage to the Glue Data Catalog, tracing how data moves from source tables through jobs to trained models. It lets teams see the impact of schema changes before something breaks downstream.</summary>
+  </entry>
+  <entry>
+    <title>The Year Mathematics Changed Forever</title>
+    <link href="https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"/>
+    <id>https://viveksinha.github.io/reading-list/#daf82a73771f</id>
+    <updated>2026-12-24T01:33:09+00:00</updated>
+    <published>2026-12-23T15:18:59+00:00</published>
+    <author><name>Quanta Magazine</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Quanta Magazine. Quanta reviews a year in which long-standing problems such as the Kakeya conjecture fell, and AI began helping mathematicians with proofs. It frames the year as a turning point for how mathematics is done.</summary>
+  </entry>
+  <entry>
+    <title>Is Technological Stagnation Behind Construction’s Poor Productivity?</title>
+    <link href="https://www.construction-physics.com/p/is-technological-stagnation-behind"/>
+    <id>https://viveksinha.github.io/reading-list/#e7a3690d3a3f</id>
+    <updated>2026-12-24T01:33:09+00:00</updated>
+    <published>2026-12-23T14:03:49+00:00</published>
+    <author><name>Construction Physics (Brian Potter)</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Construction Physics (Brian Potter). Construction Physics tests the common claim that building technology has stagnated and explains the sector's weak productivity record. It looks at whether tools and methods really stood still, or whether other forces held productivity back.</summary>
+  </entry>
+  <entry>
+    <title>How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)</title>
+    <link href="https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"/>
+    <id>https://viveksinha.github.io/reading-list/#3c5629849084</id>
+    <updated>2026-12-24T01:33:09+00:00</updated>
+    <published>2026-12-23T13:02:43+00:00</published>
+    <author><name>Lenny's Newsletter</name></author>
+    <category term="Product Management"/>
+    <summary>Worth it · Product Management · Lenny's Newsletter. Microsoft's Copilot head describes how his team turned the product around, arguing that giving the model workplace context beats waiting for smarter models. He also covers Copilot Code, which brings AI coding to non-developers.</summary>
+  </entry>
+  <entry>
+    <title>Independent Assessment of Anthropic’s Agent Control and Monitoring Systems</title>
+    <link href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/"/>
+    <id>https://viveksinha.github.io/reading-list/#f73cadd1f18e</id>
+    <updated>2026-12-24T01:33:09+00:00</updated>
+    <published>2026-12-23T06:40:37+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · Hacker News. METR reports on an independent assessment of Anthropic's agent control and monitoring systems, based on researchers embedded at the company. It examines whether internal agents could cause serious harm undetected.</summary>
+  </entry>
   <entry>
     <title>Claude Opus 5.6 and Sonnet 5.6: The System Card</title>
     <link href="https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the"/>
@@ -135,6 +215,16 @@
     <author><name>Quanta Magazine</name></author>
     <category term="Science &amp; Progress"/>
     <summary>Worth it · Science &amp; Progress · Quanta Magazine. A theoretical computer scientist describes how a flagship complexity hypothesis was disproved, with AI involved in the breakthrough. It shows how AI-assisted proofs are starting to unsettle a field's assumptions.</summary>
+  </entry>
+  <entry>
+    <title>How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed</title>
+    <link href="https://latent.space/p/yc-ai/"/>
+    <id>https://viveksinha.github.io/reading-list/#9705c15bfffb</id>
+    <updated>2026-12-24T01:33:09+00:00</updated>
+    <published>2026-12-21T16:00:00+00:00</published>
+    <author><name>Latent Space</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Latent Space. A YC partner describes how AI coding changed Y Combinator itself and what it means for the next generation of founders. The interview covers the accelerator's AI-native reinvention.</summary>
   </entry>
   <entry>
     <title>China’s Memory-Chip Makers Will Take on the World in 2027</title>
@@ -515,95 +605,5 @@
     <author><name>Product Talk (Teresa Torres)</name></author>
     <category term="Product Management"/>
     <summary>Worth it · Product Management · Product Talk (Teresa Torres). Teresa Torres explains that product discovery can start from a solution, a need or an outcome, and how to proceed from each. Practical craft for teams told what to build by stakeholders.</summary>
-  </entry>
-  <entry>
-    <title>Introducing Unity Ontology: the open, governed context layer for enterprise AI</title>
-    <link href="https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"/>
-    <id>https://viveksinha.github.io/reading-list/#4a9bf72a7e5e</id>
-    <updated>2026-12-17T01:32:44+00:00</updated>
-    <published>2026-12-16T13:30:12+00:00</published>
-    <author><name>Databricks</name></author>
-    <category term="Lakehouse"/>
-    <summary>Must read · Lakehouse · Databricks. Databricks introduces Unity Ontology, an open, governed layer of business context for enterprise AI agents. It argues the gap in agent accuracy is shared business meaning, not model intelligence, and extends Unity Catalog toward that role.</summary>
-  </entry>
-  <entry>
-    <title>Introducing Ontology Manager: The control plane for your enterprise ontology</title>
-    <link href="https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology"/>
-    <id>https://viveksinha.github.io/reading-list/#8518f7e06240</id>
-    <updated>2026-12-17T01:32:44+00:00</updated>
-    <published>2026-12-16T13:30:07+00:00</published>
-    <author><name>Databricks</name></author>
-    <category term="Lakehouse"/>
-    <summary>Worth it · Lakehouse · Databricks. Ontology Manager is the control plane for defining and governing a company's ontology on Databricks. It ties agent answer quality to how well the business's concepts are modelled.</summary>
-  </entry>
-  <entry>
-    <title>Our buildings really have grown uglier</title>
-    <link href="https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture"/>
-    <id>https://viveksinha.github.io/reading-list/#4c563ae7a2b8</id>
-    <updated>2026-12-17T01:32:44+00:00</updated>
-    <published>2026-12-16T11:13:52+00:00</published>
-    <author><name>Works in Progress</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Works in Progress. Works in Progress examines whether buildings really have grown uglier, reading historical criticism against the present. A history-grounded argument about taste and building rules.</summary>
-  </entry>
-  <entry>
-    <title>Multimodal Data Belongs in Your Open Lakehouse</title>
-    <link href="https://www.snowflake.com/content/snowflake-site/global/en/blog/multimodal-data-open-lakehouse"/>
-    <id>https://viveksinha.github.io/reading-list/#f649e69e38c5</id>
-    <updated>2026-12-17T01:32:44+00:00</updated>
-    <published>2026-12-16T00:00:00-08:00</published>
-    <author><name>Snowflake</name></author>
-    <category term="Lakehouse"/>
-    <summary>Worth it · Lakehouse · Snowflake. Snowflake is opening an Iceberg design-partner programme for multimodal tables in the open lakehouse. It signals the major platforms extending open table formats beyond structured data to images, video and documents.</summary>
-  </entry>
-  <entry>
-    <title>How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest</title>
-    <link href="https://latent.space/p/harbor/"/>
-    <id>https://viveksinha.github.io/reading-list/#54640eda3720</id>
-    <updated>2026-12-16T01:32:48+00:00</updated>
-    <published>2026-12-15T21:51:03+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Latent Space. Latent Space interviews the Terminal-Bench and Harbor team on how Harbor became a standard for agent evals, used by university and frontier labs alike. Covers how evals are shaping agent development.</summary>
-  </entry>
-  <entry>
-    <title>Isolating, observing and controlling AI agents</title>
-    <link href="https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"/>
-    <id>https://viveksinha.github.io/reading-list/#bd229a4ee06a</id>
-    <updated>2026-12-16T01:32:48+00:00</updated>
-    <published>2026-12-15T18:05:53+00:00</published>
-    <author><name>Netflix Tech Blog</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Netflix Tech Blog. Netflix explains how it sandboxes AI agents so they cannot inherit the broad trust given to developers, without slowing engineers down. A useful look at isolation and control as agents move into production.</summary>
-  </entry>
-  <entry>
-    <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
-    <link href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"/>
-    <id>https://viveksinha.github.io/reading-list/#0eed3d618a97</id>
-    <updated>2026-12-16T01:32:48+00:00</updated>
-    <published>2026-12-15T18:00:53+00:00</published>
-    <author><name>Hugging Face</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hugging Face. NVIDIA and Kumo introduce a tabular language prediction model that brings in-context learning on tabular data to LLMs. Relevant to AI on enterprise data.</summary>
-  </entry>
-  <entry>
-    <title>Investing in Manifest</title>
-    <link href="https://www.a16z.news/p/investing-in-manifest"/>
-    <id>https://viveksinha.github.io/reading-list/#a42adb78bd76</id>
-    <updated>2026-12-16T01:32:48+00:00</updated>
-    <published>2026-12-15T17:50:28+00:00</published>
-    <author><name>a16z</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · a16z. a16z explains its investment in Manifest, arguing that reliable evaluation of whether models did useful work is the bottleneck for reinforcement learning and agents. Evals become the reward signal that guides training.</summary>
-  </entry>
-  <entry>
-    <title>Go Contributions in the LLM Era</title>
-    <link href="https://go.dev/blog/llm-era"/>
-    <id>https://viveksinha.github.io/reading-list/#ee80c8b267d0</id>
-    <updated>2026-12-18T01:34:05+00:00</updated>
-    <published>2026-12-15T14:53:47+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="Engineering Culture"/>
-    <summary>Worth it · Engineering Culture · Hacker News. The Go project sets its expectations and policy for LLM-generated contributions. It is a clear example of how a major open-source project handles AI-written code.</summary>
   </entry>
 </feed>
