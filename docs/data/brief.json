@@ -1,12 +1,1 @@
-{
- "date": "2026-12-24",
- "headline": "AWS adds agent metadata and lineage to Glue as Opus 5.6 system card lands",
- "text": "Amazon Redshift now publishes metadata to the Glue Data Catalog so AI agents query the right tables, and Glue also gains data lineage. dbt Charts turns AI-generated dashboards into versioned code. Zvi reads the Opus 5.6 and Sonnet 5.6 system card, and Microsoft's Copilot head argues workplace context beats smarter models.",
- "picks": [
-  "852cc1ae11e5",
-  "10d6d291364a",
-  "71c041beb2f4",
-  "1ae8a02ed7aa",
-  "3c5629849084"
- ]
-}
+{"date": "2026-12-25", "headline": "StarTree repositions Pinot as an analytical serving layer for agents", "text": "StarTree argues Apache Pinot is moving from streaming analytics to analytical serving, while AWS adds agent-facing metadata discovery and lineage to its Glue and Redshift stack. Greptile's CEO discusses letting AI review and merge code, and dbt Charts treats AI-generated analytics as versioned code.", "picks": ["bb9faa39ee29", "852cc1ae11e5", "10d6d291364a", "a32d39abb7d4", "71c041beb2f4"]}

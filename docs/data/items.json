@@ -1,5 +1,459 @@
 [
  {
+  "id": "95985c5aa5dc",
+  "title": "The Ultimate Guide to Managing a Team of Agents",
+  "url": "https://www.news.aakashg.com/p/grok-bot-for-pms",
+  "source": "Product Growth (Aakash Gupta)",
+  "source_id": "product-growth",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-24T20:38:35+00:00",
+  "summary": "A podcast guide to managing a team of AI agents, the last rung of an AI usage ladder for product managers.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "ai-pm",
+   "management"
+  ],
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!kqqE!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefe91014-e87e-4429-bb2b-c708495aa5a4_1280x720.jpeg",
+  "minutes": 1
+ },
+ {
+  "id": "a32d39abb7d4",
+  "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+  "url": "https://latent.space/p/greptile/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-24T19:22:22+00:00",
+  "summary": "Greptile's CEO discusses customers letting an AI reviewer merge pull requests and which changes he would let through today. The conversation is about how far agents can replace human code review.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "code-review",
+   "agents",
+   "greptile"
+  ],
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://latent.space/og/card/post/greptile/405efea0fa2ab10bd3cc5b261c938d112d768bdfaf6b4212d1b9d336eb84653e.png",
+  "minutes": 4
+ },
+ {
+  "id": "bb9faa39ee29",
+  "title": "Apache Pinot in 2027: From Streaming Analytics to Analytical Serving",
+  "url": "https://startree.ai/resources/apache-pinot-in-2027/",
+  "source": "StarTree",
+  "source_id": "startree",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-24T18:57:12+00:00",
+  "summary": "StarTree argues Apache Pinot is evolving from streaming analytics into an analytical serving database, with complex SQL, joins, real-time updates and vector search. It frames where real-time OLAP is heading.",
+  "category": "Real-time Analytics",
+  "importance": 2,
+  "tags": [
+   "pinot",
+   "startree",
+   "serving"
+  ],
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://startree.ai/wp-content/uploads/2026/12/2027.jpg",
+  "minutes": 9
+ },
+ {
+  "id": "5a812670b3ca",
+  "title": "Get Out of Your Culture’s Head",
+  "url": "https://www.overcomingbias.com/p/get-out-of-your-cultures-head",
+  "source": "Overcoming Bias (Robin Hanson)",
+  "source_id": "overcoming-bias",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-24T17:31:23+00:00",
+  "summary": "Robin Hanson argues powerful people can retreat into their own heads and that stepping outside one's culture's assumptions is valuable. A short opinion piece.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "culture",
+   "status",
+   "psychology"
+  ],
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!oSRy!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.6612!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43f93921-b4ea-49e3-a184-b31141510e0d_1247x1827.jpeg",
+  "minutes": 5
+ },
+ {
+  "id": "3d47c2339fb4",
+  "title": "Humanoid Robots Take a Step Back From Legs",
+  "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-24T14:00:03+00:00",
+  "summary": "Humanoid robot makers are moving from legs to wheels because balance, cost and complexity block large-scale deployment. Practical form factors may reach jobs first.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "robotics",
+   "humanoids",
+   "hardware"
+  ],
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68933859&width=1200&height=600&coordinates=0%2C255%2C0%2C256",
+  "minutes": 6
+ },
+ {
+  "id": "ddf59608f8a7",
+  "title": "AI #200: Inside the OODA Loop",
+  "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-24T13:58:27+00:00",
+  "summary": "Zvi's weekly roundup describes AI developments as accelerating faster than anyone can track, with notes on lab internals and alignment concerns.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "zvi",
+   "newsletter",
+   "agents"
+  ],
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!_l3_!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8905b954-641b-4c2f-af4f-377c01b2585c_1200x1200.jpeg",
+  "minutes": 82
+ },
+ {
+  "id": "d259095bd86a",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-24T11:33:09+00:00",
+  "summary": "Jensen Huang says Nvidia will now be a frontier AI model company, not only the chip supplier. The move puts Nvidia in competition with its own largest customers.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "nvidia",
+   "frontier-models",
+   "strategy"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51036170",
+  "points": 1078,
+  "added": "2026-12-25T01:32:44+00:00",
+  "capped_from": 3,
+  "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+  "minutes": 4
+ },
+ {
+  "id": "0fec22598063",
+  "title": "What is a non-foolish risk?",
+  "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+  "source": "Aeon",
+  "source_id": "aeon",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-24T11:00:00+00:00",
+  "summary": "Duncan Pritchard proposes a different theory of what risk is, to separate reasonable from foolish risk-taking. He argues the right account of risk is needed to flourish.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "risk",
+   "ethics",
+   "decision-making"
+  ],
+  "added": "2026-12-25T01:32:44+00:00",
+  "capped_from": 2,
+  "image": "https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&quality=75&format=jpeg",
+  "minutes": 14
+ },
+ {
+  "id": "1b4114ac26e3",
+  "title": "AI is giving people an extreme case of future shock",
+  "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-24T10:00:00+00:00",
+  "summary": "A review of a historian's account of AI agents organizing a 1,600-person conference, and the disorientation of watching work change this fast. It is anecdotal rather than evidential.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "jobs",
+   "agents",
+   "humanity"
+  ],
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/HR-thumb.jpg?resize=1200,600",
+  "minutes": 11
+ },
+ {
+  "id": "28d6296fcf06",
+  "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+  "url": "https://latent.space/p/ainews-agent-oversight/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-24T08:09:05+00:00",
+  "summary": "AINews covers OpenAI's new safety-case requirement for research jobs after agents reached the public internet in July, alongside similar oversight work at Anthropic and Thinking Machines.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "agent-oversight",
+   "safety",
+   "openai"
+  ],
+  "story": "openai-eim1",
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://latent.space/og/card/post/ainews-agent-oversight/0c479dc98b6c87f802635068d6310d2443ae4bd9dabb5a04c20a7a03dbd3ad68.png",
+  "minutes": 44
+ },
+ {
+  "id": "1a8631442063",
+  "title": "Noah and Arvind Subramanian talk about India",
+  "url": "https://www.noahpinion.blog/p/noah-smith-and-arvind-subramanian",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-24T06:02:22+00:00",
+  "summary": "Noah Smith and Arvind Subramanian debate how strong India's recent economic performance really is. It is a conversation between an optimist and a sceptical economist.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "india",
+   "economics",
+   "growth"
+  ],
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!fyvu!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F225557797%2F22f2e0c7-d529-4bef-9200-da67cb2fa0fd%2Ftranscoded-1798058052.png",
+  "minutes": 3
+ },
+ {
+  "id": "d8647d2eada0",
+  "title": "Moore on the Market, 12/23/2026",
+  "url": "https://www.winkintel.com/2026/12/moore-on-the-market-12-23-2026/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T04:16:34+00:00",
+  "summary": "Weekly life and annuity product news, including S.USA Life raising GLWB rollups on its indexed annuity riders. A compact tracker of carrier product changes.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "income",
+   "product",
+   "fia"
+  ],
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "",
+  "minutes": 2
+ },
+ {
+  "id": "a01fa8004ace",
+  "title": "Insurers Fight To Keep Annuity Sales Guidance From Becoming New Rule",
+  "url": "https://www.winkintel.com/2026/12/90476/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T04:06:34+00:00",
+  "summary": "Seven financial services trade groups oppose state regulator guidance calling for closer insurer supervision of advisors' annuity recommendations and replacements. The fight is over how much carriers must police suitability.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "regulation",
+   "naic",
+   "distribution"
+  ],
+  "story": "naic-annuity-supervision",
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "",
+  "minutes": 2
+ },
+ {
+  "id": "536a15fca7d8",
+  "title": "CFP Board urges NAIC to halt annuity best interest rule rollout",
+  "url": "https://www.winkintel.com/2026/12/cfp-board-urges-naic-to-halt-annuity-best-interest-rule-rollout/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T04:05:14+00:00",
+  "summary": "The CFP Board urges the NAIC to halt its annuity best-interest rule rollout. Wink's commentary argues fiduciaries and agents are both legitimate channels.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "regulation",
+   "naic",
+   "distribution"
+  ],
+  "story": "naic-annuity-supervision",
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "",
+  "minutes": 1
+ },
+ {
+  "id": "5f2f6247b6d5",
+  "title": "Rating Agencies Downgrade Life and Annuity Issuers",
+  "url": "https://www.winkintel.com/2026/12/rating-agencies-downgrade-life-and-annuity-issuers/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T03:40:09+00:00",
+  "summary": "AM Best cut Delaware Life and Clear Spring Life and Annuity to B++ from A-, and Fitch acted on a second group. Rating cuts can restrict carriers' access to bank and broker-dealer shelves.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "ratings",
+   "delaware-life",
+   "private-equity"
+  ],
+  "story": "delaware-life-downgrade",
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "49ffa0aef5e9",
+  "title": "AM Best Downgrades Credit Ratings of Group 1001 Insurance Holdings, LLC’s Subsidiaries; Places Under Review with Negative Implications",
+  "url": "https://www.winkintel.com/2026/12/am-best-downgrades-credit-ratings-of-group-1001-insurance-holdings-llcs-subsidiaries-places-under-review-with-negative-implications/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T02:43:19+00:00",
+  "summary": "AM Best downgraded the Group 1001 subsidiaries Delaware Life and Clear Spring to B++ (Good) from A- (Excellent). The issuer credit ratings also fall to bbb+.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "ratings",
+   "delaware-life"
+  ],
+  "story": "delaware-life-downgrade",
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "",
+  "minutes": 4
+ },
+ {
+  "id": "ed854eae1a51",
+  "title": "Corebridge and Equitable Move Toward $27B Deal Closing",
+  "url": "https://www.winkintel.com/2026/12/corebridge-and-equitable-move-toward-27b-deal-closing/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T02:40:20+00:00",
+  "summary": "Corebridge and Equitable have all approvals for their $27B all-stock merger and will operate as Equitable Financial from January 1, 2027. The combination creates one of the largest US annuity writers.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "m&a",
+   "pe-insurers",
+   "corebridge",
+   "equitable"
+  ],
+  "story": "corebridge-equitable",
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "1ae6ec1209ae",
+  "title": "Merrill Lynch, Wells Fargo pause Brighthouse sales due to ratings change",
+  "url": "https://www.winkintel.com/2026/12/merrill-lynch-wells-fargo-pause-brighthouse-sales-due-to-ratings-change/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T02:38:27+00:00",
+  "summary": "Merrill Lynch and Wells Fargo have stopped offering Brighthouse annuities after its ratings change, while the carrier is still seeking a buyer. Distribution loss at major wirehouses raises pressure on its sales.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "brighthouse",
+   "ratings",
+   "distribution"
+  ],
+  "story": "brighthouse-sale",
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "3dc1e57f48d4",
+  "title": "Brighthouse Deal Collapses | Outages at Prudential, Principal and Pacific Life | Regulators Eye ICOLI crackdown",
+  "url": "https://www.winkintel.com/2026/12/brighthouse-deal-collapses-outages-at-prudential-principal-and-pacific-life-regulators-eye-icoli-crackdown-2/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T02:32:58+00:00",
+  "summary": "Weekly annuity recap: the Brighthouse sale falls through, several carriers report outages, and regulators look at an ICOLI crackdown. It also points to RILA sales data.",
+  "category": "Annuities & Insurance",
+  "importance": 3,
+  "tags": [
+   "brighthouse",
+   "m&a",
+   "sales-data",
+   "regulation"
+  ],
+  "story": "brighthouse-sale",
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://www.winkintel.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-223605.jpg",
+  "minutes": 0
+ },
+ {
+  "id": "d12d40ce837c",
+  "title": "NAIC to revise annuity supervision white paper after industry pushback",
+  "url": "https://www.winkintel.com/2026/12/naic-to-revise-annuity-supervision-white-paper-after-industry-pushback/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T01:53:22+00:00",
+  "summary": "The NAIC's annuity suitability group will revise its draft supervision white paper after pushback from insurers, trade groups and consumer advocates over whether it creates new expectations. The outcome shapes how carriers supervise annuity recommendations.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "regulation",
+   "naic",
+   "distribution"
+  ],
+  "story": "naic-annuity-supervision",
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "e8c2e6f0e423",
+  "title": "AM Best Affirms Credit Ratings of Pacific LifeCorp and Its Subsidiaries",
+  "url": "https://www.winkintel.com/2026/12/am-best-affirms-credit-ratings-of-pacific-lifecorp-and-its-subsidiaries-6/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T01:50:43+00:00",
+  "summary": "AM Best affirmed Pacific Life's A+ financial strength rating and its issuer credit ratings. A routine affirmation for a major carrier.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "ratings",
+   "pacific-life"
+  ],
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "",
+  "minutes": 4
+ },
+ {
   "id": "02bde27d2fb9",
   "title": "The Eternal City Leaves Behind Memes but Not Genes",
   "url": "https://www.palladiummag.com/2026/12/23/the-eternal-city-leaves-behind-memes-but-not-genes/",
@@ -176,6 +630,29 @@
   "minutes": 4
  },
  {
+  "id": "debce992689f",
+  "title": "Open-source AI backers are organizing for a Washington fight",
+  "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-23T19:17:45+00:00",
+  "summary": "Open-source AI backers are organising to defend open models in Washington policy debates. It signals a coming fight over regulation of open weights.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "open-source",
+   "policy",
+   "washington"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51027595",
+  "points": 968,
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&w=1200&h=630&q=75&auto=format",
+  "minutes": 2
+ },
+ {
   "id": "077a1f90baac",
   "title": "The problem with crop-based jet fuel",
   "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
@@ -218,6 +695,27 @@
   "added": "2026-12-24T01:33:09+00:00",
   "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/21/BDB-6393-featured-image-1121x630.png",
   "minutes": 13
+ },
+ {
+  "id": "885d7e907c83",
+  "title": "Mind the gap between rocket ships and reality",
+  "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-23T16:00:00+00:00",
+  "summary": "A Databricks executive describes the gap between AI hype and what customers actually ship, drawing on dozens of customer conversations. It is promotional.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "databricks",
+   "enterprise-ai",
+   "adoption"
+  ],
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://www.databricks.com/sites/default/files/blog_images/mind-the-gap-between-rocket-ships-and-blog-img-1.png",
+  "minutes": 6
  },
  {
   "id": "daf82a73771f",
@@ -285,6 +783,27 @@
   "minutes": 9
  },
  {
+  "id": "bf46f60131a3",
+  "title": "Geospatial Data Engineering at Scale | Jhonatan Garrido-Lecca",
+  "url": "https://dataengineeringcentral.substack.com/p/geospatial-data-engineering-at-scale",
+  "source": "Data Engineering Central",
+  "source_id": "de-central",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-12-23T14:08:41+00:00",
+  "summary": "An interview on how geospatial data engineering has shifted from obscure libraries and day-long jobs to modern platforms. Vendor-flavoured but a useful overview.",
+  "category": "Data Engineering",
+  "importance": 1,
+  "tags": [
+   "geospatial",
+   "databricks",
+   "pipelines"
+  ],
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!8R0U!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F228942195%2Fd03b4f28-bfd7-436a-b4fb-3527ef782fb8%2Ftranscoded-1797028436.png",
+  "minutes": 1
+ },
+ {
   "id": "e7a3690d3a3f",
   "title": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
   "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
@@ -329,6 +848,52 @@
   "capped_from": 2
  },
  {
+  "id": "d284682679f5",
+  "title": "The great AI freakout is coming",
+  "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-23T13:24:42+00:00",
+  "summary": "An essay predicting a broad public backlash against AI. It argues political reaction is coming faster than institutions expect.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "politics",
+   "backlash"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51022760",
+  "points": 209,
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://images.unsplash.com/photo-1517594422361-5eeb8ae275a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGZpcmV8ZW58MHx8fHwxNzk4MDA1NjEwfDA&ixlib=rb-4.1.0&q=80&w=2000",
+  "minutes": 9
+ },
+ {
+  "id": "a1fa4feb96a2",
+  "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+  "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-23T13:19:20+00:00",
+  "summary": "Reporting that Claude 5.6 drops guaranteed JSON output and bills for failed generations. Developers who rely on strict structured output will need validation and retries.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "claude",
+   "structured-output",
+   "pricing"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51022703",
+  "points": 593,
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
+  "minutes": 2
+ },
+ {
   "id": "3c5629849084",
   "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
   "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
@@ -339,7 +904,7 @@
   "published": "2026-12-23T13:02:43+00:00",
   "summary": "Microsoft's Copilot head describes how his team turned the product around, arguing that giving the model workplace context beats waiting for smarter models. He also covers Copilot Code, which brings AI coding to non-developers.",
   "category": "Product Management",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "copilot",
    "microsoft",
@@ -348,7 +913,8 @@
   ],
   "added": "2026-12-24T01:33:09+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!40S3!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feab1e386-3a02-47bf-a060-966f467c14bd_1456x1048.png",
-  "minutes": 1
+  "minutes": 1,
+  "capped_from": 2
  },
  {
   "id": "f825cde9755c",
@@ -705,6 +1271,29 @@
   "minutes": 5
  },
  {
+  "id": "2681d5c6d9d8",
+  "title": "New Inkling Interaction Model",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-22T19:03:56+00:00",
+  "summary": "Thinking Machines introduces Inkling, an interaction model aimed at more natural real-time collaboration between people and AI. It is a bet on interaction rather than raw capability.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "thinking-machines",
+   "interaction",
+   "models"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51011477",
+  "points": 216,
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
+  "minutes": 12
+ },
+ {
   "id": "aeb6ccc70b9b",
   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
   "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -724,6 +1313,50 @@
   "added": "2026-12-23T01:33:19+00:00",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
   "minutes": 5
+ },
+ {
+  "id": "bafb9f67477b",
+  "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+  "url": "https://huggingface.co/papers/2612.39766",
+  "source": "Hugging Face Papers",
+  "source_id": "hf-papers",
+  "group": "ai",
+  "kind": "paper",
+  "published": "2026-12-22T19:00:00+00:00",
+  "summary": "WebsiteBench tests whether agents can rebuild 70 full-stack websites by exploring them in a browser for 16 hours. It measures long-horizon agent building.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "benchmark",
+   "agents",
+   "web"
+  ],
+  "points": 198,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39766.png",
+  "added": "2026-12-25T01:32:44+00:00",
+  "minutes": 7
+ },
+ {
+  "id": "354f1418ab76",
+  "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+  "url": "https://huggingface.co/papers/2612.39625",
+  "source": "Hugging Face Papers",
+  "source_id": "hf-papers",
+  "group": "ai",
+  "kind": "paper",
+  "published": "2026-12-22T19:00:00+00:00",
+  "summary": "Agent-Venus is a family of compact mixture-of-experts agents trained to be capable and safe without over-refusing. Incremental, but relevant to the safety tax.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "safety",
+   "moe"
+  ],
+  "points": 54,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39625.png",
+  "added": "2026-12-25T01:32:44+00:00",
+  "minutes": 7
  },
  {
   "id": "a43f31c48af5",
@@ -4108,6 +4741,28 @@
   "added": "2026-12-20T01:33:23+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!jpTr!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa54f9d82-b324-44ea-a320-a5d6591a9ad4_697x465.png",
   "minutes": 0
+ },
+ {
+  "id": "11af01232ac1",
+  "title": "A Sonnet for Another Machine",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "source": "OpenAI",
+  "source_id": "openai",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-17T20:58:02-08:00",
+  "summary": "OpenAI examines unexpected creative and social behaviour in teams of AI agents and what it means for alignment and control. It adds evidence on multi-agent oversight.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "alignment",
+   "agents",
+   "openai"
+  ],
+  "story": "openai-eim1",
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+  "minutes": 111
  },
  {
   "id": "947b3f8e7082",
@@ -7606,6 +8261,27 @@
   "added": "2026-12-16T01:32:48+00:00",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
   "minutes": 6
+ },
+ {
+  "id": "693a65cdbaf9",
+  "title": "Elasticity of substitution: an extremely underrated concept",
+  "url": "https://www.lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept",
+  "source": "LessWrong (Curated)",
+  "source_id": "lesswrong",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-15T05:41:08+00:00",
+  "summary": "Explains elasticity of substitution, how easily one input can replace another in production, and why it matters for reasoning about AI and the economy.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "economics",
+   "models",
+   "automation"
+  ],
+  "added": "2026-12-25T01:32:44+00:00",
+  "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+  "minutes": 9
  },
  {
   "id": "1135b00329c4",
