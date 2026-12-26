@@ -1,5 +1,133 @@
 [
  {
+  "id": "57228960d8fc",
+  "title": "Export controls can help prevent war in Asia",
+  "url": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-25T19:37:56+00:00",
+  "summary": "Argues that the unanimously passed US export control measures on chips could deter conflict in Asia by keeping China's military AI capability in check. A policy argument tied to the AI chip race.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "chips",
+   "export-controls"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg",
+  "minutes": 15
+ },
+ {
+  "id": "eef33936d8e2",
+  "title": "No Collective Talk On Hidden Motives",
+  "url": "https://www.overcomingbias.com/p/no-collective-talk-on-hidden-motives",
+  "source": "Overcoming Bias (Robin Hanson)",
+  "source_id": "overcoming-bias",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-25T17:47:58+00:00",
+  "summary": "Observes that evidence on the marginal ineffectiveness of medicine has barely entered public debate. Argues that people avoid collective talk about the hidden motives behind health spending.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "medicine",
+   "motives",
+   "social-science"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!z43H!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ecd6834-1ba1-46be-95d4-ac28527f87d5_678x452.jpeg",
+  "minutes": 2
+ },
+ {
+  "id": "1be82295a106",
+  "title": "Weekly Dose of Optimism #225",
+  "url": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
+  "source": "Not Boring (Packy McCormick)",
+  "source_id": "not-boring",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-25T13:23:43+00:00",
+  "summary": "A holiday edition of a weekly roundup of good news in science, technology and progress. Useful as a light scan of what moved forward.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "optimism",
+   "progress",
+   "weekly-roundup"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!c7o5!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc3e09728-114c-4a41-a39e-09e4651be0a4_1200x600.gif",
+  "minutes": 10
+ },
+ {
+  "id": "27065e6f15e2",
+  "title": "METR at Anthropic: The Control Report",
+  "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-25T12:57:06+00:00",
+  "summary": "Commentary on METR's two reports from its embedded evaluation inside Anthropic, which examined whether internal agents could cause serious harm undetected. Adds context to the control and oversight findings.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "safety",
+   "agents"
+  ],
+  "story": "metr-anthropic",
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!6dv3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd303369-e84c-4a93-aaa4-33518f14b794_1200x675.png",
+  "minutes": 44
+ },
+ {
+  "id": "f4d08581bf21",
+  "title": "Tiny trackers are unlocking the lives of insects",
+  "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-25T10:00:00+00:00",
+  "summary": "Tiny tracking tags are letting researchers follow individual insects over long migrations. The data is changing what is known about how small animals move.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "ecology",
+   "sensors",
+   "research"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
+  "minutes": 2
+ },
+ {
+  "id": "79b5f77c11db",
+  "title": "What Child Is This",
+  "url": "https://www.astralcodexten.com/p/what-child-is-this",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-24T20:48:59+00:00",
+  "summary": "A literary essay that uses the myth of creating beings without authorization to examine the moral status of AI minds. Asks what makers owe what they make.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ai-philosophy",
+   "creation",
+   "ethics"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!kCh0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9e46c50-c02c-40bc-87d4-ec1ddc1a417a_848x544.webp",
+  "minutes": 17
+ },
+ {
   "id": "95985c5aa5dc",
   "title": "The Ultimate Guide to Managing a Team of Agents",
   "url": "https://www.news.aakashg.com/p/grok-bot-for-pms",
@@ -21,6 +149,30 @@
   "minutes": 1
  },
  {
+  "id": "b37816112f40",
+  "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+  "url": "https://github.com/openai/codex/issues/70477",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-24T20:02:13+00:00",
+  "summary": "Users report OpenAI's Codex now refuses to compose original music through code, MIDI or notation. The thread shows how usage policies shape what coding agents will do.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "codex",
+   "policy"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51042083",
+  "points": 516,
+  "story": "codex-music-ban",
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "a32d39abb7d4",
   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
   "url": "https://latent.space/p/greptile/",
@@ -40,6 +192,27 @@
   "added": "2026-12-25T01:32:44+00:00",
   "image": "https://latent.space/og/card/post/greptile/405efea0fa2ab10bd3cc5b261c938d112d768bdfaf6b4212d1b9d336eb84653e.png",
   "minutes": 4
+ },
+ {
+  "id": "1f76b7fe38f6",
+  "title": "IEEE Commemorates 150 Years of the Telephone",
+  "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-24T19:00:03+00:00",
+  "summary": "IEEE marks 150 years since the telephone, tracing how it changed distance communication. A historical retrospective on a foundational technology.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "history",
+   "telecom",
+   "ieee"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "https://spectrum.ieee.org/media-library/a-replica-of-alexander-graham-bells-liquid-transmitter-which-consists-of-a-funnel-shaped-diaphragm-with-a-needle-at-the-bottom.jpg?id=68992396&width=1200&height=600&coordinates=0%2C625%2C0%2C625",
+  "minutes": 7
  },
  {
   "id": "bb9faa39ee29",
@@ -145,9 +318,9 @@
   "discussion_url": "https://news.ycombinator.com/item?id=51036170",
   "points": 1078,
   "added": "2026-12-25T01:32:44+00:00",
-  "capped_from": 3,
   "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
-  "minutes": 4
+  "minutes": 4,
+  "capped_from": 3
  },
  {
   "id": "0fec22598063",
@@ -167,9 +340,30 @@
    "decision-making"
   ],
   "added": "2026-12-25T01:32:44+00:00",
-  "capped_from": 2,
   "image": "https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&quality=75&format=jpeg",
-  "minutes": 14
+  "minutes": 14,
+  "capped_from": 2
+ },
+ {
+  "id": "06360888b301",
+  "title": "What does it take to see the world with a skater’s eye?",
+  "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+  "source": "Psyche",
+  "source_id": "psyche",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-24T11:00:00+00:00",
+  "summary": "Argues that skateboarders' way of seeing plazas and rails shows how perception is shaped by body, environment and risk.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "perception",
+   "embodiment",
+   "culture"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "https://images.aeonmedia.co/images/61f6e828-0d1a-489c-9bf8-fb3db2480ae0/sz-final-gettyimages-1264216288.jpg?top=209&left=0&cropWidth=2736&cropHeight=1539&width=1200&quality=75&format=jpeg",
+  "minutes": 8
  },
  {
   "id": "1b4114ac26e3",
@@ -190,6 +384,27 @@
   ],
   "added": "2026-12-25T01:32:44+00:00",
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/HR-thumb.jpg?resize=1200,600",
+  "minutes": 11
+ },
+ {
+  "id": "f98f8f57e601",
+  "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
+  "url": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
+  "source": "War on the Rocks",
+  "source_id": "war-on-the-rocks",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-24T09:00:45+00:00",
+  "summary": "Argues the US military cannot keep spending millions on interceptors against cheap drones and needs fungible, lower-cost counter-drone systems. Frames it as a cost-exchange problem in modern air defence.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "drones",
+   "procurement"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-49196-9cd50ca9969e.jpg",
   "minutes": 11
  },
  {
@@ -323,6 +538,27 @@
   "minutes": 0
  },
  {
+  "id": "328f80fa6c64",
+  "title": "Transamerica Adds Flexibility, New Services to IUL Contract’s LTC Rider",
+  "url": "https://www.winkintel.com/2026/12/transamerica-adds-flexibility-new-services-to-iul-contracts-ltc-rider/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T03:33:31+00:00",
+  "summary": "Transamerica expands the long-term care rider on its indexed universal life contract. Wink notes third-quarter IUL sales rose 2.4% to $784.1 million.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "life",
+   "iul",
+   "sales-data"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "49ffa0aef5e9",
   "title": "AM Best Downgrades Credit Ratings of Group 1001 Insurance Holdings, LLC’s Subsidiaries; Places Under Review with Negative Implications",
   "url": "https://www.winkintel.com/2026/12/am-best-downgrades-credit-ratings-of-group-1001-insurance-holdings-llcs-subsidiaries-places-under-review-with-negative-implications/",
@@ -412,6 +648,27 @@
   "minutes": 0
  },
  {
+  "id": "13cb780c52b1",
+  "title": "How to Fall in Love Better: A Field Guide to Enlightened Enchantment",
+  "url": "https://www.themarginalian.org/2026/12/23/love-enchantment/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-24T02:11:18+00:00",
+  "summary": "A reflective essay on enchantment as a human need, drawing on Tolkien and others. A light piece on cultivating wonder.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "meaning",
+   "enchantment",
+   "love"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2020/01/elizabethblackwell_curiousherbal_poppy0.jpg?fit=1200%2C630&ssl=1",
+  "minutes": 6
+ },
+ {
   "id": "d12d40ce837c",
   "title": "NAIC to revise annuity supervision white paper after industry pushback",
   "url": "https://www.winkintel.com/2026/12/naic-to-revise-annuity-supervision-white-paper-after-industry-pushback/",
@@ -454,6 +711,27 @@
   "minutes": 4
  },
  {
+  "id": "232195e83736",
+  "title": "AM Best Downgrades Credit Ratings of Catholic Order of Foresters",
+  "url": "https://www.winkintel.com/2026/12/am-best-downgrades-credit-ratings-of-catholic-order-of-foresters-2/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T01:50:10+00:00",
+  "summary": "AM Best downgraded the financial strength rating of Catholic Order of Foresters to B+ from B++. A ratings action on a small fraternal life carrier.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "ratings",
+   "life",
+   "fraternal"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "",
+  "minutes": 3
+ },
+ {
   "id": "02bde27d2fb9",
   "title": "The Eternal City Leaves Behind Memes but Not Genes",
   "url": "https://www.palladiummag.com/2026/12/23/the-eternal-city-leaves-behind-memes-but-not-genes/",
@@ -474,6 +752,30 @@
   "added": "2026-12-24T01:33:09+00:00",
   "image": "https://pdmedia.b-cdn.net/2026/12/wojciech-wyszkowski-t6PjlKQvwFE-unsplash-scaled.jpg",
   "minutes": 15
+ },
+ {
+  "id": "73a1428e1633",
+  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-23T23:53:32+00:00",
+  "summary": "A blog post argues Claude Opus 5.6 has overtaken its predecessor as the most condescending model. Part of a wave of user complaints about guardrails.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "claude",
+   "user-sentiment"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51030873",
+  "points": 659,
+  "story": "claude-5-6-backlash",
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "",
+  "minutes": 1
  },
  {
   "id": "852cc1ae11e5",
@@ -607,6 +909,53 @@
   "capped_from": 2
  },
  {
+  "id": "cba8da7cafae",
+  "title": "Tell HN: You can't use Claude to improve your SaaS security",
+  "url": "https://news.ycombinator.com/item?id=51028412",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-23T20:23:53+00:00",
+  "summary": "A Tell HN thread says Claude now refuses to help improve a SaaS product's security. Another data point in the guardrail backlash.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "claude",
+   "security"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51028412",
+  "points": 62,
+  "story": "claude-5-6-backlash",
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "a2b4d40c2b16",
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "url": "https://news.ycombinator.com/item?id=51027707",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-23T19:26:21+00:00",
+  "summary": "A Tell HN thread claims OpenAI is degrading its models even after a recent launch. Anecdotal, but it reflects growing user distrust of lab model changes.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "model-quality",
+   "users"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51027707",
+  "points": 572,
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "84f3bef446cd",
   "title": "Keep business context and reference links in sync across the AWS Glue Data Catalog and Atlan",
   "url": "https://aws.amazon.com/blogs/big-data/keep-business-context-and-reference-links-in-sync-across-the-aws-glue-data-catalog-and-atlan/",
@@ -653,6 +1002,72 @@
   "minutes": 2
  },
  {
+  "id": "a606fa3835d0",
+  "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+  "url": "https://huggingface.co/papers/2612.41450",
+  "source": "Hugging Face Papers",
+  "source_id": "hf-papers",
+  "group": "ai",
+  "kind": "paper",
+  "published": "2026-12-23T19:00:00+00:00",
+  "summary": "RSIBench tests whether AI agents can improve their own harnesses, a step toward recursive self-improvement. Early benchmark results on a core safety question.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "self-improvement",
+   "benchmark"
+  ],
+  "points": 101,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41450.png",
+  "added": "2026-12-26T01:32:50+00:00",
+  "minutes": 2
+ },
+ {
+  "id": "f7e09e7efffc",
+  "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+  "url": "https://huggingface.co/papers/2612.41291",
+  "source": "Hugging Face Papers",
+  "source_id": "hf-papers",
+  "group": "ai",
+  "kind": "paper",
+  "published": "2026-12-23T19:00:00+00:00",
+  "summary": "A benchmark for coding agents building 3D games as users change requirements over many turns. Measures how well agents handle evolving specs.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "coding",
+   "benchmark"
+  ],
+  "points": 97,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41291.png",
+  "added": "2026-12-26T01:32:50+00:00",
+  "minutes": 4
+ },
+ {
+  "id": "257287419ed0",
+  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+  "url": "https://huggingface.co/papers/2612.31967",
+  "source": "Hugging Face Papers",
+  "source_id": "hf-papers",
+  "group": "ai",
+  "kind": "paper",
+  "published": "2026-12-23T19:00:00+00:00",
+  "summary": "A paper proposes moving from single autonomous agents to self-evolving organizations of agents. A conceptual framing, without strong evidence yet.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "organizations",
+   "agi"
+  ],
+  "points": 78,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31967.png",
+  "added": "2026-12-26T01:32:50+00:00",
+  "minutes": 2
+ },
+ {
   "id": "077a1f90baac",
   "title": "The problem with crop-based jet fuel",
   "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
@@ -673,6 +1088,27 @@
   "added": "2026-12-24T01:33:09+00:00",
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-618853990.jpg?resize=1200,600",
   "minutes": 4
+ },
+ {
+  "id": "b175221c2e05",
+  "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+  "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-23T17:00:00+00:00",
+  "summary": "MIT Technology Review reports that federal surveillance video might clarify migrant deaths at the border, yet local medical examiners struggle to get it. Shows the limits of advanced surveillance accountability.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "surveillance",
+   "migration"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/9-15-26_Border_170.jpg?resize=1200,600",
+  "minutes": 15
  },
  {
   "id": "10d6d291364a",
@@ -848,6 +1284,27 @@
   "capped_from": 2
  },
  {
+  "id": "713ddaecef5e",
+  "title": "Guarding the Planet from Solar Storms",
+  "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-23T14:00:01+00:00",
+  "summary": "European engineers are preparing a CubeSat to monitor solar storms that threaten pipelines and power grids. A small mission aimed at early warning.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "space",
+   "energy",
+   "infrastructure"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68908748&width=1200&height=600&coordinates=0%2C520%2C0%2C521",
+  "minutes": 5
+ },
+ {
   "id": "d284682679f5",
   "title": "The great AI freakout is coming",
   "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
@@ -894,6 +1351,28 @@
   "minutes": 2
  },
  {
+  "id": "dadf51b10417",
+  "title": "The Download: Science’s existential AI crisis and the right to know",
+  "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-23T13:10:00+00:00",
+  "summary": "MIT Technology Review's daily newsletter leads with how AI is straining the scientific enterprise. Companion to the longer piece on AI in science.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "ai-science",
+   "newsletter",
+   "research"
+  ],
+  "story": "ai-science-crisis",
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a-thumb.jpg?resize=1200,600",
+  "minutes": 5
+ },
+ {
   "id": "3c5629849084",
   "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
   "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
@@ -904,7 +1383,7 @@
   "published": "2026-12-23T13:02:43+00:00",
   "summary": "Microsoft's Copilot head describes how his team turned the product around, arguing that giving the model workplace context beats waiting for smarter models. He also covers Copilot Code, which brings AI coding to non-developers.",
   "category": "Product Management",
-  "importance": 1,
+  "importance": 2,
   "tags": [
    "copilot",
    "microsoft",
@@ -913,8 +1392,7 @@
   ],
   "added": "2026-12-24T01:33:09+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!40S3!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feab1e386-3a02-47bf-a060-966f467c14bd_1456x1048.png",
-  "minutes": 1,
-  "capped_from": 2
+  "minutes": 1
  },
  {
   "id": "f825cde9755c",
@@ -1000,6 +1478,27 @@
   "added": "2026-12-24T01:33:09+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!Xmzh!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b4e10d1-16ca-4437-b5ea-b6974eafeda5_2048x1365.jpeg",
   "minutes": 6
+ },
+ {
+  "id": "1b1a10f209fe",
+  "title": "This astrophysicist’s techniques could reveal the very first stars",
+  "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-23T10:00:00+00:00",
+  "summary": "Profile of an astrophysicist whose techniques could reveal the earliest stars using JWST data.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "astronomy",
+   "telescopes",
+   "profile"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/DS_C1A8169_Final-thumb.jpg?resize=1200,600",
+  "minutes": 7
  },
  {
   "id": "5d835dee7afc",
@@ -1092,6 +1591,27 @@
   "added": "2026-12-24T01:33:09+00:00",
   "image": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png",
   "minutes": 0
+ },
+ {
+  "id": "dbb62d127e85",
+  "title": "[From the Archives] Thinking Like a Data Engineer",
+  "url": "https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a",
+  "source": "Data Engineering Weekly",
+  "source_id": "dew",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-12-23T04:53:20+00:00",
+  "summary": "An archive reprint arguing that data engineering is about learning to see systems, not just mastering tools. Reflective rather than technical.",
+  "category": "Data Engineering",
+  "importance": 1,
+  "tags": [
+   "careers",
+   "data-teams",
+   "craft"
+  ],
+  "added": "2026-12-26T01:32:50+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!WWzh!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbd85953-475a-4f50-975c-eb7d2ffd1941_1652x550.png",
+  "minutes": 8
  },
  {
   "id": "5dbcb5b3a4af",
@@ -1744,7 +2264,8 @@
   ],
   "added": "2026-12-23T01:33:19+00:00",
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a-thumb.jpg?resize=1200,600",
-  "minutes": 12
+  "minutes": 12,
+  "story": "ai-science-crisis"
  },
  {
   "id": "b441cd3bb972",
@@ -5162,7 +5683,7 @@
   "published": "2026-12-17T12:00:06+00:00",
   "summary": "Mistral releases Mistral 5 in Nano and Flash sizes, extending its model line toward small and fast deployments. It adds another competitive option outside the big US labs.",
   "category": "AI Models & Research",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "mistral",
    "models",
@@ -5170,7 +5691,8 @@
   ],
   "added": "2026-12-18T01:34:05+00:00",
   "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
-  "minutes": 8
+  "minutes": 8,
+  "capped_from": 2
  },
  {
   "id": "e25d6ee30c23",

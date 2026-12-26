@@ -5,7 +5,7 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-25T01:32:48+00:00</updated>
+  <updated>2026-12-26T01:32:52+00:00</updated>
   <entry>
     <title>The Death of Human Code Review? — Greptile CEO Daksh Gupta</title>
     <link href="https://latent.space/p/greptile/"/>
@@ -105,6 +105,16 @@
     <author><name>Hacker News</name></author>
     <category term="AI Engineering"/>
     <summary>Worth it · AI Engineering · Hacker News. Reporting that Claude 5.6 drops guaranteed JSON output and bills for failed generations. Developers who rely on strict structured output will need validation and retries.</summary>
+  </entry>
+  <entry>
+    <title>How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)</title>
+    <link href="https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"/>
+    <id>https://viveksinha.github.io/reading-list/#3c5629849084</id>
+    <updated>2026-12-24T01:33:09+00:00</updated>
+    <published>2026-12-23T13:02:43+00:00</published>
+    <author><name>Lenny's Newsletter</name></author>
+    <category term="Product Management"/>
+    <summary>Worth it · Product Management · Lenny's Newsletter. Microsoft's Copilot head describes how his team turned the product around, arguing that giving the model workplace context beats waiting for smarter models. He also covers Copilot Code, which brings AI coding to non-developers.</summary>
   </entry>
   <entry>
     <title>Independent Assessment of Anthropic’s Agent Control and Monitoring Systems</title>
@@ -575,16 +585,6 @@
     <author><name>Hacker News</name></author>
     <category term="AI &amp; Society"/>
     <summary>Worth it · AI &amp; Society · Hacker News. The Economist's Christmas special asks what people would do all day if AI took every job. It treats work as a source of meaning and structure, not just income.</summary>
-  </entry>
-  <entry>
-    <title>Mistral 5. Nano and Flash</title>
-    <link href="https://mistral.ai/news/mistral-5/"/>
-    <id>https://viveksinha.github.io/reading-list/#329aa057841b</id>
-    <updated>2026-12-18T01:34:05+00:00</updated>
-    <published>2026-12-17T12:00:06+00:00</published>
-    <author><name>Mistral AI</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Mistral AI. Mistral releases Mistral 5 in Nano and Flash sizes, extending its model line toward small and fast deployments. It adds another competitive option outside the big US labs.</summary>
   </entry>
   <entry>
     <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
