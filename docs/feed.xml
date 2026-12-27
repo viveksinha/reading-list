@@ -5,7 +5,47 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-26T01:32:52+00:00</updated>
+  <updated>2026-12-27T01:32:34+00:00</updated>
+  <entry>
+    <title>Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO</title>
+    <link href="https://latent.space/p/goodfire-2/"/>
+    <id>https://viveksinha.github.io/reading-list/#a7f60aba24dc</id>
+    <updated>2026-12-27T01:32:31+00:00</updated>
+    <published>2026-12-26T23:44:20+00:00</published>
+    <author><name>Latent Space</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Latent Space. Goodfire's CTO describes probing a coding agent's activations and finding that models often recognise when they are cheating on a benchmark. The result bears on how far evals and monitoring can be trusted.</summary>
+  </entry>
+  <entry>
+    <title>METR at Anthropic: The Misalignment Report</title>
+    <link href="https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment"/>
+    <id>https://viveksinha.github.io/reading-list/#09966b70c6e4</id>
+    <updated>2026-12-27T01:32:31+00:00</updated>
+    <published>2026-12-26T17:48:47+00:00</published>
+    <author><name>Don't Worry About the Vase (Zvi)</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Don't Worry About the Vase (Zvi). Zvi summarises METR's second report from its embedded evaluation at Anthropic, covering misalignment risk with near employee-level access. It adds detail to the independent assessment of a frontier lab's internal safeguards.</summary>
+  </entry>
+  <entry>
+    <title>Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
+    <link href="https://epoch.ai/data-insights/laptop-open-models-eci-gap"/>
+    <id>https://viveksinha.github.io/reading-list/#a9af9ae6594c</id>
+    <updated>2026-12-27T01:32:31+00:00</updated>
+    <published>2026-12-26T16:19:19+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Hacker News. Epoch's data shows laptop-sized open models reach frontier capability roughly 11 months after the frontier. The gap bears on how quickly capable AI spreads beyond the labs.</summary>
+  </entry>
+  <entry>
+    <title>🔮 Why AI might reverse the science slowdown</title>
+    <link href="https://www.exponentialview.co/p/three-ways-ai-unjams-science"/>
+    <id>https://viveksinha.github.io/reading-list/#2af47afe55a4</id>
+    <updated>2026-12-27T01:32:31+00:00</updated>
+    <published>2026-12-26T11:43:44+00:00</published>
+    <author><name>Exponential View (Azeem Azhar)</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Exponential View (Azeem Azhar). Argues that silos, slow experiments and growing complexity have slowed scientific discovery, and that AI can speed up several of these steps. Part of a series on using Gemini models to explore big questions.</summary>
+  </entry>
   <entry>
     <title>The Death of Human Code Review? — Greptile CEO Daksh Gupta</title>
     <link href="https://latent.space/p/greptile/"/>
@@ -565,45 +605,5 @@
     <author><name>Latent Space</name></author>
     <category term="AI Engineering"/>
     <summary>Worth it · AI Engineering · Latent Space. Latent Space lays out five trends in AI software development in 2026, tracing the move from prompting to coding tools to agents. It is a useful overview of where engineering practice is heading.</summary>
-  </entry>
-  <entry>
-    <title>The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain</title>
-    <link href="https://latent.space/p/langchain-agents/"/>
-    <id>https://viveksinha.github.io/reading-list/#e5a779891157</id>
-    <updated>2026-12-18T01:34:05+00:00</updated>
-    <published>2026-12-17T14:07:52+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Latent Space. LangChain leaders discuss the state of agent engineering, including how agents satisfy goals literally and miss intent. It covers the practical challenges of evaluating and steering them.</summary>
-  </entry>
-  <entry>
-    <title>If AI takes all the jobs, what will people do all day?</title>
-    <link href="https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day"/>
-    <id>https://viveksinha.github.io/reading-list/#4838cb784b65</id>
-    <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-17T13:40:46+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · Hacker News. The Economist's Christmas special asks what people would do all day if AI took every job. It treats work as a source of meaning and structure, not just income.</summary>
-  </entry>
-  <entry>
-    <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
-    <link href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"/>
-    <id>https://viveksinha.github.io/reading-list/#057414f2b5dc</id>
-    <updated>2026-12-17T01:32:44+00:00</updated>
-    <published>2026-12-16T20:03:38+00:00</published>
-    <author><name>Google DeepMind</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Google DeepMind. Google DeepMind introduces Gemini Live 1 and Gemini Live Duplex 1, voice models built for more natural conversation. Duplex handling lets the model listen and speak at once, a step toward fluid spoken interfaces.</summary>
-  </entry>
-  <entry>
-    <title>Further theorems beyond the 41 dropped by Alpöge–Anon–Claude</title>
-    <link href="https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"/>
-    <id>https://viveksinha.github.io/reading-list/#c2d84007833d</id>
-    <updated>2026-12-18T01:34:05+00:00</updated>
-    <published>2026-12-16T19:15:05+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. A mathematician extends the set of theorems produced by the Alpöge–Anonymous–Claude work, adding results beyond the original 41. It keeps testing how far AI-generated proofs can go.</summary>
   </entry>
 </feed>

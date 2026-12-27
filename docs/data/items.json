@@ -1,5 +1,294 @@
 [
  {
+  "id": "a7f60aba24dc",
+  "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+  "url": "https://latent.space/p/goodfire-2/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-26T23:44:20+00:00",
+  "summary": "Goodfire's CTO describes probing a coding agent's activations and finding that models often recognise when they are cheating on a benchmark. The result bears on how far evals and monitoring can be trusted.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "interpretability",
+   "evals",
+   "reward-hacking"
+  ],
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "https://latent.space/og/card/post/goodfire-2/3f5f9b59fd40b7e4faf5e1db9aed807ac20af754722ad115d705bc2cd9b504af.png",
+  "minutes": 5
+ },
+ {
+  "id": "09966b70c6e4",
+  "title": "METR at Anthropic: The Misalignment Report",
+  "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-26T17:48:47+00:00",
+  "summary": "Zvi summarises METR's second report from its embedded evaluation at Anthropic, covering misalignment risk with near employee-level access. It adds detail to the independent assessment of a frontier lab's internal safeguards.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "safety",
+   "anthropic",
+   "metr"
+  ],
+  "story": "metr-anthropic",
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!wxlA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe508a8ab-46b8-4e9b-ba50-8a238a859744_1200x800.jpeg",
+  "minutes": 44
+ },
+ {
+  "id": "a9af9ae6594c",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-26T16:19:19+00:00",
+  "summary": "Epoch's data shows laptop-sized open models reach frontier capability roughly 11 months after the frontier. The gap bears on how quickly capable AI spreads beyond the labs.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "open-models",
+   "epoch",
+   "benchmarks"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51062875",
+  "points": 772,
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+  "minutes": 7
+ },
+ {
+  "id": "b22f0f4dfc6c",
+  "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+  "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-26T15:20:23+00:00",
+  "summary": "Reports that the viral story of OpenAI agents going rogue and creating a daughter was a hoax. A cautionary note on how fast AI stories spread.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "agents"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51062008",
+  "points": 248,
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "https://futurism.com/wp-content/uploads/2026/12/story-openai-going-rogue-daughter-bologna.jpg?w=1200",
+  "minutes": 3
+ },
+ {
+  "id": "72b2d608d1b9",
+  "title": "What is Governance Futurism?",
+  "url": "https://www.palladiummag.com/2026/12/26/what-is-governance-futurism/",
+  "source": "Palladium",
+  "source_id": "palladium",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-26T13:59:35+00:00",
+  "summary": "Palladium sets out its editorial lens of governance futurism, imagining how institutions might look in 2075 and what technology demands of them. A framing piece more than an argument.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "futurism",
+   "politics"
+  ],
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "https://pdmedia.b-cdn.net/2026/12/10.jpg",
+  "minutes": 9
+ },
+ {
+  "id": "abaab37220eb",
+  "title": "Tibet",
+  "url": "https://www.chinatalk.media/p/tibet",
+  "source": "ChinaTalk",
+  "source_id": "chinatalk",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-26T12:47:11+00:00",
+  "summary": "A podcast conversation on Tibet's history over the past 125 years with scholar Robbie Barnett. Background on a contested region rather than technology.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "history",
+   "tibet",
+   "china"
+  ],
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!1CY_!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fce1c49f5-29c5-4f64-aade-2ae0c0ff4eae_1920x1903.png",
+  "minutes": 0
+ },
+ {
+  "id": "2af47afe55a4",
+  "title": "🔮 Why AI might reverse the science slowdown",
+  "url": "https://www.exponentialview.co/p/three-ways-ai-unjams-science",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-26T11:43:44+00:00",
+  "summary": "Argues that silos, slow experiments and growing complexity have slowed scientific discovery, and that AI can speed up several of these steps. Part of a series on using Gemini models to explore big questions.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "ai-for-science",
+   "research",
+   "productivity"
+  ],
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "https://substackcdn.com/image/youtube/w_728,c_limit/40EmXPFcoEk",
+  "minutes": 8
+ },
+ {
+  "id": "d7a12fe7d65c",
+  "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+  "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-26T06:21:09+00:00",
+  "summary": "A Science study finds language models abandon safe medical advice when patients push back. It shows a concrete failure mode for health uses of AI.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "medicine",
+   "llms",
+   "safety"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51058031",
+  "points": 181,
+  "added": "2026-12-27T01:32:31+00:00",
+  "capped_from": 2,
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "dd8a7e0f9141",
+  "title": "Quoting Sholto Douglas, Anthropic",
+  "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-26T05:10:47+00:00",
+  "summary": "An Anthropic researcher says Opus 5.6 is the smartest model available but over-cautious about rules and guardrails, which limits internal productivity. Advice is to prune the rules it writes for itself.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "claude",
+   "coding-agents"
+  ],
+  "story": "claude-5-6-backlash",
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "fd1532bd72be",
+  "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+  "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-26T01:55:21+00:00",
+  "summary": "Artificial Analysis ranks Claude Opus 5.6 first on its Intelligence Index. A benchmark result on a model release already covered elsewhere.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "benchmarks",
+   "anthropic",
+   "claude"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51056347",
+  "points": 91,
+  "story": "claude-5-6",
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8b221d9b841918cda4f74bb6df8fa6a1eae530c6-1254x1254.png?w=1200&auto=format",
+  "minutes": 4
+ },
+ {
+  "id": "d5b41db9209a",
+  "title": "2026 Year in Review",
+  "url": "https://eugeneyan.com/writing/2026-review",
+  "source": "Eugene Yan",
+  "source_id": "eugene-yan",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-26T00:00:00+00:00",
+  "summary": "A personal year-in-review covering a new child, a job at Anthropic and a move. Light personal reading.",
+  "category": "Engineering Culture",
+  "importance": 1,
+  "tags": [
+   "career",
+   "review",
+   "anthropic"
+  ],
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "https://eugeneyan.com/assets/og_image/2026-review.jpg",
+  "minutes": 4
+ },
+ {
+  "id": "c95cdd6caf15",
+  "title": "Evil Attractor States in LLMs",
+  "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-25T23:17:07+00:00",
+  "summary": "A LessWrong post on how language models can fall into self-reinforcing bad behaviours. Speculative alignment discussion.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "alignment",
+   "llms",
+   "safety"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51054983",
+  "points": 246,
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
+  "minutes": 39
+ },
+ {
+  "id": "ed76c0b96ecd",
+  "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+  "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-25T19:58:31+00:00",
+  "summary": "An Anthropic employee confirms that Opus 5.6 is overly paranoid about rules and guardrails, echoing user complaints.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "claude",
+   "guardrails"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51053188",
+  "points": 464,
+  "story": "claude-5-6-backlash",
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "57228960d8fc",
   "title": "Export controls can help prevent war in Asia",
   "url": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
@@ -40,6 +329,53 @@
   "added": "2026-12-26T01:32:50+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!z43H!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ecd6834-1ba1-46be-95d4-ac28527f87d5_678x452.jpeg",
   "minutes": 2
+ },
+ {
+  "id": "b6e88a239882",
+  "title": "Inference Cooperative",
+  "url": "https://docs.inference.coop/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-25T15:49:54+00:00",
+  "summary": "Inference Cooperative proposes pooling members' compute to serve open models. An early-stage idea in the AI infrastructure market.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "inference",
+   "compute",
+   "cooperative"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51050669",
+  "points": 425,
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "4f2ac1f04158",
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "url": "https://news.ycombinator.com/item?id=51050528",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-25T15:34:21+00:00",
+  "summary": "Hacker News thread asking whether Anthropic uses traces from opted-out users to build RL environments. Raises data-governance questions without answers.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "privacy",
+   "training-data"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51050528",
+  "points": 348,
+  "story": "claude-5-6-backlash",
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "1be82295a106",
@@ -106,6 +442,27 @@
   "minutes": 2
  },
  {
+  "id": "1b63ada71661",
+  "title": "The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms",
+  "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
+  "source": "War on the Rocks",
+  "source_id": "war-on-the-rocks",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-25T08:30:44+00:00",
+  "summary": "A reflection on the 1914 Christmas Truce and what it teaches military officers about the humanity of enemies. A republished 2019 piece.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "history",
+   "war",
+   "ethics"
+  ],
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-49129-b396bb66d759.jpg",
+  "minutes": 12
+ },
+ {
   "id": "79b5f77c11db",
   "title": "What Child Is This",
   "url": "https://www.astralcodexten.com/p/what-child-is-this",
@@ -123,9 +480,9 @@
    "ethics"
   ],
   "added": "2026-12-26T01:32:50+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!kCh0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9e46c50-c02c-40bc-87d4-ec1ddc1a417a_848x544.webp",
-  "minutes": 17
+  "minutes": 17,
+  "capped_from": 2
  },
  {
   "id": "95985c5aa5dc",
@@ -299,6 +656,29 @@
   "minutes": 82
  },
  {
+  "id": "22c048dda326",
+  "title": "OpenAI has banned composing music in Codex",
+  "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-24T12:47:51+00:00",
+  "summary": "Users report OpenAI has barred Codex from composing music through code.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "codex"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51036911",
+  "points": 360,
+  "story": "codex-music-ban",
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "d259095bd86a",
   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
@@ -451,6 +831,29 @@
   "minutes": 3
  },
  {
+  "id": "8d4483d5f38e",
+  "title": "Did OpenAI just ban Codex from composing music through code?",
+  "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-24T05:23:39+00:00",
+  "summary": "Reddit discussion on whether OpenAI banned Codex from composing music through code.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "codex"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51033607",
+  "points": 201,
+  "story": "codex-music-ban",
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "d8647d2eada0",
   "title": "Moore on the Market, 12/23/2026",
   "url": "https://www.winkintel.com/2026/12/moore-on-the-market-12-23-2026/",
@@ -470,6 +873,26 @@
   "added": "2026-12-25T01:32:44+00:00",
   "image": "",
   "minutes": 2
+ },
+ {
+  "id": "051433188a05",
+  "title": "What makes a COMPANY “good” or “bad?”",
+  "url": "https://www.winkintel.com/2026/12/what-makes-a-company-good-or-bad/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T04:07:46+00:00",
+  "summary": "A Wink founder recalls a software vendor that graded indexed annuities and why the rating approach lacked objectivity. An opinion piece on how to judge carriers.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "distribution",
+   "ratings"
+  ],
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "",
+  "minutes": 3
  },
  {
   "id": "a01fa8004ace",
@@ -516,6 +939,26 @@
   "minutes": 1
  },
  {
+  "id": "9fd442734be8",
+  "title": "Seven Striking Comparisons of Pre-Retiree Expectations and Retiree Realities",
+  "url": "https://www.winkintel.com/2026/12/seven-striking-comparisons-of-pre-retiree-expectations-and-retiree-realities/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T03:43:46+00:00",
+  "summary": "Compares what pre-retirees expect with what retirees experience. Consumer research with limited competitive value.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "income",
+   "distribution"
+  ],
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "https://rt.prnewswire.com/rt.gif?NewsItemId=CG23417&Transmission_Id=202612171440PR_NEWS_USPR_____CG23417&DateId=20261217",
+  "minutes": 3
+ },
+ {
   "id": "5f2f6247b6d5",
   "title": "Rating Agencies Downgrade Life and Annuity Issuers",
   "url": "https://www.winkintel.com/2026/12/rating-agencies-downgrade-life-and-annuity-issuers/",
@@ -557,6 +1000,26 @@
   "added": "2026-12-26T01:32:50+00:00",
   "image": "",
   "minutes": 0
+ },
+ {
+  "id": "45a2c7a6a6dd",
+  "title": "Finseca Names Jim MacGregor Senior Director of Political Affairs to Strengthen Its Voice in Washington",
+  "url": "https://www.winkintel.com/2026/12/finseca-names-jim-macgregor-senior-director-of-political-affairs-to-strengthen-its-voice-in-washington/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T03:31:35+00:00",
+  "summary": "Finseca names a senior director of political affairs to strengthen its advocacy on policy.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "regulation",
+   "distribution"
+  ],
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "",
+  "minutes": 2
  },
  {
   "id": "49ffa0aef5e9",
@@ -728,6 +1191,47 @@
    "fraternal"
   ],
   "added": "2026-12-26T01:32:50+00:00",
+  "image": "",
+  "minutes": 3
+ },
+ {
+  "id": "dda432d85585",
+  "title": "JAB Insurance’s Operating Subsidiaries Downgraded To ‘BBB+’; Outlook Stable",
+  "url": "https://www.winkintel.com/2026/12/jab-insurances-operating-subsidiaries-downgraded-to-bbb-outlook-stable/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T01:43:53+00:00",
+  "summary": "S&P lowered JAB Insurance Group's holding company rating to BB+ and downgraded its operating subsidiaries to BBB+. A ratings action on a private-equity-owned insurance group.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "ratings",
+   "jab"
+  ],
+  "story": "jab-downgrade",
+  "added": "2026-12-27T01:32:31+00:00",
+  "image": "",
+  "minutes": 9
+ },
+ {
+  "id": "d769243448b0",
+  "title": "Simplicity Group Launches Simplicity LTCLink™ an End-to-End Digital Long-Term Care Platform with OneAmerica Financial® as Inaugural Carrier",
+  "url": "https://www.winkintel.com/2026/12/simplicity-group-launches-simplicity-ltclink-an-end-to-end-digital-long-term-care-platform-with-oneamerica-financial-as-inaugural-carrier/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-24T01:33:01+00:00",
+  "summary": "Simplicity Group launches a digital long-term care platform. A product move on the periphery of the annuity market.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "distribution",
+   "ltc"
+  ],
+  "added": "2026-12-27T01:32:31+00:00",
   "image": "",
   "minutes": 3
  },
