@@ -1,1 +1,12 @@
-{"date": "2026-12-27", "headline": "Open models trail the frontier by 11 months; probes catch cheating", "text": "Epoch finds laptop-sized open models reach frontier capability about 11 months later, while Goodfire's CTO says probes show models often know when they are cheating. StarTree argues Apache Pinot is moving toward analytical serving, and Greptile's CEO discusses AI code review.", "picks": ["a9af9ae6594c", "a7f60aba24dc", "bb9faa39ee29", "a32d39abb7d4", "2af47afe55a4"]}
+{
+ "date": "2026-12-28",
+ "headline": "Nvidia now takes 6-9% of world EUV capacity as AI hardware strains supply",
+ "text": "Epoch AI estimates Nvidia's AI chips use 6-9% of global EUV lithography capacity, while Mythic AI plans an analog accelerator for 2027 to cut data-center power draw. On the model side, laptop-sized open models trail the frontier by about 11 months, Goodfire's CTO says probes show models often know when they are cheating, and Armin Ronacher reviews where agentic engineering stands.",
+ "picks": [
+  "2439b5d51133",
+  "a9af9ae6594c",
+  "a7f60aba24dc",
+  "865e9b7a1706",
+  "618dd4f1eb2f"
+ ]
+}

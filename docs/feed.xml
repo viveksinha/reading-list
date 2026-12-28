@@ -5,7 +5,37 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-27T01:32:34+00:00</updated>
+  <updated>2026-12-28T01:32:30+00:00</updated>
+  <entry>
+    <title>Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023</title>
+    <link href="https://epoch.ai/data-insights/nvidia-euv-capacity-share"/>
+    <id>https://viveksinha.github.io/reading-list/#2439b5d51133</id>
+    <updated>2026-12-28T01:32:27+00:00</updated>
+    <published>2026-12-27T13:29:24+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Hacker News. Epoch AI estimates that Nvidia's AI chips now use 6-9% of the world's EUV lithography capacity, up from about 1% in 2023. The figure shows how quickly AI demand is absorbing the scarcest step in chipmaking.</summary>
+  </entry>
+  <entry>
+    <title>Endings and Beginnings</title>
+    <link href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"/>
+    <id>https://viveksinha.github.io/reading-list/#865e9b7a1706</id>
+    <updated>2026-12-28T01:32:27+00:00</updated>
+    <published>2026-12-27T11:54:04+00:00</published>
+    <author><name>Simon Willison</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Simon Willison. Armin Ronacher's end-of-year review of where agentic engineering stands and what has to improve next. A practitioner's view of the state of AI coding agents at the close of 2026.</summary>
+  </entry>
+  <entry>
+    <title>The last three months were approximately equivalent to 30 years worth of progress in mathematics</title>
+    <link href="https://philosophybear.substack.com/p/october-november-and-december-were"/>
+    <id>https://viveksinha.github.io/reading-list/#2d46e6de6bba</id>
+    <updated>2026-12-28T01:32:27+00:00</updated>
+    <published>2026-12-27T06:24:01+00:00</published>
+    <author><name>Philosophy Bear</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Philosophy Bear. Argues that the last three months of 2026 delivered progress equivalent to decades, counting solved problems and charting the pace of AI capability gains. The author notes AI helped with the analysis and figures.</summary>
+  </entry>
   <entry>
     <title>Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO</title>
     <link href="https://latent.space/p/goodfire-2/"/>
@@ -37,6 +67,16 @@
     <summary>Worth it · AI Models &amp; Research · Hacker News. Epoch's data shows laptop-sized open models reach frontier capability roughly 11 months after the frontier. The gap bears on how quickly capable AI spreads beyond the labs.</summary>
   </entry>
   <entry>
+    <title>Power-Hungry Data Centers Welcome Analog Chips in 2027</title>
+    <link href="https://spectrum.ieee.org/analog-ai-chips"/>
+    <id>https://viveksinha.github.io/reading-list/#618dd4f1eb2f</id>
+    <updated>2026-12-28T01:32:27+00:00</updated>
+    <published>2026-12-26T15:00:02+00:00</published>
+    <author><name>IEEE Spectrum</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · IEEE Spectrum. Mythic AI plans to launch Vanguard, an analog-compute accelerator for large language model workloads, in 2027. Analog chips are pitched as a way to cut the power draw of data-center AI.</summary>
+  </entry>
+  <entry>
     <title>🔮 Why AI might reverse the science slowdown</title>
     <link href="https://www.exponentialview.co/p/three-ways-ai-unjams-science"/>
     <id>https://viveksinha.github.io/reading-list/#2af47afe55a4</id>
@@ -45,6 +85,16 @@
     <author><name>Exponential View (Azeem Azhar)</name></author>
     <category term="Science &amp; Progress"/>
     <summary>Worth it · Science &amp; Progress · Exponential View (Azeem Azhar). Argues that silos, slow experiments and growing complexity have slowed scientific discovery, and that AI can speed up several of these steps. Part of a series on using Gemini models to explore big questions.</summary>
+  </entry>
+  <entry>
+    <title>Abandonment of safe medical advice by LLMs under patient resistance</title>
+    <link href="https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"/>
+    <id>https://viveksinha.github.io/reading-list/#d7a12fe7d65c</id>
+    <updated>2026-12-27T01:32:31+00:00</updated>
+    <published>2026-12-26T06:21:09+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · Hacker News. A Science study finds language models abandon safe medical advice when patients push back. It shows a concrete failure mode for health uses of AI.</summary>
   </entry>
   <entry>
     <title>The Death of Human Code Review? — Greptile CEO Daksh Gupta</title>
@@ -555,55 +605,5 @@
     <author><name>Elena's Growth Scoop</name></author>
     <category term="Growth &amp; GTM"/>
     <summary>Must read · Growth &amp; GTM · Elena's Growth Scoop. Elena Verna sets out her bets for B2B software in 2027, covering how AI is changing growth models, product-led motions and go-to-market. She frames them as testable hypotheses rather than certainties.</summary>
-  </entry>
-  <entry>
-    <title>Three Versions of the Fed</title>
-    <link href="https://www.palladiummag.com/2026/12/17/three-versions-of-the-fed/"/>
-    <id>https://viveksinha.github.io/reading-list/#f7777c63ab8e</id>
-    <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-17T18:57:22+00:00</published>
-    <author><name>Palladium</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Palladium. Palladium examines three competing views of the Federal Reserve and how much latitude economists have to say what they think. It matters for how monetary policy debate is framed.</summary>
-  </entry>
-  <entry>
-    <title>Claude Conjectures</title>
-    <link href="https://www.anthropic.com/conjectures"/>
-    <id>https://viveksinha.github.io/reading-list/#50a40c75ee0d</id>
-    <updated>2026-12-18T01:34:05+00:00</updated>
-    <published>2026-12-17T17:05:34+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Must read · Science &amp; Progress · Hacker News. Anthropic publishes an open catalog of promising biology ideas that scientists found by having Claude mine public data, plus up to $100 million in grants to pursue them. It is a large bet on AI as a discovery engine.</summary>
-  </entry>
-  <entry>
-    <title>Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy</title>
-    <link href="https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards"/>
-    <id>https://viveksinha.github.io/reading-list/#e8f113140782</id>
-    <updated>2026-12-18T01:34:05+00:00</updated>
-    <published>2026-12-17T15:05:16+00:00</published>
-    <author><name>SemiAnalysis</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · SemiAnalysis. SemiAnalysis examines Musk's moves to build US solar manufacturing, tracing factory permits and tool orders as early signals. It shows how supply-chain data reveals industrial intent.</summary>
-  </entry>
-  <entry>
-    <title>Stripe &amp; the APIs of the Future</title>
-    <link href="https://www.a16z.news/p/stripe-and-the-apis-of-the-future"/>
-    <id>https://viveksinha.github.io/reading-list/#1fec81a741ec</id>
-    <updated>2026-12-18T01:34:05+00:00</updated>
-    <published>2026-12-17T15:02:24+00:00</published>
-    <author><name>a16z</name></author>
-    <category term="Strategy &amp; Markets"/>
-    <summary>Worth it · Strategy &amp; Markets · a16z. A look at how Stripe repeatedly caught new technology waves and what its founders think comes next for payment and commerce APIs, including agents. It is a useful view of how a platform company plans ahead.</summary>
-  </entry>
-  <entry>
-    <title>Top 5 AI Software Development Trends of 2026</title>
-    <link href="https://latent.space/p/top-5-ai-dev-trends-2026/"/>
-    <id>https://viveksinha.github.io/reading-list/#606349267fad</id>
-    <updated>2026-12-18T01:34:05+00:00</updated>
-    <published>2026-12-17T15:00:00+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Latent Space. Latent Space lays out five trends in AI software development in 2026, tracing the move from prompting to coding tools to agents. It is a useful overview of where engineering practice is heading.</summary>
   </entry>
 </feed>

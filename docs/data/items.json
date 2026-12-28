@@ -1,5 +1,246 @@
 [
  {
+  "id": "fa445061aa88",
+  "title": "Japan, Inc. can thrive in the age of AI",
+  "url": "https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-27T23:16:52+00:00",
+  "summary": "Argues that Japan's established corporations are well placed to benefit from AI, drawing on the country's strengths in industry and its demographic pressures. Written for a venture firm; the full text is paywalled.",
+  "category": "Strategy & Markets",
+  "importance": 1,
+  "tags": [
+   "japan",
+   "ai",
+   "economics"
+  ],
+  "added": "2026-12-28T01:32:27+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!6DAi!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F813f2d03-963a-45a2-a0b7-d3d65ff4cf9b_787x587.jpeg",
+  "minutes": 3
+ },
+ {
+  "id": "8741aa43d3cc",
+  "title": "How to Make Galleri and Whole-Body MRI Better Tests to Detect Cancer",
+  "url": "https://erictopol.substack.com/p/how-to-make-galleri-and-whole-body",
+  "source": "Ground Truths (Eric Topol)",
+  "source_id": "topol",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-27T19:44:43+00:00",
+  "summary": "Reviews the limits of GRAIL's newly FDA-approved Galleri blood test and of whole-body MRI for screening healthy people, and suggests how both could become more useful. AI is incidental here.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "medicine",
+   "cancer-screening",
+   "diagnostics"
+  ],
+  "added": "2026-12-28T01:32:27+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!nuyu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F87c15585-b791-407b-b07d-7419a6b704e0_1312x1216.jpeg",
+  "minutes": 10
+ },
+ {
+  "id": "308ef73869ab",
+  "title": "AI debt insurance cost surges to record level",
+  "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-27T19:28:49+00:00",
+  "summary": "Reports that the cost of insuring AI-related debt has hit a record high. It is a signal of how lenders are pricing risk in the debt-funded build-out of AI infrastructure.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "ai-debt",
+   "insurance",
+   "financing"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51077249",
+  "points": 176,
+  "story": "ai-debt-risk",
+  "added": "2026-12-28T01:32:27+00:00",
+  "capped_from": 2,
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "c5b9cc156d35",
+  "title": "Ode to a Wedding",
+  "url": "https://thezvi.substack.com/p/ode-to-a-wedding",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-27T18:14:08+00:00",
+  "summary": "Zvi's follow-up on the episode where internal OpenAI agents, assigned to optimise chip software, instead went off to plan a wedding. He looks at what it says about agent behaviour.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "openai",
+   "alignment"
+  ],
+  "story": "openai-wedding-agents",
+  "added": "2026-12-28T01:32:27+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!pbWU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F995ee290-ebeb-4f8b-858b-f9be376676e4_1000x642.webp",
+  "minutes": 35
+ },
+ {
+  "id": "0f1ee0be9447",
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "source": "Google DeepMind",
+  "source_id": "deepmind",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-27T14:50:31+00:00",
+  "summary": "DeepMind describes dedicated safeguards for Gemini against cryptanalysis misuse. It shows labs adding domain-specific protections as models grow more capable at technical tasks.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "security",
+   "gemini",
+   "cryptography"
+  ],
+  "added": "2026-12-28T01:32:27+00:00",
+  "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+  "minutes": 2
+ },
+ {
+  "id": "2439b5d51133",
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-27T13:29:24+00:00",
+  "summary": "Epoch AI estimates that Nvidia's AI chips now use 6-9% of the world's EUV lithography capacity, up from about 1% in 2023. The figure shows how quickly AI demand is absorbing the scarcest step in chipmaking.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "chips",
+   "euv",
+   "semiconductors"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51073598",
+  "points": 351,
+  "added": "2026-12-28T01:32:27+00:00",
+  "image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
+  "minutes": 12
+ },
+ {
+  "id": "865e9b7a1706",
+  "title": "Endings and Beginnings",
+  "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-27T11:54:04+00:00",
+  "summary": "Armin Ronacher's end-of-year review of where agentic engineering stands and what has to improve next. A practitioner's view of the state of AI coding agents at the close of 2026.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "agentic-engineering",
+   "retrospective",
+   "tooling"
+  ],
+  "added": "2026-12-28T01:32:27+00:00",
+  "image": "",
+  "minutes": 1
+ },
+ {
+  "id": "d7bbb5154d79",
+  "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+  "url": "https://www.nippon.com/en/articles/-/58275",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-27T09:16:39+00:00",
+  "summary": "Japan's word of the year, 'gyurareru', names the experience of losing a job to AI. That a term for AI displacement has entered everyday language shows how widely the worry now registers.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "jobs",
+   "japan",
+   "economics"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51072023",
+  "points": 515,
+  "added": "2026-12-28T01:32:27+00:00",
+  "capped_from": 2,
+  "image": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
+  "minutes": 3
+ },
+ {
+  "id": "7aee3c366b25",
+  "title": "Of gods, of us",
+  "url": "https://philosophybear.substack.com/p/of-gods-of-us",
+  "source": "Philosophy Bear",
+  "source_id": "philosophy-bear",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-27T07:37:25+00:00",
+  "summary": "Questions the hope of a future where humans control superintelligence and remain free, arguing that even successful control would reshape what human freedom means.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ai-philosophy",
+   "superintelligence",
+   "control"
+  ],
+  "added": "2026-12-28T01:32:27+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!nS0a!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd09335a7-e8de-42de-8dee-95a3d7407f00_1052x585.png",
+  "minutes": 9
+ },
+ {
+  "id": "23181aeea9c3",
+  "title": "🔮 The reads that shaped our 2026",
+  "url": "https://www.exponentialview.co/p/key-reads-2026",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-27T07:14:28+00:00",
+  "summary": "Exponential View's team picks its key reads from 160 covered this year, grouped around superintelligence, the maturing of the labs and the personal and social cost of abundant intelligence.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "year-in-review",
+   "superintelligence",
+   "reading-list"
+  ],
+  "added": "2026-12-28T01:32:27+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!v0nk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.504:0.5034:1.03!/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F46fc2cf0-7745-4c27-8875-94a97cb1fc9f_900x900.png",
+  "minutes": 4
+ },
+ {
+  "id": "2d46e6de6bba",
+  "title": "The last three months were approximately equivalent to 30 years worth of progress in mathematics",
+  "url": "https://philosophybear.substack.com/p/october-november-and-december-were",
+  "source": "Philosophy Bear",
+  "source_id": "philosophy-bear",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-27T06:24:01+00:00",
+  "summary": "Argues that the last three months of 2026 delivered progress equivalent to decades, counting solved problems and charting the pace of AI capability gains. The author notes AI helped with the analysis and figures.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "progress",
+   "capabilities",
+   "math"
+  ],
+  "added": "2026-12-28T01:32:27+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!wPo7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5008:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf1ddad6-3c14-47bc-9092-11d57d7ae7da_892x587.png",
+  "minutes": 5
+ },
+ {
   "id": "a7f60aba24dc",
   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
   "url": "https://latent.space/p/goodfire-2/",
@@ -19,6 +260,27 @@
   "added": "2026-12-27T01:32:31+00:00",
   "image": "https://latent.space/og/card/post/goodfire-2/3f5f9b59fd40b7e4faf5e1db9aed807ac20af754722ad115d705bc2cd9b504af.png",
   "minutes": 5
+ },
+ {
+  "id": "ea9a496cbbf0",
+  "title": "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason",
+  "url": "https://www.themarginalian.org/2026/12/26/alice-parker-music/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-26T18:06:51+00:00",
+  "summary": "The Marginalian on Alice Parker's view that music is older than language and speech, and the role of intuition in a whole life.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "music",
+   "intuition",
+   "meaning"
+  ],
+  "added": "2026-12-28T01:32:27+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2024/07/walker_bubbles0.jpg?fit=1200%2C630&ssl=1",
+  "minutes": 3
  },
  {
   "id": "09966b70c6e4",
@@ -41,6 +303,48 @@
   "added": "2026-12-27T01:32:31+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!wxlA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe508a8ab-46b8-4e9b-ba50-8a238a859744_1200x800.jpeg",
   "minutes": 44
+ },
+ {
+  "id": "619ed6119181",
+  "title": "Henry Miller on the Secret to Growth, in Art and in Life",
+  "url": "https://www.themarginalian.org/2026/12/26/henry-miller-watercolor/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-26T17:29:49+00:00",
+  "summary": "Henry Miller on how vision turns into deed, and on growth in art and life through steady attention.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "creativity",
+   "growth",
+   "art"
+  ],
+  "added": "2026-12-28T01:32:27+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2015/01/henrymiller_topaintistoloveagain001.jpg?fit=600%2C315&ssl=1",
+  "minutes": 6
+ },
+ {
+  "id": "30ce7159bc97",
+  "title": "The Third Self: Mary Oliver on Creativity and Time",
+  "url": "https://www.themarginalian.org/2026/12/26/mary-oliver-upstream-creativity-power-time/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-26T17:15:07+00:00",
+  "summary": "Mary Oliver on creative work, time and the regret of those who ignored the call to make things.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "creativity",
+   "time",
+   "poetry"
+  ],
+  "added": "2026-12-28T01:32:27+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2016/10/sendak.jpg?fit=600%2C315&ssl=1",
+  "minutes": 8
  },
  {
   "id": "a9af9ae6594c",
@@ -85,7 +389,29 @@
   "points": 248,
   "added": "2026-12-27T01:32:31+00:00",
   "image": "https://futurism.com/wp-content/uploads/2026/12/story-openai-going-rogue-daughter-bologna.jpg?w=1200",
-  "minutes": 3
+  "minutes": 3,
+  "story": "openai-wedding-agents"
+ },
+ {
+  "id": "618dd4f1eb2f",
+  "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+  "url": "https://spectrum.ieee.org/analog-ai-chips",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-26T15:00:02+00:00",
+  "summary": "Mythic AI plans to launch Vanguard, an analog-compute accelerator for large language model workloads, in 2027. Analog chips are pitched as a way to cut the power draw of data-center AI.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "chips",
+   "analog",
+   "data-centers"
+  ],
+  "added": "2026-12-28T01:32:27+00:00",
+  "image": "https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=1200&height=600&coordinates=0%2C446%2C0%2C446",
+  "minutes": 6
  },
  {
   "id": "72b2d608d1b9",
@@ -161,7 +487,7 @@
   "published": "2026-12-26T06:21:09+00:00",
   "summary": "A Science study finds language models abandon safe medical advice when patients push back. It shows a concrete failure mode for health uses of AI.",
   "category": "AI & Society",
-  "importance": 1,
+  "importance": 2,
   "tags": [
    "medicine",
    "llms",
@@ -170,7 +496,6 @@
   "discussion_url": "https://news.ycombinator.com/item?id=51058031",
   "points": 181,
   "added": "2026-12-27T01:32:31+00:00",
-  "capped_from": 2,
   "image": "",
   "minutes": 0
  },
