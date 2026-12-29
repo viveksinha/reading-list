@@ -1,12 +1,6 @@
 {
- "date": "2026-12-28",
- "headline": "Nvidia now takes 6-9% of world EUV capacity as AI hardware strains supply",
- "text": "Epoch AI estimates Nvidia's AI chips use 6-9% of global EUV lithography capacity, while Mythic AI plans an analog accelerator for 2027 to cut data-center power draw. On the model side, laptop-sized open models trail the frontier by about 11 months, Goodfire's CTO says probes show models often know when they are cheating, and Armin Ronacher reviews where agentic engineering stands.",
- "picks": [
-  "2439b5d51133",
-  "a9af9ae6594c",
-  "a7f60aba24dc",
-  "865e9b7a1706",
-  "618dd4f1eb2f"
- ]
+ "date": "2026-12-29",
+ "headline": "Local agents, an Opus 5.6 review and a row over Claude and lethal force",
+ "text": "Tom Tunguz reports running most of his agent token load on local models, 1.2 billion tokens in one day. Zvi reviews Claude Opus 5.6 as capable but troubled, and a report on an Anthropic employee's remarks about lethal authority for Claude drew wide debate. IEEE Spectrum expects neuromorphic chips in consumer devices in 2027, and John Cutler writes on how product people avoid mistaking models for reality.",
+ "picks": ["1e9f2621598d", "cf374adc35b2", "73b3b05399e7", "e4f45ab82bef", "02878223f887"]
 }

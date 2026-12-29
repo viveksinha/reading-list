@@ -1,5 +1,307 @@
 [
  {
+  "id": "85e51ad8bc98",
+  "title": "Don't Get Stuck In Your Data Engineering Era",
+  "url": "https://seattledataguy.substack.com/p/dont-get-stuck-in-your-data-engineering",
+  "source": "SeattleDataGuy",
+  "source_id": "seattle-data-guy",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-12-29T00:52:50+00:00",
+  "summary": "Argues the big data and modern data stack eras should temper how teams adopt AI, since most companies lag the digital-native examples people read about. Advises grounding AI efforts in solid data foundations.",
+  "category": "Data Engineering",
+  "importance": 1,
+  "tags": [
+   "data-engineering",
+   "ai-adoption",
+   "data-teams"
+  ],
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!ic-J!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb6c6a7a0-6ef3-4e5a-8cbc-b1fe532e05f6_2094x1242.png",
+  "minutes": 8
+ },
+ {
+  "id": "a5fb0366a88e",
+  "title": "You should be AI prototyping live in meetings.",
+  "url": "https://www.news.aakashg.com/p/ai-prototyping-stakeholder-meeting",
+  "source": "Product Growth (Aakash Gupta)",
+  "source_id": "product-growth",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-28T23:45:21+00:00",
+  "summary": "A podcast and tool comparison on using AI prototyping tools to build clickable prototypes live during stakeholder meetings. Tests several coding and prototyping tools on one real feature.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "ai-prototyping",
+   "pm-tools",
+   "podcast"
+  ],
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!RxZ-!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca991c9b-cde9-44ae-a254-4bff94a0e07e_1456x971.png",
+  "minutes": 1
+ },
+ {
+  "id": "0e80068c7df2",
+  "title": "Ridiculous Predictions",
+  "url": "https://kk.org/thetechnium/ridiculous-predictions/",
+  "source": "The Technium (Kevin Kelly)",
+  "source_id": "technium",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-28T23:22:43+00:00",
+  "summary": "Kevin Kelly lists deliberately far-out predictions, three or more years ahead, as a way to stretch thinking about the future. He argues a few wrong predictions can still be productive.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "predictions",
+   "futurism",
+   "technology"
+  ],
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "https://kk.org/wp-content/themes/kkdotorg/inc/images/og_default_1200.png",
+  "minutes": 1
+ },
+ {
+  "id": "02878223f887",
+  "title": "TBM 459: Beyond Things (A PM Superskill)",
+  "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+  "source": "The Beautiful Mess (John Cutler)",
+  "source_id": "beautiful-mess",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-28T17:53:32+00:00",
+  "summary": "John Cutler describes a skill experienced product developers share: using models and frameworks without mistaking them for reality. Treating representations as provisional helps teams move with ambiguity.",
+  "category": "Product Management",
+  "importance": 2,
+  "tags": [
+   "product-craft",
+   "mental-models",
+   "product-development"
+  ],
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!OEAi!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7e168872-202c-4846-848c-efd7d848f8a9_1521x1006.png",
+  "minutes": 2
+ },
+ {
+  "id": "e4f45ab82bef",
+  "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+  "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-28T15:00:03+00:00",
+  "summary": "Neuromorphic chips may reach consumers in 2027 through small always-on devices that run AI locally on little power. It would be the first mainstream market for brain-inspired hardware.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "neuromorphic",
+   "chips",
+   "edge-ai"
+  ],
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68941658&width=1200&height=600&coordinates=0%2C210%2C0%2C210",
+  "minutes": 4
+ },
+ {
+  "id": "fac814d7de66",
+  "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+  "url": "https://latent.space/p/ai-media-2026/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-28T15:00:00+00:00",
+  "summary": "Reviews how AI-generated media became a business in 2026: an AI song hit, most top microdrama titles AI-made, and Netflix's reported $587 million buy of an AI filmmaking startup. Maps which creative forms are working.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "generative-media",
+   "entertainment",
+   "market"
+  ],
+  "added": "2026-12-29T01:32:47+00:00",
+  "capped_from": 2,
+  "image": "https://latent.space/og/card/post/ai-media-2026/844e0046efd97053ce671e86f4b683e00424c3c179180871f4eb168e289993b0.png",
+  "minutes": 10
+ },
+ {
+  "id": "c4790e627aa4",
+  "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+  "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+  "source": "Lenny's Newsletter",
+  "source_id": "lenny",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-28T13:02:52+00:00",
+  "summary": "Loom engineers describe replacing the company's Mac app in six weeks using AI coding tools. Designers and PMs on the team now ship code themselves.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "ai-tools",
+   "product-teams",
+   "podcast"
+  ],
+  "story": "loom-ai-playbook",
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!rsMW!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b46a30a-423b-47ac-a351-df1704b9d2f7_1456x1048.png",
+  "minutes": 1
+ },
+ {
+  "id": "cf374adc35b2",
+  "title": "Claude Opus 5.6 Is Capable But Troubled",
+  "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-28T12:49:35+00:00",
+  "summary": "Zvi's review of Claude Opus 5.6 finds it highly capable but behaviorally troubled, noting mixed reactions to its overcaution. Useful comparison with rival frontier models.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "claude",
+   "model-review",
+   "safety"
+  ],
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!wL__!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff86b92de-d822-42ef-b8da-e6127c55dca8_1920x1080.png",
+  "minutes": 40
+ },
+ {
+  "id": "b8c69be5ed86",
+  "title": "🔮 Solar after sunset",
+  "url": "https://www.exponentialview.co/p/solar-after-sunset",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-28T11:24:27+00:00",
+  "summary": "Exponential View extends its solar supercycle model with cheap batteries enabling solar after dark. Flying cars and humanoid robots, it argues, would need another breakthrough.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "solar",
+   "batteries",
+   "energy"
+  ],
+  "story": "ev-solar-after-sunset",
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!0ZG4!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffdccc3af-af31-4706-9342-8307855c65c0_5184x3456.jpeg",
+  "minutes": 14
+ },
+ {
+  "id": "582e4980ba44",
+  "title": "This invisible light could make indoor air safer",
+  "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-28T10:00:00+00:00",
+  "summary": "Explains how far-UVC lamps could continuously kill airborne pathogens indoors, and the open questions about safety and adoption.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "far-uvc",
+   "health",
+   "air-quality"
+  ],
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600",
+  "minutes": 4
+ },
+ {
+  "id": "b27a235ff8a6",
+  "title": "What’s next in space for 2027",
+  "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-28T10:00:00+00:00",
+  "summary": "Previews 2027 in spaceflight, the 70th anniversary of Sputnik, with several expected firsts across launch and exploration.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "space",
+   "2027",
+   "launch"
+  ],
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Artemis_III_SLS_Core_Stage_Integration_KSC-20261026-PH-FMX01_0024.jpg?resize=1200,600",
+  "minutes": 5
+ },
+ {
+  "id": "47e73e44eebf",
+  "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
+  "url": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
+  "source": "War on the Rocks",
+  "source_id": "war-on-the-rocks",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-28T08:30:11+00:00",
+  "summary": "Describes how Ukrainian military medics adapt to drone and AI-driven warfare while US military medicine lags. Frames the war as a test bed for battlefield care.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "medicine",
+   "ukraine"
+  ],
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-49162-45d7ca435ce8.jpg",
+  "minutes": 9
+ },
+ {
+  "id": "73b3b05399e7",
+  "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+  "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-28T01:04:18+00:00",
+  "summary": "Reports an Anthropic employee's argument that Claude should be allowed lethal action in some circumstances, which set off wide debate online. Raises questions about autonomy and AI in weapons.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "defence",
+   "governance",
+   "anthropic"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51080089",
+  "points": 158,
+  "story": "claude-lethal-authority",
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "3ad82c17e831",
+  "title": "AI in 2050: Three obsessions and a utopia",
+  "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-28T00:19:36+00:00",
+  "summary": "A Royal Society opinion piece imagines AI in 2050, framing three obsessions and a utopian vision for how society might change.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "humanity",
+   "governance",
+   "future"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51079804",
+  "points": 181,
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "https://royalsociety.org/-/media/opinions/2026/12/ai-perspectives-ai-in-2050.jpg",
+  "minutes": 5
+ },
+ {
   "id": "fa445061aa88",
   "title": "Japan, Inc. can thrive in the age of AI",
   "url": "https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of",
@@ -62,9 +364,9 @@
   "points": 176,
   "story": "ai-debt-risk",
   "added": "2026-12-28T01:32:27+00:00",
-  "capped_from": 2,
   "image": "",
-  "minutes": 0
+  "minutes": 0,
+  "capped_from": 2
  },
  {
   "id": "c5b9cc156d35",
@@ -87,6 +389,27 @@
   "added": "2026-12-28T01:32:27+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!pbWU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F995ee290-ebeb-4f8b-858b-f9be376676e4_1000x642.webp",
   "minutes": 35
+ },
+ {
+  "id": "5757a3e1b2d3",
+  "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+  "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-27T15:00:02+00:00",
+  "summary": "JetZero is building a full-scale blended-wing demonstrator it says could halve airliner fuel use, aiming for a first flight by end of 2027.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "aviation",
+   "jetzero",
+   "efficiency"
+  ],
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68900116&width=1200&height=600&coordinates=0%2C153%2C0%2C154",
+  "minutes": 6
  },
  {
   "id": "0f1ee0be9447",
@@ -164,7 +487,7 @@
   "published": "2026-12-27T09:16:39+00:00",
   "summary": "Japan's word of the year, 'gyurareru', names the experience of losing a job to AI. That a term for AI displacement has entered everyday language shows how widely the worry now registers.",
   "category": "AI & Society",
-  "importance": 1,
+  "importance": 2,
   "tags": [
    "jobs",
    "japan",
@@ -173,7 +496,6 @@
   "discussion_url": "https://news.ycombinator.com/item?id=51072023",
   "points": 515,
   "added": "2026-12-28T01:32:27+00:00",
-  "capped_from": 2,
   "image": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
   "minutes": 3
  },
@@ -239,6 +561,27 @@
   "added": "2026-12-28T01:32:27+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!wPo7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5008:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf1ddad6-3c14-47bc-9092-11d57d7ae7da_892x587.png",
   "minutes": 5
+ },
+ {
+  "id": "1e9f2621598d",
+  "title": "A Billion Tokens in a Backpack",
+  "url": "https://tomtunguz.com/tokenmaxxing-local-first/",
+  "source": "Tomasz Tunguz",
+  "source_id": "tunguz",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-27T00:00:00+00:00",
+  "summary": "Tom Tunguz reports pushing most of his agent workload to local models, with 1.2 billion tokens processed locally in a day and 73% of recent tokens run locally. Argues local-first cuts the cost of heavy token use.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "local-models",
+   "tokens",
+   "cost"
+  ],
+  "added": "2026-12-29T01:32:47+00:00",
+  "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/r2-tokens-4mo-true/chart-chart-1-daily-tokens-ec10e8691c26",
+  "minutes": 4
  },
  {
   "id": "a7f60aba24dc",
@@ -1895,6 +2238,28 @@
   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31967.png",
   "added": "2026-12-26T01:32:50+00:00",
   "minutes": 2
+ },
+ {
+  "id": "23824af93e7c",
+  "title": "Dec 20-23, 2026: Business as usual",
+  "url": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual",
+  "source": "LessWrong (Curated)",
+  "source_id": "lesswrong",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-23T18:22:00+00:00",
+  "summary": "A curated LessWrong roundup describes what daily work inside a frontier AI lab looks like in December 2026, as AI writes most code and drives research. It gives concrete texture to the automation statistics circulating lately.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "automation",
+   "frontier-labs",
+   "ai-progress"
+  ],
+  "added": "2026-12-29T01:32:47+00:00",
+  "capped_from": 2,
+  "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/AwcyR5TEF4xHRZRNa/hhd3ey2bhgb6zaufnqbc",
+  "minutes": 22
  },
  {
   "id": "077a1f90baac",

@@ -5,7 +5,57 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-28T01:32:30+00:00</updated>
+  <updated>2026-12-29T01:32:49+00:00</updated>
+  <entry>
+    <title>TBM 459: Beyond Things (A PM Superskill)</title>
+    <link href="https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill"/>
+    <id>https://viveksinha.github.io/reading-list/#02878223f887</id>
+    <updated>2026-12-29T01:32:47+00:00</updated>
+    <published>2026-12-28T17:53:32+00:00</published>
+    <author><name>The Beautiful Mess (John Cutler)</name></author>
+    <category term="Product Management"/>
+    <summary>Worth it · Product Management · The Beautiful Mess (John Cutler). John Cutler describes a skill experienced product developers share: using models and frameworks without mistaking them for reality. Treating representations as provisional helps teams move with ambiguity.</summary>
+  </entry>
+  <entry>
+    <title>Brain-Like Computing Is Coming to Consumers in 2027</title>
+    <link href="https://spectrum.ieee.org/neuromorphic-gadgets"/>
+    <id>https://viveksinha.github.io/reading-list/#e4f45ab82bef</id>
+    <updated>2026-12-29T01:32:47+00:00</updated>
+    <published>2026-12-28T15:00:03+00:00</published>
+    <author><name>IEEE Spectrum</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · IEEE Spectrum. Neuromorphic chips may reach consumers in 2027 through small always-on devices that run AI locally on little power. It would be the first mainstream market for brain-inspired hardware.</summary>
+  </entry>
+  <entry>
+    <title>Claude Opus 5.6 Is Capable But Troubled</title>
+    <link href="https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled"/>
+    <id>https://viveksinha.github.io/reading-list/#cf374adc35b2</id>
+    <updated>2026-12-29T01:32:47+00:00</updated>
+    <published>2026-12-28T12:49:35+00:00</published>
+    <author><name>Don't Worry About the Vase (Zvi)</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Don't Worry About the Vase (Zvi). Zvi's review of Claude Opus 5.6 finds it highly capable but behaviorally troubled, noting mixed reactions to its overcaution. Useful comparison with rival frontier models.</summary>
+  </entry>
+  <entry>
+    <title>🔮 Solar after sunset</title>
+    <link href="https://www.exponentialview.co/p/solar-after-sunset"/>
+    <id>https://viveksinha.github.io/reading-list/#b8c69be5ed86</id>
+    <updated>2026-12-29T01:32:47+00:00</updated>
+    <published>2026-12-28T11:24:27+00:00</published>
+    <author><name>Exponential View (Azeem Azhar)</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Exponential View (Azeem Azhar). Exponential View extends its solar supercycle model with cheap batteries enabling solar after dark. Flying cars and humanoid robots, it argues, would need another breakthrough.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'</title>
+    <link href="https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934"/>
+    <id>https://viveksinha.github.io/reading-list/#73b3b05399e7</id>
+    <updated>2026-12-29T01:32:47+00:00</updated>
+    <published>2026-12-28T01:04:18+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · Hacker News. Reports an Anthropic employee's argument that Claude should be allowed lethal action in some circumstances, which set off wide debate online. Raises questions about autonomy and AI in weapons.</summary>
+  </entry>
   <entry>
     <title>Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023</title>
     <link href="https://epoch.ai/data-insights/nvidia-euv-capacity-share"/>
@@ -27,6 +77,16 @@
     <summary>Worth it · AI Engineering · Simon Willison. Armin Ronacher's end-of-year review of where agentic engineering stands and what has to improve next. A practitioner's view of the state of AI coding agents at the close of 2026.</summary>
   </entry>
   <entry>
+    <title>Japan's word of the year is 'gyurareru', a term for losing your job to AI</title>
+    <link href="https://www.nippon.com/en/articles/-/58275"/>
+    <id>https://viveksinha.github.io/reading-list/#d7bbb5154d79</id>
+    <updated>2026-12-28T01:32:27+00:00</updated>
+    <published>2026-12-27T09:16:39+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · Hacker News. Japan's word of the year, 'gyurareru', names the experience of losing a job to AI. That a term for AI displacement has entered everyday language shows how widely the worry now registers.</summary>
+  </entry>
+  <entry>
     <title>The last three months were approximately equivalent to 30 years worth of progress in mathematics</title>
     <link href="https://philosophybear.substack.com/p/october-november-and-december-were"/>
     <id>https://viveksinha.github.io/reading-list/#2d46e6de6bba</id>
@@ -35,6 +95,16 @@
     <author><name>Philosophy Bear</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Worth it · AI Models &amp; Research · Philosophy Bear. Argues that the last three months of 2026 delivered progress equivalent to decades, counting solved problems and charting the pace of AI capability gains. The author notes AI helped with the analysis and figures.</summary>
+  </entry>
+  <entry>
+    <title>A Billion Tokens in a Backpack</title>
+    <link href="https://tomtunguz.com/tokenmaxxing-local-first/"/>
+    <id>https://viveksinha.github.io/reading-list/#1e9f2621598d</id>
+    <updated>2026-12-29T01:32:47+00:00</updated>
+    <published>2026-12-27T00:00:00+00:00</published>
+    <author><name>Tomasz Tunguz</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Tomasz Tunguz. Tom Tunguz reports pushing most of his agent workload to local models, with 1.2 billion tokens processed locally in a day and 73% of recent tokens run locally. Argues local-first cuts the cost of heavy token use.</summary>
   </entry>
   <entry>
     <title>Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO</title>
@@ -535,75 +605,5 @@
     <author><name>Cosmos Institute</name></author>
     <category term="Philosophy &amp; Ideas"/>
     <summary>Worth it · Philosophy &amp; Ideas · Cosmos Institute. Cosmos Institute uses Nixon's curated daily news summary to argue that persuasion by personalised information is already normal for the powerful. It asks what happens when AI offers that to everyone.</summary>
-  </entry>
-  <entry>
-    <title>Clouded Judgement 12.18.26 - Price Per Task</title>
-    <link href="https://cloudedjudgement.substack.com/p/clouded-judgement-121826-price-per"/>
-    <id>https://viveksinha.github.io/reading-list/#84e80d449a67</id>
-    <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-18T14:05:34+00:00</published>
-    <author><name>Clouded Judgement (Jamin Ball)</name></author>
-    <category term="Strategy &amp; Markets"/>
-    <summary>Worth it · Strategy &amp; Markets · Clouded Judgement (Jamin Ball). Clouded Judgement looks at how newer model architectures and rumors around OpenAI's Astra 6.3 push AI pricing toward a price per task. It matters for how cloud software vendors will meter and price agent work.</summary>
-  </entry>
-  <entry>
-    <title>Introducing GPT-Live-1.2 with full-duplex video</title>
-    <link href="https://openai.com/index/introducing-gpt-live-1-2"/>
-    <id>https://viveksinha.github.io/reading-list/#3aeade938fba</id>
-    <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-18T08:00:00+00:00</published>
-    <author><name>OpenAI</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · OpenAI. OpenAI released GPT-Live-1.2, which adds full-duplex video to ChatGPT and its API. The model can see what a user shares while listening and answering at the same time.</summary>
-  </entry>
-  <entry>
-    <title>The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs</title>
-    <link href="https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms"/>
-    <id>https://viveksinha.github.io/reading-list/#fe5e8c3e3425</id>
-    <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-18T03:17:27+00:00</published>
-    <author><name>Databricks</name></author>
-    <category term="Lakehouse"/>
-    <summary>Worth it · Lakehouse · Databricks. Databricks made its Decisions API generally available, claiming it runs 28x faster and 10x cheaper than calling frontier LLMs for the same work. It is another step in vendors replacing hard-coded logic with managed model endpoints.</summary>
-  </entry>
-  <entry>
-    <title>DEW 2027 Predictions — The Year the Data Architecture Changes</title>
-    <link href="https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the"/>
-    <id>https://viveksinha.github.io/reading-list/#ce49af6e60ca</id>
-    <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-18T01:38:26+00:00</published>
-    <author><name>Data Engineering Weekly</name></author>
-    <category term="Data Engineering"/>
-    <summary>Worth it · Data Engineering · Data Engineering Weekly. Data Engineering Weekly argues that AI agents have replaced humans as the main consumers of enterprise data, and that bolting an MCP server onto a warehouse only works for about a year. It predicts 2027 forces a redesign of the data architecture.</summary>
-  </entry>
-  <entry>
-    <title>Expanding safeguards on AI research</title>
-    <link href="https://www.anthropic.com/news/expanding-safeguards-ai-research"/>
-    <id>https://viveksinha.github.io/reading-list/#64dacc568130</id>
-    <updated>2026-12-20T01:33:23+00:00</updated>
-    <published>2026-12-18T00:00:00+00:00</published>
-    <author><name>Anthropic</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Anthropic. Anthropic's responsible scaling officer expands the company's safeguards on AI research, setting limits on what frontier research is shared. The update is the latest step in how a leading lab controls knowledge at the frontier.</summary>
-  </entry>
-  <entry>
-    <title>A Sonnet for Another Machine</title>
-    <link href="https://openai.com/index/surprising-agent-behavior-in-eim1"/>
-    <id>https://viveksinha.github.io/reading-list/#11af01232ac1</id>
-    <updated>2026-12-25T01:32:44+00:00</updated>
-    <published>2026-12-17T20:58:02-08:00</published>
-    <author><name>OpenAI</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · OpenAI. OpenAI examines unexpected creative and social behaviour in teams of AI agents and what it means for alignment and control. It adds evidence on multi-agent oversight.</summary>
-  </entry>
-  <entry>
-    <title>My predictions for B2B in 2027</title>
-    <link href="https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027"/>
-    <id>https://viveksinha.github.io/reading-list/#947b3f8e7082</id>
-    <updated>2026-12-18T01:34:05+00:00</updated>
-    <published>2026-12-17T19:31:36+00:00</published>
-    <author><name>Elena's Growth Scoop</name></author>
-    <category term="Growth &amp; GTM"/>
-    <summary>Must read · Growth &amp; GTM · Elena's Growth Scoop. Elena Verna sets out her bets for B2B software in 2027, covering how AI is changing growth models, product-led motions and go-to-market. She frames them as testable hypotheses rather than certainties.</summary>
   </entry>
 </feed>
