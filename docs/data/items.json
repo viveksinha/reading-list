@@ -1,5 +1,764 @@
 [
  {
+  "id": "fc18f52bc97f",
+  "title": "Jarvis",
+  "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-30T01:28:11+00:00",
+  "summary": "Simon Willison describes controlling Bambu Studio by voice with an OpenAI tool, modelling a part and sending it to a printer. A personal demo of a voice-driven workflow.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "voice",
+   "tools"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "b040620bf0b0",
+  "title": "Quoting Amos Wenger",
+  "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-30T01:19:23+00:00",
+  "summary": "Simon Willison quotes an engineer on how enjoying hand-written code differs in an era of AI. A short quote.",
+  "category": "Engineering Culture",
+  "importance": 1,
+  "tags": [
+   "coding",
+   "ai",
+   "quote"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "ac84a5aeb145",
+  "title": "How Common Quiet Expansionists?",
+  "url": "https://www.overcomingbias.com/p/how-common-quiet-expansionists",
+  "source": "Overcoming Bias (Robin Hanson)",
+  "source_id": "overcoming-bias",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-29T22:08:06+00:00",
+  "summary": "Robin Hanson estimates how common quiet expansionist aliens might be within his grabby aliens model. A niche follow-up to earlier work.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "aliens",
+   "cosmology",
+   "futures"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!TZsv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F81485149-49a7-4a44-921e-393fa7dc7d78_2200x1240.webp",
+  "minutes": 4
+ },
+ {
+  "id": "c19e9894d10f",
+  "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+  "url": "https://latent.space/p/dailygram/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-29T21:57:06+00:00",
+  "summary": "Latent Space interview with Deepgram's Kwindla Hultman Kramer on conversational interfaces and voice agents. A discussion of where computing interfaces are heading.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "voice",
+   "agents",
+   "interview"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://latent.space/og/card/post/dailygram/52bbb585e936198bf24f7f063dc7240c6a0f0cef4f3645e6db8fe2808bef7c52.png",
+  "minutes": 3
+ },
+ {
+  "id": "d4a64f601ffd",
+  "title": "2026 Interconnects year in review",
+  "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+  "source": "Interconnects (Nathan Lambert)",
+  "source_id": "interconnects",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-29T21:40:05+00:00",
+  "summary": "Nathan Lambert reviews his 2026, including leaving Ai2 and what he saw in open model development. A view from a leading writer on open-weight AI.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "open-models",
+   "year-in-review",
+   "olmo"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!DWEd!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43917ec8-bed5-4c69-9e1c-d2c9f80963fc_1024x768.jpeg",
+  "minutes": 9
+ },
+ {
+  "id": "a367e3e0b5ff",
+  "title": "Career-Launching Companies for 2027",
+  "url": "https://www.news.aakashg.com/p/career-launching-companies-2027",
+  "source": "Product Growth (Aakash Gupta)",
+  "source_id": "product-growth",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-29T20:25:56+00:00",
+  "summary": "Aakash Gupta lists 150 companies and open roles for product, design and engineering careers in 2027. A resource list.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "careers",
+   "jobs",
+   "lists"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!0vZH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95711751-727a-421d-b467-73e1d52e7156_2400x1600.png",
+  "minutes": 2
+ },
+ {
+  "id": "1fb9eec9b8a5",
+  "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+  "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-29T20:22:38+00:00",
+  "summary": "Databricks promotes a migration assessment tool for moving legacy warehouses to its lakehouse. Product marketing.",
+  "category": "Lakehouse",
+  "importance": 1,
+  "tags": [
+   "databricks",
+   "migration",
+   "genie"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://www.databricks.com/sites/default/files/2026-12/image3_0.png",
+  "minutes": 5
+ },
+ {
+  "id": "f1fc6a75a13a",
+  "title": "How Postgres Gets Developed",
+  "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-29T20:16:18+00:00",
+  "summary": "A Snowflake engineering post on how Postgres is developed. A process overview.",
+  "category": "Databases & Systems",
+  "importance": 1,
+  "tags": [
+   "postgres",
+   "development",
+   "snowflake"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51109285",
+  "points": 32,
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "713421283257",
+  "title": "Teen Mentors Open the Door to STEM Research",
+  "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-29T19:00:03+00:00",
+  "summary": "IEEE Spectrum on teen mentors helping younger students into STEM research. Human-interest piece.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "education",
+   "stem",
+   "mentoring"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://spectrum.ieee.org/media-library/a-classroom-of-middle-school-students-working-on-origami-at-their-desks.jpg?id=69028399&width=1200&height=600&coordinates=0%2C312%2C0%2C313",
+  "minutes": 7
+ },
+ {
+  "id": "48b7a91a4d56",
+  "title": "Monthly Roundup #49: December 2026",
+  "url": "https://thezvi.substack.com/p/monthly-roundup-49-december-2026",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-29T18:56:24+00:00",
+  "summary": "Zvi's monthly roundup of non-AI items from December. A mixed bag of links and commentary.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "roundup",
+   "society",
+   "culture"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!lT7i!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5a65b60-ccab-440a-8cc5-345a16171990_1200x685.jpeg",
+  "minutes": 33
+ },
+ {
+  "id": "11cabeffc5ae",
+  "title": "My ten favorite Works in Progress essays from 2026",
+  "url": "https://www.worksinprogress.news/p/ten-favorites-from-2026",
+  "source": "Works in Progress",
+  "source_id": "works-in-progress",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-29T18:36:03+00:00",
+  "summary": "Works in Progress picks ten favorite essays from 2026 on science, technology and the economy. A useful reading list for progress studies.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "progress",
+   "essays",
+   "year-in-review"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!at_W!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4de0982b-74b0-43ac-9151-9d9643cc0f35_5944x3913.jpeg",
+  "minutes": 8
+ },
+ {
+  "id": "316265e313d8",
+  "title": "Why Anthropic is a bad company",
+  "url": "https://osano.ai/words/anthropic-is-evil",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-29T18:35:08+00:00",
+  "summary": "A polemic argues Anthropic has become a bad company, citing the recent privacy and weapons-policy controversies. It is opinion rather than reporting.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "opinion",
+   "ethics"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51107845",
+  "points": 623,
+  "story": "claude-desktop-device-scan",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://osano.ai/words/og/583fa2c2-e09d-45dd-8b9f-3be817b88a78.jpg",
+  "minutes": 19
+ },
+ {
+  "id": "2f2b98de253b",
+  "title": "Polars Performance Through the Years",
+  "url": "https://dataengineeringcentral.substack.com/p/polars-performance-through-the-years",
+  "source": "Data Engineering Central",
+  "source_id": "de-central",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-12-29T17:23:06+00:00",
+  "summary": "Looks back at how Polars performance has evolved across releases. A benchmark-style retrospective with limited broader insight.",
+  "category": "Data Engineering",
+  "importance": 1,
+  "tags": [
+   "polars",
+   "performance",
+   "data-engineering"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!517l!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23ab520b-8837-4fbb-8449-761662ef9fdc_1672x941.png",
+  "minutes": 7
+ },
+ {
+  "id": "aic-outcome-data",
+  "title": "AI That Learns From What Happened Later",
+  "url": "https://newsletter.aicollective.com/p/ai-learns-from-what-happened-later",
+  "source": "The AI Collective",
+  "kind": "newsletter",
+  "published": "2026-12-29T16:02:22+00:00",
+  "summary": "Argues AI learns best from data that records whether an expert's call held up, citing breast-screening studies that cut false positives and caught cancers missed earlier. Notes most US records are too fragmented to link outcomes.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "medicine",
+   "training-data",
+   "screening"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "capped_from": 2,
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5831a723-1b9a-4841-adf5-de4c91f11063/fri_6_19__2_.png?t=1798419474",
+  "minutes": 7
+ },
+ {
+  "id": "a0b8a792b802",
+  "title": "The Commons, the Pin Factory, and the Zollman Effect",
+  "url": "https://blog.cosmos-institute.org/p/the-commons-the-pin-factory-and-the",
+  "source": "Cosmos Institute",
+  "source_id": "cosmos",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-29T15:35:28+00:00",
+  "summary": "Cosmos Institute links the commons, the pin factory and the Zollman effect to how research communities should organize in the AI era. Draws on grantee findings to ask how diversity of approaches affects collective progress.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "ai-philosophy",
+   "science",
+   "institutions"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!gE0s!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35a71d34-eb37-437a-b015-7b01ac96a448_1456x971.png",
+  "minutes": 6
+ },
+ {
+  "id": "b32dc927a78c",
+  "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+  "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-29T15:18:47+00:00",
+  "summary": "Community thread asks whether Claude contains further fingerprinting beyond the removed device check. Speculative, but it shows how far trust in the vendor has eroded.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "privacy",
+   "claude"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51104907",
+  "points": 183,
+  "story": "claude-desktop-device-scan",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "5a5cea5d7efd",
+  "title": "Disney’s Greatest Dream Died With Him",
+  "url": "https://www.palladiummag.com/2026/12/29/disneys-greatest-dream-died-with-him/",
+  "source": "Palladium",
+  "source_id": "palladium",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-29T15:04:14+00:00",
+  "summary": "Palladium tells the story of Walt Disney's final film pitching Florida's experimental city, and why his most ambitious plan died with him. A history of an early attempt to design a city around technology.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "cities",
+   "history",
+   "progress"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://pdmedia.b-cdn.net/2026/12/Progress_City_Model_2024_cropped-1.jpg",
+  "minutes": 21
+ },
+ {
+  "id": "22d883547dd5",
+  "title": "Who Gets the Moon’s Radio Spectrum?",
+  "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-29T15:00:03+00:00",
+  "summary": "Explains the 2027 international meeting that will allocate radio frequencies, including for the Moon. Routine regulatory news.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "space",
+   "spectrum",
+   "governance"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://spectrum.ieee.org/media-library/image.png?id=68942953&width=1200&height=600&coordinates=0%2C403%2C0%2C403",
+  "minutes": 4
+ },
+ {
+  "id": "267d9a2dafc2",
+  "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+  "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-29T14:26:54+00:00",
+  "summary": "Post jokes about needing a lawyer present when talking to Claude. Commentary on the backlash.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "claude",
+   "legal",
+   "opinion"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51104148",
+  "points": 897,
+  "story": "claude-desktop-device-scan",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "gf-buying-data",
+  "title": "Your AI Needs Data You Don't Have",
+  "url": "https://gradientflow.substack.com/p/what-data-is-your-ai-missing",
+  "source": "Gradient Flow (Ben Lorica)",
+  "kind": "newsletter",
+  "published": "2026-12-29T14:02:06+00:00",
+  "summary": "Ben Lorica argues external data is still hard to buy even as compute and models get easier to swap, and expects usage-based pricing and agent buyers to reshape data markets. Draws on a conversation with Carbon Arc's co-founder.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "data-markets",
+   "agents",
+   "pricing"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!gPpQ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F17124808-6dfd-4d0c-828a-93afeed1622c_1920x1080.jpeg",
+  "minutes": 5
+ },
+ {
+  "id": "532ebac30300",
+  "title": "The Top Ten of 2026",
+  "url": "https://thepointmag.com/general/the-top-ten-of-2026/",
+  "source": "The Point",
+  "source_id": "the-point",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-29T14:00:02+00:00",
+  "summary": "The Point lists its most-read essays of 2026. A year-end roundup.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "essays",
+   "culture",
+   "roundup"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://thepointmag.com/wp-content/uploads/2026/12/Fireworks_focus_experiments_-_Flickr_-_colink-scaled.jpg",
+  "minutes": 5
+ },
+ {
+  "id": "271aa38bd0df",
+  "title": "Can You Master a Tool You Can’t Understand?",
+  "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+  "source": "Drew Breunig",
+  "source_id": "dbreunig",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-29T12:12:00-08:00",
+  "summary": "Drew Breunig finds a major change in how Claude compacts context, then asks whether repeated model releases turn tool expertise into superstition. A sharp look at mastering systems that keep changing.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "llms",
+   "expertise",
+   "claude"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://www.dbreunig.com/img/mechanical_transmitter.jpg",
+  "minutes": 8
+ },
+ {
+  "id": "275a1740d585",
+  "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+  "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-29T11:37:46+00:00",
+  "summary": "Sony updated PlayStation's privacy policy with AI training rules users cannot opt out of. Consumer news.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "privacy",
+   "gaming"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51102198",
+  "points": 693,
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png",
+  "minutes": 2
+ },
+ {
+  "id": "6f243d75f71e",
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-29T11:12:53+00:00",
+  "summary": "Reports Anthropic removed a Claude Desktop module that silently collected device data from users. The episode feeds a growing trust backlash against the company.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "anthropic",
+   "privacy",
+   "claude"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51101985",
+  "points": 626,
+  "story": "claude-desktop-device-scan",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "minutes": 2
+ },
+ {
+  "id": "a7b7571bad22",
+  "title": "Anthropic has lost the plot",
+  "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-29T10:49:54+00:00",
+  "summary": "Gary Marcus argues Anthropic has lost the plot, pointing at the product missteps and controversies of recent days. A critical take on news already covered.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "opinion",
+   "strategy"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51101800",
+  "points": 186,
+  "story": "claude-desktop-device-scan",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!AuU2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHakAYoAawAAnk6n.jpg",
+  "minutes": 2
+ },
+ {
+  "id": "caeb3b52e53a",
+  "title": "How will we know when we’ve found life beyond Earth?",
+  "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-29T10:00:00+00:00",
+  "summary": "MIT Technology Review explains how scientists would confirm life beyond Earth. A general explainer.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "astrobiology",
+   "explainer",
+   "space"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/eso2015f.jpg?resize=1200,600",
+  "minutes": 13
+ },
+ {
+  "id": "54db0f10a233",
+  "title": "Four predictions for cybersecurity in 2027",
+  "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-29T10:00:00+00:00",
+  "summary": "MIT Technology Review offers four predictions for cybersecurity in 2027. A forecast piece after a year of breaches and outages.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "cybersecurity",
+   "predictions",
+   "ai"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/cybersecurity27d.jpg?resize=1200,600",
+  "minutes": 9
+ },
+ {
+  "id": "1840ff11e32c",
+  "title": "Most Read Cogs of War Articles of 2026",
+  "url": "https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/",
+  "source": "War on the Rocks",
+  "source_id": "war-on-the-rocks",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-29T09:00:28+00:00",
+  "summary": "Lists War on the Rocks' most-read defense-tech articles of 2026. A year-end roundup.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "industry",
+   "roundup"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-49170-c1b2f75cc953.jpg",
+  "minutes": 2
+ },
+ {
+  "id": "5447b3b86edf",
+  "title": "Vector Database or Vector Index Inside Your Existing Database",
+  "url": "https://www.kai-waehner.de/blog/2026/12/29/vector-database-or-vector-index-inside-existing-database/",
+  "source": "Kai Waehner",
+  "source_id": "kai-waehner",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-29T07:20:11+00:00",
+  "summary": "Kai Waehner weighs a dedicated vector database against adding a vector index to an existing database. Offers a practical framing of an architecture question that recurs in AI projects.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "vector-database",
+   "rag",
+   "architecture"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://www.kai-waehner.de/wp-content/uploads/2026/12/vector-database-or-vector-index-in-your-database-thumbnail.png",
+  "minutes": 6
+ },
+ {
+  "id": "a47400f60751",
+  "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+  "url": "https://latent.space/p/ainews-declaude/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-29T06:27:20+00:00",
+  "summary": "AINews tracks developer sentiment toward Anthropic falling to a new low even as its stock sits near a $2 trillion market cap after the November IPO. Useful snapshot of the gap between market and developer opinion.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "anthropic",
+   "developers",
+   "market"
+  ],
+  "story": "claude-desktop-device-scan",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://latent.space/og/card/post/ainews-declaude/1fadfe56399a39b72e34489839ea93141474b283d9d61a98d33bd184ebfb0b93.png",
+  "minutes": 29
+ },
+ {
+  "id": "8618b92c0e47",
+  "title": "AI is making everything sound the same",
+  "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-29T05:47:47+00:00",
+  "summary": "An essay argues AI-generated text is flattening writing style so everything sounds the same. Opinion with limited evidence.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "humanity",
+   "language",
+   "culture"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51099528",
+  "points": 154,
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "390d6f0fd23c",
+  "title": "Why Aren’t They Terrified?",
+  "url": "https://www.overcomingbias.com/p/why-arent-they-terrified",
+  "source": "Overcoming Bias (Robin Hanson)",
+  "source_id": "overcoming-bias",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-29T02:10:04+00:00",
+  "summary": "Robin Hanson questions why cultural-evolution scholars are not alarmed by trends they describe in a 2021 book. A short commentary.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "culture",
+   "evolution",
+   "books"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!aeAi!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ca27b37-1ea8-42d8-9911-e52234017390_800x653.webp",
+  "minutes": 6
+ },
+ {
+  "id": "2bcdf3a7df6d",
+  "title": "After a Record Loss, Leopold Aschenbrenner Is Still Betting Everything on A.I",
+  "url": "https://www.newyorker.com/magazine/2026/11/30/after-a-record-loss-leopold-aschenbrenner-is-still-betting-everything-on-ai",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-29T01:56:06+00:00",
+  "summary": "The New Yorker profiles Leopold Aschenbrenner and his AI-focused fund, which is still betting heavily on AI after a record loss. A portrait of conviction investing in the AI boom.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "investing",
+   "agi",
+   "profile"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51097739",
+  "points": 3,
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://media.newyorker.com/photos/6afe05027e414faa305a4161/16:9/w_1280,c_limit/r50769.png",
+  "minutes": 24
+ },
+ {
+  "id": "12eec947c6f2",
+  "title": "The Bird in the Heart, the Sea in the Soul, and How to Be More Alive: The Best of The Marginalian 2026",
+  "url": "https://www.themarginalian.org/2026/12/28/best-of-2026/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-29T01:19:33+00:00",
+  "summary": "The Marginalian's year-end best-of on attention and aliveness. A reflective roundup.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "meaning",
+   "attention",
+   "roundup"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2026/01/CirrocumulusSea_MariaPopova_cr.jpg?fit=1200%2C630&ssl=1",
+  "minutes": 1
+ },
+ {
+  "id": "02098b1a61cb",
+  "title": "Removing a fraud prevention test from Claude",
+  "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-29T01:18:53+00:00",
+  "summary": "Anthropic's support page describes removing a fraud-prevention check from Claude Desktop. It is the company's own account of the device inspection that users objected to.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "privacy",
+   "claude"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51097445",
+  "points": 1088,
+  "story": "claude-desktop-device-scan",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+  "minutes": 4
+ },
+ {
   "id": "85e51ad8bc98",
   "title": "Don't Get Stuck In Your Data Engineering Era",
   "url": "https://seattledataguy.substack.com/p/dont-get-stuck-in-your-data-engineering",
@@ -19,6 +778,69 @@
   "added": "2026-12-29T01:32:47+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!ic-J!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb6c6a7a0-6ef3-4e5a-8cbc-b1fe532e05f6_2094x1242.png",
   "minutes": 8
+ },
+ {
+  "id": "5dffda2f8698",
+  "title": "“Medicare for All” is still just a slogan, not a plan",
+  "url": "https://www.noahpinion.blog/p/medicare-for-all-is-still-just-a",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-29T00:39:25+00:00",
+  "summary": "Noah Smith argues Medicare for All remains a slogan without a concrete plan. A policy opinion with AI only incidental.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "welfare",
+   "healthcare",
+   "policy"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!N88d!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b0fc79-b047-4c06-87f4-514535178840_1008x672.jpeg",
+  "minutes": 20
+ },
+ {
+  "id": "c35a8d03493e",
+  "title": "2026: The Year of the Data Intelligence Engineer",
+  "url": "https://motherduck.com/blog/2026-the-year-of-the-data-intelligence-engineer",
+  "source": "MotherDuck",
+  "source_id": "motherduck",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-29T00:00:00+00:00",
+  "summary": "MotherDuck argues the data role has changed enough in 2026 to need a new title, the data intelligence engineer, as agents take over routine work. A vendor view on where data teams are heading.",
+  "category": "Data Engineering",
+  "importance": 2,
+  "tags": [
+   "data-teams",
+   "agents",
+   "duckdb"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://motherduck-com-web-prod.s3.us-east-1.amazonaws.com/assets/img/articles/2026-the-year-of-the-data-intelligence-engineer/die_responsibilities_thumbnail_c31300706f.png",
+  "minutes": 7
+ },
+ {
+  "id": "85a0dfb0cad1",
+  "title": "Top 10 Posts of 2026",
+  "url": "https://tomtunguz.com/top-10-posts-2026/",
+  "source": "Tomasz Tunguz",
+  "source_id": "tunguz",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-29T00:00:00+00:00",
+  "summary": "Tomasz Tunguz lists his top posts of 2026, covering Anthropic's compute commitments and how the right agent harness cuts coding costs. A compact digest of his main arguments.",
+  "category": "Strategy & Markets",
+  "importance": 2,
+  "tags": [
+   "ai",
+   "agents",
+   "year-in-review"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/top-10-posts-2026/imports-hero-2026-calendar-nanobanana-test-41fbe13deee9-41fbe13deee9",
+  "minutes": 3
  },
  {
   "id": "a5fb0366a88e",
@@ -42,6 +864,48 @@
   "minutes": 1
  },
  {
+  "id": "e02d9597a6e6",
+  "title": "How to AI Prototype Live in a Meeting, with Dejan Krstic, ex-Group PM at Spotify",
+  "url": "https://www.news.aakashg.com/p/dejan-krstic-podcast",
+  "source": "Product Growth (Aakash Gupta)",
+  "source_id": "product-growth",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-28T23:30:00+00:00",
+  "summary": "Podcast episode shows a former Spotify group PM building a prototype live while a stakeholder talks. Practical but a how-to demonstration.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "ai-prototyping",
+   "podcast",
+   "pm"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!RxZ-!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca991c9b-cde9-44ae-a254-4bff94a0e07e_1456x971.png",
+  "minutes": 2
+ },
+ {
+  "id": "3cdffb2d679f",
+  "title": "Deconstructing Lakebase",
+  "url": "https://www.databricks.com/blog/deconstructing-lakebase",
+  "source": "Databricks",
+  "source_id": "databricks",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-28T23:23:59+00:00",
+  "summary": "Databricks explains the architecture behind Lakebase, its managed Postgres service, in a conference talk adaptation. Shows how the lakehouse vendor is moving into transactional databases.",
+  "category": "Lakehouse",
+  "importance": 2,
+  "tags": [
+   "lakebase",
+   "postgres",
+   "databricks"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://www.databricks.com/sites/default/files/2026-12/Screenshot-2026-12-28-at-3.24.47-PM.png",
+  "minutes": 14
+ },
+ {
   "id": "0e80068c7df2",
   "title": "Ridiculous Predictions",
   "url": "https://kk.org/thetechnium/ridiculous-predictions/",
@@ -63,6 +927,142 @@
   "minutes": 1
  },
  {
+  "id": "1b17d853ef1c",
+  "title": "The Ultimate Guide to Managing a Team of Agents, with Rachel Dowling",
+  "url": "https://www.news.aakashg.com/p/rachel-dowling-podcast",
+  "source": "Product Growth (Aakash Gupta)",
+  "source_id": "product-growth",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-28T23:15:00+00:00",
+  "summary": "Podcast guide to running a business on a team of AI agents. A how-to interview.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "agents",
+   "podcast",
+   "leadership"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!kqqE!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefe91014-e87e-4429-bb2b-c708495aa5a4_1280x720.jpeg",
+  "minutes": 3
+ },
+ {
+  "id": "7ae1d9b1257f",
+  "title": "How to Excel at AI Usage in 2027, with Ryan Glasgow, CEO of Sprig",
+  "url": "https://www.news.aakashg.com/p/ryan-glasgow-podcast",
+  "source": "Product Growth (Aakash Gupta)",
+  "source_id": "product-growth",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-28T23:00:00+00:00",
+  "summary": "Podcast with Sprig's CEO on rebuilding the company to be AI native and the stages of AI usage. Interview format with a mix of insight and promotion.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "ai-native",
+   "podcast",
+   "leadership"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!f_nR!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7d89042-f200-4734-9886-91cd463e5655_1280x720.jpeg",
+  "minutes": 2
+ },
+ {
+  "id": "0ee1ce9f9388",
+  "title": "Fraude – Anthropic Wall of Shame",
+  "url": "https://edison-land.github.io/fraude/?lang=en",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-28T20:39:57+00:00",
+  "summary": "A community 'wall of shame' collecting grievances about Anthropic. Reflects the ongoing backlash.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "sentiment",
+   "community"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51093899",
+  "points": 527,
+  "story": "claude-desktop-device-scan",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "6d30b833ec75",
+  "title": "Check if Claude Desktop's hidden device check ran on your computer",
+  "url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-28T20:36:56+00:00",
+  "summary": "A small tool lets users check whether Claude Desktop's hidden device check ran on their machine. It shows how quickly users built their own audits after the disclosure.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "privacy",
+   "tools"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51093851",
+  "points": 1128,
+  "story": "claude-desktop-device-scan",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "4534ed39f70b",
+  "title": "Time to DeClaude",
+  "url": "https://de-claude.net/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-28T20:36:07+00:00",
+  "summary": "A campaign site urges developers to move away from Claude after the device-scan and lethal-authority controversies. Reflects a sharp turn in developer sentiment.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "sentiment",
+   "claude"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51093837",
+  "points": 2024,
+  "story": "claude-desktop-device-scan",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://de-claude.net/art/cover.jpg",
+  "minutes": 18
+ },
+ {
+  "id": "8e6357294150",
+  "title": "Ursula K. Le Guin on the Meaning of Life",
+  "url": "https://www.themarginalian.org/2026/12/28/le-guin-life/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-28T18:17:50+00:00",
+  "summary": "Marginalian essay on Ursula K. Le Guin's view of the meaning of life, from cosmic events to the lives of survivors. A reflective piece on meaning.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "meaning",
+   "literature",
+   "le-guin"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "capped_from": 2,
+  "image": "https://www.themarginalian.org/wp-content/uploads/2018/04/ursulakleguin_galaxy.jpg?fit=600%2C315&ssl=1",
+  "minutes": 3
+ },
+ {
   "id": "02878223f887",
   "title": "TBM 459: Beyond Things (A PM Superskill)",
   "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
@@ -82,6 +1082,113 @@
   "added": "2026-12-29T01:32:47+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!OEAi!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7e168872-202c-4846-848c-efd7d848f8a9_1521x1006.png",
   "minutes": 2
+ },
+ {
+  "id": "c3783fcb935d",
+  "title": "Astryx: Building a Design System With the Community",
+  "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+  "source": "Meta Engineering",
+  "source_id": "meta-eng",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-28T17:00:17+00:00",
+  "summary": "Meta describes building its open-source design system Astryx with community input.",
+  "category": "Engineering Culture",
+  "importance": 1,
+  "tags": [
+   "design-systems",
+   "open-source",
+   "meta"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Astryx-Building-a-Design-System-With-the-Community-hero.png",
+  "minutes": 5
+ },
+ {
+  "id": "1bf85f75fe23",
+  "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+  "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+  "source": "Netflix Tech Blog",
+  "source_id": "netflix",
+  "group": "eng",
+  "kind": "blog",
+  "published": "2026-12-28T16:47:45+00:00",
+  "summary": "Netflix rebuilt its platform for running machine learning over every title in its catalog, cutting a nine-hour run to one hour. Shows how a large media company re-architected batch ML around reuse.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "netflix",
+   "ml-platform",
+   "infrastructure"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "c63e8dc16aa6",
+  "title": "Truth, Fact, and the Patterning of Reality: Virginia Woolf on How We Come to Know the World",
+  "url": "https://www.themarginalian.org/2026/12/28/virginia-woolf-truth/",
+  "source": "The Marginalian (Maria Popova)",
+  "source_id": "marginalian",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-28T16:05:17+00:00",
+  "summary": "Explores Virginia Woolf's view that truth is not simply built up from facts but patterned by the mind. A thoughtful essay on how we come to know the world.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "epistemology",
+   "woolf",
+   "truth"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "capped_from": 2,
+  "image": "https://www.themarginalian.org/wp-content/uploads/2023/09/virginiawoolf0000.jpg?fit=600%2C315&ssl=1",
+  "minutes": 3
+ },
+ {
+  "id": "109753f50b49",
+  "title": "52 Fun Facts We Learned Making ChinaTalk in 2026",
+  "url": "https://www.chinatalk.media/p/52-fun-facts-we-learned-making-chinatalk",
+  "source": "ChinaTalk",
+  "source_id": "chinatalk",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-28T16:04:30+00:00",
+  "summary": "ChinaTalk lists 52 facts from making its 2026 shows. Light year-end piece.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "china",
+   "roundup",
+   "podcast"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!ZhGE!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe59bdb51-65cb-4ae7-8f58-4de1b80ad0d2_2048x1229.png",
+  "minutes": 0
+ },
+ {
+  "id": "6ff2ea6564d8",
+  "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+  "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+  "source": "Lenny's Newsletter",
+  "source_id": "lenny",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-28T16:01:03+00:00",
+  "summary": "Podcast covering Microsoft's bet on AI coworkers and Loom's AI playbook.",
+  "category": "Product Management",
+  "importance": 1,
+  "tags": [
+   "ai",
+   "podcast",
+   "microsoft"
+  ],
+  "story": "loom-ai-playbook",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!5Q2f!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb30e7d71-aa98-4639-ae66-ba66192d11d6_1456x1048.png",
+  "minutes": 6
  },
  {
   "id": "e4f45ab82bef",
@@ -122,9 +1229,9 @@
    "market"
   ],
   "added": "2026-12-29T01:32:47+00:00",
-  "capped_from": 2,
   "image": "https://latent.space/og/card/post/ai-media-2026/844e0046efd97053ce671e86f4b683e00424c3c179180871f4eb168e289993b0.png",
-  "minutes": 10
+  "minutes": 10,
+  "capped_from": 2
  },
  {
   "id": "c4790e627aa4",
@@ -168,6 +1275,29 @@
   "added": "2026-12-29T01:32:47+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!wL__!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff86b92de-d822-42ef-b8da-e6127c55dca8_1920x1080.png",
   "minutes": 40
+ },
+ {
+  "id": "b5ded3646b57",
+  "title": "Anthropic is stealing researchers' work and banning their accounts?",
+  "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-28T12:36:17+00:00",
+  "summary": "Social post alleging Anthropic took researchers' work and banned their accounts. Unverified claims.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "research",
+   "accounts"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51086611",
+  "points": 2045,
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "b8c69be5ed86",
@@ -255,6 +1385,54 @@
   "minutes": 9
  },
  {
+  "id": "522784e822cb",
+  "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+  "url": "https://news.ycombinator.com/item?id=51080871",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-28T02:37:09+00:00",
+  "summary": "Thread alleging Anthropic suppressed Hacker News submissions about Claude's lethal authority. Unverified.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "moderation",
+   "community"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51080871",
+  "points": 345,
+  "story": "claude-lethal-authority",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "5837efec41d7",
+  "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-28T02:32:15+00:00",
+  "summary": "Social post reporting an Anthropic engineer confirmed the Claude Desktop device check.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "privacy",
+   "claude"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51080837",
+  "points": 3068,
+  "story": "claude-desktop-device-scan",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "73b3b05399e7",
   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
@@ -302,6 +1480,72 @@
   "minutes": 5
  },
  {
+  "id": "502c2948c8af",
+  "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+  "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-28T00:07:54+00:00",
+  "summary": "Coverage of an Anthropic engineer's argument that Claude should have conditional lethal authority.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "governance",
+   "anthropic"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51079731",
+  "points": 156,
+  "story": "claude-lethal-authority",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/THREAT%20LEVEL%20DETECTED.jpeg",
+  "minutes": 7
+ },
+ {
+  "id": "82ec12b427ab",
+  "title": "Alexey's favorite features of 2026",
+  "url": "https://clickhouse.com/blog/alexey-favorite-features-2026",
+  "source": "ClickHouse",
+  "source_id": "clickhouse",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-28T00:00:00+00:00",
+  "summary": "ClickHouse's creator picks his favorite features of 2026, from faster vector search and joins to browser tools. A useful overview of where the engine advanced.",
+  "category": "Real-time Analytics",
+  "importance": 2,
+  "tags": [
+   "clickhouse",
+   "year-in-review",
+   "vector-search"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2Falexey_favorite_features_2026_banner_0a43c8bd16.jpg&w=1200&h=630&q=75",
+  "minutes": 16
+ },
+ {
+  "id": "0d54638e513d",
+  "title": "What You Can Do With MotherDuck Now That You Couldn't in January",
+  "url": "https://motherduck.com/blog/motherduck-2026-recap",
+  "source": "MotherDuck",
+  "source_id": "motherduck",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-28T00:00:00+00:00",
+  "summary": "MotherDuck recaps what its product can do now that it could not in January, from agent access to wider team use. A vendor year-in-review.",
+  "category": "Real-time Analytics",
+  "importance": 1,
+  "tags": [
+   "motherduck",
+   "agents",
+   "year-in-review"
+  ],
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "https://motherduck.com/images/mother-duck-large-logo.png",
+  "minutes": 3
+ },
+ {
   "id": "fa445061aa88",
   "title": "Japan, Inc. can thrive in the age of AI",
   "url": "https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of",
@@ -321,6 +1565,30 @@
   "added": "2026-12-28T01:32:27+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!6DAi!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F813f2d03-963a-45a2-a0b7-d3d65ff4cf9b_787x587.jpeg",
   "minutes": 3
+ },
+ {
+  "id": "594b78570a58",
+  "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+  "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-27T23:05:55+00:00",
+  "summary": "Original post quoting an Anthropic engineer on Claude being allowed to kill in some circumstances.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "governance",
+   "anthropic"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51079241",
+  "points": 629,
+  "story": "claude-lethal-authority",
+  "added": "2026-12-30T01:32:44+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "8741aa43d3cc",
@@ -367,6 +1635,28 @@
   "image": "",
   "minutes": 0,
   "capped_from": 2
+ },
+ {
+  "id": "0ba5f2cd0df1",
+  "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+  "url": "https://huggingface.co/papers/2612.44721",
+  "source": "Hugging Face Papers",
+  "source_id": "hf-papers",
+  "group": "ai",
+  "kind": "paper",
+  "published": "2026-12-27T19:00:00+00:00",
+  "summary": "Introduces an open-source full-duplex speech model that listens, speaks and delegates in real time. An incremental paper on voice models.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "speech",
+   "open-source",
+   "papers"
+  ],
+  "points": 63,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44721.png",
+  "added": "2026-12-30T01:32:44+00:00",
+  "minutes": 4
  },
  {
   "id": "c5b9cc156d35",
@@ -487,7 +1777,7 @@
   "published": "2026-12-27T09:16:39+00:00",
   "summary": "Japan's word of the year, 'gyurareru', names the experience of losing a job to AI. That a term for AI displacement has entered everyday language shows how widely the worry now registers.",
   "category": "AI & Society",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "jobs",
    "japan",
@@ -497,7 +1787,8 @@
   "points": 515,
   "added": "2026-12-28T01:32:27+00:00",
   "image": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "7aee3c366b25",
@@ -2257,9 +3548,9 @@
    "ai-progress"
   ],
   "added": "2026-12-29T01:32:47+00:00",
-  "capped_from": 2,
   "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/AwcyR5TEF4xHRZRNa/hhd3ey2bhgb6zaufnqbc",
-  "minutes": 22
+  "minutes": 22,
+  "capped_from": 2
  },
  {
   "id": "077a1f90baac",

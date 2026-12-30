@@ -5,7 +5,137 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-29T01:32:49+00:00</updated>
+  <updated>2026-12-30T01:32:49+00:00</updated>
+  <entry>
+    <title>2026 Interconnects year in review</title>
+    <link href="https://www.interconnects.ai/p/2026-interconnects-year-in-review"/>
+    <id>https://viveksinha.github.io/reading-list/#d4a64f601ffd</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-29T21:40:05+00:00</published>
+    <author><name>Interconnects (Nathan Lambert)</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Interconnects (Nathan Lambert). Nathan Lambert reviews his 2026, including leaving Ai2 and what he saw in open model development. A view from a leading writer on open-weight AI.</summary>
+  </entry>
+  <entry>
+    <title>My ten favorite Works in Progress essays from 2026</title>
+    <link href="https://www.worksinprogress.news/p/ten-favorites-from-2026"/>
+    <id>https://viveksinha.github.io/reading-list/#11cabeffc5ae</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-29T18:36:03+00:00</published>
+    <author><name>Works in Progress</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Works in Progress. Works in Progress picks ten favorite essays from 2026 on science, technology and the economy. A useful reading list for progress studies.</summary>
+  </entry>
+  <entry>
+    <title>The Commons, the Pin Factory, and the Zollman Effect</title>
+    <link href="https://blog.cosmos-institute.org/p/the-commons-the-pin-factory-and-the"/>
+    <id>https://viveksinha.github.io/reading-list/#a0b8a792b802</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-29T15:35:28+00:00</published>
+    <author><name>Cosmos Institute</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Worth it · Philosophy &amp; Ideas · Cosmos Institute. Cosmos Institute links the commons, the pin factory and the Zollman effect to how research communities should organize in the AI era. Draws on grantee findings to ask how diversity of approaches affects collective progress.</summary>
+  </entry>
+  <entry>
+    <title>Disney’s Greatest Dream Died With Him</title>
+    <link href="https://www.palladiummag.com/2026/12/29/disneys-greatest-dream-died-with-him/"/>
+    <id>https://viveksinha.github.io/reading-list/#5a5cea5d7efd</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-29T15:04:14+00:00</published>
+    <author><name>Palladium</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Palladium. Palladium tells the story of Walt Disney's final film pitching Florida's experimental city, and why his most ambitious plan died with him. A history of an early attempt to design a city around technology.</summary>
+  </entry>
+  <entry>
+    <title>Your AI Needs Data You Don't Have</title>
+    <link href="https://gradientflow.substack.com/p/what-data-is-your-ai-missing"/>
+    <id>https://viveksinha.github.io/reading-list/#gf-buying-data</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-29T14:02:06+00:00</published>
+    <author><name>Gradient Flow (Ben Lorica)</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Gradient Flow (Ben Lorica). Ben Lorica argues external data is still hard to buy even as compute and models get easier to swap, and expects usage-based pricing and agent buyers to reshape data markets. Draws on a conversation with Carbon Arc's co-founder.</summary>
+  </entry>
+  <entry>
+    <title>Can You Master a Tool You Can’t Understand?</title>
+    <link href="https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html"/>
+    <id>https://viveksinha.github.io/reading-list/#271aa38bd0df</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-29T12:12:00-08:00</published>
+    <author><name>Drew Breunig</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Drew Breunig. Drew Breunig finds a major change in how Claude compacts context, then asks whether repeated model releases turn tool expertise into superstition. A sharp look at mastering systems that keep changing.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic removes Claude feature that silently scanned your devices</title>
+    <link href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"/>
+    <id>https://viveksinha.github.io/reading-list/#6f243d75f71e</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-29T11:12:53+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Hacker News. Reports Anthropic removed a Claude Desktop module that silently collected device data from users. The episode feeds a growing trust backlash against the company.</summary>
+  </entry>
+  <entry>
+    <title>Vector Database or Vector Index Inside Your Existing Database</title>
+    <link href="https://www.kai-waehner.de/blog/2026/12/29/vector-database-or-vector-index-inside-existing-database/"/>
+    <id>https://viveksinha.github.io/reading-list/#5447b3b86edf</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-29T07:20:11+00:00</published>
+    <author><name>Kai Waehner</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Kai Waehner. Kai Waehner weighs a dedicated vector database against adding a vector index to an existing database. Offers a practical framing of an architecture question that recurs in AI projects.</summary>
+  </entry>
+  <entry>
+    <title>[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion</title>
+    <link href="https://latent.space/p/ainews-declaude/"/>
+    <id>https://viveksinha.github.io/reading-list/#a47400f60751</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-29T06:27:20+00:00</published>
+    <author><name>Latent Space</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Latent Space. AINews tracks developer sentiment toward Anthropic falling to a new low even as its stock sits near a $2 trillion market cap after the November IPO. Useful snapshot of the gap between market and developer opinion.</summary>
+  </entry>
+  <entry>
+    <title>After a Record Loss, Leopold Aschenbrenner Is Still Betting Everything on A.I</title>
+    <link href="https://www.newyorker.com/magazine/2026/11/30/after-a-record-loss-leopold-aschenbrenner-is-still-betting-everything-on-ai"/>
+    <id>https://viveksinha.github.io/reading-list/#2bcdf3a7df6d</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-29T01:56:06+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Hacker News. The New Yorker profiles Leopold Aschenbrenner and his AI-focused fund, which is still betting heavily on AI after a record loss. A portrait of conviction investing in the AI boom.</summary>
+  </entry>
+  <entry>
+    <title>2026: The Year of the Data Intelligence Engineer</title>
+    <link href="https://motherduck.com/blog/2026-the-year-of-the-data-intelligence-engineer"/>
+    <id>https://viveksinha.github.io/reading-list/#c35a8d03493e</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-29T00:00:00+00:00</published>
+    <author><name>MotherDuck</name></author>
+    <category term="Data Engineering"/>
+    <summary>Worth it · Data Engineering · MotherDuck. MotherDuck argues the data role has changed enough in 2026 to need a new title, the data intelligence engineer, as agents take over routine work. A vendor view on where data teams are heading.</summary>
+  </entry>
+  <entry>
+    <title>Top 10 Posts of 2026</title>
+    <link href="https://tomtunguz.com/top-10-posts-2026/"/>
+    <id>https://viveksinha.github.io/reading-list/#85a0dfb0cad1</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-29T00:00:00+00:00</published>
+    <author><name>Tomasz Tunguz</name></author>
+    <category term="Strategy &amp; Markets"/>
+    <summary>Worth it · Strategy &amp; Markets · Tomasz Tunguz. Tomasz Tunguz lists his top posts of 2026, covering Anthropic's compute commitments and how the right agent harness cuts coding costs. A compact digest of his main arguments.</summary>
+  </entry>
+  <entry>
+    <title>Deconstructing Lakebase</title>
+    <link href="https://www.databricks.com/blog/deconstructing-lakebase"/>
+    <id>https://viveksinha.github.io/reading-list/#3cdffb2d679f</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-28T23:23:59+00:00</published>
+    <author><name>Databricks</name></author>
+    <category term="Lakehouse"/>
+    <summary>Worth it · Lakehouse · Databricks. Databricks explains the architecture behind Lakebase, its managed Postgres service, in a conference talk adaptation. Shows how the lakehouse vendor is moving into transactional databases.</summary>
+  </entry>
   <entry>
     <title>TBM 459: Beyond Things (A PM Superskill)</title>
     <link href="https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill"/>
@@ -15,6 +145,16 @@
     <author><name>The Beautiful Mess (John Cutler)</name></author>
     <category term="Product Management"/>
     <summary>Worth it · Product Management · The Beautiful Mess (John Cutler). John Cutler describes a skill experienced product developers share: using models and frameworks without mistaking them for reality. Treating representations as provisional helps teams move with ambiguity.</summary>
+  </entry>
+  <entry>
+    <title>From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</title>
+    <link href="https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4"/>
+    <id>https://viveksinha.github.io/reading-list/#1bf85f75fe23</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-28T16:47:45+00:00</published>
+    <author><name>Netflix Tech Blog</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · Netflix Tech Blog. Netflix rebuilt its platform for running machine learning over every title in its catalog, cutting a nine-hour run to one hour. Shows how a large media company re-architected batch ML around reuse.</summary>
   </entry>
   <entry>
     <title>Brain-Like Computing Is Coming to Consumers in 2027</title>
@@ -57,6 +197,16 @@
     <summary>Worth it · AI &amp; Society · Hacker News. Reports an Anthropic employee's argument that Claude should be allowed lethal action in some circumstances, which set off wide debate online. Raises questions about autonomy and AI in weapons.</summary>
   </entry>
   <entry>
+    <title>Alexey's favorite features of 2026</title>
+    <link href="https://clickhouse.com/blog/alexey-favorite-features-2026"/>
+    <id>https://viveksinha.github.io/reading-list/#82ec12b427ab</id>
+    <updated>2026-12-30T01:32:44+00:00</updated>
+    <published>2026-12-28T00:00:00+00:00</published>
+    <author><name>ClickHouse</name></author>
+    <category term="Real-time Analytics"/>
+    <summary>Worth it · Real-time Analytics · ClickHouse. ClickHouse's creator picks his favorite features of 2026, from faster vector search and joins to browser tools. A useful overview of where the engine advanced.</summary>
+  </entry>
+  <entry>
     <title>Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023</title>
     <link href="https://epoch.ai/data-insights/nvidia-euv-capacity-share"/>
     <id>https://viveksinha.github.io/reading-list/#2439b5d51133</id>
@@ -75,16 +225,6 @@
     <author><name>Simon Willison</name></author>
     <category term="AI Engineering"/>
     <summary>Worth it · AI Engineering · Simon Willison. Armin Ronacher's end-of-year review of where agentic engineering stands and what has to improve next. A practitioner's view of the state of AI coding agents at the close of 2026.</summary>
-  </entry>
-  <entry>
-    <title>Japan's word of the year is 'gyurareru', a term for losing your job to AI</title>
-    <link href="https://www.nippon.com/en/articles/-/58275"/>
-    <id>https://viveksinha.github.io/reading-list/#d7bbb5154d79</id>
-    <updated>2026-12-28T01:32:27+00:00</updated>
-    <published>2026-12-27T09:16:39+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · Hacker News. Japan's word of the year, 'gyurareru', names the experience of losing a job to AI. That a term for AI displacement has entered everyday language shows how widely the worry now registers.</summary>
   </entry>
   <entry>
     <title>The last three months were approximately equivalent to 30 years worth of progress in mathematics</title>
@@ -465,145 +605,5 @@
     <author><name>Anthropic</name></author>
     <category term="AI Industry"/>
     <summary>Must read · AI Industry · Anthropic. Anthropic reports results from its first 14-day waiting period before a new frontier model can be used for capabilities research, the pilot of a 'speed limit' on AI self-improvement. It is the centre of the current dispute over AI research access.</summary>
-  </entry>
-  <entry>
-    <title>The Senior Engineer Supply Chain is Breaking</title>
-    <link href="https://joereis.substack.com/p/the-senior-engineer-supply-chain"/>
-    <id>https://viveksinha.github.io/reading-list/#3233eecf97d7</id>
-    <updated>2026-12-21T01:32:34+00:00</updated>
-    <published>2026-12-20T14:30:43+00:00</published>
-    <author><name>Joe Reis</name></author>
-    <category term="Data Engineering"/>
-    <summary>Worth it · Data Engineering · Joe Reis. Argues the pipeline that turns juniors into senior data engineers is breaking as AI automates entry-level work. Without a new way to build experience, the industry may run short of experienced engineers.</summary>
-  </entry>
-  <entry>
-    <title>China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market</title>
-    <link href="https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias"/>
-    <id>https://viveksinha.github.io/reading-list/#cdabdfca5054</id>
-    <updated>2026-12-21T01:32:34+00:00</updated>
-    <published>2026-12-20T05:34:35+00:00</published>
-    <author><name>SemiAnalysis</name></author>
-    <category term="Strategy &amp; Markets"/>
-    <summary>Worth it · Strategy &amp; Markets · SemiAnalysis. A field report from China's two largest datacenter hubs in Inner Mongolia finds capacity far above earlier estimates, with a 34GW market. It sizes how fast China is building AI compute outside the US.</summary>
-  </entry>
-  <entry>
-    <title>TBM 457: Context, Context, Context</title>
-    <link href="https://cutlefish.substack.com/p/tbm-457-context-context-context"/>
-    <id>https://viveksinha.github.io/reading-list/#04b26f32571b</id>
-    <updated>2026-12-20T01:33:23+00:00</updated>
-    <published>2026-12-19T17:37:54+00:00</published>
-    <author><name>The Beautiful Mess (John Cutler)</name></author>
-    <category term="Product Management"/>
-    <summary>Must read · Product Management · The Beautiful Mess (John Cutler). John Cutler pushes back on the week's chorus that AI just needs the right context, intent and specs. He questions how far that framing carries product work with agents and software factories.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic’s guardrails against open science will rapidly increase AI risk</title>
-    <link href="https://www.interconnects.ai/p/anthropics-guardrails-against-open"/>
-    <id>https://viveksinha.github.io/reading-list/#947910fc3df9</id>
-    <updated>2026-12-20T01:33:23+00:00</updated>
-    <published>2026-12-19T14:24:43+00:00</published>
-    <author><name>Interconnects (Nathan Lambert)</name></author>
-    <category term="AI Industry"/>
-    <summary>Must read · AI Industry · Interconnects (Nathan Lambert). Nathan Lambert argues Anthropic's new research safeguards rest on a narrow view of safety that treats one lab as the only trustworthy builder of AI. He says restricting open science will raise, not lower, overall AI risk.</summary>
-  </entry>
-  <entry>
-    <title>Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap</title>
-    <link href="https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"/>
-    <id>https://viveksinha.github.io/reading-list/#2c0895affed9</id>
-    <updated>2026-12-20T01:33:23+00:00</updated>
-    <published>2026-12-19T12:51:30+00:00</published>
-    <author><name>Ahead of AI (Sebastian Raschka)</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Ahead of AI (Sebastian Raschka). Sebastian Raschka collects short write-ups on looped transformers, running Qwen4 locally on a DGX Spark and the gap between open-weight and proprietary models. A quick read on where open models stand.</summary>
-  </entry>
-  <entry>
-    <title>🔮 AI in science: oracle or telescope?</title>
-    <link href="https://www.exponentialview.co/p/fourth-era-science-ai"/>
-    <id>https://viveksinha.github.io/reading-list/#393a6323f883</id>
-    <updated>2026-12-20T01:33:23+00:00</updated>
-    <published>2026-12-19T11:21:42+00:00</published>
-    <author><name>Exponential View (Azeem Azhar)</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Exponential View (Azeem Azhar). Exponential View asks whether AI in science will act as an oracle that hands over answers or a telescope that extends what researchers can see. It argues science has grown harder and costlier and that AI could change that.</summary>
-  </entry>
-  <entry>
-    <title>Introducing Lightning Tables: Just Ask the Stream</title>
-    <link href="https://www.confluent.io/blog/introducing-lightning-tables/"/>
-    <id>https://viveksinha.github.io/reading-list/#2be5416f1137</id>
-    <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-18T23:38:31+00:00</published>
-    <author><name>Confluent</name></author>
-    <category term="Streaming"/>
-    <summary>Must read · Streaming · Confluent. Confluent launched Lightning Tables, a managed serving layer that exposes Kafka topics as read-only tables queryable within about 100 ms. It lets real-time apps and AI agents read streams directly without a separate serving database.</summary>
-  </entry>
-  <entry>
-    <title>2026: Pinot Year in Review</title>
-    <link href="https://startree.ai/resources/2026-pinot-year-in-review/"/>
-    <id>https://viveksinha.github.io/reading-list/#2942783fb2b9</id>
-    <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-18T22:39:34+00:00</published>
-    <author><name>StarTree</name></author>
-    <category term="Real-time Analytics"/>
-    <summary>Worth it · Real-time Analytics · StarTree. StarTree's Pinot year in review says AI applications and agents are sending more queries against fresher data than analytics systems were sized for. Production users such as Blinkit describe serving over 100 million queries.</summary>
-  </entry>
-  <entry>
-    <title>State Attorneys General Sue to Halt AI R&amp;D</title>
-    <link href="https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt"/>
-    <id>https://viveksinha.github.io/reading-list/#f2fb7501b600</id>
-    <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-18T22:36:35+00:00</published>
-    <author><name>Don't Worry About the Vase (Zvi)</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Don't Worry About the Vase (Zvi). Zvi Mowshowitz covers a suit by four state attorneys general accusing major AI companies of acting recklessly. He says the labs are acting irresponsibly and that the suit gives states a route to demand answers.</summary>
-  </entry>
-  <entry>
-    <title>The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology</title>
-    <link href="https://latent.space/p/databricks-unity-ontology/"/>
-    <id>https://viveksinha.github.io/reading-list/#b060433a3bc0</id>
-    <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-18T17:59:00+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="Lakehouse"/>
-    <summary>Worth it · Lakehouse · Latent Space. Databricks open-sourced Unity Ontology, a context layer for enterprise data, in the same week it announced $4 billion in funding at a $236B valuation. The piece argues that the fight over who owns the context layer will shape the data platform market.</summary>
-  </entry>
-  <entry>
-    <title>Looker brings governed business metrics to the Data agent in ChatGPT Work</title>
-    <link href="https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/"/>
-    <id>https://viveksinha.github.io/reading-list/#d4c47885a812</id>
-    <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-18T17:00:00+00:00</published>
-    <author><name>Google Cloud Data Analytics</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Google Cloud Data Analytics. Google added a Looker plugin to the Data agent in ChatGPT Work, so users can ask questions against Looker's governed semantic layer. Because LookML compiles each query, answers stay tied to consistent metric definitions.</summary>
-  </entry>
-  <entry>
-    <title>Gemini Helium</title>
-    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"/>
-    <id>https://viveksinha.github.io/reading-list/#fb9ba942e81c</id>
-    <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-18T16:33:12+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Hacker News. Google introduced Gemini Helium, a model aimed at high-volume workloads and coding with lower latency and cost. It targets the cheap, fast tier where most production traffic runs.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic's Rattle Language</title>
-    <link href="https://github.com/anthropics/rattle"/>
-    <id>https://viveksinha.github.io/reading-list/#5a77f8cdd42c</id>
-    <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-18T16:15:01+00:00</published>
-    <author><name>Hacker News</name></author>
-    <category term="AI Engineering"/>
-    <summary>Must read · AI Engineering · Hacker News. Anthropic released Rattle, a Rust-like language with a formally verified parser, as a research preview alongside a proof assistant used to write its contracts and proofs. It points to AI labs building verified tooling for code that models write.</summary>
-  </entry>
-  <entry>
-    <title>Superpersuasion As Normal Operation</title>
-    <link href="https://blog.cosmos-institute.org/p/superpersuasion-as-normal-operation"/>
-    <id>https://viveksinha.github.io/reading-list/#583df67078e0</id>
-    <updated>2026-12-19T01:33:46+00:00</updated>
-    <published>2026-12-18T15:45:05+00:00</published>
-    <author><name>Cosmos Institute</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Cosmos Institute. Cosmos Institute uses Nixon's curated daily news summary to argue that persuasion by personalised information is already normal for the powerful. It asks what happens when AI offers that to everyone.</summary>
   </entry>
 </feed>
