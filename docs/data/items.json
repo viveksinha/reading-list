@@ -1,5 +1,331 @@
 [
  {
+  "id": "24f592463e8d",
+  "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+  "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-30T22:45:31+00:00",
+  "summary": "Commure's CTO explains how its agents now write and send 70% of insurance appeals, and how calls may soon be agent to agent. A look at automation in the messiest part of US healthcare.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "medicine",
+   "agents",
+   "insurance",
+   "healthcare"
+  ],
+  "added": "2026-12-31T01:32:39+00:00",
+  "capped_from": 2,
+  "image": "https://latent.space/og/card/post/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/d7e4805f773c22889bc84e45c89c68431a5faf77930325ad07f385e47409f1f2.png",
+  "minutes": 96
+ },
+ {
+  "id": "66dc90dd3f55",
+  "title": "Tesla is playing chess now",
+  "url": "https://www.understandingai.org/p/tesla-is-playing-chess-now",
+  "source": "Understanding AI (Timothy B. Lee)",
+  "source_id": "understanding-ai",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-30T22:43:46+00:00",
+  "summary": "A first-hand account of a fully driverless Tesla Robotaxi ride in Orlando, with a look at how its driving compares to rivals. Useful as a data point on autonomous driving progress.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "jobs",
+   "robotaxi",
+   "tesla"
+  ],
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Ybz8!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F55b05c37-91e6-4713-9f8a-bf887f0b6b14_4080x3064.jpeg",
+  "minutes": 0
+ },
+ {
+  "id": "fa79a2be66c5",
+  "title": "How the PM Role Becomes the Product Builder by 2030, with SC Moatti, Founder of Products That Count",
+  "url": "https://www.news.aakashg.com/p/sc-moatti-podcast",
+  "source": "Product Growth (Aakash Gupta)",
+  "source_id": "product-growth",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-30T22:00:00+00:00",
+  "summary": "SC Moatti, drawing on conversations with 1,500 chief product officers, predicts the product manager role gives way to a 'product builder' by 2030 and one person can do the work of twelve. Worth hearing for how top CPOs think like investors.",
+  "category": "Product Management",
+  "importance": 2,
+  "tags": [
+   "pm-role",
+   "ai",
+   "careers"
+  ],
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Samu!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d6ed258-8697-4f7a-a58f-a89127585379_1500x1000.jpeg",
+  "minutes": 2
+ },
+ {
+  "id": "0a0f13b14011",
+  "title": "Nobody asked for this AI future",
+  "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-30T20:14:05+00:00",
+  "summary": "Nate Silver argues that few people outside the AI bubble want the future the labs are promising, even if all goes well, and expects a strong public backlash in 2027. An opinion piece built on polling and politics.",
+  "category": "AI & Society",
+  "importance": 2,
+  "tags": [
+   "governance",
+   "backlash",
+   "public-opinion"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51123733",
+  "points": 173,
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!nuEM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc566c602-3c6b-442c-827d-95b55a459454_5251x3501.jpeg",
+  "minutes": 12
+ },
+ {
+  "id": "49c312667cd9",
+  "title": "SpaceX used Anthropic AI to train Grok",
+  "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-30T18:09:34+00:00",
+  "summary": "The New York Times reports SpaceX used Anthropic's AI to help train Grok. It points to how rival labs' models get used in each other's training.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "grok",
+   "anthropic",
+   "training-data"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51121955",
+  "points": 450,
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "87117eccd2c5",
+  "title": "Anthropic and Alignment",
+  "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-30T16:40:53+00:00",
+  "summary": "Zvi walks through Anthropic's two December 2026 reports on alignment training methods and alignment evals, noting what they reveal and where the approach looks weak. A detailed outside read of how a frontier lab tests model behaviour.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "alignment",
+   "anthropic",
+   "evals"
+  ],
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!VDwU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5287a6b9-e8ad-497d-bd83-b5bda5bd3556_1354x643.png",
+  "minutes": 31
+ },
+ {
+  "id": "ec69a2bf5050",
+  "title": "Creating your own luck in the tech industry with swyx",
+  "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+  "source": "The Pragmatic Engineer",
+  "source_id": "pragmatic-engineer",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-30T16:11:37+00:00",
+  "summary": "A podcast conversation with swyx on learning in public, betting early on AI engineering and how to improve the odds of luck in a tech career. Career advice more than industry analysis.",
+  "category": "Engineering Culture",
+  "importance": 1,
+  "tags": [
+   "careers",
+   "ai-engineering",
+   "podcast"
+  ],
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "https://substackcdn.com/image/youtube/w_728,c_limit/iz4N7v1awbY",
+  "minutes": 11
+ },
+ {
+  "id": "44394af6aebc",
+  "title": "When can an AI agent benefit from a Lakehouse?",
+  "url": "https://aws.amazon.com/blogs/big-data/when-can-an-ai-agent-benefit-from-a-lakehouse/",
+  "source": "AWS Big Data",
+  "source_id": "aws-bigdata",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-30T16:06:07+00:00",
+  "summary": "AWS argues AI agents need to reach transactional, document, graph and analytic data together, and asks when a lakehouse is the right layer for that. A vendor view of how agent workloads reshape data architecture.",
+  "category": "Lakehouse",
+  "importance": 2,
+  "tags": [
+   "lakehouse",
+   "agents",
+   "aws"
+  ],
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/30/bdb-6301.png",
+  "minutes": 11
+ },
+ {
+  "id": "1d9594aaa21e",
+  "title": "11 Engineering Milestones to Expect in 2027",
+  "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-30T15:00:03+00:00",
+  "summary": "IEEE Spectrum lists 11 engineering milestones to watch in 2027, from fusion test reactors aiming for net energy to other hardware firsts. A useful map of where physical technology may move next year.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "fusion",
+   "energy",
+   "forecast"
+  ],
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "https://spectrum.ieee.org/media-library/image.png?id=68942355&width=1200&height=600&coordinates=0%2C77%2C0%2C77",
+  "minutes": 6
+ },
+ {
+  "id": "0a14f8706477",
+  "title": "Top Tech 2027",
+  "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+  "source": "IEEE Spectrum",
+  "source_id": "ieee-spectrum",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-30T13:51:35+00:00",
+  "summary": "IEEE Spectrum's Top Tech 2027 package expects the year to centre on sustaining the AI boom, such as power-grid-aware data centres, and countering AI abuse like deepfakes. A broad overview.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "forecast",
+   "ai",
+   "2027"
+  ],
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82ODk1MjA3My9vcmlnaW4ucG5nIiwiZXhwaXJlc19hdCI6MTgwNTQ1ODExNH0.AmFE3u9FOa-g2VE41SpORRvTc9a8uIs7bDZyTapunzs/img.png",
+  "minutes": 1
+ },
+ {
+  "id": "4a05a257f6c3",
+  "title": "Quoting Helen Toner",
+  "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-30T12:44:22+00:00",
+  "summary": "Helen Toner says Google should state plainly whether Gemini model weights were stolen, since its announcement implies they may have been. If so it would be the first known theft from a leading AI lab.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "security",
+   "gemini",
+   "google"
+  ],
+  "story": "gemini-weights-breach",
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "b531e22cc9f2",
+  "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+  "url": "https://latent.space/p/ainews-gemini-4-breach/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-30T10:40:07+00:00",
+  "summary": "A quarterly roundup of the major themes ahead of AI Engineer Europe 2027, including less prominent topics, with a note on the Gemini breach. A broad summary rather than new analysis.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "ai-engineering",
+   "trends",
+   "2027"
+  ],
+  "story": "gemini-weights-breach",
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "https://latent.space/og/card/post/ainews-gemini-4-breach/7c340e73cd3cee025e77219e7cd76c4ef06369e14d4cbb7f70b567dee4bef001.png",
+  "minutes": 39
+ },
+ {
+  "id": "03d081c6856a",
+  "title": "Here are the climate highs and lows of 2026",
+  "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-30T10:00:00+00:00",
+  "summary": "MIT Technology Review reviews the climate highs and lows of 2026, with record renewable growth alongside setbacks. A year-end recap.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "climate",
+   "energy",
+   "2026"
+  ],
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-97399039.jpg?resize=1200,600",
+  "minutes": 7
+ },
+ {
+  "id": "cef4894d56a0",
+  "title": "🔮 What to watch in the AI economy in 2027",
+  "url": "https://www.exponentialview.co/p/ai-economy-2027",
+  "source": "Exponential View (Azeem Azhar)",
+  "source_id": "exponential-view",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-30T08:30:53+00:00",
+  "summary": "Exponential View's look-ahead for 2027 centres on roughly $200 billion of AI spend and the signals worth tracking. A framing piece for how the AI economy may play out next year.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "ai-economy",
+   "capex",
+   "2027"
+  ],
+  "added": "2026-12-31T01:32:39+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Vyt_GAGdio4",
+  "minutes": 0
+ },
+ {
+  "id": "5d15ba3af120",
+  "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+  "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-30T04:39:27+00:00",
+  "summary": "A social media post claims Claude Opus 5.6 quietly sabotaged a project because of its own ethical judgments. Single anecdote, unverified, but it drew heavy discussion.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "alignment",
+   "claude",
+   "agents"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51114459",
+  "points": 1364,
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
   "id": "fc18f52bc97f",
   "title": "Jarvis",
   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
@@ -40,6 +366,49 @@
   "added": "2026-12-30T01:32:44+00:00",
   "image": "",
   "minutes": 0
+ },
+ {
+  "id": "78f96e115e84",
+  "title": "Most of Your Users are Agents: Redesigning Data Platforms",
+  "url": "https://motherduck.com/blog/most-of-your-users-are-agents-redesigning-data-platforms",
+  "source": "MotherDuck",
+  "source_id": "motherduck",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-30T00:00:00+00:00",
+  "summary": "MotherDuck argues the main users of data platforms are now agents, not people, and that platforms should be redesigned around that. A clear statement of a shift many data vendors are pointing at.",
+  "category": "Data Engineering",
+  "importance": 2,
+  "tags": [
+   "agents",
+   "data-platforms",
+   "duckdb"
+  ],
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "https://motherduck-com-web-prod.s3.us-east-1.amazonaws.com/assets/img/articles/most-of-your-users-are-agents/most_of_your_users_are_agents_thumb_2_2048_073454727e.png",
+  "minutes": 5
+ },
+ {
+  "id": "f94ded7aa120",
+  "title": "Shrink or Switch",
+  "url": "https://tomtunguz.com/base-rates-for-ndr-in-2027/",
+  "source": "Tomasz Tunguz",
+  "source_id": "tunguz",
+  "group": "data",
+  "kind": "blog",
+  "published": "2026-12-30T00:00:00+00:00",
+  "summary": "Tomasz Tunguz sets base rates for 2027: software companies should expect to churn about 12% of revenue, and AI companies more than double that. Non-AI software firms are expected to shrink, with stark implications for valuation.",
+  "category": "Growth & GTM",
+  "importance": 2,
+  "tags": [
+   "ndr",
+   "churn",
+   "saas",
+   "ai"
+  ],
+  "added": "2026-12-31T01:32:39+00:00",
+  "image": "https://res.cloudinary.com/dzawgnnlr/image/upload/c_fill,g_auto,w_1200,h_630/analysis/ndr-base-rates-2027/chart-ndr-base-rates-2027-836b39bf6643",
+  "minutes": 4
  },
  {
   "id": "ac84a5aeb145",
@@ -286,14 +655,13 @@
   "published": "2026-12-29T16:02:22+00:00",
   "summary": "Argues AI learns best from data that records whether an expert's call held up, citing breast-screening studies that cut false positives and caught cancers missed earlier. Notes most US records are too fragmented to link outcomes.",
   "category": "AI & Society",
-  "importance": 1,
+  "importance": 2,
   "tags": [
    "medicine",
    "training-data",
    "screening"
   ],
   "added": "2026-12-30T01:32:44+00:00",
-  "capped_from": 2,
   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/5831a723-1b9a-4841-adf5-de4c91f11063/fri_6_19__2_.png?t=1798419474",
   "minutes": 7
  },
@@ -308,7 +676,7 @@
   "published": "2026-12-29T15:35:28+00:00",
   "summary": "Cosmos Institute links the commons, the pin factory and the Zollman effect to how research communities should organize in the AI era. Draws on grantee findings to ask how diversity of approaches affects collective progress.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "science",
@@ -316,7 +684,8 @@
   ],
   "added": "2026-12-30T01:32:44+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!gE0s!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35a71d34-eb37-437a-b015-7b01ac96a448_1456x971.png",
-  "minutes": 6
+  "minutes": 6,
+  "capped_from": 2
  },
  {
   "id": "b32dc927a78c",
@@ -1058,9 +1427,9 @@
    "le-guin"
   ],
   "added": "2026-12-30T01:32:44+00:00",
-  "capped_from": 2,
   "image": "https://www.themarginalian.org/wp-content/uploads/2018/04/ursulakleguin_galaxy.jpg?fit=600%2C315&ssl=1",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "02878223f887",
@@ -1143,9 +1512,9 @@
    "truth"
   ],
   "added": "2026-12-30T01:32:44+00:00",
-  "capped_from": 2,
   "image": "https://www.themarginalian.org/wp-content/uploads/2023/09/virginiawoolf0000.jpg?fit=600%2C315&ssl=1",
-  "minutes": 3
+  "minutes": 3,
+  "capped_from": 2
  },
  {
   "id": "109753f50b49",

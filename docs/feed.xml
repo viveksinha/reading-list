@@ -5,7 +5,77 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-30T01:32:49+00:00</updated>
+  <updated>2026-12-31T01:32:41+00:00</updated>
+  <entry>
+    <title>How the PM Role Becomes the Product Builder by 2030, with SC Moatti, Founder of Products That Count</title>
+    <link href="https://www.news.aakashg.com/p/sc-moatti-podcast"/>
+    <id>https://viveksinha.github.io/reading-list/#fa79a2be66c5</id>
+    <updated>2026-12-31T01:32:39+00:00</updated>
+    <published>2026-12-30T22:00:00+00:00</published>
+    <author><name>Product Growth (Aakash Gupta)</name></author>
+    <category term="Product Management"/>
+    <summary>Worth it · Product Management · Product Growth (Aakash Gupta). SC Moatti, drawing on conversations with 1,500 chief product officers, predicts the product manager role gives way to a 'product builder' by 2030 and one person can do the work of twelve. Worth hearing for how top CPOs think like investors.</summary>
+  </entry>
+  <entry>
+    <title>Nobody asked for this AI future</title>
+    <link href="https://www.natesilver.net/p/nobody-asked-for-this-ai-future"/>
+    <id>https://viveksinha.github.io/reading-list/#0a0f13b14011</id>
+    <updated>2026-12-31T01:32:39+00:00</updated>
+    <published>2026-12-30T20:14:05+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · Hacker News. Nate Silver argues that few people outside the AI bubble want the future the labs are promising, even if all goes well, and expects a strong public backlash in 2027. An opinion piece built on polling and politics.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic and Alignment</title>
+    <link href="https://thezvi.substack.com/p/anthropic-and-alignment"/>
+    <id>https://viveksinha.github.io/reading-list/#87117eccd2c5</id>
+    <updated>2026-12-31T01:32:39+00:00</updated>
+    <published>2026-12-30T16:40:53+00:00</published>
+    <author><name>Don't Worry About the Vase (Zvi)</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Don't Worry About the Vase (Zvi). Zvi walks through Anthropic's two December 2026 reports on alignment training methods and alignment evals, noting what they reveal and where the approach looks weak. A detailed outside read of how a frontier lab tests model behaviour.</summary>
+  </entry>
+  <entry>
+    <title>When can an AI agent benefit from a Lakehouse?</title>
+    <link href="https://aws.amazon.com/blogs/big-data/when-can-an-ai-agent-benefit-from-a-lakehouse/"/>
+    <id>https://viveksinha.github.io/reading-list/#44394af6aebc</id>
+    <updated>2026-12-31T01:32:39+00:00</updated>
+    <published>2026-12-30T16:06:07+00:00</published>
+    <author><name>AWS Big Data</name></author>
+    <category term="Lakehouse"/>
+    <summary>Worth it · Lakehouse · AWS Big Data. AWS argues AI agents need to reach transactional, document, graph and analytic data together, and asks when a lakehouse is the right layer for that. A vendor view of how agent workloads reshape data architecture.</summary>
+  </entry>
+  <entry>
+    <title>11 Engineering Milestones to Expect in 2027</title>
+    <link href="https://spectrum.ieee.org/engineering-milestones-in-2027"/>
+    <id>https://viveksinha.github.io/reading-list/#1d9594aaa21e</id>
+    <updated>2026-12-31T01:32:39+00:00</updated>
+    <published>2026-12-30T15:00:03+00:00</published>
+    <author><name>IEEE Spectrum</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · IEEE Spectrum. IEEE Spectrum lists 11 engineering milestones to watch in 2027, from fusion test reactors aiming for net energy to other hardware firsts. A useful map of where physical technology may move next year.</summary>
+  </entry>
+  <entry>
+    <title>Most of Your Users are Agents: Redesigning Data Platforms</title>
+    <link href="https://motherduck.com/blog/most-of-your-users-are-agents-redesigning-data-platforms"/>
+    <id>https://viveksinha.github.io/reading-list/#78f96e115e84</id>
+    <updated>2026-12-31T01:32:39+00:00</updated>
+    <published>2026-12-30T00:00:00+00:00</published>
+    <author><name>MotherDuck</name></author>
+    <category term="Data Engineering"/>
+    <summary>Worth it · Data Engineering · MotherDuck. MotherDuck argues the main users of data platforms are now agents, not people, and that platforms should be redesigned around that. A clear statement of a shift many data vendors are pointing at.</summary>
+  </entry>
+  <entry>
+    <title>Shrink or Switch</title>
+    <link href="https://tomtunguz.com/base-rates-for-ndr-in-2027/"/>
+    <id>https://viveksinha.github.io/reading-list/#f94ded7aa120</id>
+    <updated>2026-12-31T01:32:39+00:00</updated>
+    <published>2026-12-30T00:00:00+00:00</published>
+    <author><name>Tomasz Tunguz</name></author>
+    <category term="Growth &amp; GTM"/>
+    <summary>Worth it · Growth &amp; GTM · Tomasz Tunguz. Tomasz Tunguz sets base rates for 2027: software companies should expect to churn about 12% of revenue, and AI companies more than double that. Non-AI software firms are expected to shrink, with stark implications for valuation.</summary>
+  </entry>
   <entry>
     <title>2026 Interconnects year in review</title>
     <link href="https://www.interconnects.ai/p/2026-interconnects-year-in-review"/>
@@ -27,14 +97,14 @@
     <summary>Worth it · Science &amp; Progress · Works in Progress. Works in Progress picks ten favorite essays from 2026 on science, technology and the economy. A useful reading list for progress studies.</summary>
   </entry>
   <entry>
-    <title>The Commons, the Pin Factory, and the Zollman Effect</title>
-    <link href="https://blog.cosmos-institute.org/p/the-commons-the-pin-factory-and-the"/>
-    <id>https://viveksinha.github.io/reading-list/#a0b8a792b802</id>
+    <title>AI That Learns From What Happened Later</title>
+    <link href="https://newsletter.aicollective.com/p/ai-learns-from-what-happened-later"/>
+    <id>https://viveksinha.github.io/reading-list/#aic-outcome-data</id>
     <updated>2026-12-30T01:32:44+00:00</updated>
-    <published>2026-12-29T15:35:28+00:00</published>
-    <author><name>Cosmos Institute</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Cosmos Institute. Cosmos Institute links the commons, the pin factory and the Zollman effect to how research communities should organize in the AI era. Draws on grantee findings to ask how diversity of approaches affects collective progress.</summary>
+    <published>2026-12-29T16:02:22+00:00</published>
+    <author><name>The AI Collective</name></author>
+    <category term="AI &amp; Society"/>
+    <summary>Worth it · AI &amp; Society · The AI Collective. Argues AI learns best from data that records whether an expert's call held up, citing breast-screening studies that cut false positives and caught cancers missed earlier. Notes most US records are too fragmented to link outcomes.</summary>
   </entry>
   <entry>
     <title>Disney’s Greatest Dream Died With Him</title>
@@ -535,75 +605,5 @@
     <author><name>Lenny's Newsletter</name></author>
     <category term="AI Engineering"/>
     <summary>Worth it · AI Engineering · Lenny's Newsletter. A week of hands-on testing finds Opus 5.6 spiky: it built a working coding-agent clone and ran autonomously for 12 hours, yet made questionable product choices. Sonnet 5.6 handles most everyday work at half the price.</summary>
-  </entry>
-  <entry>
-    <title>How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator</title>
-    <link href="https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"/>
-    <id>https://viveksinha.github.io/reading-list/#4d6465fcf69d</id>
-    <updated>2026-12-22T01:32:49+00:00</updated>
-    <published>2026-12-21T19:58:55+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="Growth &amp; GTM"/>
-    <summary>Worth it · Growth &amp; GTM · Latent Space. A YC partner says startups now routinely reach $2 million in revenue within a three-month batch, which he thinks no company did before AI. He describes how coding agents changed how startups and YC itself build software.</summary>
-  </entry>
-  <entry>
-    <title>Why biologists sense an AI reckoning ahead</title>
-    <link href="https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"/>
-    <id>https://viveksinha.github.io/reading-list/#10f7e4f30134</id>
-    <updated>2026-12-22T01:32:49+00:00</updated>
-    <published>2026-12-21T19:26:41+00:00</published>
-    <author><name>MIT Technology Review</name></author>
-    <category term="AI &amp; Society"/>
-    <summary>Worth it · AI &amp; Society · MIT Technology Review. Anthropic published more than 250 unproven biological conjectures generated by Claude from genomic data, and biologists expect AI to reshape how hypotheses are made. The piece weighs what that means for scientific method and trust.</summary>
-  </entry>
-  <entry>
-    <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
-    <link href="https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"/>
-    <id>https://viveksinha.github.io/reading-list/#5afbbcbe5f22</id>
-    <updated>2026-12-22T01:32:49+00:00</updated>
-    <published>2026-12-21T16:25:56+00:00</published>
-    <author><name>Quanta Magazine</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Quanta Magazine. A theoretical computer scientist describes how a flagship complexity hypothesis was disproved, with AI involved in the breakthrough. It shows how AI-assisted proofs are starting to unsettle a field's assumptions.</summary>
-  </entry>
-  <entry>
-    <title>How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed</title>
-    <link href="https://latent.space/p/yc-ai/"/>
-    <id>https://viveksinha.github.io/reading-list/#9705c15bfffb</id>
-    <updated>2026-12-24T01:33:09+00:00</updated>
-    <published>2026-12-21T16:00:00+00:00</published>
-    <author><name>Latent Space</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Latent Space. A YC partner describes how AI coding changed Y Combinator itself and what it means for the next generation of founders. The interview covers the accelerator's AI-native reinvention.</summary>
-  </entry>
-  <entry>
-    <title>China’s Memory-Chip Makers Will Take on the World in 2027</title>
-    <link href="https://spectrum.ieee.org/chinese-memory-industry"/>
-    <id>https://viveksinha.github.io/reading-list/#45510f929302</id>
-    <updated>2026-12-22T01:32:49+00:00</updated>
-    <published>2026-12-21T15:00:02+00:00</published>
-    <author><name>IEEE Spectrum</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · IEEE Spectrum. Chinese memory makers such as CXMT are moving from irrelevance before 2016 to shipping advanced LPDDR6 in consumer phones. The piece argues they will compete globally in 2027, with consequences for memory pricing and supply.</summary>
-  </entry>
-  <entry>
-    <title>Security Saves SaaS?</title>
-    <link href="https://tomtunguz.com/security-saves-saas/"/>
-    <id>https://viveksinha.github.io/reading-list/#90bfa2ebe2c5</id>
-    <updated>2026-12-22T01:32:49+00:00</updated>
-    <published>2026-12-21T00:00:00+00:00</published>
-    <author><name>Tomasz Tunguz</name></author>
-    <category term="AI Industry"/>
-    <summary>Worth it · AI Industry · Tomasz Tunguz. The author argues that labs shipping models able to expose new vulnerabilities should be required to supply defenders with cyber tools priced at compute cost. It links frontier-model security policy to the future of SaaS.</summary>
-  </entry>
-  <entry>
-    <title>Piloting a speed limit on AI self-improvement</title>
-    <link href="https://www.anthropic.com/news/piloting-a-speed-limit"/>
-    <id>https://viveksinha.github.io/reading-list/#54e59e78cd45</id>
-    <updated>2026-12-22T01:32:49+00:00</updated>
-    <published>2026-12-21T00:00:00+00:00</published>
-    <author><name>Anthropic</name></author>
-    <category term="AI Industry"/>
-    <summary>Must read · AI Industry · Anthropic. Anthropic reports results from its first 14-day waiting period before a new frontier model can be used for capabilities research, the pilot of a 'speed limit' on AI self-improvement. It is the centre of the current dispute over AI research access.</summary>
   </entry>
 </feed>
