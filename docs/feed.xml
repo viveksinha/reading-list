@@ -5,7 +5,77 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2026-12-31T01:32:41+00:00</updated>
+  <updated>2027-01-01T01:32:54+00:00</updated>
+  <entry>
+    <title>Grok 5 and River-1-Base</title>
+    <link href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/"/>
+    <id>https://viveksinha.github.io/reading-list/#8b75178096b7</id>
+    <updated>2027-01-01T01:32:49+00:00</updated>
+    <published>2026-12-31T23:33:36+00:00</published>
+    <author><name>Simon Willison</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Simon Willison. SpaceX Super Intelligence released Grok 5 in beta while another lab shipped the 2.66T-parameter open-weight River-1-Base on the last day of 2026. The two launches show frontier labs still racing to close out the year with new models.</summary>
+  </entry>
+  <entry>
+    <title>TBM 460: The New Corporate (And Why You Aren’t Crazy)</title>
+    <link href="https://cutlefish.substack.com/p/tbm-460-the-new-corporate-and-why"/>
+    <id>https://viveksinha.github.io/reading-list/#6633a7b44edc</id>
+    <updated>2027-01-01T01:32:49+00:00</updated>
+    <published>2026-12-31T21:10:57+00:00</published>
+    <author><name>The Beautiful Mess (John Cutler)</name></author>
+    <category term="Product Management"/>
+    <summary>Must read · Product Management · The Beautiful Mess (John Cutler). John Cutler's year-end essay examines the 'new corporate' and why people who feel out of step with it are not crazy. It reads the current mix of autonomy, AI and restructuring as a shift in how organizations actually work.</summary>
+  </entry>
+  <entry>
+    <title>River-1-Base: 2.66T-parameter open-weight model</title>
+    <link href="https://river.ai/river-1-base"/>
+    <id>https://viveksinha.github.io/reading-list/#90f724a692a3</id>
+    <updated>2027-01-01T01:32:49+00:00</updated>
+    <published>2026-12-31T18:35:42+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Worth it · AI Models &amp; Research · Hacker News. River-1-Base is an open-weight model with 2.66 trillion parameters, among the largest released openly. It drew heavy attention on Hacker News as a test of how far open models can scale.</summary>
+  </entry>
+  <entry>
+    <title>Super Intelligence is a category error</title>
+    <link href="https://www.programmablemutter.com/p/super-intelligence-is-a-category"/>
+    <id>https://viveksinha.github.io/reading-list/#c3ab9fee6ae1</id>
+    <updated>2027-01-01T01:32:49+00:00</updated>
+    <published>2026-12-31T17:01:36+00:00</published>
+    <author><name>Programmable Mutter (Henry Farrell)</name></author>
+    <category term="Philosophy &amp; Ideas"/>
+    <summary>Worth it · Philosophy &amp; Ideas · Programmable Mutter (Henry Farrell). The essay argues that 'superintelligence' is a category error because it treats human intelligence as a single measurable quantity. It responds to Dean Ball's framing of the intelligence debate and asks what the concept leaves out.</summary>
+  </entry>
+  <entry>
+    <title>The Federal Government Should Do Cost-Benefit Analysis of Building Codes</title>
+    <link href="https://www.construction-physics.com/p/the-federal-government-should-do"/>
+    <id>https://viveksinha.github.io/reading-list/#dbbdfca42b2b</id>
+    <updated>2027-01-01T01:32:49+00:00</updated>
+    <published>2026-12-31T13:02:34+00:00</published>
+    <author><name>Construction Physics (Brian Potter)</name></author>
+    <category term="Science &amp; Progress"/>
+    <summary>Worth it · Science &amp; Progress · Construction Physics (Brian Potter). Brian Potter argues the federal government should weigh costs against benefits when setting building codes, as it already does for vehicle safety rules such as automatic emergency braking. The case is that codes raise housing costs in ways rarely measured.</summary>
+  </entry>
+  <entry>
+    <title>The State of LLMs 2026: What Changed, What Worked, and What’s Next</title>
+    <link href="https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"/>
+    <id>https://viveksinha.github.io/reading-list/#ea2319d76861</id>
+    <updated>2027-01-01T01:32:49+00:00</updated>
+    <published>2026-12-31T12:06:14+00:00</published>
+    <author><name>Ahead of AI (Sebastian Raschka)</name></author>
+    <category term="AI Models &amp; Research"/>
+    <summary>Must read · AI Models &amp; Research · Ahead of AI (Sebastian Raschka). Sebastian Raschka's annual review covers open-weight models, architecture changes, training practice and the return of text classifiers as decision models in 2026. It closes with predictions for 2027 from a practitioner who reads the papers.</summary>
+  </entry>
+  <entry>
+    <title>The Sequence Opinion #1004: Five Corollaries of Sutton's Bitter Lesson</title>
+    <link href="https://thesequence.substack.com/p/the-sequence-opinion-issue-1004-five"/>
+    <id>https://viveksinha.github.io/reading-list/#9fb4f8764004</id>
+    <updated>2027-01-01T01:32:49+00:00</updated>
+    <published>2026-12-31T00:00:00+00:00</published>
+    <author><name>TheSequence</name></author>
+    <category term="AI Engineering"/>
+    <summary>Worth it · AI Engineering · TheSequence. Starting from a spreadsheet agent, the essay draws five corollaries of Sutton's Bitter Lesson, including that a harness is a training set and a good test grows more valuable as models improve. It also argues smarter models can need more software, not less.</summary>
+  </entry>
   <entry>
     <title>How the PM Role Becomes the Product Builder by 2030, with SC Moatti, Founder of Products That Count</title>
     <link href="https://www.news.aakashg.com/p/sc-moatti-podcast"/>
@@ -535,75 +605,5 @@
     <author><name>Dwarkesh Patel</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Must read · AI Models &amp; Research · Dwarkesh Patel. Dwarkesh Patel interviews Sergey Levine of Physical Intelligence on whether general-purpose robots arrive in 2027 and whether the big labs will absorb robotics. A long conversation with a leading RL researcher on where physical AI is heading.</summary>
-  </entry>
-  <entry>
-    <title>Bring back the boarding house</title>
-    <link href="https://www.worksinprogress.news/p/the-fall-and-rise-of-the-american"/>
-    <id>https://viveksinha.github.io/reading-list/#2a5439854f8f</id>
-    <updated>2026-12-23T01:33:19+00:00</updated>
-    <published>2026-12-22T11:16:08+00:00</published>
-    <author><name>Works in Progress</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · Works in Progress. Works in Progress argues for reviving the boarding house as a cheap, flexible form of urban housing, drawing on its early-20th-century history. It frames the housing shortage as partly a lost building type.</summary>
-  </entry>
-  <entry>
-    <title>AI in science: 5 existential questions, answered</title>
-    <link href="https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"/>
-    <id>https://viveksinha.github.io/reading-list/#936530825d2e</id>
-    <updated>2026-12-23T01:33:19+00:00</updated>
-    <published>2026-12-22T10:00:00+00:00</published>
-    <author><name>MIT Technology Review</name></author>
-    <category term="Science &amp; Progress"/>
-    <summary>Worth it · Science &amp; Progress · MIT Technology Review. MIT Technology Review answers five big questions about AI doing science, from the early robot scientist Adam to today's systems. A clear overview of what automated research can and cannot yet do.</summary>
-  </entry>
-  <entry>
-    <title>In Praise of Inefficiency</title>
-    <link href="https://kk.org/thetechnium/in-praise-of-inefficiency/"/>
-    <id>https://viveksinha.github.io/reading-list/#d968026b62a2</id>
-    <updated>2026-12-22T01:32:49+00:00</updated>
-    <published>2026-12-22T00:16:15+00:00</published>
-    <author><name>The Technium (Kevin Kelly)</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · The Technium (Kevin Kelly). Kevin Kelly argues that creativity requires inefficiency, because solutions must be found beyond what is easy to reach. The pursuit of optimization can crowd out the exploration that produces new things.</summary>
-  </entry>
-  <entry>
-    <title>What Comes After Quadrillion?</title>
-    <link href="https://tomtunguz.com/state-of-ai-2026-office-hours-recap/"/>
-    <id>https://viveksinha.github.io/reading-list/#09d30abf4aa2</id>
-    <updated>2026-12-23T01:33:19+00:00</updated>
-    <published>2026-12-22T00:00:00+00:00</published>
-    <author><name>Tomasz Tunguz</name></author>
-    <category term="Strategy &amp; Markets"/>
-    <summary>Worth it · Strategy &amp; Markets · Tomasz Tunguz. Tomasz Tunguz explains why token volume grew 25x while spend rose only 9x: agents run many turns, and cached context is far cheaper than fresh input. The shift shows how agent workloads change AI unit economics.</summary>
-  </entry>
-  <entry>
-    <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
-    <link href="https://simonwillison.net/2026/Dec/21/claude-5-6/"/>
-    <id>https://viveksinha.github.io/reading-list/#7f261ffd7950</id>
-    <updated>2026-12-22T01:32:49+00:00</updated>
-    <published>2026-12-21T23:47:39+00:00</published>
-    <author><name>Simon Willison</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Worth it · AI Models &amp; Research · Simon Willison. Anthropic released Claude Sonnet 5.6 and Opus 5.6 at unchanged prices, with large capability gains and doubled holiday usage limits. The launch is overshadowed by backlash over the company's new restrictions on AI research use.</summary>
-  </entry>
-  <entry>
-    <title>Is It Still Worth Learning to Code in the Age of AI?</title>
-    <link href="https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"/>
-    <id>https://viveksinha.github.io/reading-list/#2bc4f3e01458</id>
-    <updated>2026-12-23T01:33:19+00:00</updated>
-    <published>2026-12-21T23:10:40+00:00</published>
-    <author><name>Ahead of AI (Sebastian Raschka)</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Ahead of AI (Sebastian Raschka). Sebastian Raschka answers whether learning to code is still worth it with AI writing code. He draws on his own path and argues understanding fundamentals remains valuable.</summary>
-  </entry>
-  <entry>
-    <title>My honest Opus 5.6 and Sonnet 5.6 review</title>
-    <link href="https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas"/>
-    <id>https://viveksinha.github.io/reading-list/#404c26785979</id>
-    <updated>2026-12-22T01:32:49+00:00</updated>
-    <published>2026-12-21T20:38:06+00:00</published>
-    <author><name>Lenny's Newsletter</name></author>
-    <category term="AI Engineering"/>
-    <summary>Worth it · AI Engineering · Lenny's Newsletter. A week of hands-on testing finds Opus 5.6 spiky: it built a working coding-agent clone and ran autonomously for 12 hours, yet made questionable product choices. Sonnet 5.6 handles most everyday work at half the price.</summary>
   </entry>
 </feed>

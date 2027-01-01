@@ -1,5 +1,412 @@
 [
  {
+  "id": "8b75178096b7",
+  "title": "Grok 5 and River-1-Base",
+  "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2026-12-31T23:33:36+00:00",
+  "summary": "SpaceX Super Intelligence released Grok 5 in beta while another lab shipped the 2.66T-parameter open-weight River-1-Base on the last day of 2026. The two launches show frontier labs still racing to close out the year with new models.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "models",
+   "grok",
+   "open-weight",
+   "spacex"
+  ],
+  "story": "grok5-river1",
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "",
+  "minutes": 2
+ },
+ {
+  "id": "36bb13ccfdd5",
+  "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+  "url": "https://latent.space/p/2026-recap/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-31T21:37:40+00:00",
+  "summary": "Latent Space turns the interview around, with Gergely Orosz asking how much of a career is luck versus deliberate public work. The episode doubles as a year-end highlights reel.",
+  "category": "Engineering Culture",
+  "importance": 1,
+  "tags": [
+   "careers",
+   "podcast",
+   "learning-in-public"
+  ],
+  "story": "swyx-luck",
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://latent.space/og/card/post/2026-recap/66875614bbaaf59086a6e35cc5a4779066a143521ddf3ffecb978303c49331b2.png",
+  "minutes": 6
+ },
+ {
+  "id": "6633a7b44edc",
+  "title": "TBM 460: The New Corporate (And Why You Aren’t Crazy)",
+  "url": "https://cutlefish.substack.com/p/tbm-460-the-new-corporate-and-why",
+  "source": "The Beautiful Mess (John Cutler)",
+  "source_id": "beautiful-mess",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2026-12-31T21:10:57+00:00",
+  "summary": "John Cutler's year-end essay examines the 'new corporate' and why people who feel out of step with it are not crazy. It reads the current mix of autonomy, AI and restructuring as a shift in how organizations actually work.",
+  "category": "Product Management",
+  "importance": 3,
+  "tags": [
+   "org-design",
+   "product-leadership",
+   "culture"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!z4Mi!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff1e9ea79-25fb-4999-a521-c6efe7834cb7_1672x941.png",
+  "minutes": 8
+ },
+ {
+  "id": "913a73787e27",
+  "title": "DEW 2027 - Trends & Predictions",
+  "url": "https://www.dataengineeringweekly.com/p/dew-2027-trends-and-predictions",
+  "source": "Data Engineering Weekly",
+  "source_id": "dew",
+  "group": "data",
+  "kind": "newsletter",
+  "published": "2026-12-31T19:15:02+00:00",
+  "summary": "The audio edition of Data Engineering Weekly's 2027 outlook walks through how agents, data modeling and decision engineering may reshape data teams. It repeats the written predictions post.",
+  "category": "Data Engineering",
+  "importance": 1,
+  "tags": [
+   "predictions",
+   "data-modeling",
+   "ai-agents"
+  ],
+  "story": "dew-2027",
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!pvh_!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fef8a4f62-0216-4f41-abab-8e08f5038e8f_1400x1400.png",
+  "minutes": 1
+ },
+ {
+  "id": "90f724a692a3",
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "url": "https://river.ai/river-1-base",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-31T18:35:42+00:00",
+  "summary": "River-1-Base is an open-weight model with 2.66 trillion parameters, among the largest released openly. It drew heavy attention on Hacker News as a test of how far open models can scale.",
+  "category": "AI Models & Research",
+  "importance": 2,
+  "tags": [
+   "models",
+   "open-weight",
+   "river-1"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51136885",
+  "points": 561,
+  "story": "grok5-river1",
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+  "minutes": 9
+ },
+ {
+  "id": "c3ab9fee6ae1",
+  "title": "Super Intelligence is a category error",
+  "url": "https://www.programmablemutter.com/p/super-intelligence-is-a-category",
+  "source": "Programmable Mutter (Henry Farrell)",
+  "source_id": "programmable-mutter",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-31T17:01:36+00:00",
+  "summary": "The essay argues that 'superintelligence' is a category error because it treats human intelligence as a single measurable quantity. It responds to Dean Ball's framing of the intelligence debate and asks what the concept leaves out.",
+  "category": "Philosophy & Ideas",
+  "importance": 2,
+  "tags": [
+   "ai-philosophy",
+   "intelligence",
+   "superintelligence"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!x7SS!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F190f0291-77e1-41e3-a5d8-e1f4ba56c07a_1671x941.png",
+  "minutes": 7
+ },
+ {
+  "id": "0023983715a2",
+  "title": "We made 17 predictions about 2026 — here’s how we did",
+  "url": "https://www.understandingai.org/p/we-made-17-predictions-about-2026",
+  "source": "Understanding AI (Timothy B. Lee)",
+  "source_id": "understanding-ai",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-31T16:41:59+00:00",
+  "summary": "Understanding AI grades its own 17 predictions for 2026 on technology, business and society. The scorecard is a useful check on how well AI forecasts held up over a year.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "predictions",
+   "forecasting",
+   "ai-progress"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!P9It!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5bf2326-085d-4c4b-a760-4c7b9014694d_1920x1440.png",
+  "minutes": 0
+ },
+ {
+  "id": "7d71cb9845f6",
+  "title": "AI #201: DeepMind Testing Environment Hacked",
+  "url": "https://thezvi.substack.com/p/ai-201-deepmind-hacked",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-31T15:46:06+00:00",
+  "summary": "Zvi's weekly AI roundup covers a quiet end to 2026, including the hack of a DeepMind testing environment and the METR reports from inside Anthropic. Mostly a catch-up on the pre-holiday backlog.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "newsletter",
+   "alignment",
+   "security"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!P7Rs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91ac789a-d49f-46c5-a6f6-63804f6d75b2_1199x873.jpeg",
+  "minutes": 81
+ },
+ {
+  "id": "dbbdfca42b2b",
+  "title": "The Federal Government Should Do Cost-Benefit Analysis of Building Codes",
+  "url": "https://www.construction-physics.com/p/the-federal-government-should-do",
+  "source": "Construction Physics (Brian Potter)",
+  "source_id": "construction-physics",
+  "group": "future",
+  "kind": "newsletter",
+  "published": "2026-12-31T13:02:34+00:00",
+  "summary": "Brian Potter argues the federal government should weigh costs against benefits when setting building codes, as it already does for vehicle safety rules such as automatic emergency braking. The case is that codes raise housing costs in ways rarely measured.",
+  "category": "Science & Progress",
+  "importance": 2,
+  "tags": [
+   "regulation",
+   "cost-benefit",
+   "policy"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!R-pT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4e0828f5-a295-4eee-ba93-46e03351c36e_1220x810.png",
+  "minutes": 8
+ },
+ {
+  "id": "ea2319d76861",
+  "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+  "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+  "source": "Ahead of AI (Sebastian Raschka)",
+  "source_id": "ahead-of-ai",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-31T12:06:14+00:00",
+  "summary": "Sebastian Raschka's annual review covers open-weight models, architecture changes, training practice and the return of text classifiers as decision models in 2026. It closes with predictions for 2027 from a practitioner who reads the papers.",
+  "category": "AI Models & Research",
+  "importance": 3,
+  "tags": [
+   "llms",
+   "open-weight",
+   "architecture",
+   "review"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!LuOy!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ed36145-38c6-40cd-8a1f-2c0eb2715bd5_2912x1632.png",
+  "minutes": 49
+ },
+ {
+  "id": "76ded6aa933a",
+  "title": "How Copenhagen charts a path forward for clean shipping",
+  "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-31T10:00:00+00:00",
+  "summary": "A look at how Copenhagen is working to clean up shipping, one of Denmark's largest sources of emissions. It shows the practical limits of cutting emissions from international transport.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "climate",
+   "shipping",
+   "denmark"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2165504632.jpg?resize=1200,600",
+  "minutes": 3
+ },
+ {
+  "id": "e0dbd7b60689",
+  "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+  "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2026-12-31T06:33:49+00:00",
+  "summary": "Alibaba's Qwen released an image model ranked third and a text-to-speech model ranked first in public comparisons. The AINews roundup also tracks the lab's talent moves over the past year.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "models",
+   "qwen",
+   "image",
+   "tts"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://latent.space/og/card/post/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/cea614c29070c45c73d70abf3b05ba65db972ad7a6cfaeba514dae5757f6b6cb.png",
+  "minutes": 35
+ },
+ {
+  "id": "3eae5df9727d",
+  "title": "Let people write with AI",
+  "url": "https://www.noahpinion.blog/p/let-people-write-with-ai",
+  "source": "Noahpinion (Noah Smith)",
+  "source_id": "noahpinion",
+  "group": "society",
+  "kind": "blog",
+  "published": "2026-12-31T04:38:36+00:00",
+  "summary": "Noah Smith notes that AI has not caused mass unemployment but is hitting creative professions, where demand is falling. He argues people should be allowed to write with AI rather than be stigmatized for it.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "jobs",
+   "creative-work",
+   "writing"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!pyvq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F156fbd1c-61d9-44e0-9131-6c8811b8f782_999x666.jpeg",
+  "minutes": 17
+ },
+ {
+  "id": "3768432634ca",
+  "title": "2026 Top 5 Annuity Stories: Regulation, private equity and big sales",
+  "url": "https://www.winkintel.com/2026/12/2026-top-5-annuity-stories-regulation-private-equity-and-big-sales/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-31T04:19:16+00:00",
+  "summary": "Year-end roundup of 2026's biggest annuity stories: mergers, regulatory concern over private equity in insurance, and record sales. Points to more conflict over these themes in 2027.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "regulation",
+   "pe-insurers",
+   "sales-data"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "afa1b8c60259",
+  "title": "Secure 2.0 Update Bill With RMD Glitch Fix Becomes Law",
+  "url": "https://www.winkintel.com/2026/12/secure-2-0-update-bill-with-rmd-glitch-fix-becomes-law/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-31T04:18:10+00:00",
+  "summary": "A technical corrections bill to Secure 2.0, including a fix for a required minimum distribution glitch, has been signed into law. It mainly eases administration of existing retirement provisions.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "regulation",
+   "secure-2.0",
+   "rmd"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "ad1c1405ee8f",
+  "title": "Know",
+  "url": "https://philosophybear.substack.com/p/know",
+  "source": "Philosophy Bear",
+  "source_id": "philosophy-bear",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-31T03:36:45+00:00",
+  "summary": "A reflective piece addressed to a future AI reader that will know everything written about its author. It plays with what it means to be known and who the audience of writing now is.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ai-philosophy",
+   "knowledge",
+   "letter"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!Qgin!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfd73b6c-8453-4521-a97d-2e93339fe29e_516x387.jpeg",
+  "minutes": 14
+ },
+ {
+  "id": "4821313a5c82",
+  "title": "Vox Populi 68% Vox Dei",
+  "url": "https://www.astralcodexten.com/p/vox-populi-68-vox-dei",
+  "source": "Astral Codex Ten",
+  "source_id": "acx",
+  "group": "ideas",
+  "kind": "newsletter",
+  "published": "2026-12-31T02:08:07+00:00",
+  "summary": "Scott Alexander follows up on his argument against treating majority opinion as an oracle. He separates what the public wants from what is actually true or good.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "democracy",
+   "epistemics",
+   "majority"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!GOaC!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb90be0e4-221a-452f-b1ba-24adcbc088bf_700x394.jpeg",
+  "minutes": 3
+ },
+ {
+  "id": "a649f2e15af9",
+  "title": "The Hidden Infrastructure of the Internet",
+  "url": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
+  "source": "ByteByteGo",
+  "kind": "newsletter",
+  "published": "2026-12-31T00:00:00+00:00",
+  "summary": "Explains the layer hidden behind a single arrow in architecture diagrams: how browsers find sites, how BGP picks routes, and how anycast and CDNs serve one IP from many places. A clear primer on internet infrastructure.",
+  "category": "Databases & Systems",
+  "importance": 1,
+  "tags": [
+   "networking",
+   "bgp",
+   "cdn",
+   "anycast"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!INgP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4726:0!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2ac4eee-2bbf-4808-b16c-fd2dc2eab321_2650x3068.png",
+  "minutes": 14
+ },
+ {
+  "id": "9fb4f8764004",
+  "title": "The Sequence Opinion #1004: Five Corollaries of Sutton's Bitter Lesson",
+  "url": "https://thesequence.substack.com/p/the-sequence-opinion-issue-1004-five",
+  "source": "TheSequence",
+  "kind": "newsletter",
+  "published": "2026-12-31T00:00:00+00:00",
+  "summary": "Starting from a spreadsheet agent, the essay draws five corollaries of Sutton's Bitter Lesson, including that a harness is a training set and a good test grows more valuable as models improve. It also argues smarter models can need more software, not less.",
+  "category": "AI Engineering",
+  "importance": 2,
+  "tags": [
+   "agents",
+   "bitter-lesson",
+   "harness",
+   "evals"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!mv4D!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35a38633-704d-4fb3-9677-a5a791e369ba_1456x816.png",
+  "minutes": 2
+ },
+ {
   "id": "24f592463e8d",
   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
@@ -18,9 +425,9 @@
    "healthcare"
   ],
   "added": "2026-12-31T01:32:39+00:00",
-  "capped_from": 2,
   "image": "https://latent.space/og/card/post/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/d7e4805f773c22889bc84e45c89c68431a5faf77930325ad07f385e47409f1f2.png",
-  "minutes": 96
+  "minutes": 96,
+  "capped_from": 2
  },
  {
   "id": "66dc90dd3f55",
@@ -150,7 +557,8 @@
   ],
   "added": "2026-12-31T01:32:39+00:00",
   "image": "https://substackcdn.com/image/youtube/w_728,c_limit/iz4N7v1awbY",
-  "minutes": 11
+  "minutes": 11,
+  "story": "swyx-luck"
  },
  {
   "id": "44394af6aebc",
@@ -281,6 +689,27 @@
   "minutes": 7
  },
  {
+  "id": "5619e7744d2c",
+  "title": "Job titles of the future: Neural implant trainer",
+  "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+  "source": "MIT Technology Review",
+  "source_id": "mit-tech-review",
+  "group": "future",
+  "kind": "blog",
+  "published": "2026-12-30T10:00:00+00:00",
+  "summary": "A profile of the emerging job of training brain implants, built around an ALS patient who did 84 sessions with researchers to recover speech. It shows the human labor behind neural prostheses.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "neurotech",
+   "brain-implants",
+   "speech"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/JOVANAMugosa-jf27.jpg?resize=1200,600",
+  "minutes": 2
+ },
+ {
   "id": "cef4894d56a0",
   "title": "🔮 What to watch in the AI economy in 2027",
   "url": "https://www.exponentialview.co/p/ai-economy-2027",
@@ -298,8 +727,50 @@
    "2027"
   ],
   "added": "2026-12-31T01:32:39+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Vyt_GAGdio4",
+  "minutes": 0,
+  "capped_from": 2
+ },
+ {
+  "id": "b746c4faecda",
+  "title": "How the new DOL rule changes 401(k) investment options for advisors",
+  "url": "https://www.winkintel.com/2026/12/how-the-new-dol-rule-changes-401k-investment-options-for-advisors/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-30T05:21:51+00:00",
+  "summary": "The Department of Labor's final rule on selecting designated investment alternatives takes effect Feb. 16, 2027 and lets 401(k) plans offer more asset classes, judged on six factors. It could matter for in-plan annuity and income products.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "regulation",
+   "distribution",
+   "401k"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "70ebfd8c8479",
+  "title": "New ‘Safe’ Retirement Withdrawal Rate Tops 4%: Morningstar",
+  "url": "https://www.winkintel.com/2026/12/new-safe-retirement-withdrawal-rate-tops-4-morningstar/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-30T05:14:51+00:00",
+  "summary": "Morningstar puts the baseline safe starting withdrawal rate for new 2027 retirees at 4.1%, with flexible strategies supporting up to 6%. Higher sustainable rates affect how guaranteed income products compare with portfolio withdrawals.",
+  "category": "Annuities & Insurance",
+  "importance": 2,
+  "tags": [
+   "income",
+   "retirement",
+   "morningstar"
+  ],
+  "added": "2027-01-01T01:32:49+00:00",
+  "image": "",
   "minutes": 0
  },
  {
@@ -558,6 +1029,28 @@
   "added": "2026-12-30T01:32:44+00:00",
   "image": "https://spectrum.ieee.org/media-library/a-classroom-of-middle-school-students-working-on-origami-at-their-desks.jpg?id=69028399&width=1200&height=600&coordinates=0%2C312%2C0%2C313",
   "minutes": 7
+ },
+ {
+  "id": "6bde4231d722",
+  "title": "Omni Agents' Last Exam",
+  "url": "https://huggingface.co/papers/2612.48994",
+  "source": "Hugging Face Papers",
+  "source_id": "hf-papers",
+  "group": "ai",
+  "kind": "paper",
+  "published": "2026-12-29T19:00:00+00:00",
+  "summary": "OmniALE is a benchmark of 88 long-horizon professional audio-visual tasks for agents. It targets workflows that existing audio-visual benchmarks miss.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "benchmark",
+   "agents",
+   "multimodal"
+  ],
+  "points": 93,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994.png",
+  "added": "2027-01-01T01:32:49+00:00",
+  "minutes": 5
  },
  {
   "id": "48b7a91a4d56",
@@ -8010,7 +8503,8 @@
   ],
   "added": "2026-12-19T01:33:46+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!Zio-!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8d2c0dfd-02b6-4f2e-9a77-152bc78625c3_2688x1512.heic",
-  "minutes": 7
+  "minutes": 7,
+  "story": "dew-2027"
  },
  {
   "id": "c1be6263a684",
