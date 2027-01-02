@@ -5,7 +5,17 @@
   <link href="https://viveksinha.github.io/reading-list/"/>
   <link rel="self" href="https://viveksinha.github.io/reading-list/feed.xml"/>
   <id>https://viveksinha.github.io/reading-list/</id>
-  <updated>2027-01-01T01:32:54+00:00</updated>
+  <updated>2027-01-02T01:33:04+00:00</updated>
+  <entry>
+    <title>2026 in LLMs: The year of tools in a loop</title>
+    <link href="https://simonwillison.net/2027/Jan/1/2026-in-llms/"/>
+    <id>https://viveksinha.github.io/reading-list/#ca07ed9e350d</id>
+    <updated>2027-01-02T01:33:02+00:00</updated>
+    <published>2027-01-01T23:58:18+00:00</published>
+    <author><name>Simon Willison</name></author>
+    <category term="AI Engineering"/>
+    <summary>Must read · AI Engineering · Simon Willison. Annual review of 2026 in LLMs: agents became tools running in a loop, AI writes most code, and labs found working business models. A long-running reference point for how far the field moved in a year.</summary>
+  </entry>
   <entry>
     <title>Grok 5 and River-1-Base</title>
     <link href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/"/>
@@ -37,14 +47,14 @@
     <summary>Worth it · AI Models &amp; Research · Hacker News. River-1-Base is an open-weight model with 2.66 trillion parameters, among the largest released openly. It drew heavy attention on Hacker News as a test of how far open models can scale.</summary>
   </entry>
   <entry>
-    <title>Super Intelligence is a category error</title>
-    <link href="https://www.programmablemutter.com/p/super-intelligence-is-a-category"/>
-    <id>https://viveksinha.github.io/reading-list/#c3ab9fee6ae1</id>
-    <updated>2027-01-01T01:32:49+00:00</updated>
-    <published>2026-12-31T17:01:36+00:00</published>
-    <author><name>Programmable Mutter (Henry Farrell)</name></author>
-    <category term="Philosophy &amp; Ideas"/>
-    <summary>Worth it · Philosophy &amp; Ideas · Programmable Mutter (Henry Farrell). The essay argues that 'superintelligence' is a category error because it treats human intelligence as a single measurable quantity. It responds to Dean Ball's framing of the intelligence debate and asks what the concept leaves out.</summary>
+    <title>ChatGPT Desktop uploads local code with training and analytics off</title>
+    <link href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"/>
+    <id>https://viveksinha.github.io/reading-list/#4ec137916908</id>
+    <updated>2027-01-02T01:33:02+00:00</updated>
+    <published>2026-12-31T15:01:25+00:00</published>
+    <author><name>Hacker News</name></author>
+    <category term="AI Industry"/>
+    <summary>Worth it · AI Industry · Hacker News. Reports that ChatGPT's desktop app uploads local code even when training and analytics switches are off. Raises questions about whether AI tool privacy settings actually govern what leaves the machine.</summary>
   </entry>
   <entry>
     <title>The Federal Government Should Do Cost-Benefit Analysis of Building Codes</title>
@@ -595,15 +605,5 @@
     <author><name>Hacker News</name></author>
     <category term="AI Models &amp; Research"/>
     <summary>Worth it · AI Models &amp; Research · Hacker News. Thinking Machines introduces Inkling, an interaction model aimed at more natural real-time collaboration between people and AI. It is a bet on interaction rather than raw capability.</summary>
-  </entry>
-  <entry>
-    <title>Sergey Levine – Will we unlock general-purpose robotics in 2027?</title>
-    <link href="https://www.dwarkesh.com/p/sergey-levine-2"/>
-    <id>https://viveksinha.github.io/reading-list/#0d7c130a2109</id>
-    <updated>2026-12-23T01:33:19+00:00</updated>
-    <published>2026-12-22T17:17:06+00:00</published>
-    <author><name>Dwarkesh Patel</name></author>
-    <category term="AI Models &amp; Research"/>
-    <summary>Must read · AI Models &amp; Research · Dwarkesh Patel. Dwarkesh Patel interviews Sergey Levine of Physical Intelligence on whether general-purpose robots arrive in 2027 and whether the big labs will absorb robotics. A long conversation with a leading RL researcher on where physical AI is heading.</summary>
   </entry>
 </feed>

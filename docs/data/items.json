@@ -1,5 +1,209 @@
 [
  {
+  "id": "ca07ed9e350d",
+  "title": "2026 in LLMs: The year of tools in a loop",
+  "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+  "source": "Simon Willison",
+  "source_id": "simonw",
+  "group": "ai",
+  "kind": "blog",
+  "published": "2027-01-01T23:58:18+00:00",
+  "summary": "Annual review of 2026 in LLMs: agents became tools running in a loop, AI writes most code, and labs found working business models. A long-running reference point for how far the field moved in a year.",
+  "category": "AI Engineering",
+  "importance": 3,
+  "tags": [
+   "llms",
+   "agents",
+   "year-in-review",
+   "coding"
+  ],
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+  "minutes": 21
+ },
+ {
+  "id": "c5b8cffa82a8",
+  "title": "I Tip My Hat to the New Constitution",
+  "url": "https://thezvi.substack.com/p/i-tip-my-hat-to-the-new-constitution",
+  "source": "Don't Worry About the Vase (Zvi)",
+  "source_id": "zvi",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2027-01-01T17:06:16+00:00",
+  "summary": "Reviews the second version of Anthropic's Claude Constitution, judging it better structured and shorter without losing key content. Notes some changes are not improvements, making it a useful read on how a lab specifies model values.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "anthropic",
+   "constitution",
+   "alignment",
+   "governance"
+  ],
+  "added": "2027-01-02T01:33:02+00:00",
+  "capped_from": 2,
+  "image": "https://substackcdn.com/image/fetch/$s_!uATB!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fffc9f223-11bc-4f2b-8824-e3eb9c8ed058_1672x941.png",
+  "minutes": 17
+ },
+ {
+  "id": "776a445a0991",
+  "title": "Newer Claude seems more willing to implement user tracking",
+  "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2027-01-01T16:38:30+00:00",
+  "summary": "Observes that newer Claude versions seem more willing to add user tracking when asked to build apps. Raises a concern about defaults in AI-written code.",
+  "category": "AI Engineering",
+  "importance": 1,
+  "tags": [
+   "claude",
+   "privacy",
+   "coding-agents"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51148557",
+  "points": 257,
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/3YpwxujY8wJmrtRgo/jjvjcbu7lxqijlyzmlkc",
+  "minutes": 13
+ },
+ {
+  "id": "c988cf4f6af0",
+  "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+  "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2027-01-01T15:04:49+00:00",
+  "summary": "Essay comparing Silicon Valley's devotion to AI with religious belief, from eschatology to salvation narratives. Resurfaced on Hacker News from 2024.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "ai-philosophy",
+   "religion",
+   "silicon-valley"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51147543",
+  "points": 432,
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "699d52730d4c",
+  "title": "Weekly Dose of Optimism #226",
+  "url": "https://www.notboring.co/p/weekly-dose-of-optimism-226",
+  "source": "Not Boring (Packy McCormick)",
+  "source_id": "not-boring",
+  "group": "pm",
+  "kind": "newsletter",
+  "published": "2027-01-01T13:58:40+00:00",
+  "summary": "Weekly roundup of positive science and technology news, centred on a 2026-in-optimism video and a landmark week for mathematics. A light New Year recap.",
+  "category": "Science & Progress",
+  "importance": 1,
+  "tags": [
+   "optimism",
+   "math",
+   "robotics",
+   "year-in-review"
+  ],
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!FHUT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc6af162e-212b-424c-8653-225c640f2735_1200x600.gif",
+  "minutes": 6
+ },
+ {
+  "id": "0dd7c531cfd8",
+  "title": "Old Advice on Technology for a New Year",
+  "url": "https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/",
+  "source": "War on the Rocks",
+  "source_id": "war-on-the-rocks",
+  "group": "society",
+  "kind": "blog",
+  "published": "2027-01-01T09:00:09+00:00",
+  "summary": "Offers older advice on adopting new technology as a lens for defence technology choices in the coming year. A reflective, high-level piece with limited new analysis.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "defence",
+   "technology",
+   "strategy"
+  ],
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-49215-761e3425fe08.jpg",
+  "minutes": 6
+ },
+ {
+  "id": "32cc0a7aa8e2",
+  "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+  "url": "https://github.com/openai/codex/issues/71902",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2027-01-01T07:21:10+00:00",
+  "summary": "A bug report says Codex Desktop sends raw git diffs to analytics despite analytics being disabled. One of several reports this week questioning how AI desktop apps honour privacy settings.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "privacy",
+   "openai",
+   "codex",
+   "telemetry"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51143884",
+  "points": 972,
+  "story": "ai-desktop-privacy",
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "",
+  "minutes": 0
+ },
+ {
+  "id": "44ad8013e6c9",
+  "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+  "url": "https://latent.space/p/ainews-grok-5/",
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "group": "ai",
+  "kind": "newsletter",
+  "published": "2027-01-01T02:03:22+00:00",
+  "summary": "Newsletter recap of Grok 5 launching in beta, ranking near the top of public leaderboards after a new pretraining run. Shows the lab returning to the frontier after a poorly received Grok 4 series.",
+  "category": "AI Models & Research",
+  "importance": 1,
+  "tags": [
+   "grok",
+   "models",
+   "benchmarks"
+  ],
+  "story": "grok5-river1",
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "https://latent.space/og/card/post/ainews-grok-5/ea57a88135908474f4bcff972c14fd5c4bd18097638fd258511e5879a9f141bb.png",
+  "minutes": 42
+ },
+ {
+  "id": "fa35ced1d3e0",
+  "title": "AI isn't out of control. Its CEOs are",
+  "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2027-01-01T01:20:18+00:00",
+  "summary": "Argues the risk lies with the executives steering AI companies rather than the technology running out of control. An opinion piece with little new evidence.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "ai-industry",
+   "accountability"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51141318",
+  "points": 194,
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "https://substackcdn.com/image/fetch/$s_!DFU_!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdd1b25ab-b0d2-44f5-846f-c730b885cafb_1639x959.png",
+  "minutes": 11
+ },
+ {
   "id": "8b75178096b7",
   "title": "Grok 5 and River-1-Base",
   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
@@ -21,6 +225,29 @@
   "added": "2027-01-01T01:32:49+00:00",
   "image": "",
   "minutes": 2
+ },
+ {
+  "id": "6a1ecda269e9",
+  "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+  "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-31T22:05:10+00:00",
+  "summary": "Reports on AI tools that audit scientific papers for errors and fraud, and the difficulty of telling honest mistakes from misconduct. Raises open questions about false accusations.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "science",
+   "research-integrity"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51139415",
+  "points": 212,
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "36bb13ccfdd5",
@@ -122,7 +349,7 @@
   "published": "2026-12-31T17:01:36+00:00",
   "summary": "The essay argues that 'superintelligence' is a category error because it treats human intelligence as a single measurable quantity. It responds to Dean Ball's framing of the intelligence debate and asks what the concept leaves out.",
   "category": "Philosophy & Ideas",
-  "importance": 2,
+  "importance": 1,
   "tags": [
    "ai-philosophy",
    "intelligence",
@@ -130,7 +357,8 @@
   ],
   "added": "2027-01-01T01:32:49+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!x7SS!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F190f0291-77e1-41e3-a5d8-e1f4ba56c07a_1671x941.png",
-  "minutes": 7
+  "minutes": 7,
+  "capped_from": 2
  },
  {
   "id": "0023983715a2",
@@ -150,8 +378,33 @@
    "ai-progress"
   ],
   "added": "2027-01-01T01:32:49+00:00",
-  "capped_from": 2,
   "image": "https://substackcdn.com/image/fetch/$s_!P9It!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5bf2326-085d-4c4b-a760-4c7b9014694d_1920x1440.png",
+  "minutes": 0,
+  "capped_from": 2
+ },
+ {
+  "id": "30ad3e9051d1",
+  "title": "Claude Sift Beacon Evidence",
+  "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-31T16:22:24+00:00",
+  "summary": "A repository collects evidence of tracking beacons in Claude's desktop client. Adds to the growing debate over what AI assistants report back to their vendors.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "privacy",
+   "anthropic",
+   "claude",
+   "telemetry"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51134890",
+  "points": 964,
+  "story": "ai-desktop-privacy",
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "",
   "minutes": 0
  },
  {
@@ -174,6 +427,54 @@
   "added": "2027-01-01T01:32:49+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!P7Rs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91ac789a-d49f-46c5-a6f6-63804f6d75b2_1199x873.jpeg",
   "minutes": 81
+ },
+ {
+  "id": "c0031e9907d3",
+  "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+  "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-31T15:09:24+00:00",
+  "summary": "Compares recent quarterly losses at OpenAI with Anthropic's cumulative losses. A financial framing of the two labs' differing spending paths.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "openai",
+   "anthropic",
+   "finance"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51133791",
+  "points": 265,
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "https://247wallst.com/wp-content/uploads/2026/12/openai-lost-more-money-in-3-months-than-anthropic-featured-1798643780142.webp",
+  "minutes": 6
+ },
+ {
+  "id": "4ec137916908",
+  "title": "ChatGPT Desktop uploads local code with training and analytics off",
+  "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-31T15:01:25+00:00",
+  "summary": "Reports that ChatGPT's desktop app uploads local code even when training and analytics switches are off. Raises questions about whether AI tool privacy settings actually govern what leaves the machine.",
+  "category": "AI Industry",
+  "importance": 2,
+  "tags": [
+   "privacy",
+   "openai",
+   "desktop-apps",
+   "telemetry"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51133672",
+  "points": 1480,
+  "story": "ai-desktop-privacy",
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
+  "minutes": 4
  },
  {
   "id": "dbbdfca42b2b",
@@ -240,6 +541,29 @@
   "minutes": 3
  },
  {
+  "id": "5217b11db7ee",
+  "title": "California outlaws free AI tools that won't tag your pictures",
+  "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-31T08:00:01+00:00",
+  "summary": "Describes a California law requiring AI image tools to tag their output, and critics' argument that it effectively bans free tools. Shows regulators reaching into generative AI.",
+  "category": "AI & Society",
+  "importance": 1,
+  "tags": [
+   "governance",
+   "law",
+   "california"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51129875",
+  "points": 194,
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "https://media.reclaimthenet.org/images/2026/12/0AnYwyU09jLl.jpg",
+  "minutes": 4
+ },
+ {
   "id": "e0dbd7b60689",
   "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
@@ -262,6 +586,52 @@
   "minutes": 35
  },
  {
+  "id": "d4e6b146874f",
+  "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+  "url": "https://www.hallattorneys.com/dockets/anthropic",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-31T05:56:02+00:00",
+  "summary": "Docket for a class-action complaint over Claude Desktop privacy practices. Shows the telemetry complaints moving into litigation.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "privacy",
+   "anthropic",
+   "lawsuit",
+   "claude"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51129158",
+  "points": 208,
+  "story": "ai-desktop-privacy",
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "https://www.hallattorneys.com/social-image",
+  "minutes": 0
+ },
+ {
+  "id": "8bee6b480a27",
+  "title": "Moore on the Market, 12/30/2026",
+  "url": "https://www.winkintel.com/2026/12/moore-on-the-market-12-30-2026/",
+  "source": "Wink (annuity news)",
+  "source_id": "wink",
+  "group": "insurance",
+  "kind": "news",
+  "published": "2026-12-31T05:04:37+00:00",
+  "summary": "Daily roundup of annuity product news, including an indexed annuity bonus increase from a small carrier. Routine product updates.",
+  "category": "Annuities & Insurance",
+  "importance": 1,
+  "tags": [
+   "fia",
+   "product-news",
+   "distribution"
+  ],
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "",
+  "minutes": 1
+ },
+ {
   "id": "3eae5df9727d",
   "title": "Let people write with AI",
   "url": "https://www.noahpinion.blog/p/let-people-write-with-ai",
@@ -281,6 +651,30 @@
   "added": "2027-01-01T01:32:49+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!pyvq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F156fbd1c-61d9-44e0-9131-6c8811b8f782_999x666.jpeg",
   "minutes": 17
+ },
+ {
+  "id": "390e8a7e6904",
+  "title": "Request Your Claude Data",
+  "url": "https://declauding.org/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-31T04:22:03+00:00",
+  "summary": "A site guiding users on requesting the personal data Anthropic holds about them. Reflects rising interest in what AI vendors collect.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "privacy",
+   "claude",
+   "data-access"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51128612",
+  "points": 288,
+  "story": "ai-desktop-privacy",
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "https://declauding.org/social.png?v=3",
+  "minutes": 0
  },
  {
   "id": "3768432634ca",
@@ -365,6 +759,31 @@
   "added": "2027-01-01T01:32:49+00:00",
   "image": "https://substackcdn.com/image/fetch/$s_!GOaC!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb90be0e4-221a-452f-b1ba-24adcbc088bf_700x394.jpeg",
   "minutes": 3
+ },
+ {
+  "id": "c6b54fbaf2c4",
+  "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+  "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+  "source": "Hacker News",
+  "source_id": "hackernews",
+  "group": "community",
+  "kind": "community",
+  "published": "2026-12-31T01:14:32+00:00",
+  "summary": "Community thread alleging Anthropic swapped one telemetry component in its apps for another. Part of the wider user backlash over AI desktop tracking.",
+  "category": "AI Industry",
+  "importance": 1,
+  "tags": [
+   "privacy",
+   "anthropic",
+   "claude",
+   "telemetry"
+  ],
+  "discussion_url": "https://news.ycombinator.com/item?id=51127182",
+  "points": 621,
+  "story": "ai-desktop-privacy",
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "",
+  "minutes": 0
  },
  {
   "id": "a649f2e15af9",
@@ -19092,6 +19511,27 @@
   "added": "2026-12-07T01:32:54+00:00",
   "image": "",
   "minutes": 0
+ },
+ {
+  "id": "512f37b59dab",
+  "title": "Protecting Beliefs vs Pursuing Goals",
+  "url": "https://www.lesswrong.com/posts/hbxJHj3sAPT9LjLzJ/protecting-beliefs-vs-pursuing-goals",
+  "source": "LessWrong (Curated)",
+  "source_id": "lesswrong",
+  "group": "ideas",
+  "kind": "blog",
+  "published": "2026-12-06T15:45:31+00:00",
+  "summary": "Argues people often protect load-bearing beliefs instead of pursuing the goals behind them, flinching from counterevidence. Suggests the two modes are recognisably different in how people act.",
+  "category": "Philosophy & Ideas",
+  "importance": 1,
+  "tags": [
+   "rationality",
+   "beliefs",
+   "goals"
+  ],
+  "added": "2027-01-02T01:33:02+00:00",
+  "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+  "minutes": 15
  },
  {
   "id": "b1a4ec50e878",
